@@ -1,24 +1,25 @@
 # -*- coding: utf-8 -*-
-"""覆盖率门（v3.25）：引用覆盖 + 判定覆盖。
+"""覆盖率门（v3.26）：引用覆盖 + 台账覆盖。
 
 用法：
   python 90-tool/scripts/coverage.py -Book "<入库夹名>"                    # 引用覆盖报告
   python 90-tool/scripts/coverage.py -Book "<入库夹名>" --strict            # 未引用 >0 则 exit 1
-  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged            # 判定覆盖报告
-  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged --strict   # 判定有问题则 exit 1
+  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged            # 台账覆盖报告
+  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged --strict   # 台账有问题则 exit 1
 
 引用覆盖：wiki 页（含该书名的页）里出现的 #L 行号，落在该节 [start,end] 区间内即算覆盖（原逻辑，未改）。
 
-判定覆盖（--judged，rules.md §16 第 8 条，v3.25 起新书强制）：
-  1. 本书 md 每个 ### 小节在 sources 页判定表里有记录（区间相交）；
-  2. 判定表「材料」行「去向」非空，且指向已存在的页面文件；
-  3. 每页 sources.lines 非空、格式 #L起-#L止、起 <= 止、止 <= md 行数。
+台账覆盖（--judged，rules.md §16 第 8 条，v3.26 起新书强制）：
+  1. 本书 md 每个 ### 小节在 sources 页台账里有记录（区间相交）；
+  2. 「建页/并入」行「去向」非空、指向已存在的页面文件，且行范围被去向页 sources.lines 覆盖；
+  3. 「未建」行「摘要」（原因）非空；
+  4. 每页 sources.lines 非空、格式 #L起-#L止、起 <= 止、止 <= md 行数。
 """
 import io, os, re, sys, glob, json, argparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PAGE_DIRS = ('pages', 'notes', 'comparisons', 'openq')
-JUDGE_VALUES = ('材料', '丢弃', '未建页')
+JUDGE_VALUES = ('建页', '并入', '未建')
 
 
 def md_lines(book):
@@ -67,7 +68,7 @@ def find_sources_page(book):
 
 
 def parse_judge_table(text):
-    """解析 sources 页判定表，返回 [[节, 行范围, 判定, 摘要, 去向], ...]。"""
+    """解析 sources 页台账，返回 [[节, 行范围, 判定, 摘要, 去向], ...]。"""
     rows = []
     in_tbl = False
     for l in text.split('\n'):
@@ -119,25 +120,25 @@ def check_judged(book, h3, total):
     issues = []
     sp, st = find_sources_page(book)
     if not sp:
-        issues.append('找不到 sources 页（判定表必须写在该页）')
+        issues.append('找不到 sources 页（台账必须写在该页）')
         rows = []
     else:
         rows = parse_judge_table(st)
         if not rows:
-            issues.append('%s 没有判定表（格式见 AGENTS.wiki.md §5.1）' % os.path.relpath(sp, ROOT))
+            issues.append('%s 没有台账（格式见 AGENTS.wiki.md §5.1）' % os.path.relpath(sp, ROOT))
     rngs = []
     for r in rows:
         rng = parse_range(r[1])
         if not rng:
-            issues.append('判定表行范围非法：%s' % ' | '.join(r))
+            issues.append('台账行范围非法：%s' % ' | '.join(r))
             continue
         rngs.append(rng)
         if r[2] not in JUDGE_VALUES:
-            issues.append('判定值非法（应为 材料/丢弃/未建页）：%s' % ' | '.join(r))
-        if r[2] == '材料':
+            issues.append('判定值非法（应为 建页/并入/未建）：%s' % ' | '.join(r))
+        if r[2] in ('建页', '并入'):
             dest = r[4]
             if not dest or dest in ('—', '-', '–', '?'):
-                issues.append('材料行缺去向：%s' % ' | '.join(r))
+                issues.append('「建页/并入」行缺去向：%s' % ' | '.join(r))
             else:
                 m = re.search(r'\[\[([^\]]+)\]\]', dest)
                 if m:
@@ -145,14 +146,18 @@ def check_judged(book, h3, total):
                     hit = glob.glob(os.path.join(ROOT, '30-wiki', '**', name + '.md'), recursive=True)
                     if not hit:
                         issues.append('去向页不存在：[[%s]]（%s）' % (name, ' | '.join(r)))
+        if r[2] == '未建' and not r[3]:
+            issues.append('「未建」行缺原因：%s' % ' | '.join(r))
     for s in h3:
         s['judged'] = any(a <= s['end'] and b >= s['start'] for a, b in rngs)
     key = book.split('_')[0]
+    page_rngs = {}
     for f, t in page_files(book):
         rel = os.path.relpath(f, ROOT)
         parts = t.split('---')
         if len(parts) < 3:
             continue
+        rngs_of_page = []
         for entry in source_entries(parts[1]):
             if key not in entry[0]:
                 continue
@@ -166,15 +171,34 @@ def check_judged(book, h3, total):
                 if not v or v in ('[]', '~', 'null'):
                     issues.append('%s sources.lines 为空' % rel)
                     continue
-                rng = parse_range(v)
-                if not rng:
+                pairs = re.findall(r'#?L(\d+)\s*-\s*#?L(\d+)', v)
+                if not pairs:
                     issues.append('%s sources.lines 格式非法：%s' % (rel, v))
                     continue
-                a, b = rng
-                if not (1 <= a <= b <= total):
-                    issues.append('%s sources.lines 越界：%s（md 共 %d 行）' % (rel, v, total))
+                for sa, sb in pairs:
+                    a, b = int(sa), int(sb)
+                    if not (1 <= a <= b <= total):
+                        issues.append('%s sources.lines 越界：%s（md 共 %d 行）' % (rel, v, total))
+                    rngs_of_page.append((a, b))
             if not found:
                 issues.append('%s 缺 sources.lines（新建页必填，见 rules-page.md §4）' % rel)
+        page_rngs[rel] = rngs_of_page
+    for r in rows:
+        if r[2] not in ('建页', '并入'):
+            continue
+        rng = parse_range(r[1])
+        if not rng:
+            continue
+        m = re.search(r'\[\[([^\]]+)\]\]', r[4])
+        if not m:
+            continue
+        name = m.group(1).split('|')[0].split('#')[0].strip()
+        hit = glob.glob(os.path.join(ROOT, '30-wiki', '**', name + '.md'), recursive=True)
+        if not hit:
+            continue
+        rel = os.path.relpath(hit[0], ROOT)
+        if not any(a <= rng[1] and b >= rng[0] for a, b in page_rngs.get(rel, [])):
+            issues.append('去向页 sources.lines 未覆盖该行范围：%s（%s）' % (rel, ' | '.join(r)))
     return rows, issues
 
 

@@ -1,7 +1,7 @@
-# 入库规则 v3.25
+# 入库规则 v3.26
 
 本文件是解析层规则的唯一来源；建页判据正文在 `rules-page.md`（v3.25 起）。`prompt-dsh.md`（DSH 会话）和 `prompt.md`（外部免费 agent）都只是把执行者引到这里。
-改规则：改本文件，同步 `VERSION` 与 `CHANGELOG.md`；版本改动明细只记在 `CHANGELOG.md`，本文件不再逐版记录。
+改规则：改本文件，同步 `VERSION` 与 `CHANGELOG.md`；所有规则文件（rules.md / AGENTS.wiki.md / prompt-dsh.md / rules-page.md / schema.md）的改动明细一律只记在 `CHANGELOG.md`，不写在被改的文件里。
 
 ## 1. 总则
 
@@ -179,10 +179,11 @@ python -X utf8 "D:\Shervon_KnowledgeBase\90-tool\scripts\figures.py" `
 ### 12.1 建页判据（正文见 `rules-page.md`）
 
 - 建页判据的唯一正文是 `90-tool\rules-page.md`（v3.25 起）；本节只留指针，避免两处定义漂移。
+- 建页流程：细读 `20-md` 原文，边读边判断「这是不是一个可独立建页的知识」——判断靠理解内容（能否独立被问/被引/被用、是否自闭合），不靠条件清单；页型模板见 `rules-page.md` §3/§6，有则套用，无则就地建页、入库收尾按 §2 登记草案。
 - 本节仍管：每页必带 `question`（一个疑问句，见 §13），全库唯一；重复即合并或改页。
 - 页数不设上限，也不设「每书页数」目标。
 - 主题总览页：每个工程主题 1 页，放 `pages\`，命名 `<主题>-总览`，只做导航与取舍、不写推导；该主题的知识点页链回它。
-- 非知识条目（思考题/参考文献/符号说明/索引）不建页，在该书 `sources\` 页章节地图与判定表里标注「未建页」。
+- 非知识条目（思考题/参考文献/符号说明/索引）不建页，在该书 `sources\` 页章节地图与台账里标注「未建」。
 
 ### 12.2 五目录职责（v3.19 起：howto 并入 notes，新增经验区）
 
@@ -262,7 +263,7 @@ updated: 2026-11-16
 
 ## 15. SOP（ingest / query / lint）
 
-**ingest 十步**：0 查重（`glossary.md` + `pages\` + `notes\` + `question` 全库）→ 1 章节地图（`(n)` 假标题降级为粗体）→ 2 写 `sources\` 页 → 3 划非知识 + 标动作（逐段判材料/丢弃，写入 `sources\` 页判定表，只出材料清单与丢弃清单，不产 `question`）→ 4 分型建页（现行 P-01 断言页；正文不得含 API key、密码、令牌、个人隐私，遇到即删）+ 查重 + 写 `sources.lines` 溯源指针 → 5 转述图 → 6 回改受影响页（冲突开 `openq`）→ 7 更新 `index.md` → 8 追加 `log.md`（记 token 与成本）→ 9 `wiki-lint.ps1` + `git commit`。
+**ingest 十步**：0 查重（`glossary.md` + `pages\` + `notes\` + `question` 全库）→ 1 章节地图（`(n)` 假标题降级为粗体）→ 2 写 `sources\` 页（元信息 + 章节地图，仅导航）→ 3 细读建页（逐节读 `20-md`，边读边判断「是否一个可独立建页的知识」；是 → 查 `rules-page.md` 已登记页型套用，无则就地建页；否 → 台账记「未建 + 原因」；每页随建随写 `sources.lines`；正文不得含 API key、密码、令牌、个人隐私，遇到即删）→ 4 模板登记（本次用到的新结构按 `rules-page.md` §2 记草案行）→ 5 转述图 → 6 回改受影响页（冲突开 `openq`）→ 7 更新 `index.md` → 8 追加 `log.md`（记 token 与成本）→ 9 `wiki-lint.ps1` + `git commit`。
 
 **query 四步**：grep `index.md` 与 `30-wiki` → 读 ≤10 候选页 → 回答带 §节号与 `#L` 行号 → 判断回填（crystallize 落 `notes\` 或 `pages\`）并登记 `index.md`。
 
@@ -322,7 +323,7 @@ v3.3 起 `ingest.ps1` 收尾**自动**调用本脚本（md 尚无锚点时）；
 5. 每页 `question` 非空、疑问句、全库唯一（lint 第 10 项 0 条）；
 6. 已 `git commit`；
 7. 表格内无未包裹 LaTeX：逐行检查 `20-md\<入库夹>.md`，凡 `|` 开头且含 `\` 命令的行必须含 `$`。
-8. **判定覆盖率门**（v3.25 起新书强制、存量豁免）`python 90-tool\scripts\coverage.py -Book "<入库夹名>" --judged --strict` 退出码 0：本书 md 每个 `###` 在 `sources\` 页判定表有记录；判定表「材料」行有去向且被某一页 `sources.lines` 覆盖；每页 `lines` 非空、格式合法、起 ≤ 止、不超 md 行数。
+8. **台账覆盖率门**（v3.26 起新书强制、存量豁免）`python 90-tool\scripts\coverage.py -Book "<入库夹名>" --judged --strict` 退出码 0：本书 md 每个 `###` 在 `sources\` 页台账有记录（区间相交）；「建页/并入」行去向非空、指向已存在页且行范围被去向页 `sources.lines` 覆盖；「未建」行摘要（原因）非空；每页 `lines` 非空、格式合法、起 ≤ 止、不超 md 行数。
 
 > 教训（v3.6）：v3.3~v3.5 的判据只到「lint 0 + commit」，于是入库可以交出一个 8 页的 wiki 就宣布完成——判据里没有「书的内容被覆盖」这一项，机器又不会自己发现。覆盖率门就是补这个洞：它把「读没读完」变成可计算的退出码。
 
