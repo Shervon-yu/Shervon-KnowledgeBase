@@ -41,9 +41,9 @@ LLM Wiki 落地库（v3.18，2026-11-23）：原件只读 + 解析全文 + 542 �
 ## 设计文档
 
 - **设计与实施方案**：`kb-blueprint.md`，2262 行（2026-11-23 复测更新 §2/§3、删除过时 §7、新增 §8.7 四方案复评）。
-- **写 wiki 的编辑契约**：`90-tool\AGENTS.wiki.md` v1.6（写者边界、页面契约、Ingest 六步、Query 四步、Lint 十项、禁止）。
-- **解析层规则**：`90-tool\rules.md` v3.26（§12 30-wiki 层、§13 页面契约、§14 引用格式、§15 SOP、§16 生成规范）。
-- **建页规则**：`90-tool\rules-page.md` v0.2（细读建页：边读边判、页型模板套用与登记、溯源指针）。
+- **写 wiki 的编辑契约**：`90-tool\AGENTS.wiki.md` v1.7（写者边界、页面契约、Ingest 六步、Query 四步、Lint 十项、禁止）。
+- **解析层规则**：`90-tool\rules.md` v3.27（§12 30-wiki 层、§13 页面契约、§14 引用格式、§15 SOP、§16 生成规范）。
+- **建页规则**：`90-tool\rules-page.md` v0.3（细读建页：边读边判、页型模板套用与登记、溯源指针、不要求公式）。
 - **入库 SOP**：`90-tool\prompt-dsh.md` v3.6（十二步、20 元上限口径）。
 - **Obsidian**：本夹直接作 vault 打开；`.obsidian\app.json` 已排除 `10-source\`、`20-md\`、`40-scratch\`、`90-tool\`、`00-inbox\`；`.obsidian\` 不进版本库（`.gitignore`）。
 

@@ -1,4 +1,4 @@
-# 入库规则 v3.26
+# 入库规则 v3.27
 
 本文件是解析层规则的唯一来源；建页判据正文在 `rules-page.md`（v3.25 起）。`prompt-dsh.md`（DSH 会话）和 `prompt.md`（外部免费 agent）都只是把执行者引到这里。
 改规则：改本文件，同步 `VERSION` 与 `CHANGELOG.md`；所有规则文件（rules.md / AGENTS.wiki.md / prompt-dsh.md / rules-page.md / schema.md）的改动明细一律只记在 `CHANGELOG.md`，不写在被改的文件里。
