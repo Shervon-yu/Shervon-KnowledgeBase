@@ -6,6 +6,8 @@
   python 90-tool/scripts/coverage.py -Book "<入库夹名>" --strict            # 未引用 >0 则 exit 1
   python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged            # 台账覆盖报告
   python 90-tool/scripts/coverage.py -Book "<入库夹名>" --judged --strict   # 台账有问题则 exit 1
+  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --suspect          # 疑似未细读（照目录切页）提示
+  python 90-tool/scripts/coverage.py -Book "<入库夹名>" --suspect --strict # 有疑似则 exit 1
 
 引用覆盖：wiki 页（含该书名的页）里出现的 #L 行号，落在该节 [start,end] 区间内即算覆盖（原逻辑，未改）。
 
@@ -14,12 +16,19 @@
   2. 「建页/并入」行「去向」非空、指向已存在的页面文件，且行范围被去向页 sources.lines 覆盖；
   3. 「未建」行「摘要」（原因）非空；
   4. 每页 sources.lines 非空、格式 #L起-#L止、起 <= 止、止 <= md 行数。
+
+疑似未细读（--suspect，仅提示，防「照目录切页」）：
+  1. 单页 sources.lines 合计 > 1200 行（一页吃整章的特征；主题总览页豁免，见 rules.md §12.1）；
+  2. 台账「摘要」与所在小节标题（去编号/标点后）完全相同（抄节名当摘要）；
+  3. 台账 未建+并入 占比 < 15%（真书必有导语、附录表、思考题要判未建）。
 """
 import io, os, re, sys, glob, json, argparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PAGE_DIRS = ('pages', 'notes', 'comparisons', 'openq')
 JUDGE_VALUES = ('建页', '并入', '未建')
+SUSPECT_SPAN = 1200      # 单页 sources.lines 跨度告警阈值（行）
+SUSPECT_UNBUILT = 0.15   # 未建+并入 占比下限
 
 
 def md_lines(book):
@@ -199,7 +208,44 @@ def check_judged(book, h3, total):
         rel = os.path.relpath(hit[0], ROOT)
         if not any(a <= rng[1] and b >= rng[0] for a, b in page_rngs.get(rel, [])):
             issues.append('去向页 sources.lines 未覆盖该行范围：%s（%s）' % (rel, ' | '.join(r)))
-    return rows, issues
+    return rows, issues, page_rngs
+
+
+def _norm_title(s):
+    """去编号与标点，用于判断摘要是否只是节标题复述。"""
+    s = re.sub(r'^[\s§\d.．、]+', '', s)
+    return re.sub(r'[\s，。、；：:（）()\-—/]', '', s)
+
+
+def suspect(book, h3, rows, page_rngs):
+    """疑似未细读：只看结果形态，不断言过程（--suspect）。"""
+    msgs = []
+    for rel, rngs in sorted(page_rngs.items()):
+        if not rngs:
+            continue
+        if os.path.basename(rel).endswith('总览.md'):
+            continue
+        total = sum(b - a + 1 for a, b in rngs)
+        if total > SUSPECT_SPAN:
+            msgs.append('单页合计引用 %d 行（> %d）：%s' % (total, SUSPECT_SPAN, rel))
+    if rows:
+        for r in rows:
+            rng = parse_range(r[1])
+            if not rng or not r[3]:
+                continue
+            title = ''
+            for s in h3:
+                if s['start'] <= rng[0] <= s['end']:
+                    title = s['title']
+                    break
+            if title and _norm_title(r[3]) == _norm_title(title):
+                msgs.append('台账摘要疑为节标题复述：%s | %s' % (r[1], r[3]))
+        unbuilt = sum(1 for r in rows if r[2] in ('未建', '并入'))
+        ratio = unbuilt / float(len(rows))
+        if ratio < SUSPECT_UNBUILT:
+            msgs.append('未建+并入占比 %.0f%%（< %.0f%%）：全书疑未逐节判断' %
+                        (ratio * 100, SUSPECT_UNBUILT * 100))
+    return msgs
 
 
 def main():
@@ -207,6 +253,7 @@ def main():
     ap.add_argument('-Book', required=True)
     ap.add_argument('--strict', action='store_true')
     ap.add_argument('--judged', action='store_true')
+    ap.add_argument('--suspect', action='store_true')
     ap.add_argument('--json', default='')
     a = ap.parse_args()
 
@@ -240,16 +287,23 @@ def main():
                   (s['title'], s['start'], s['end'], s['tables'], s['images']))
 
     bad = 0
-    if a.judged:
-        rows, issues = check_judged(book, h3, len(lines))
-        unjudged = [s for s in h3 if not s['judged']]
-        bad = len(issues)
-        print('judged: rows=%d judged_sections=%d unjudged=%d bad=%d' %
-              (len(rows), len(h3) - len(unjudged), len(unjudged), bad))
-        for s in unjudged:
-            print('  UNJUDGED %s | L%d-%d' % (s['title'], s['start'], s['end']))
-        for msg in issues:
-            print('  BAD ' + msg)
+    suspect_msgs = []
+    if a.judged or a.suspect:
+        rows, issues, page_rngs = check_judged(book, h3, len(lines))
+        if a.judged:
+            unjudged = [s for s in h3 if not s['judged']]
+            bad = len(issues)
+            print('judged: rows=%d judged_sections=%d unjudged=%d bad=%d' %
+                  (len(rows), len(h3) - len(unjudged), len(unjudged), bad))
+            for s in unjudged:
+                print('  UNJUDGED %s | L%d-%d' % (s['title'], s['start'], s['end']))
+            for msg in issues:
+                print('  BAD ' + msg)
+        if a.suspect:
+            suspect_msgs = suspect(book, h3, rows, page_rngs)
+            print('suspect: %d' % len(suspect_msgs))
+            for msg in suspect_msgs:
+                print('  SUSPECT ' + msg)
 
     if a.json:
         json.dump(h3, io.open(a.json, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -258,6 +312,8 @@ def main():
         if cov < len(h3):
             return 1
         if a.judged and bad:
+            return 1
+        if a.suspect and suspect_msgs:
             return 1
     return 0
 
