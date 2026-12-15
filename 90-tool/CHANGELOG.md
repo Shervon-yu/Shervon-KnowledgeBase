@@ -10,6 +10,21 @@
 - 此后任何条款变更须人改 `AGENTS.wiki.md` 并在 git 提交信息写明理由。
 - v1.7（2026-12-08）：§5.1 台账「未建」原因须写清缺的是依据、边界还是出处；「无公式」「无数据」不得作为不建页的理由。
 
+## v3.29 — 2026-12-15（英文手册入库适配：md-build.py / figures.py 英文章节与图题支持）
+
+- 起因：入库《Ansys Fluent User's Guide》（2024 R2，5758 页、492 个 h3、3253 张图）时，`md-build.py` 的 `title_level()` 只识别中文章标题，英文 `Part` / `Chapter` / `Appendix` 与带尾点的 `1.2.` 节标题不识别；`doc_title` 段落被忽略导致 62 章标题丢失而标题体检不报警；英文图题（`Figure X.Y: ...`）不被 `CAPRE` 识别且 `clean_name()` 不截断，长图题触发 Windows 文件名过长错误。
+- `90-tool\scripts\md-build.py`：① `title_level()` 增英文 `Part`/`Chapter`/`Appendix`/`Glossary of Terms` 规则与 `N.N.` 尾点三级规则；② 新增 `fig_caption_canon()`，把 `Figure X.Y[:.]` 图题归一为 `图X.Y`，`CAPRE` 同时识别中文 `图` 与英文 `Figure`；③ build 接受 `doc_title` 段落，`lvl0` 编号行输出纯文本；`text` 块开头 `**` 转义；④ `_toc_labels()` / `_lab_key()` / `_lab_family()` / `verify()` 增加英文 `Chapter`/`Appendix` 族（TOC 与 md 比对，缺失/重复仅告警）；⑤ `clean_name()` 截断到 60 字符。
+- `90-tool\scripts\figures.py`：`CAP_RE` 与 `norm_caption()` 支持 `Figure X.Y` 图题并归一为 `图X.Y`，60 字上限不变。
+- 未改规则条款；`VERSION` 3.28 → 3.29。
+- 验证：`ingest-build.ps1 -Book "Ansys Fluent User's Guide_Ansys_2024 R2_2024" -Force` 实跑验收通过（锚点 5758 / 公式 1175 / 图链 3253 / 标题 OK），SELFCHECK unresolved=0，图索引表体 3253 行 = md 图链 3253 条；`TITLE-CHECK OK`（TOC 重复项仅提示）。
+
+## v3.28 — 2026-12-15（ingest.ps1 修复：自动重建缺解析产物）
+
+- 起因：入库《Ansys Fluent Users Guide》时，`ingest.ps1` 收尾自动调 `ingest-build.ps1` 未传 `-ZipDir`，且此前已删掉 MinerU 暂存目录（v3.23 起解析产物不留存，临时工作目录也随即删除），`md-build.py` 报「找不到解析产物目录（用 --zipdir 指定）」，3253 张图无源可建、md 无页码锚点，整本入库失败。
+- `90-tool\scripts\ingest.ps1`：① MinerU 暂存目录 `40-scratch\mineru-<入库夹名>` 除解压产物外再留一份 zip；② `figures.py` 之后不再立刻删暂存；③ 锚点不足调 `ingest-build.ps1` 时补传 `-ZipDir $script:Stashed`；④ 重建成功（exit 0）后删暂存，失败则保留（含 zip）供 `rules.md` §16 重跑；⑤ 每本书循环开头重置 `$script:Stashed`。
+- 未改 `md-build.py` / `figures.py` / 规则条款；`VERSION` 3.27 → 3.28。
+- 验证：文件保持 UTF-8 BOM（EF BB BF），PowerShell Parser `errs=0`；该修复只验证到语法解析，未在本次入库中重跑整条 `ingest.ps1` 链路（本次按 §16 用 `ingest-build.ps1 -Book` 重建）。
+
 ## v3.27 — 2026-12-08（建页判据去公式化：斜杠取或、合格与有用分层、自检不得前置）
 
 - 起因：用户指出「知识不一定有公式，条件设多了会漏」——此前把「公式/判据」「取值/公式」里的斜杠读成「且」，又把 §1 的「合格」三问与「有用」三判据叠加成建页门槛，属误读原文，非规则缺失。

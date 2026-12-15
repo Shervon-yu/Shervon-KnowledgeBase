@@ -23,7 +23,9 @@ import os
 import re
 import sys
 
-CAP_RE = re.compile(r'^图\s*(\d+)\s*[-－—.．]\s*(\d+)\s*(.*)$')
+CAP_RE = re.compile(
+    r'^(?:(?:图\s*(\d+)\s*[-－—.．]\s*(\d+))|(?:Figure\s+(\d+)\s*[-－—.．:]\s*(\d+)))'
+    r'\s*(.*)$', re.I)
 REF_RE = re.compile(
     r'!\[[^\]]*\]\((?P<a>[^)\n]+?\.(?:jpg|jpeg|png|webp|bmp|tif|tiff))\)'
     r'|<img[^>]*src="(?P<b>[^"\n]+?\.(?:jpg|jpeg|png|webp|bmp|tif|tiff))"', re.I)
@@ -51,8 +53,8 @@ def norm_caption(text):
     m = CAP_RE.match(t)
     if not m:
         return None
-    num = '图%s.%s' % (m.group(1), m.group(2))
-    desc = re.sub(r'^[是为即:：,，、\-\s]+', '', m.group(3).strip())
+    num = '图%s.%s' % (m.group(1) or m.group(3), m.group(2) or m.group(4))
+    desc = re.sub(r'^[是为即:：,，、\-\s]+', '', m.group(5).strip())
     if re.match(r'^(所示|中|是|为|给出|表明|可见)', desc):
         return None
     desc = ' '.join(BAD_CHARS.sub(' ', desc).split())[:60].strip()

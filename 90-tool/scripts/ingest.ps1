@@ -448,6 +448,7 @@ $plan = New-Object System.Collections.ArrayList
 
 foreach ($book in $books) {
     $bookName = $book.Name
+    $script:Stashed = $null
     Write-Host ("→ {0}" -f $bookName) -ForegroundColor White
 
     $files = @(Get-ChildItem -LiteralPath $book.FullName -Recurse -File -ErrorAction SilentlyContinue |
@@ -532,6 +533,10 @@ foreach ($book in $books) {
                 $stash = Join-Path $NewRoot ('mineru-' + (Clean-FileName $bookName))
                 if (Test-Path -LiteralPath (Join-Path $r.WorkDir 'x')) {
                     Copy-Item -LiteralPath (Join-Path $r.WorkDir 'x') -Destination $stash -Recurse -Force
+                    # 同时留一份 zip 给 ingest-build.ps1 的 md-build（它按 zip 内的 middle_json.json 重建正文）
+                    if ($r.Zip -and (Test-Path -LiteralPath $r.Zip)) {
+                        Copy-Item -LiteralPath $r.Zip -Destination $stash -Force
+                    }
                     $script:Stashed = $stash
                 }
             }
@@ -643,10 +648,7 @@ $anchor
         } else {
             Add-Issue "$bookName ：缺 python 或 figures.py，图名未归一（MinerU 产物留在 $script:Stashed）"
         }
-        if ($script:Stashed -and (Test-Path -LiteralPath $script:Stashed)) {
-            Remove-Item -LiteralPath $script:Stashed -Recurse -Force -ErrorAction SilentlyContinue
-        }
-        $script:Stashed = $null
+        # 暂存留给下方 ingest-build.ps1 重建用，构建结束后再删
     }
 
     # ---- 图链自检（缺图/坏字符，幂等修复）----
@@ -663,13 +665,26 @@ $anchor
 
             # ---- v3.3: 自动重建带页码锚点的正文（ingest-build.ps1）----
             $bkScript = Join-Path $PSScriptRoot 'ingest-build.ps1'
+            $buildOk = $true
             if ((Test-Path -LiteralPath $bkScript) -and (Test-Path -LiteralPath $mdPath) -and -not $isQuar) {
                 $anchorCount = ([regex]::Matches([IO.File]::ReadAllText($mdPath, [Text.Encoding]::UTF8), '<!-- page: \d+ -->')).Count
                 if ($anchorCount -lt 10) {
                     Write-Host '   重建带页码锚点正文（ingest-build.ps1）...' -ForegroundColor DarkCyan
-                    & powershell -NoProfile -ExecutionPolicy Bypass -File $bkScript -Book $bookName
-                    if ($LASTEXITCODE -ne 0) { Add-Issue "$bookName ：ingest-build 验收未通过（见其上验收表）" }
+                    if ($script:Stashed -and (Test-Path -LiteralPath $script:Stashed)) {
+                        & powershell -NoProfile -ExecutionPolicy Bypass -File $bkScript -Book $bookName -ZipDir $script:Stashed
+                    } else {
+                        & powershell -NoProfile -ExecutionPolicy Bypass -File $bkScript -Book $bookName
+                    }
+                    if ($LASTEXITCODE -ne 0) {
+                        Add-Issue "$bookName ：ingest-build 验收未通过（见其上验收表）"
+                        $buildOk = $false
+                    }
                 }
+            }
+            # 暂存用完即删；ingest-build 失败则保留（含 zip），便于按 rules §16 重跑
+            if ($script:Stashed -and (Test-Path -LiteralPath $script:Stashed) -and $buildOk) {
+                Remove-Item -LiteralPath $script:Stashed -Recurse -Force -ErrorAction SilentlyContinue
+                $script:Stashed = $null
             }
 $anchor
     if ($isQuar) { Count-Stat $stat 'quarantine' } else { Count-Stat $stat 'ok' }

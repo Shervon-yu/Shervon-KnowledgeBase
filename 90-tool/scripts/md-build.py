@@ -162,6 +162,9 @@ def title_level(txt):
         return 4
     if re.match(r"^\d+\.\d+(\s|$|[^\d.])", s):
         return 3
+    # v3.29：英文式「1.2. 标题」尾点编号（旧规则把 "." 排除在 [^\d.] 外，会误降粗体）
+    if re.match(r"^\d+\.\d+\.(?!\d)", s):
+        return 3
     if BARE_NUM_RE.match(s) and len(s) <= 30:
         return 2
     # v3.19：裸编号+大写字母的编制说明条目（4 A型支座的本体允许载荷 / 5 B型…[Q]）
@@ -172,6 +175,15 @@ def title_level(txt):
         return 2
     if re.match(r"^(附录|参考文献|前\s*言|序\s*[言一]?|目\s*[录次]|编后记|致\s*谢|内容提要|符号表)", s):
         return 2
+    # v3.29：英文手册标题（Ansys Fluent User's Guide；中文规则不受影响）
+    if re.match(r"^Part\s+[IVXLCDM]+\b", s):
+        return 1
+    if re.match(r"^Chapter\s+\d+\b", s):
+        return 2
+    if re.match(r"^Appendix\s+[A-Z]\b", s):
+        return 2
+    if re.match(r"^Glossary of Terms\s*$", s):
+        return 2
     return 0
 
 
@@ -180,8 +192,19 @@ def clean_name(caption, idx):
     s = "".join(ch for ch in s if ord(ch) >= 32)
     s = BAD.sub("·", s)
     s = re.sub(r"\s+", " ", s).strip().rstrip(".")
+    # v3.29：图名限 60 字符（与 figures.py 一致，并避免 Windows 路径超长）
+    s = s[:60].rstrip(" .·")
     if len(s) < 3 or not re.search(r"[\u4e00-\u9fff]", s):
         s = "图_%d" % idx
+    return s
+
+
+def fig_caption_canon(cap):
+    """图题 → 规范名用的“图X.Y 说明”；英文「Figure X.Y: 说明」归一为「图X.Y 说明」。"""
+    s = (cap or "").strip()
+    m = re.match(r"^Figure\s+(\d+)\s*[-－—.．:]\s*(\d+)\s*[:.]?\s*(.*)$", s, re.I)
+    if m:
+        return ("图%s.%s %s" % (m.group(1), m.group(2), m.group(3).strip())).strip()
     return s
 
 
@@ -495,7 +518,7 @@ def build(book, mode):
 
         blocks = sorted(pg.get("blocks", []), key=lambda b: b.get("index", 0))
         consumed = set()
-        CAPRE = r"^图\s*\d+[-.．]\d+"
+        CAPRE = r"(?i)^(?:图\s*\d+[-.．]\d+|Figure\s+\d+\s*[-.．:]\s*\d+)"
 
         def _tocline(s):
             return bool(re.search(r"(?:…{1,}|\.{2,})\s*\d+\s*$", s or ""))
@@ -525,7 +548,7 @@ def build(book, mode):
                 continue
             if t in ("header", "page_number"):
                 continue
-            if t == "paragraph_title":
+            if t in ("paragraph_title", "doc_title"):
                 txt = text_of(bl.get("content"))
                 if txt and is_toc:
                     lines.append("- " + re.sub(r"\s+", " ", txt).strip())
@@ -537,13 +560,23 @@ def build(book, mode):
                     title_levels[lvl] += 1
                     if lvl == 0:
                         # v3.5: 假标题降级为粗体正文（同 blueprint §2.7 步④），行数不变
-                        lines.append("**" + re.sub(r"\s+", " ", txt).strip() + "**")
+                        norm = re.sub(r"\s+", " ", txt).strip()
+                        # v3.29：英文手册菜单路径伪标题（如 10 Domain → Mesh → Info → Zones）
+                        # 写成粗体会触发假标题体检，降为普通正文
+                        if re.match(r"^\d{1,2}\s+[^\s*]", norm):
+                            lines.append(norm)
+                        else:
+                            lines.append("**" + norm + "**")
                     else:
                         lines.append("#" * lvl + " " + txt)
                     lines.append("")
                     stats["title"] += 1
             elif t == "text":
                 s = inline_md(bl.get("content") or [])
+                # v3.29：MinerU 文本块偶见字面 **（原 markdown 为 \*\*），
+                # 保留为普通字符，避免被标题体检误判为粗体假标题
+                if s.startswith("**"):
+                    s = "\\*\\*" + s[2:]
                 if s and is_toc and re.match(r"^[\.…\s\d]+$", s) and lines and lines[-2].startswith("- "):
                     lines[-2] = lines[-2].rstrip() + " " + s.strip()
                     continue
@@ -592,7 +625,7 @@ def build(book, mode):
                 if not body:
                     continue
                 stats["image"] += 1
-                CAPRE = r"^图\s*\d+[-.．]\d+"
+                CAPRE = r"(?i)^(?:图\s*\d+[-.．]\d+|Figure\s+\d+\s*[-.．:]\s*\d+)"
                 if cap and not re.match(CAPRE, cap.strip()):
                     # 被误当图题的往往是图注（1—压盖螺栓;2—压盖），降级为注
                     if not note:
@@ -615,7 +648,7 @@ def build(book, mode):
                         consumed.add(pick[0])
                         stats["cap_borrowed"] += 1
                 if cap:
-                    base = clean_name(cap, stats["image"])
+                    base = clean_name(fig_caption_canon(cap), stats["image"])
                     names[base] += 1
                     if names[base] > 1:
                         base = "%s_%d" % (base, names[base])
@@ -783,6 +816,12 @@ def _lab_key(lab):
     m = re.match(r"^附录([A-Za-z])", s)
     if m:
         return "附录" + m.group(1).upper()
+    m = re.match(r"^Chapter(\d+)$", s)
+    if m:
+        return "Chapter%d" % int(m.group(1))
+    m = re.match(r"^Appendix([A-Za-z])$", s)
+    if m:
+        return "Appendix" + m.group(1).upper()
     m = re.match(r"^(\d{1,2})$", s)
     if m:
         return str(int(m.group(1)))
@@ -791,8 +830,11 @@ def _lab_key(lab):
 
 # 目录行：`- 第X章 … 页码` / `- 附录A … 页码` / `- 1 范围 … 页码`
 TOC_ENTRY_RE = re.compile(
-    r"^-\s*(第\s*[一二三四五六七八九十百零\d]+\s*[章篇]|附录\s*[A-Za-zＡ-Ｚａ-ｚ]|\d{1,2})\s+"
-    r"(.+?)\s*\d{1,4}\s*$")
+    r"^-\s*(第\s*[一二三四五六七八九十百零\d]+\s*[章篇]|附录\s*[A-Za-zＡ-Ｚａ-ｚ]|"
+    r"Chapter\s+\d+|Appendix\s+[A-Za-z]|[A-H]\.(?!\d))"
+    r"\s*[\.:：]?\s*(.+?)\s*(?:…+|\.{2,}|·{2,}|\s)\s*\d{1,4}\s*$")
+TOC_NUM_RE = re.compile(
+    r"^-\s*(\d{1,2})(?:\.\s+|\s+)(.+?)\s*(?:…+|\.{2,}|·{2,}|\s)\s*\d{1,4}\s*$")
 # 假标题残留：**第1部分 …** / **1 范围** / **附录A**
 FAKE_BOLD_RE = re.compile(
     r"^\*\*(第\s*[一二三四五六七八九十百零\d]+\s*部分|\d{1,2}\s+[^\s*]|附录\s*[A-Za-z])")
@@ -823,9 +865,19 @@ def _toc_labels(lines):
         if len(paged) < 4 or len(paged) * 4 < len(run) * 3:
             continue
         for l in paged:
-            m = TOC_ENTRY_RE.match(l)
+            s0 = l.replace("**", "")
+            m = TOC_ENTRY_RE.match(s0)
+            if not m:
+                mn = TOC_NUM_RE.match(s0)
+                if mn:
+                    labels.append(str(int(mn.group(1))))
+                continue
             if m:
-                k = _lab_key(m.group(1))
+                lab = m.group(1).strip()
+                if re.match(r"^[A-H]\.$", lab):
+                    lab = "Appendix " + lab[0]
+                lab = lab.rstrip(".")
+                k = _lab_key(lab)
                 if k:
                     labels.append(k)
     return labels
@@ -840,6 +892,10 @@ def _h2_labels(text):
         h = l[3:].strip()
         m = (re.match(r"^(第\s*[一二三四五六七八九十百零\d]+\s*[章篇])", h)
              or re.match(r"^(附录\s*[A-Za-zＡ-Ｚａ-ｚ])", h))
+        if not m:
+            m = re.match(r"^(Chapter\s+\d+)\b", h, re.I)
+        if not m:
+            m = re.match(r"^(Appendix\s+[A-Z])\b", h, re.I)
         if m:
             k = _lab_key(m.group(1))
         else:
@@ -856,6 +912,10 @@ def _lab_family(k):
         return "chap"
     if k.startswith("附录"):
         return "app"
+    if re.match(r"^Chapter\d+$", k):
+        return "echap"
+    if k.startswith("Appendix"):
+        return "eapp"
     if re.match(r"^\d+$", k):
         return "num"
     return ""
@@ -899,6 +959,11 @@ def verify(arg):
 
     toc = _toc_labels(lines)
     got = _h2_labels(text)
+    # 英文手册的目录章条目是裸数字（1. Introduction），正文标题是 Chapter N：
+    # 正文全用 Chapter 标签而目录没有裸编号族时，把目录数字映射为 ChapterN。
+    got_fams = collections.Counter(_lab_family(k) for k in got)
+    if got_fams.get("echap") and not got_fams.get("num"):
+        toc = ["Chapter%d" % int(k) if re.match(r"^\d+$", k) else k for k in toc]
     c_toc, c_got = collections.Counter(toc), collections.Counter(got)
     miss = list((c_toc - c_got).elements())
     extra = list((c_got - c_toc).elements())
@@ -910,7 +975,8 @@ def verify(arg):
     # 目录块是否可信：同族条目数与 md 的 h2 数相差 ≤30% 才拿来比对；
     # 否则（MinerU 常见：目录只抓回一小截/顺序错乱）只报「跳过」，不制造假警告。
     comparable, skipped = [], []
-    for fam, name in (("chap", "第N章"), ("app", "附录X"), ("num", "裸编号章")):
+    for fam, name in (("chap", "第N章"), ("app", "附录X"), ("num", "裸编号章"),
+                      ("echap", "Chapter"), ("eapp", "Appendix")):
         t, g = fam_toc.get(fam, 0), fam_got.get(fam, 0)
         if not t:
             continue
@@ -946,6 +1012,11 @@ def verify(arg):
                 if seq and n <= seq[-1]:
                     seq_bad.append(k)
                 seq.append(n)
+            elif re.match(r"^Chapter\d+$", k or ""):
+                n = int(k[7:])
+                if seq and n <= seq[-1]:
+                    seq_bad.append(k)
+                seq.append(n)
         elif l.startswith("### "):
             if not seen_h2:
                 orphan_h3 += 1
@@ -961,15 +1032,17 @@ def verify(arg):
               % (len(toc), ",".join(comparable) or "无", "；".join(skipped) or "无"))
     else:
         print("  目录  未找到目录块（跳过章数/章名比对）")
-    print("  标签  第N章=%d 附录X=%d 裸编号=%d"
-          % (fam_got.get("chap", 0), fam_got.get("app", 0), fam_got.get("num", 0)))
+    print("  标签  第N章=%d 附录X=%d 裸编号=%d  Chapter=%d Appendix=%d"
+          % (fam_got.get("chap", 0), fam_got.get("app", 0), fam_got.get("num", 0),
+             fam_got.get("echap", 0), fam_got.get("eapp", 0)))
     print("  假标题 **…** 形态=%d   孤立 h3=%d  h4=%d" % (len(fake), orphan_h3, orphan_h4))
 
     errs, warns = [], []
     if fake:
         errs.append("残留粗体假标题 %d 处（MinerU 直出未规范化），例：%s"
                     % (len(fake), "；".join("L%d %s" % (i, t) for i, t in fake[:5])))
-    for fam, name in (("chap", "第N章"), ("app", "附录X"), ("num", "裸编号章")):
+    for fam, name in (("chap", "第N章"), ("app", "附录X"), ("num", "裸编号章"),
+                      ("echap", "Chapter"), ("eapp", "Appendix")):
         t, g = fam_toc.get(fam, 0), fam_got.get(fam, 0)
         if not t:
             continue
