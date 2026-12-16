@@ -9621,7 +9621,7 @@ $$ { q _ { _ { m a c r o } } } { = } { \left( { \dot { m } } \right) _ { _ { a u
 
 where $h _ { i n }$ and $h _ { o u t }$ are the inlet and outlet enthalpies of the auxiliary fluid in the macro. The auxiliary fluid outlet temperature from the macro is calculated as
 
-$$ T_{out} = \left\{ \begin{aligned} & \frac{h_{out}}{c_{pauxiliary}} &  constant\ specific\ heat\ method \\ & f\big(h_{out},p\big) & \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \end{aligned} \right.\tag{6.17} $$
+$$ T_{out} = \left\{ \begin{aligned} & \frac{h_{out}}{c_{p,auxiliary}} & \text{constant specific heat method} \\ & f\big(h_{out},p\big) & \text{UDF method} \end{aligned} \right.\tag{6.17} $$
 
 where
 
@@ -11447,7 +11447,7 @@ where $Y _ { k }$ is the $k ^ { \mathrm { t h } }$ species mass fraction, and $T
 
 For the reaction fractional step, the reaction source term is integrated as
 
-$$ \varphi ^ { \mathrm { { } _ { \mathrm { { } _ { \mathrm { { } } } } } } } = \varphi ^ { \mathrm { { } _ { \mathrm { { } _ { \mathrm { { } } } } } } } + \int \limits _ { 0 } ^ { \Delta t } S d t .\tag{7.157} $$
+$$ \varphi^{1} = \varphi^{0} + \int\limits_{0}^{\Delta t} S\,dt\tag{7.157} $$
 
 where $S$ is the chemical source term. Most realistic chemical mechanisms consist of tens of species and hundreds of reactions. Typically, a reaction does not occur until an ignition temperature is reached, but then proceeds very quickly until reactants are consumed. Hence, some reactions have very fast time scales, in the order of $1 0 ^ { - 1 0 } \; \mathsf { s } ,$ while others have much slower time scales, on the order of 1 s. This time-scale disparity results in numerical stiffness, which means that extensive computational work is required to integrate the chemical source term in Equation 7.157 (p. 281). In Ansys Fluent, the reaction step (that is, the calculation of $\varphi ^ { 1 } )$ can be performed either by Direct Integration or by In-Situ Adaptive Tabulation (ISAT), as described in the following paragraphs.
 
@@ -12659,7 +12659,7 @@ After diffusion flamelet generation, the flamelet profiles are convoluted with t
 
 $$ \overline { { T } } \Big ( \overline { { f } } , \overline { { f ^ { ' 2 } } } , \overline { { H } } , \overline { { \chi _ { s t } } } \Big ) $$
 
-$$ $\overline { { Y } } _ { i } \Big ( \overline { { f } } , \overline { { f ^ { ' 2 } } } , \overline { { H } } \Big ) \; \mathsf { f o r } \; \chi = 0 \; ( \mathsf { t h a t } \; \mathsf { i s } , \mathsf { e q u i l i b r i u m }$ $$
+$$ \overline{Y_i}\Big(\overline{f},\overline{f'^2},\overline{H}\Big) \text{ for } \chi = 0 \text{ (that is, equilibrium solution)} $$
 
 solution)
 
@@ -13527,7 +13527,7 @@ where $c _ { \varphi } { = } 2 . 0$
 
 or with an algebraic expression
 
-$$ \overline { { Y _ { c } ^ { ^ { \mathrm { \scriptsize { n 2 } } } } } } { = } c _ { \mathrm { v a r } } \frac { l _ { t u r b } ^ { 2 } } { S c _ { t } } \big ( \nabla \tilde { Y } _ { c } \big ) ^ { 2 }\tag{8.117} $$
+$$ \widetilde{Y_c^{\prime\prime 2}} = c_{\mathrm{var}} \frac{l_{turb}^2}{Sc_t}\big(\nabla\tilde{Y}_c\big)^2\tag{8.117} $$
 
 where $I _ { t u r b }$ is the turbulence length scale and $c _ { \mathrm { v a r } }$ is a constant with a default value of 0.1.
 
@@ -15095,11 +15095,11 @@ $$ { \mathfrak { R } } _ { n u c } ^ { * } { = } { \mathfrak { R } } _ { n u c ,
 
 where
 
-$$ \mathfrak { R } _ { m c , f o r m } ^ { * } = \mathsf { r a t e ~ o f ~ n u c l e i ~ f o r m a t i o n ~ ( n u m b e r ~ o f ~ p a r t i c l e s ~ \times 1 0 ^ { - 1 5 } / m ^ 3 \mathrm { - } s ) } $$
+$$ \mathfrak { R } _ { n u c , f o r m } ^ { * } = \mathsf { r a t e ~ o f ~ n u c l e i ~ f o r m a t i o n ~ ( n u m b e r ~ o f ~ p a r t i c l e s ~ \times 1 0 ^ { - 1 5 } / m ^ 3 \mathrm { - } s ) } $$
 
-$$ \mathfrak { R } _ { \mathsf { m a c } , \mathsf { c o m b } } ^ { * } = \mathsf { r a t e } \mathsf { o f } \mathsf { n u c l e i } \mathsf { c o m b u s t i o n } ( \mathsf { n u m b e r } \mathsf { o f } \mathsf { p a r t i c l e s } \mathsf { \kappa } \mathsf { \kappa } \mathsf { \kappa } \mathsf { \kappa } \mathsf { \kappa } \mathsf { 1 0 } ^ { - 1 5 } / \mathsf { m } ^ { 3 } \mathsf { \kappa } \mathsf { \kappa } \mathsf { \kappa } \mathsf { s } ) $$
+$$ \mathfrak{R}_{nuc,comb}^{*} = \mathsf{rate~of~nuclei~combustion~(number~of~particles} \times 10^{-15}\mathsf{/m^3\text{-}s)} $$
 
-The rate of nuclei formation, $\boldsymbol { \mathfrak { R } } _ { n u c , f o r m r } ^ { * }$ depends on a spontaneous formation and branching process, described by
+The rate of nuclei formation, $\boldsymbol { \mathfrak { R } } _ { n u c , f o r m } ^ { * }$ depends on a spontaneous formation and branching process, described by
 
 $$ \Re _ { n u c , f o r m } ^ { * } { = } \eta _ { _ 0 } { + } \big ( f { - } g \big ) c _ { n u c } ^ { * } { - } g _ { _ 0 } c _ { n u c } ^ { * } N _ { s o o t }\tag{9.125} $$
 
@@ -16617,7 +16617,7 @@ The total acoustic power emitted from the entire body surface can be computed fr
 
 <!-- page: 490 -->
 
-$$ \begin{array} { l } { { P _ { A } \quad = \quad \frac { 1 } { \rho _ { _ { _ { 0 } } } a _ { _ { 0 } } } \displaystyle \int \int \limits _ { 0 } ^ { 2 \pi \pi } \overline { { { p ^ { \prime ^ { 2 } } } } } r ^ { 2 } \sin \theta d \theta d \psi } } \\ { { \quad = \quad \displaystyle \int \limits _ { S } I \big ( \vec { y } \big ) d S \big ( \vec { y } \big ) } } \end{array}\tag{11.36} $$
+$$ \begin{aligned} P_A &= \frac{1}{\rho_0 a_0}\int_0^{2\pi}\!\!\int_0^{\pi} \overline{p'^2}\,r^2\sin\theta\,d\theta\,d\psi \\ &= \int_S I\big(\vec{y}\big)\,dS\big(\vec{y}\big) \end{aligned}\tag{11.36} $$
 
 where
 
@@ -17741,7 +17741,7 @@ $$ \rho _ { p } = \mathsf { d r o p l e t \; d e n s i t y \; ( k g / m ^ { 3 } 
 
 $$ \mathsf { R e } _ { d } = \mathsf { R e y n o l d s } \mathsf { n u m b e r } $$
 
-$$ $\mathsf { P r } = \mathsf { P r a n d t l }$  number of the continuous phase $$
+$$ \mathrm{Pr} = \text{Prandtl number of the continuous phase} $$
 
 $$ k _ { \infty } = \mathsf { t h e r m a l ~ c o n d u c t i v i t y ~ o f ~ t h e ~ g a s ~ ( W / m { - } K ) } $$
 
@@ -17941,7 +17941,7 @@ $$ \varepsilon(0) = E_{0} = p_{0} - c_{0}\tag{12.124} $$
 
 $$ \delta ( 0 ) = 2 f _ { _ { 0 } } = 2 ( 1 - c _ { _ { 0 } } - E _ { _ { 0 } } )\tag{12.125} $$
 
-$$ g(0) = g(0) = g(0) = 0\tag{12.126} $$
+$$ g(0) = g_1(0) = g_2(0) = 0\tag{12.126} $$
 
 <!-- page: 524 -->
 
@@ -18935,7 +18935,7 @@ $$ \frac { \rho \pi } { 6 } N _ { t o t } \sum _ { i = 1 } ^ { N _ { p a r c e l
 
 where $m _ { p }$ is the total mass of the impinging parcel. The expression for the total number of splashed drops is
 
-$$ N _ { t o t } { = } { y _ { s } } { m _ { p } } \mathord { \left/ { \vphantom { { \frac { { { \rho _ { p } } { m _ { p } } } { { m _ { s } } } } { { m _ { s } } } } } } \right. \kern - delimiterspace } \left( { \frac { { \rho \pi } } { 6 } } \sum _ { i = 1 } ^ { { N _ { p a r c e l s } } } { \left( { { f _ { i } } { d _ { i } ^ { 3 } } } \right) } \right)\tag{12.223} $$
+$$ N_{tot} = y_s m_p \left/ \left(\frac{\rho\pi}{6}\sum_{i=1}^{N_{parcels}}\big(f_i d_i^3\big)\right)\right.\tag{12.223} $$
 
 The number of splashed drops per parcel is then determined by $N _ { t o t }$ multiplied by the value of the PDF for that droplet size.
 
@@ -25730,7 +25730,7 @@ $$ \mu _ { L } ^ { t u r b } = \mathsf { t u r b u l e n t \; v i s c o s i t y 
 
 $$ \sigma _ { T D } = \mathsf { d i s p e r s i o n ~ P r a n d t l ~ n u m b e r } $$
 
-$$ $\boldsymbol { \rho } _ { q } = \mathsf { d e n s i t y }$ of the primary phase $$
+$$ \rho_q = \text{density of the primary phase} $$
 
 $$ k _ { q } = \mathsf { t u r b u l e n t \; d i s p e r s i o n \; o f \; t h e \; p r i m a r y \; p h a s e } $$
 
@@ -26106,7 +26106,7 @@ $$ \begin{array} { r } { \frac { 3 } { 2 } \Big [ \frac { \partial } { \partial 
 
 where
 
-$$ $\left( - p _ { s } ^ { \mathrm { ~ \overline { { ~ } } } } \overline { { I } } + \overline { { \overline { { \tau } } } } _ { s } \right) \colon \nabla \vec { \nu } _ { s } = \mathsf { t h e ~ g e n e r a t i o n ~ o f ~ e n e r g y ~ b y ~ t h e ~ s o l i d ~ s t r e s s ~ t e n s o r }$ $$
+$$ \left(-p_s\overline{\overline{I}} + \overline{\overline{\tau}}_s\right):\nabla\vec{v}_s = \text{the generation of energy by the solid stress tensor} $$
 
 $k _ { \theta _ { s } } \nabla \theta _ { s } =$ the diffusion of energy $( \mathbf { \nabla } k _ { \theta s }$ is the diffusion coefficient)
 
@@ -26366,7 +26366,7 @@ $$ \frac { \partial } { \partial t } ( \rho _ { _ m } k ) { \scriptstyle + } \na
 
 and
 
-$$ \frac { \partial } { \partial t } \Bigl ( \rho _ { _ m } \varepsilon \Bigr ) + \nabla \cdot \Bigl ( \rho _ { _ m } \vec { v } _ { _ m } \varepsilon \Bigr ) = \nabla \cdot \Bigl ( \Bigl ( \mu _ { _ m } + \frac { \mu _ { _ { t , m } } } { \sigma _ { \varepsilon } } \Bigr ) \nabla \varepsilon \Bigr ) \nonumber + \frac { \varepsilon } { k } \Bigl ( C _ { _ { 1 \varepsilon } } G _ { k , m } - C _ { _ { 2 \varepsilon } } \rho _ { _ m } \varepsilon \Bigr ) + \Pi _ { \varepsilon _ { m } } \Bigl ( \rho _ { _ m } + \frac { \mu _ { _ { t , m } } } { \sigma _ { \varepsilon } } \Bigr ) \Bigr ) \Bigr ) ,\tag{14.398} $$
+$$ \frac{\partial}{\partial t}(\rho_m\varepsilon) + \nabla\cdot(\rho_m\vec{v}_m\varepsilon) = \nabla\cdot\left[\left(\mu_m + \frac{\mu_{t,m}}{\sigma_\varepsilon}\right)\nabla\varepsilon\right] + \frac{\varepsilon}{k}\left(C_{1\varepsilon}G_{k,m} - C_{2\varepsilon}\rho_m\varepsilon\right) + \Pi_{\varepsilon_m}\tag{14.398} $$
 
 where the mixture density, $\rho _ { m }$ , molecular viscosity, $\mu _ { m ^ { \prime } }$ , and velocity, ${ \vec { v } } _ { m } ,$ are computed from
 
@@ -27814,7 +27814,7 @@ $$ \begin{array} { r l } & { s _ { \nu } { = } R ( I n \frac { 1 } { \rho _ { _ 
 
 The vapor isobaric and isochoric specific heat capacities, $C p _ { \nu }$ and $C v _ { v }$ , are given in $J / k g K$ by:
 
-$$ \begin{array} { r l } & { C { \nu _ { \nu } } { = } \frac { \partial } { { \partial T } } \left( { { h _ { \nu } } { - } \frac { { P } } { { { \rho _ { _ { \nu } } } } } } \right) } \\ & { C { p _ { _ { \nu } } } { = } C { \nu _ { \nu } } { + } { \rho _ { _ { \nu } } ^ { 2 } } T { { \left( { \frac { { \partial P } } { { \partial T } } } \right) } ^ { 2 } } \mathord { \left/ { \vphantom { { \left( { \frac { { \partial P } } { { \partial { \rho _ { _ { \nu } } } } } } \right) } { \left( { \frac { { \partial P } } { { \partial { \rho _ { _ { \nu } } } } } } \right) } } } \right.   } { \left( { \frac { { \partial P } } { { \partial { \rho _ { _ { \nu } } } } } } \right) } } \end{array}\tag{14.555} $$
+$$ \begin{aligned} Cv_\nu &= \frac{\partial}{\partial T}\left(h_\nu - \frac{P}{\rho_\nu}\right) \\ Cp_\nu &= Cv_\nu + \rho_\nu^2 T\left(\frac{\partial P}{\partial T}\right)^2 \left/ \left(\frac{\partial P}{\partial \rho_\nu}\right)\right. \end{aligned}\tag{14.555} $$
 
 The empirical functions that define the virial coefficients and the thermodynamic properties cover the temperature range 273-973 and the pressure range $1 0 ^ { 3 } – 1 0 ^ { 7 } \: P a$
 
@@ -31811,7 +31811,7 @@ Anode:
 
 $$ H _ { 2 } { \rightarrow } 2 H ^ { + } { + } 2 e ^ { - } $$
 
-$$ Cathode: $2 H ^ { + } { + } 2 e ^ { - } { \rightarrow } H _ { 2 }$ $$
+$$ \text{Cathode: } 2H^+ + 2e^- \rightarrow H_2 $$
 
 Although electrochemistry reactions often involve ionic species, the electrolysis and H2 pump model in Ansys Fluent does not track them to simplify modeling. That is, only the transport equations of neutral species are solved.
 
@@ -32698,7 +32698,7 @@ $\frac { d \alpha } { d t }$ = abuse reaction rate in Equation 19.33 (p. 883)
 
 • In the four-equation abuse model, the venting gas release rate from the battery is computed as:
 
-$$ \dot { m } _ { v e n t i n g } { = } \frac { m _ { s e i , 0 } } { V \delta c _ { s e i } } \iiint \frac { d c _ { s e i } } { d t } d V { + } \frac { m _ { w , 0 } } { V \delta c _ { m e } } \iiint \frac { d c _ { m e } } { d t } d V { + } \frac { m _ { p e , 0 } } { V \delta \alpha _ { p e } } \iiint \frac { d \alpha _ { p e } } { d t } d V { + } \frac { m _ { e , 0 } } { V \delta c _ { e } } \iiint \frac { d c _ { e } } { d t } d V { + } \frac { m _ { p e , 0 } } { V \delta \alpha _ { p e } } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 } \dot { m } _ { e , 0 }\tag{19.43} $$
+$$ \dot{m}_{venting} = \frac{m_{sei,0}}{V\delta c_{sei}}\iiint\frac{dc_{sei}}{dt}dV + \frac{m_{ne,0}}{V\delta c_{ne}}\iiint\frac{dc_{ne}}{dt}dV + \frac{m_{pe,0}}{V\delta\alpha_{pe}}\iiint\frac{d\alpha_{pe}}{dt}dV + \frac{m_{e,0}}{V\delta c_e}\iiint\frac{dc_e}{dt}dV\tag{19.43} $$
 
 <!-- page: 933 -->
 
@@ -33663,7 +33663,7 @@ where
 
 $$ \varsigma _ { _ { q } } = \mathsf { a n o d e \; i o n o m e r \; v o l u m e \; f r a c t i o n } $$
 
-$$ $\varsigma _ { _ { \mathsf { c } } } = \mathsf { c a t h o d e }$ $\mathsf { i o n o m e r }$ $\mathsf { v o l u m e }$ $\mathsf { f r a c t i o n }$ $$
+$$ \varsigma_c = \text{cathode ionomer volume fraction} $$
 
 $$ \tau _ { a } = \mathsf { a n o d e \; i o n o m e r \; t o r t u o s i t y } $$
 
@@ -36360,7 +36360,7 @@ $$ \frac{\partial W}{\partial Q} \frac{\partial}{\partial t} \int_{V} Q dV + \oi
 
 where $Q$ is the vector $\{ p , u , v , w , T \} ^ { \textit { T } }$ and the Jacobian $\partial W / \partial Q$ is given by
 
-$$ \frac { \partial W } { \partial Q } { = } \left\{ \begin{aligned} { \rho _ { p } \quad 0 \quad 0 \quad 0 \quad \rho _ { _ T } } \\ { \rho _ { p } u \quad \rho \quad 0 \quad 0 \quad \rho _ { _ T } u } \\ { \rho _ { p } v \quad 0 \quad \rho \quad 0 \quad \rho _ { _ T } v } \\ { \rho _ { p } w \quad 0 \quad 0 \quad \rho \quad \rho _ { _ T } w } \\ { \rho _ { p } H { - } \delta \quad \rho u \quad \rho v \quad \rho w \quad \rho _ { _ T } H { + } \rho C _ { p } } \end{aligned} \right\}\tag{23.79} $$
+$$ \frac { \partial W } { \partial Q } { = } \left[ \begin{aligned} { \rho _ { p } \quad 0 \quad 0 \quad 0 \quad \rho _ { _ T } } \\ { \rho _ { p } u \quad \rho \quad 0 \quad 0 \quad \rho _ { _ T } u } \\ { \rho _ { p } v \quad 0 \quad \rho \quad 0 \quad \rho _ { _ T } v } \\ { \rho _ { p } w \quad 0 \quad 0 \quad \rho \quad \rho _ { _ T } w } \\ { \rho _ { p } H { - } \delta \quad \rho u \quad \rho v \quad \rho w \quad \rho _ { _ T } H { + } \rho C _ { p } } \end{aligned} \right]\tag{23.79} $$
 
 where
 
@@ -36376,7 +36376,7 @@ $$ \Gamma \frac{\partial}{\partial t} \int_{V} Q dV + \oint \left[ F - G \right]
 
 where
 
-$$ \boldsymbol { \varGamma } = \left[ \begin{aligned} \theta \quad & 0 \quad & 0 \quad & 0 \quad & \rho _ { _ { T } } \\ \theta u \quad & \rho \quad & 0 \quad & 0 \quad & \rho _ { _ { T } } u \\ \theta v \quad & 0 \quad & \rho \quad & 0 \quad & \rho _ { _ { T } } v \\ \theta w \quad & 0 \quad & 0 \quad & \rho \quad & \rho _ { _ { T } } w \\ \theta H - & \delta \quad & \rho u \quad & \rho v \quad & \rho w \quad & \rho _ { _ { T } } H + \rho C _ { p } \end{aligned} \right]\tag{23.82} $$
+$$ \boldsymbol { \varGamma } = \left[ \begin{aligned} \theta \quad & 0 \quad & 0 \quad & 0 \quad & \rho _ { _ { T } } \\ \theta u \quad & \rho \quad & 0 \quad & 0 \quad & \rho _ { _ { T } } u \\ \theta v \quad & 0 \quad & \rho \quad & 0 \quad & \rho _ { _ { T } } v \\ \theta w \quad & 0 \quad & 0 \quad & \rho \quad & \rho _ { _ { T } } w \\ \theta H - \delta \quad & \rho u \quad & \rho v \quad & \rho w \quad & \rho _ { _ { T } } H + \rho C _ { p } \end{aligned} \right]\tag{23.82} $$
 
 The parameter $\theta$ is given by
 
@@ -36687,7 +36687,7 @@ where the velocity $U _ { \mathrm { b c } }$ is the maximum of the arithmetic av
 
 The dynamic time scale $\Delta \tau _ { \mathrm { p } }$ is calculated as:
 
-$$ \Delta \tau _ { \mathrm { p } } { = } \frac { 0 . 3 L _ { \mathrm { s c a l e } } } { U _ { \mathrm { \it { \Delta } } { \it { \Delta } } { \it { \Delta } } { \it { \Delta } } { \it { \Delta } } { \it { \Delta } } } }\tag{23.104} $$
+$$ \Delta\tau_{\mathrm{p}} = \frac{0.3 L_{\mathrm{scale}}}{U_{\Delta P}}\tag{23.104} $$
 
 where the velocity scale $U _ { \Delta P }$ is based on the pressure difference at open boundaries, such as pressure inlet, pressure outlet or velocity inlet, and is defined by the following:
 
@@ -37575,9 +37575,8 @@ In addition to the actual pressure, viscous, and total forces, the associated fo
 
 The total moment vector about a specified center is computed by summing the cross products of the pressure and viscous force vectors for each face with the moment vector $\overrightarrow { r _ { A B } } ,$ which is the vector from the specified moment center to the force origin $B$ (see Figure 25.1: Moment About a Specified Moment Center (p. 1038)). The terms in this summation represent the pressure and viscous moment vectors:
 
-$$ \begin{array} { r l r } { \overrightarrow { M _ { A } } } & { { } = } & { \underbrace { \overrightarrow { r _ { A B } } { \times } \overrightarrow { F _ { P } } } + \underbrace { \overrightarrow { r _ { A B } } { \times } \overrightarrow { F _ { \nu } } } } \end{array} $$
+$$ \underbrace{\overrightarrow{M_A}}_{\text{total moment}} = \underbrace{\overrightarrow{r_{AB}}\times\overrightarrow{F_p}}_{\text{pressure moment}} + \underbrace{\overrightarrow{r_{AB}}\times\overrightarrow{F_v}}_{\text{viscous moment}}\tag{25.4} $$
 
-$$ \begin{array} { r l r l r l } { { \mathrm { t o t a l } } } & { { } } & { } & { { } { \mathrm { p r e s s u r e } } } & { } & { { } } & { { \mathrm { v i s c o u s } } } \\ { { \mathrm { m o m e n t } } } & { { } } & { } & { { } { \mathrm { m o m e n t } } } & { } & { { } { \mathrm { m o m e n t } } } \end{array}\tag{25.4} $$
 
 where
 
