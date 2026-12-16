@@ -14,9 +14,9 @@ sources:
   - book: Ansys Fluent User's Guide
     section: §26.2
     lines: "#L85110-#L85225"
-related: ["[[Fluent空间离散格式的选择]]", "[[Fluent压力速度耦合算法与欠松弛]]", "[[Ansys Fluent User's Guide]]"]
+related: ["[[Fluent空间离散格式的选择]]", "[[Fluent压力速度耦合算法与欠松弛]]", "[[Ansys Fluent User's Guide]]", "[[Rocky User Manual]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Fluent多相流模型设置流程与体积分数格式
@@ -56,3 +56,7 @@ VOF、Mixture 及开启 Multi-Fluid VOF 的 Eulerian 模型需指定 Interface M
 - Sharp 类型可选 Interfacial Anti-Diffusion，仅在界面单元作用，用于抑制体积分数对流格式的数值扩散；过强或时间步过大会损害收敛，适用粗网格、大长宽比单元或界面附近单元体积跃变大的情形（`#L85158-#L85164`）。
 - 抗扩散强度可在 0 到 1 之间设定；动态强度按式 26.1 随界面法向与面积法向的夹角调整，默认指数 1.5、最大强度 0.75（`#L85166-#L85196`）。
 - Sharp/Dispersed 支持按区域（Zonal）或按相间（Phase Localized）调整离散选项，适用于同时需要模拟清晰与弥散界面的情形（`#L85198-#L85222`）。
+
+## 延伸
+
+- DEM 颗粒侧的操作入口与耦合设置见 [[Rocky User Manual]]。

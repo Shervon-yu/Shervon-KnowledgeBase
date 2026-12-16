@@ -10,7 +10,7 @@ confidence: high
 sources:
   - book: Rocky Tutorial Guide_Ansys_2024 R2_2024
     section: 全书
-    lines: "#L1-#L$N"
+    lines: "#L1-#L25915"
 related: ["[[固体颗粒的分散与悬浮]]", "[[颗粒与流体的相对运动阻力]]"]
 supersedes: []
 updated: 2026-12-16
@@ -149,6 +149,7 @@ Rocky 2024 R2 官方教程集，25 章 DEM 应用实例：从输送溜槽、休�
 
 - 颗粒分散与悬浮 → [[固体颗粒的分散与悬浮]]
 - 颗粒曳力与阻力系数 → [[颗粒与流体的相对运动阻力]]
+- 软件操作与界面 → [[Rocky User Manual]]
 
 ## 溯源约定
 
