@@ -13,7 +13,7 @@ sources:
     lines: "#L1-#L171005"
 related: ["[[Fluent空间离散格式的选择]]", "[[Fluent压力速度耦合算法与欠松弛]]", "[[Fluent残差定义与收敛判据]]", "[[Fluent湍流模型选择要点]]", "[[Fluent多相流模型设置流程与体积分数格式]]", "[[Fluent非预混燃烧设置步骤]]", "[[Fluent单参考系MRF设置]]", "[[Fluent网格质量评价指标]]", "[[Fluent模拟气液两相流的设置]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Ansys Fluent User's Guide
@@ -177,6 +177,7 @@ Ansys Fluent 2024 R2 官方用户手册，覆盖 Part I 入门（Getting Started
 
 ## 与既有页的分工（查重结论）
 
+- 算例操作步骤见 [[Ansys Fluent Tutorial Guide]]（2024 R2 教程，本批跳过建页）。
 - 与 `Fluent模拟气液两相流的设置`：该页来自《气液搅拌釜γ-CT测量、成像与模拟》§7.5，聚焦搅拌釜双流体+PBM 设置；本页组来自本手册，覆盖空间离散、压力速度耦合、残差判据、湍流模型选择、多相流通用设置、非预混燃烧、MRF 与网格质量，主题不重复，交叉链接。
 - 与 CFD 理论页（`CFD边界条件与守恒控制方程`、`压力修正法与SIMPLE算法` 等）：那些页来自安德森教材的方程/格式推导；本页组是 Fluent 手册的操作与建议，注意不混同公式来源。
 

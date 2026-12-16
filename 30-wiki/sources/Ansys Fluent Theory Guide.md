@@ -238,7 +238,7 @@ Fluent 2024 R2 求解器与物理模型理论手册，覆盖基本流动控制�
 ## 本书不能回答什么
 
 - GUI 操作步骤与参数面板含义（见《Ansys Fluent User's Guide》与 [[Fluent多相流模型设置流程与体积分数格式]] 等操作页）。
-- 案例操作教程（见 Ansys Fluent Tutorial Guide）。
+- 案例操作教程（见 [[Ansys Fluent Tutorial Guide]]）。
 - 具体工程算例的数值结果：本书为理论手册，本批未建页也未提取数值断言。
 
 ## 图清单

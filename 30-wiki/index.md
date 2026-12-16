@@ -1,7 +1,7 @@
 # Wiki 索引（领域树）
 
 > 本文件由 `90-tool\scripts\wiki-index.ps1` 生成。按领域与 section 两级拆成分册（index-<领域>-<section>.md），单册超 300 行再按条数分块。
-> 生成时间：2026-12-16 09:51
+> 生成时间：2026-12-16 09:54
 
 | 领域 | 页数 | 分册 |
 |:---|---:|:---|
@@ -9,7 +9,7 @@
 | 化工原理 | 153 | index-化工原理-pages.md index-化工原理-sources.md |
 | 气液搅拌釜γ-CT | 68 | index-气液搅拌釜γ-CT-pages.md index-气液搅拌釜γ-CT-sources.md |
 | 压力容器标准 | 62 | index-压力容器标准-pages.md index-压力容器标准-sources.md |
-| 计算流体力学 | 47 | index-计算流体力学-pages.md index-计算流体力学-sources.md |
+| 计算流体力学 | 48 | index-计算流体力学-pages.md index-计算流体力学-sources.md |
 | 离散元 | 2 | index-离散元-sources.md |
 | 高分子材料 | 1 | index-高分子材料-sources.md |
 
