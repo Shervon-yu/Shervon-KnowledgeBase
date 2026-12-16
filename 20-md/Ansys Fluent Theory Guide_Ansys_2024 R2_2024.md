@@ -5437,7 +5437,7 @@ $$ \varphi _ { i j } { = } \varphi _ { i j , 1 } { + } \varphi _ { i j , 2 }\tag
 
 Therefore,
 
-$$ \begin{array} { r l } { \phi _ { i j } ^ { \phantom { \dagger } } { = } } & { - C _ { 1 } \rho \beta _ { R S M } ^ { * } \omega \bigl [ \overline { { u ^ { \prime } { } _ { i } u ^ { \prime } { } _ { j } } } { - }   ^ { 2 } \not \slash _ { 3 } \delta _ { i j } k \bigr ] { - } \hat { \alpha } _ { \circ } \bigl [ P _ { i j } { - }   ^ { 1 } \not \slash _ { 3 } P _ { k k } \delta _ { i j } \bigr ] } \\ & { - \hat { \beta } _ { \circ } \bigl [ D _ { i j } { - }   ^ { 1 } \not \slash _ { 3 } P _ { k k } \delta _ { i j } \bigr ] { - } k \hat { \gamma } _ { \circ } \bigl [ S _ { i j } { - }   ^ { 1 } \not \slash _ { 3 } S _ { k k } \delta _ { i j } \bigr ] } \end{array}\tag{4.247} $$
+$$ \begin{aligned} \phi_{ij} = & -C_1 \rho \beta_{RSM}^{*} \omega \left[ \overline{u_i' u_j'} - \tfrac{2}{3} \delta_{ij} k \right] - \hat{\alpha}_0 \left[ P_{ij} - \tfrac{1}{3} P_{kk} \delta_{ij} \right] \\ & - \hat{\beta}_0 \left[ D_{ij} - \tfrac{1}{3} P_{kk} \delta_{ij} \right] - k \hat{\gamma}_0 \left[ S_{ij} - \tfrac{1}{3} S_{kk} \delta_{ij} \right] \end{aligned}\tag{4.247} $$
 
 where $D _ { i j }$ is defined as
 
@@ -5451,7 +5451,9 @@ where $\beta ^ { * }$ and $f _ { \beta } ^ { * }$ are defined in the same way as
 
 The constants are
 
-$$ \alpha_{0}=\frac{8+C_{2}}{11},\beta_{0}=\frac{8C_{2}-2}{11},\gamma_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{0}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{55},\beta_{1}=\frac{60C_{2}-4}{5},\beta_{1}=\frac{60C_{2}-4}{5},\beta_{1}=\frac{60C_{2}-4}{1},\beta_{1}=\frac{60}{1},\beta_{1}=\frac{60}{1},\beta_{1}=\beta_{1}=\frac{1}{1}{1},\beta_{1}=\beta_{1}=\frac{1}{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta},\beta_{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1},\beta_{1}=\beta_{1},\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1}=\beta_{1},\beta_{1}=\beta_{1},\beta_{1}=\beta_{1},\beta_{1}=\beta_{1},\beta_{1}=\beta_{1}=\beta_{1},\beta_{1},\beta_{1},\beta_{1}=\beta_{1},\beta_{1}=\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1}=\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\beta_{1},\ $$
+$$ \hat{\alpha}_0 = \frac{8+C_2}{11}, \hat{\beta}_0 = \frac{8C_2-2}{11}, \hat{\gamma}_0 = \frac{60C_2-4}{55} $$
+
+$$ C_1 = 1.8, C_2 = 0.52 $$
 
 The above formulation does not require viscous damping functions to resolve the near-wall sublayer. However, inclusion of the viscous damping function [708] (p. 1098) could improve model predictions for certain flows. This results in the following changes:
 
@@ -13089,7 +13091,7 @@ The default for this constant is 1 which does not change the flame speed. Values
 
 Ansys Fluent will solve the transport equation for the reaction progress variable (Equation 8.70 (p. 334)), computing the source term, $\rho S _ { c \iota }$ based on the theory outlined above:
 
-$$ \begin{array} { r c l } { \displaystyle \rho S _ { c } } & { = } & { \displaystyle A G \rho _ { u } { u ^ { \prime } } ^ { 3 \slash 4 } \big [ U _ { l } \big ] ^ { 1 \slash 2 } \big [ \alpha \big ] ^ { - 1 \slash 4 } \ell _ { t } ^ { 1 \slash 4 } \big | \nabla \bar { c } \big | } \\ { } & { = } & { \displaystyle A G \rho _ { u } u ^ { \prime } \big [ \frac { \tau _ { t } } { \tau _ { c } } \big ] ^ { 1 \slash 4 } \big | \nabla \bar { c } \big | } \\ \end{array}\tag{8.89} $$
+$$ \begin{array} { r c l } { \displaystyle \rho S _ { c } } & { = } & { \displaystyle A G \rho _ { u } { u ^ { \prime } } ^ { 3 / 4 } \big [ U _ { l } \big ] ^ { 1 / 2 } \big [ \alpha \big ] ^ { - 1 / 4 } \ell _ { t } ^ { 1 / 4 } \big | \nabla \bar { c } \big | } \\ { } & { = } & { \displaystyle A G \rho _ { u } u ^ { \prime } \big [ \frac { \tau _ { t } } { \tau _ { c } } \big ] ^ { 1 / 4 } \big | \nabla \bar { c } \big | } \\ \end{array}\tag{8.89} $$
 
 #### 8.2.4.2. Peters Flame Speed Model
 
@@ -15518,7 +15520,7 @@ For example, for cases where three moments are solved, the following grid functi
 
 • For $r { = } 1 { : } f _ { 1 / 2 } ^ { 1 , 0 } , f _ { 1 / 2 } ^ { 1 , 1 }$
 
-• For $r { = } 2 { : } f _ { 1 \slash 2 } ^ { 2 , 0 } , f _ { 1 \slash 2 } ^ { 2 , 1 } , f _ { 1 \slash 2 } ^ { 1 , 2 } , f _ { 1 \slash 2 } ^ { 2 , 2 }$
+• For $r { = } 2 { : } f _ { 1 / 2 } ^ { 2 , 0 } , f _ { 1 / 2 } ^ { 2 , 1 } , f _ { 1 / 2 } ^ { 1 , 2 } , f _ { 1 / 2 } ^ { 2 , 2 }$
 
 These functions are obtained by first calculating $f _ { 0 } ^ { x , y } , f _ { 1 } ^ { x , y }$ , and $f _ { 2 } ^ { x , y }$ and then applying Lagrangian interpolation:
 
@@ -17163,7 +17165,7 @@ The dynamic drag model is applicable in almost any circumstance. It is compatibl
 
 Many droplet drag models assume the droplet remains spherical throughout the domain. With this assumption, the drag of a spherical object is determined by the following [385] (p. 1079):
 
-$$ C _ { d , s p h e r e }   = \left\{ \begin{aligned} { } & { { } 0 . 4 2 4 } & { R e   >   } & { { } 1 0 0 0 } \\ { } & { { } \frac { 2 4 } { R e }   \left(   1   +   } & { { } \frac { 1 } { 6 } R e ^ { 2 \slash   3 } \right) } & { R e   \leq   } & { { } 1 0 0 0 } \end{aligned} \right.\tag{12.56} $$
+$$ C _ { d , s p h e r e }   = \left\{ \begin{aligned} { } & { { } 0 . 4 2 4 } & { R e   >   } & { { } 1 0 0 0 } \\ { } & { { } \frac { 2 4 } { R e }   \left(   1   +   } & { { } \frac { 1 } { 6 } R e ^ { 2 /   3 } \right) } & { R e   \leq   } & { { } 1 0 0 0 } \end{aligned} \right.\tag{12.56} $$
 
 However, as an initially spherical droplet moves through a gas, its shape is distorted significantly when the Weber number is large. In the extreme case, the droplet shape will approach that of a disk. The drag of a disk, however, is significantly higher than that of a sphere. Since the droplet drag coefficient is highly dependent upon the droplet shape, a drag model that assumes the droplet is spherical is unsatisfactory. The dynamic drag model accounts for the effects of droplet distortion, linearly varying the drag between that of a sphere (Equation 12.56 (p. 459)) and a value of 1.54 corresponding to a disk [385] (p. 1079). The drag coefficient is given by
 
@@ -21677,7 +21679,7 @@ $\overrightarrow { F _ { 2 } }$ is calculated using Equation 12.495 (p. 578).
 
 The Hertzian-dashpot collision law is a nonlinear collision force law as described in the section The Hertzian Collision Law (p. 579) augmented with the same dashpot term as in the linear springdashpot collision law (see The Spring-Dashpot Collision Law (p. 578)). That is, Equation 12.502 (p. 579) is modified as follows:
 
-$$ \stackrel { \rightarrow } { F } _ { 1 } =   \left( K _ { H } \delta ^ { 3 \slash 2 }     +     \gamma \left( \vec { \nu } _ { 1 2 }     \cdot     \vec { e } _ { 1 2 } \right) \right) \stackrel { \rightarrow } { e } _ { 1 2 }\tag{12.504} $$
+$$ \stackrel { \rightarrow } { F } _ { 1 } =   \left( K _ { H } \delta ^ { 3 / 2 }     +     \gamma \left( \vec { \nu } _ { 1 2 }     \cdot     \vec { e } _ { 1 2 } \right) \right) \stackrel { \rightarrow } { e } _ { 1 2 }\tag{12.504} $$
 
 $\overrightarrow { F _ { 2 } }$ is calculated using Equation 12.495 (p. 578).
 
