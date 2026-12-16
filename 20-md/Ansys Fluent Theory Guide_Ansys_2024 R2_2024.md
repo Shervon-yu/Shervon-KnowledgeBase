@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 \nsys 2024/R2
 
@@ -2103,7 +2103,7 @@ For example,
 
 indicates selecting the Domain ribbon tab, clicking Transform (in the Mesh group box) and selecting Translate..., as indicated in the figure below:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p43_2.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p43_2.jpg)
 
 And
 
@@ -2111,9 +2111,9 @@ indicates expanding the Setup and Models branches, right-clicking Viscous, and s
 
 <!-- page: 44 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p44_3.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p44_3.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p44_4.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p44_4.jpg)
 
 And
 
@@ -2121,7 +2121,7 @@ And
 
 indicates opening the task page as shown below:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p44_5.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p44_5.jpg)
 
 In this manual, mini flow charts usually accompany a description of a dialog box or command, or a screen illustration showing how to use the dialog box or command. They show you how to quickly access a command or dialog box without having to search the surrounding material.
 
@@ -2379,7 +2379,7 @@ Streamwise-periodic flow conditions exist when the flow pattern repeats over som
 
 Velocity Vectors Colored By Velocity Magnitude (m/s)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.1 Example of Periodic Flow in a 2D Heat Exchanger Geometr.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.1%20Example%20of%20Periodic%20Flow%20in%20a%202D%20Heat%20Exchanger%20Geometr.jpg)
 
 Figure 1.1: Example of Periodic Flow in a 2D Heat Exchanger Geometry
 
@@ -2399,7 +2399,7 @@ where $\vec { r }$ is the position vector and $\vec { L }$ is the periodic lengt
 
 <!-- page: 54 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.2 Example of a Periodic Geometry.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.2%20Example%20of%20a%20Periodic%20Geometry.jpg)
 
 Figure 1.2: Example of a Periodic Geometry
 
@@ -2459,11 +2459,11 @@ You can solve a 2D axisymmetric problem that includes the prediction of the circ
 
 <!-- page: 56 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.3 Rotating Flow in a Cavity.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.3%20Rotating%20Flow%20in%20a%20Cavity.jpg)
 
 Figure 1.3: Rotating Flow in a Cavity
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.4 Swirling Flow in a Gas Burner.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.4%20Swirling%20Flow%20in%20a%20Gas%20Burner.jpg)
 
 Figure 1.4: Swirling Flow in a Gas Burner
 
@@ -2495,7 +2495,7 @@ If your flow involves a rotating boundary that moves through the fluid (for exam
 
 In swirling flows, conservation of angular momentum ( or = constant) tends to create a free vortex flow, in which the circumferential velocity, , increases sharply as the radius, , decreases (with finally decaying to zero near as viscous forces begin to dominate). A tornado is one example of a free vortex. Figure 1.5: Typical Radial Distribution of Circumferential Velocity in a Free Vortex (p. 11) depicts the radial distribution of in a typical free vortex.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.5 Typical Radial Distribution of Circumferential Velocity.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.5%20Typical%20Radial%20Distribution%20of%20Circumferential%20Velocity.jpg)
 
 Figure 1.5: Typical Radial Distribution of Circumferential Velocity in a Free Vortex
 
@@ -2509,7 +2509,7 @@ As the distribution of angular momentum in a non-ideal vortex evolves, the form 
 
 In flows that are driven by wall rotation, the motion of the wall tends to impart a forced vortex motion to the fluid, wherein or is constant. An important characteristic of such flows is the tendency of fluid with high angular momentum (for example, the flow near the wall) to be flung radially outward (see Figure 1.6: Stream Function Contours for Rotating Flow in a Cavity (p. 12) using the geometry of Figure 1.3: Rotating Flow in a Cavity (p. 10)). This is often referred to as “radial pumping”, since the rotating wall is pumping the fluid radially outward.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.6 Stream Function Contours for Rotating Flow in a Cavity.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.6%20Stream%20Function%20Contours%20for%20Rotating%20Flow%20in%20a%20Cavity.jpg)
 
 Figure 1.6: Stream Function Contours for Rotating Flow in a Cavity
 
@@ -2519,11 +2519,11 @@ Compressibility effects are encountered in gas flows at high velocity and/or in 
 
 <!-- page: 59 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.7 Transonic Flow in a Converging-Diverging Nozzle.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.7%20Transonic%20Flow%20in%20a%20Converging-Diverging%20Nozzle.jpg)
 
 Figure 1.7: Transonic Flow in a Converging-Diverging Nozzle
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图1.8 Mach 0.675 Flow Over a Bump in a 2D Channel.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图1.8%20Mach%200.675%20Flow%20Over%20a%20Bump%20in%20a%202D%20Channel.jpg)
 
 Figure 1.8: Mach 0.675 Flow Over a Bump in a 2D Channel
 
@@ -2675,11 +2675,11 @@ For many problems, it may be possible to refer the entire computational domain t
 
 <!-- page: 66 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.1 Single Component ·Blower Wheel Blade Passage.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.1%20Single%20Component%20·Blower%20Wheel%20Blade%20Passage.jpg)
 
 Figure 2.1: Single Component (Blower Wheel Blade Passage)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.2 Multiple Component ·Blower Wheel and Casing.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.2%20Multiple%20Component%20·Blower%20Wheel%20and%20Casing.jpg)
 
 Figure 2.2: Multiple Component (Blower Wheel and Casing)
 
@@ -2699,7 +2699,7 @@ For more information, see the following section:
 
 Consider a coordinate system that is translating with a linear velocity $\vec { \nu } _ { t }$ and rotating with angular velocity $\vec { \omega }$ relative to a stationary (inertial) reference frame, as illustrated in Figure 2.3: Stationary and Moving Reference Frames (p. 21). The origin of the moving system is located by a position vector $\overrightarrow { r _ { \mathrm { { _ 0 } } } } ,$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.3 Stationary and Moving Reference Frames.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.3%20Stationary%20and%20Moving%20Reference%20Frames.jpg)
 
 Figure 2.3: Stationary and Moving Reference Frames
 
@@ -2831,7 +2831,7 @@ Another potential use of the MRF model is to compute a flow field that can be us
 
 For a mixing tank with a single impeller, you can define a moving reference frame that encompasses the impeller and the flow surrounding it, and use a stationary frame for the flow outside the impeller region. An example of this configuration is illustrated in Figure 2.4: Geometry with One Rotating Impeller (p. 25). (The dashes denote the interface between the two reference frames.) Steady-state flow conditions are assumed at the interface between the two reference frames. That is, the velocity at the interface must be the same (in absolute terms) for each reference frame. The mesh does not move.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.4 Geometry with One Rotating Impeller.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.4%20Geometry%20with%20One%20Rotating%20Impeller.jpg)
 
 Figure 2.4: Geometry with One Rotating Impeller
 
@@ -2839,7 +2839,7 @@ Figure 2.4: Geometry with One Rotating Impeller
 
 You can also model a problem that includes more than one moving reference frame. Figure 2.5: Geometry with Two Rotating Impellers (p. 26) shows a geometry that contains two rotating impellers side by side. This problem would be modeled using three reference frames: the stationary frame outside both impeller regions and two separate moving reference frames for the two impellers. (As noted above, the dashes denote the interfaces between reference frames.)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.5 Geometry with Two Rotating Impellers.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.5%20Geometry%20with%20Two%20Rotating%20Impellers.jpg)
 
 Figure 2.5: Geometry with Two Rotating Impellers
 
@@ -2865,7 +2865,7 @@ When the relative velocity formulation is used, velocities in each subdomain are
 
 stationary zone
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p73_19.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p73_19.jpg)
 
 rotating zone
 
@@ -2903,11 +2903,11 @@ Consider the turbomachine stages shown schematically in Figure 2.7: Axial Rotor-
 
 <!-- page: 75 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图2.8 Radial Rotor-Stator Interaction ·Schematic Illustrating.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图2.8%20Radial%20Rotor-Stator%20Interaction%20·Schematic%20Illustrating.jpg)
 
 Figure 2.8: Radial Rotor-Stator Interaction (Schematic Illustrating the Mixing Plane Concept)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p75_21.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_21.jpg)
 
 <!-- page: 76 -->
 
@@ -3075,7 +3075,7 @@ The dynamic mesh model allows you to move the boundaries of a cell zone relative
 
 <!-- page: 82 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图3.1 A Mesh Associated With Moving Pistons.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图3.1%20A%20Mesh%20Associated%20With%20Moving%20Pistons.jpg)
 
 Figure 3.1: A Mesh Associated With Moving Pistons
 
@@ -3083,7 +3083,7 @@ An important special case of dynamic mesh motion is called the sliding mesh in w
 
 <!-- page: 83 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图3.2 Blower.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图3.2%20Blower.jpg)
 
 Figure 3.2: Blower
 
@@ -4749,23 +4749,23 @@ $$ \begin{aligned} &f s t e p { = } 0 \\&if ( ( 1 { < } x { < } 1 . 2 )   and   
 
 The effect of increasing and decreasing $y ^ { + }$ for a flat plate test case (T3A) is shown in Figure 4.1: Effect of Increasing $^ { y + }$ for the Flat Plate T3A Test Case (p. 81) and Figure 4.2: Effect of Decreasing $^ { y + }$ for the Flat Plate T3A Test Case (p. 82). For $y ^ { + }$ values between 0.001 and 1, there is almost no effect on the solution. Once the maximum $y ^ { + }$ increases above $8 ,$ the transition onset location begins to move upstream. At a maximum $y ^ { + }$ of $2 5 ,$ the boundary layer is almost completely turbulent. For $y ^ { + }$ values below 0.001, the transition location appears to move downstream. This is presumably caused by the large surface value of the specific turbulence frequency $\omega ,$ which scales with the first mesh node height. For these reasons, very small $y ^ { + }$ values (below 0.001) should be avoided.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.1 Effect of Increasing y+ for the Flat Plate T3A Test Cas.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.1%20Effect%20of%20Increasing%20y+%20for%20the%20Flat%20Plate%20T3A%20Test%20Cas.jpg)
 
 Figure 4.1: Effect of Increasing y+ for the Flat Plate T3A Test Case
 
 <!-- page: 128 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.2 Effect of Decreasing y+ for the Flat Plate T3A Test Cas.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.2%20Effect%20of%20Decreasing%20y+%20for%20the%20Flat%20Plate%20T3A%20Test%20Cas.jpg)
 
 Figure 4.2: Effect of Decreasing y+ for the Flat Plate T3A Test Case
 
 <!-- page: 129 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p129_26.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p129_26.jpg)
 
 The effect of streamwise mesh refinement is shown in Figure 4.4: Effect of Streamwise Mesh Density for the Flat Plate T3A Test Case (p. 83). Surprisingly, the model was not very sensitive to the number of streamwise nodes. The solution differed significantly from the mesh-independent one only for the case of 25 streamwise nodes where there was only one cell in the transitional region. Nevertheless, the mesh-independent solution appears to occur when there is approximately 75–100 streamwise mesh nodes on the flat plate. Also, separation-induced transition occurs over a very short length; for cases where this is important, a fine mesh is necessary.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.4 Effect of Streamwise Mesh Density for the Flat Plate T3.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.4%20Effect%20of%20Streamwise%20Mesh%20Density%20for%20the%20Flat%20Plate%20T3.jpg)
 
 Figure 4.4: Effect of Streamwise Mesh Density for the Flat Plate T3A Test Case
 
@@ -4799,7 +4799,7 @@ $$ T u { = } \left( T u _ { i n l e t } ^ { 2 } { \left[ 1 { + } \frac { 3 \rho 
 
 <!-- page: 131 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.5 Exemplary Decay of Turbulence Intensity ·Tu· as a Funct.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.5%20Exemplary%20Decay%20of%20Turbulence%20Intensity%20·Tu·%20as%20a%20Funct.jpg)
 
 Figure 4.5: Exemplary Decay of Turbulence Intensity (Tu) as a Function of Streamwise Distance (x)
 
@@ -5595,11 +5595,11 @@ The Scale-Adaptive Simulation (SAS) is an improved URANS formulation, which allo
 
 <!-- page: 153 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.6 Resolved Structures for Cylinder in Cross Flow ·top· UR.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.6%20Resolved%20Structures%20for%20Cylinder%20in%20Cross%20Flow%20·top·%20UR.jpg)
 
 Figure 4.6: Resolved Structures for Cylinder in Cross Flow (top: URANS; bottom: SST-SAS)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p153_30.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p153_30.jpg)
 
 The SAS concept is based on the introduction of the von Kármán length-scale into the turbulence scale equation. The information provided by the von Kármán length-scale allows SAS models to dynamically adjust to resolved structures in a URANS simulation, which results in an LES-like behavior in unsteady regions of the flow field. At the same time, the model provides standard RANS capabilities in stable flow regions.
 
@@ -5877,11 +5877,11 @@ Figure 4.7: Eddy Viscosity Profiles (p. 116) shows the eddy viscosities for self
 
 <!-- page: 162 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.7 Eddy Viscosity Profiles.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.7%20Eddy%20Viscosity%20Profiles.jpg)
 
 Figure 4.7: Eddy Viscosity Profiles
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p162_32.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p162_32.jpg)
 
 #### 4.14.2. LES Mode of SDES
 
@@ -5941,7 +5941,7 @@ In summary, the SBES model allows you to:
 
 The following example illustrates the application of the SDES and SBES models to a jet emanating from a nozzle. Figure 4.8: The Computational Domain and Mesh for the Subsonic Jet Flow (p. 118) shows the geometry and mesh. The round jet flow has been experimentally investigated by Viswanathan [675] (p. 1096) at a Mach number of =0.9 and at a Reynolds number of $\mathrm { R e } _ { D } { = } 1 . 3 \times 1 0 ^ { 6 } ,$ based on the jet diameter and on the bulk velocity at the nozzle exit $U _ { 0 }$ . The computational mesh consisted of $4 . 1 \times 1 0 ^ { 6 }$ hexahedral cells.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.9 Iso-Surfaces of the Q-Criterion Colored with the Veloci.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.9%20Iso-Surfaces%20of%20the%20Q-Criterion%20Colored%20with%20the%20Veloci.jpg)
 
 Figure 4.9: Iso-Surfaces of the Q-Criterion Colored with the Velocity Magnitude (p. 119) shows the turbulence structures developing with the different models. The main goal of hybrid RANS-LES models is to “transition” as quickly as possible from the steady RANS mode into the scale resolving three-dimensional LES mode.
 
@@ -5949,15 +5949,15 @@ As seen from Figure 4.9: Iso-Surfaces of the Q-Criterion Colored with the Veloci
 
 <!-- page: 165 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.10 Distribution of the Mean ·Left· and RMS ·Right· Veloci.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.10%20Distribution%20of%20the%20Mean%20·Left·%20and%20RMS%20·Right·%20Veloci.jpg)
 
 Figure 4.10: Distribution of the Mean (Left) and RMS (Right) Velocity along the Jet Centerline (p. 119) shows the comparison with experimental data. The left plot shows the mean axial velocity along the centerline of the jet, and the right plot shows the corresponding streamwise RMS fluctuations. It is clear from both comparisons that the agreement with the data improves with the models’ ability to quickly switch into LES mode.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.10 Distribution of the Mean ·Left· and RMS ·Right· Veloci_2.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.10%20Distribution%20of%20the%20Mean%20·Left·%20and%20RMS%20·Right·%20Veloci_2.jpg)
 
 Figure 4.10: Distribution of the Mean (Left) and RMS (Right) Velocity along the Jet Centerline
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p165_36.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_36.jpg)
 
 ### 4.16. Large Eddy Simulation (LES) Model
 
@@ -6345,7 +6345,7 @@ Figure 4.11: Turbulent Structures Generated by Synthetic Turbulence Generator in
 
 With Scale Search Limiter Option Set to None (left) and with Specified Turbulent Intensity Threshold 2% (right)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p177_37.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p177_37.jpg)
 
 The face based (default) synthetic turbulence generator generates spurious pressure fluctuations making it unfit for aeroacoustics simulations. The volumetric version, available only for the omegabased SBES models, can be enabled for velocity or pressure inlets by selecting Volumetric Forcing?. It avoids generating undesirable noise by introducing volumetric sources of turbulent fluctuations into the momentum equations within a three dimensional forcing zone starting from the boundary. The reduction in noise allows the synthetic turbulence generator to be applied to acoustic tasks.
 
@@ -6367,7 +6367,7 @@ A universal implementation of the volumetric forcing is a challenging task, sinc
 
 able. Such situation is illustrated in Figure 4.12: Splitting of a cell zone in a complex flow simulation to avoid the undesirable side effect of the volumetric forcing (p. 132)Figure 4.12.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.12 Splitting of a cell zone in a complex flow simulation.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.12%20Splitting%20of%20a%20cell%20zone%20in%20a%20complex%20flow%20simulation.jpg)
 
 Figure 4.12: Splitting of a cell zone in a complex flow simulation to avoid the undesirable side effect of the volumetric forcing
 
@@ -6403,7 +6403,7 @@ With respect to LES models, all algebraic LES models are available (this exclude
 
 Figure 4.13: Backward Facing Step Flow Using ELES (p. 133) shows a typical example of an ELES scenario. The geometry of the simulation is divided into RANS and LES zones with interfaces between them. The upstream and the downstream zone are covered by RANS and the middle section with the reversed flow is covered by LES.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.13 Backward Facing Step Flow Using ELES.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.13%20Backward%20Facing%20Step%20Flow%20Using%20ELES.jpg)
 
 Figure 4.13: Backward Facing Step Flow Using ELES
 
@@ -6447,7 +6447,7 @@ If a DDES, SAS, SDES, or SBES model is run in the entire domain, the interface t
 
 The grids used in the RANS and LES zones have to be conforming to the resolution requirements of the underlying turbulence model. Figure 4.14: Typical Grid for ELES for Backward Facing Step (p. 135) shows an example of an ELES grid. Frequently, the LES zone will be connected to the RANS zones by Non-Conformal Interfaces (NCI) to allow a more refined grid in the LES zone.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.14 Typical Grid for ELES for Backward Facing Step.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.14%20Typical%20Grid%20for%20ELES%20for%20Backward%20Facing%20Step.jpg)
 
 Figure 4.14: Typical Grid for ELES for Backward Facing Step
 
@@ -6475,7 +6475,7 @@ The near-wall modeling significantly impacts the fidelity of numerical solutions
 
 Numerous experiments have shown that the near-wall region can be largely subdivided into three layers. In the innermost layer, called the "viscous sublayer", the flow is almost laminar, and the (molecular) viscosity plays a dominant role in momentum and heat or mass transfer. In the outer layer, called the fully-turbulent layer, turbulence plays a major role. Finally, there is an interim region between the viscous sublayer and the fully turbulent layer where the effects of molecular viscosity and turbulence are equally important. Figure 4.15: Subdivisions of the Near-Wall Region (p. 136) illustrates these subdivisions of the near-wall region, plotted in semi-log coordinates.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p182_41.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p182_41.jpg)
 
 In Figure 4.15: Subdivisions of the Near-Wall Region (p. 136), y ^ { + } { \equiv } \rho u _ { \tau } y / \mu , where u _ { \tau } is the friction velocity, defined as \sqrt { \frac { \tau _ { w } } { \rho } }
 
@@ -6487,13 +6487,13 @@ Traditionally, there are two approaches to modeling the near-wall region. In one
 
 In another approach, the turbulence models are modified to enable the viscosity-affected region to be resolved with a mesh all the way to the wall, including the viscous sublayer. For the purposes of discussion, this will be termed the "near-wall modeling" approach. These two approaches are depicted schematically in Figure 4.16: Near-Wall Treatments in Ansys Fluent (p. 137).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.16 Near-Wall Treatments in Ansys Fluent.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.16%20Near-Wall%20Treatments%20in%20Ansys%20Fluent.jpg)
 
 Figure 4.16: Near-Wall Treatments in Ansys Fluent
 
 • The viscosity-affected region is not resolved, instead is bridged by the wall functions.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p183_43.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_43.jpg)
 
 The main shortcoming of all wall functions (except the scalable wall function) is that the numerical results deteriorate under refinement of the grid in the wall normal direction. values less than 15 will gradually result in unbounded errors in wall shear stress and wall heat transfer. While this was the industrial standard some years ago, Ansys Fluent has taken steps to offer more advanced wall formulations, which allow a consistent mesh refinement without a deterioration of the results. Such -independent formulations are the default for all -equation-based turbulence models. For the -equation-based models, the Menter-Lechner and Enhanced Wall Treatment (EWT) serve the same purpose. A -insensitive wall treatment is also the default for the Spalart-Allmaras model and allows you to run this model independent of the near-wall $y ^ { + }$ resolution.
 
@@ -7025,7 +7025,7 @@ User-defined wall functions are available with the - turbulence closure model:
 
 An essential point in the implementation of turbulence models is the near-wall treatment. There are two distinct branches for setting the wall boundary conditions depending on first near wall grid step (see Figure 4.17: Computational meshes for low and high Reynolds number cases (p. 152)). The first constitutes a low Reynolds number formulation (lowRe) where the first near wall grid step is inside the viscous sublayer of the boundary layer $( y ^ { + } < 5 )$ . The second corresponds to high Reynolds number (highRe) meshes where wall functions are activated. In this case, the first near wall grid step corresponds to the logarithmic profile $( y ^ { + } > 3 0 )$ . Between these two cases, the so-called buffer layer is located. Ideally simulations should be computed with meshes where $y ^ { + }$ is 1 , however this requirement is not always easy to achieve, especially in industrial computations at high Reynolds numbers and with complex geometries. It is also not always possible to create pure wall function meshes with $y ^ { + } > 3 0$ on the entire geometry. Wall-formulations have therefore been developed which smoothly blend between the two limits. Such formulations are termed " -insensitive near-wall treatment".
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.17 Computational meshes for low and high Reynolds number.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.17%20Computational%20meshes%20for%20low%20and%20high%20Reynolds%20number.jpg)
 
 Figure 4.17: Computational meshes for low and high Reynolds number cases
 
@@ -7121,11 +7121,11 @@ Both formulations agree well for high quality meshes with small values of $y + (
 
 As an example of this improvement, the results of a zero pressure gradient flat plate boundary layer flow are presented below. The setup is based on the experiment of Wieghardt & Tillmann [783] (p. 1102) and the Reynolds number based on inlet velocity and length of the flat plate is $\mathsf { R e } { = } 1 0 ^ { 7 } .$ Figure 4.18: Comparison of the skin friction distribution on a fine (y+ ~ 0.1, left) and coarse (y+ ~ 22, right) mesh for the ‘correlation’ and ‘tabulated’ near wall treatments with SST. (p. 155) shows the skin friction distribution for a fine (y+ ~ 0.1) and coarse (y+ ~ 22) mesh computed with the SST turbulence model. The visual difference between the 2 formulations appears small and confirms that the correlation model is already reasonably close.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.18 Comparison of the skin friction distribution on a fine.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.18%20Comparison%20of%20the%20skin%20friction%20distribution%20on%20a%20fine.jpg)
 
 Figure 4.18: Comparison of the skin friction distribution on a fine (y+ ~ 0.1, left) and coarse (y+ ~ 22, right) mesh for the ‘correlation’ and ‘tabulated’ near wall treatments with SST.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p201_46.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p201_46.jpg)
 
 However, looking at the overall drag reveals that the "tabulated" (new) model is superior for this case. The error in drag prediction is defined as
 
@@ -7281,7 +7281,7 @@ $\Delta B \big ( K _ { s } ^ { + } \big )$ represents a downward shift of the lo
 
 <!-- page: 206 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.19 Downward Shift of the Logarithmic Velocity Profile.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.19%20Downward%20Shift%20of%20the%20Logarithmic%20Velocity%20Profile.jpg)
 
 Figure 4.19: Downward Shift of the Logarithmic Velocity Profile
 
@@ -7301,7 +7301,7 @@ The second approach is based on the observation that the viscous sublayer is ful
 
 <!-- page: 207 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图4.20 Illustration of Equivalent Sand-Grain Roughness.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图4.20%20Illustration%20of%20Equivalent%20Sand-Grain%20Roughness.jpg)
 
 Figure 4.20: Illustration of Equivalent Sand-Grain Roughness
 
@@ -8365,7 +8365,7 @@ $$ \begin{aligned}\overrightarrow{r} &=  position vector  \\\overrightarrow{s} &
 
 $( a { + } \sigma _ { s } ) s$ is the optical thickness or opacity of the medium. The refractive index is important when considering radiation in semi-transparent media. Figure 5.1: Radiative Heat Transfer (p. 189) illustrates the process of radiative heat transfer.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.1 Radiative Heat Transfer.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.1%20Radiative%20Heat%20Transfer.jpg)
 
 Figure 5.1: Radiative Heat Transfer
 
@@ -8621,7 +8621,7 @@ The "ray tracing" technique used in the DTRM can provide a prediction of radiati
 
 The ray paths are calculated and stored prior to the fluid flow calculation. At each radiating face, rays are fired at discrete values of the polar and azimuthal angles (see Figure 5.2: Angles θ and φ Defining the Hemispherical Solid Angle About a Point P (p. 196)). To cover the radiating hemisphere, is varied from to $\frac { \pi } { 2 }$ and $\varphi$ from to . Each ray is then traced to determine the control volumes it intercepts as well as its length within each control volume. This information is then stored in the radiation file, which must be read in before the fluid flow calculations begin.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.2 Angles θ and φ Defining the Hemispherical Solid Angle A.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.2%20Angles%20θ%20and%20φ%20Defining%20the%20Hemispherical%20Solid%20Angle%20A.jpg)
 
 Figure 5.2: Angles θ and φ Defining the Hemispherical Solid Angle About a Point P
 
@@ -8751,25 +8751,25 @@ Each octant of the angular space $4 \pi$ at any spatial location is discretized 
 
 <!-- page: 247 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.3 Angular Coordinate System.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.3%20Angular%20Coordinate%20System.jpg)
 
 Figure 5.3: Angular Coordinate System
 
 When Cartesian meshes are used, it is possible to align the global angular discretization with the control volume face, as shown in Figure 5.4: Face with No Control Angle Overhang (p. 201). For generalized unstructured meshes, however, control volume faces do not in general align with the global angular discretization, as shown in Figure 5.5: Face with Control Angle Overhang (p. 202), leading to the problem of control angle overhang [466] (p. 1084).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p247_52.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p247_52.jpg)
 
 face f
 
 <!-- page: 248 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.5 Face with Control Angle Overhang.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.5%20Face%20with%20Control%20Angle%20Overhang.jpg)
 
 Figure 5.5: Face with Control Angle Overhang
 
 Essentially, control angles can straddle the control volume faces, so that they are partially incoming and partially outgoing to the face. Figure 5.6: Face with Control Angle Overhang (3D) (p. 202) shows a 3D example of a face with control angle overhang.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.6 Face with Control Angle Overhang ·3D.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.6%20Face%20with%20Control%20Angle%20Overhang%20·3D.jpg)
 
 Figure 5.6: Face with Control Angle Overhang (3D)
 
@@ -8779,7 +8779,7 @@ Each overhanging control angle is divided into $N _ { \theta _ { p } } { \times 
 
 <!-- page: 249 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.7 Pixelation of Control Angle.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.7%20Pixelation%20of%20Control%20Angle.jpg)
 
 Figure 5.7: Pixelation of Control Angle
 
@@ -8823,7 +8823,7 @@ Figure 5.8: DO Radiation on Opaque Wall (p. 205) shows a schematic of radiation 
 
 <!-- page: 251 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.8 DO Radiation on Opaque Wall.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.8%20DO%20Radiation%20on%20Opaque%20Wall.jpg)
 
 Figure 5.8: DO Radiation on Opaque Wall
 
@@ -8907,7 +8907,7 @@ Figure 5.9: DO Radiation on Interior Semi-Transparent Wall (p. 208) shows a sche
 
 <!-- page: 254 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p254_57.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p254_57.jpg)
 
 Incident radiant energy that is transmitted through a semi-transparent wall can be transmitted specularly and diffusely. Radiation can also be reflected at the interior wall back to the surrounding medium if the refractive index n _ { a } for the fluid zone that represents medium is different than the refractive index n _ { b } for medium . Reflected radiation can be reflected specularly and diffusely. The fraction of diffuse versus specular radiation that is transmitted and reflected depends on the diffuse fraction for the wall. The special cases of purely diffuse and purely specular transmission and reflection on semi-transparent walls is presented in the following sections.
 
@@ -8925,7 +8925,7 @@ Consider the special case for a semi-transparent wall, when the diffuse fraction
 
 Figure 5.10: Reflection and Refraction of Radiation at the Interface Between Two Semi-Transparent Media (p. 209) shows a ray traveling from a semi-transparent medium with refractive index $n _ { a }$ to a semi-transparent medium with a refractive index $n _ { b }$ in the direction ${ \vec { s } } .$ Surface of the interface is the side that faces medium $a ;$ similarly, surface faces medium . The interface normal $\vec { n }$ is assumed to point into side . We distinguish between the intensity $I _ { a } { \left( { \vec { s } } \right) }$ , the intensity in the direction $\vec { s }$ on side of the interface, and the corresponding quantity on the side $b , I _ { b } \big ( \vec { s } \big )$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.10 Reflection and Refraction of Radiation at the Interfac.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.10%20Reflection%20and%20Refraction%20of%20Radiation%20at%20the%20Interfac.jpg)
 
 Figure 5.10: Reflection and Refraction of Radiation at the Interface Between Two Semi-Transparent Media
 
@@ -8963,7 +8963,7 @@ For the case $n _ { a } { < } n _ { b ^ { \prime } }$ the energy transmitted fro
 
 $$ \theta _ { c }   =   \sin ^ { - 1 }   \frac { n _ { a } } { n _ { b } }\tag{5.122} $$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.11 Critical Angle θc.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.11%20Critical%20Angle%20θc.jpg)
 
 Figure 5.11: Critical Angle θc
 
@@ -9009,7 +9009,7 @@ When the diffuse fraction $f _ { d }$ that you enter for a semi-transparent wall
 
 Figure 5.12: DO Irradiation on External Semi-Transparent Wall (p. 212) shows the general case of an irradiation beam $q _ { i r r a d }$ applied to an exterior semi-transparent wall with zero-thickness and a nonzero absorption coefficient for the material property. Refer to the previous section for the radiation effects of wall thickness on semi-transparent walls.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.12 DO Irradiation on External Semi-Transparent Wall.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.12%20DO%20Irradiation%20on%20External%20Semi-Transparent%20Wall.jpg)
 
 Figure 5.12: DO Irradiation on External Semi-Transparent Wall
 
@@ -9029,13 +9029,13 @@ The irradiation beam is defined by the magnitude, beam direction, and beam width
 
 Figure 5.13: Beam Width and Direction for External Irradiation Beam (p. 213) shows a schematic of the beam direction and beam width for the irradiation beam. You provide these inputs (in addition to irradiation magnitude) as part of the boundary conditions for a semi-transparent wall.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图5.13 Beam Width and Direction for External Irradiation Beam.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图5.13%20Beam%20Width%20and%20Direction%20for%20External%20Irradiation%20Beam.jpg)
 
 Figure 5.13: Beam Width and Direction for External Irradiation Beam
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p259_62.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_62.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p259_63.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_63.jpg)
 
 The irradiation beam can be refracted in medium a depending on the refractive index that is specified for the particular fluid or solid zone material.
 
@@ -9354,7 +9354,7 @@ A heat exchanger consists of a primary fluid (for example, air) that comes into 
 
 <!-- page: 270 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图6.1 An Example of a Four-Pass Heat Exchanger.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图6.1%20An%20Example%20of%20a%20Four-Pass%20Heat%20Exchanger.jpg)
 
 Figure 6.1: An Example of a Four-Pass Heat Exchanger
 
@@ -9695,7 +9695,7 @@ The dual cell heat exchanger consists of two porous fluid zones, namely a primar
 
 <!-- page: 279 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图6.3 Core with Matching Quad Meshes for Primary and Auxiliar.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图6.3%20Core%20with%20Matching%20Quad%20Meshes%20for%20Primary%20and%20Auxiliar.jpg)
 
 Figure 6.3: Core with Matching Quad Meshes for Primary and Auxiliary Zones in a Crossflow Pattern
 
@@ -9725,7 +9725,7 @@ Heat rejection is computed for each cell in the two cores (primary and auxiliary
 
 Figure 6.4: Core with Primary and Auxiliary Zones with Overlap of Cells
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图6.4 Core with Primary and Auxiliary Zones with Overlap of C.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图6.4%20Core%20with%20Primary%20and%20Auxiliary%20Zones%20with%20Overlap%20of%20C.jpg)
 
 Figure 6.4: Core with Primary and Auxiliary Zones with Overlap of Cells
 
@@ -10709,7 +10709,7 @@ In the case of $N { = } 0 _ { , }$ , if there is a finite concentration of react
 
 A particle undergoing an exothermic reaction in the gas phase is shown schematically in Figure 7.1: A Reacting Particle in the Multiple Surface Reactions Model (p. 262). $T _ { p }$ and $T _ { \infty }$ are the temperatures in Equation 12.159 (p. 485).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图7.1 A Reacting Particle in the Multiple Surface Reactions M.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图7.1%20A%20Reacting%20Particle%20in%20the%20Multiple%20Surface%20Reactions%20M.jpg)
 
 Figure 7.1: A Reacting Particle in the Multiple Surface Reactions Model
 
@@ -11111,7 +11111,7 @@ In the reacting channel model, all channel walls must be geometrically resolved 
 
 <!-- page: 318 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图7.2 Cross-section of a Channel and Outer Shell Around It.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图7.2%20Cross-section%20of%20a%20Channel%20and%20Outer%20Shell%20Around%20It.jpg)
 
 Figure 7.2: Cross-section of a Channel and Outer Shell Around It.
 
@@ -11907,11 +11907,11 @@ This indicates that only points on the plane ABC (shown in Figure 8.1: Relations
 
 <!-- page: 343 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.1 Relationship of Mixture Fractions ·Fuel, Secondary Stre.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.1%20Relationship%20of%20Mixture%20Fractions%20·Fuel,%20Secondary%20Stre.jpg)
 
 Figure 8.1: Relationship of Mixture Fractions (Fuel, Secondary Stream, and Oxidizer)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.2 Relationship of Mixture Fractions ·Fuel, Secondary Stre.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.2%20Relationship%20of%20Mixture%20Fractions%20·Fuel,%20Secondary%20Stre.jpg)
 
 Figure 8.2: Relationship of Mixture Fractions (Fuel, Secondary Stream, and Normalized Secondary Mixture Fraction)
 
@@ -12043,7 +12043,7 @@ where $T$ is the time scale and $\tau _ { i }$ is the amount of time that $f$ sp
 
 **Figure 8.3: Graphical Description of the Probability Density Function**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p348_71.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p348_71.jpg)
 
 8.1.2.2.2. Derivation of Mean Scalar Values from the Instantaneous Mixture Fraction
 
@@ -12091,7 +12091,7 @@ with suitable bounding near $f = 1$ and $f = 0$ . One example of the double delt
 
 <!-- page: 350 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.4 Example of the Double Delta Function PDF Shape.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.4%20Example%20of%20the%20Double%20Delta%20Function%20PDF%20Shape.jpg)
 
 Figure 8.4: Example of the Double Delta Function PDF Shape
 
@@ -12115,7 +12115,7 @@ This logical dependence is depicted visually in Figure 8.5: Logical Dependence o
 
 <!-- page: 351 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.5 Logical Dependence of Averaged Scalars on Mean Mixture.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.5%20Logical%20Dependence%20of%20Averaged%20Scalars%20on%20Mean%20Mixture.jpg)
 
 Figure 8.5: Logical Dependence of Averaged Scalars on Mean Mixture Fraction, the Mixture Fraction Variance, and the Chemistry Model (Adiabatic, Single-Mixture-Fraction Systems)
 
@@ -12137,7 +12137,7 @@ where $S _ { h }$ accounts for source terms due to radiation, heat transfer to w
 
 Figure 8.6: Logical Dependence of Averaged Scalars on Mean Mixture Fraction, the Mixture Fraction Variance, Mean Enthalpy, and the Chemistry Model (Non-Adiabatic, Single-Mixture-Fraction Systems) (p. 306) depicts the logical dependence of mean scalar values (species mass fraction, density, and temperature) on Ansys Fluent’s prediction of ${ \overline { { f } } } , { \overline { { f ^ { \prime 2 } } } } ,$ , and $\overline { { H } }$ in non-adiabatic single-mixturefraction systems.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.6 Logical Dependence of Averaged Scalars on Mean Mixture.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.6%20Logical%20Dependence%20of%20Averaged%20Scalars%20on%20Mean%20Mixture.jpg)
 
 Figure 8.6: Logical Dependence of Averaged Scalars on Mean Mixture Fraction, the Mixture Fraction Variance, Mean Enthalpy, and the Chemistry Model (Non-Adiabatic, Single-Mixture-Fraction Systems)
 
@@ -12149,7 +12149,7 @@ As noted above, the non-adiabatic extensions to the PDF model are required in sy
 
 <!-- page: 353 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.7 Reacting Systems Requiring Non-Adiabatic Non-Premixed M.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.7%20Reacting%20Systems%20Requiring%20Non-Adiabatic%20Non-Premixed%20M.jpg)
 
 Figure 8.7: Reacting Systems Requiring Non-Adiabatic Non-Premixed Model Approach
 
@@ -12173,13 +12173,13 @@ in Adiabatic Single-Mixture-Fraction Systems (p. 308) illustrates the concept of
 
 The table, Figure 8.8: Visual Representation of a Look-Up Table for the Scalar (Mean Value of Mass Fractions, Density, or Temperature) as a Function of Mean Mixture Fraction and Mixture Fraction Variance in Adiabatic Single-Mixture-Fraction Systems (p. 308), is the mathematical result of the integration of Equation 8.17 (p. 302). There is one look-up table of this type for each scalar of interest (species mass fractions, density, and temperature). In adiabatic systems, where the instantaneous enthalpy is a function of only the instantaneous mixture fraction, a two-dimensional lookup table, like that in Figure 8.8: Visual Representation of a Look-Up Table for the Scalar (Mean Value of Mass Fractions, Density, or Temperature) as a Function of Mean Mixture Fraction and Mixture Fraction Variance in Adiabatic Single-Mixture-Fraction Systems (p. 308), is all that is required.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p354_76.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p354_76.jpg)
 
 For systems with two mixture fractions, the creation and interpolation costs of four-dimensional look-up tables are computationally expensive. By default, the instantaneous properties \phi _ { i } are tabulated as a function of the fuel mixture fraction f _ { f u e l } and the secondary partial fraction p _ { s e c } (see Equation 8.13 (p. 300)), and the PDF integrations (see Equation 8.15 (p. 300)) are performed at run time. This two-dimensional table is illustrated in Figure 8.9: Visual Representation of a Look-Up Table for the Scalar \Phi \_ \mathrm { I } as a Function of Fuel Mixture Fraction and Secondary Partial Fraction in Adiabatic Two-Mixture-Fraction Systems (p. 309). Alternatively, 4D look-up tables can be created before the simulation and interpolated at run time (see Full Tabulation of the Two-Mixture-Fraction Model in the User's Guide).
 
 <!-- page: 355 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.9 Visual Representation of a Look-Up Table for the Scalar.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.9%20Visual%20Representation%20of%20a%20Look-Up%20Table%20for%20the%20Scalar.jpg)
 
 Figure 8.9: Visual Representation of a Look-Up Table for the Scalar φ_I as a Function of Fuel Mixture Fraction and Secondary Partial Fraction in Adiabatic Two-Mixture-Fraction Systems
 
@@ -12191,7 +12191,7 @@ The three-dimensional look-up table allows Ansys Fluent to determine the value o
 
 <!-- page: 356 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p356_78.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p356_78.jpg)
 
 For non-adiabatic, two-mixture-fraction problems, it is very expensive to tabulate and retrieve Equation 8.27 (p. 306) since five-dimensional tables are required. By default, 3D lookup tables of the instantaneous state relationship given by Equation 8.15 (p. 300) are created. The 3D table in Figure 8.11: Visual Representation of a Look-Up Table for the Scalar φ_I as a Function of Fuel Mixture Fraction and Secondary Partial Fraction, and Normalized Heat Loss/Gain in Non-Adiabatic Two-Mixture-Fraction Systems (p. 311) is the visual representation of Equation 8.15 (p. 300). The mean density during the Ansys Fluent solution is calculated by integrating the instantaneous density over the fuel and secondary mixture fraction space (see Equation 8.27 (p. 306)). Alternatively, 5D look-up tables can be created before the simulation and interpolated at run time (see Full Tabulation of the Two-Mixture-Fraction Model in the User's Guide). The one-time pre-generation of the 5D look-up table is very expensive, but, once built, interpolating the table during an Ansys Fluent solution is usually significantly faster than performing the integrations at run time. This is
 
@@ -12203,7 +12203,7 @@ especially true for cases with a large number of cells that require many iterati
 
 Note that the computation time in Ansys Fluent for a two-mixture-fraction case will be much greater than for a single-mixture-fraction problem. This expense should be carefully considered before choosing the two-mixture-fraction model. Also, it is usually expedient to start a two-mixture-fraction simulation from a converged single-mixturefraction solution.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.11 Visual Representation of a Look-Up Table for the Scala.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.11%20Visual%20Representation%20of%20a%20Look-Up%20Table%20for%20the%20Scala.jpg)
 
 Figure 8.11: Visual Representation of a Look-Up Table for the Scalar φ_I as a Function of Fuel Mixture Fraction and Secondary Partial Fraction, and Normalized Heat Loss/Gain in Non-Adiabatic Two-Mixture-Fraction Systems
 
@@ -12293,29 +12293,29 @@ Figure 8.12: Chemical Systems That Can Be Modeled Using a Single Mixture Fractio
 
 <!-- page: 361 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.12 Chemical Systems That Can Be Modeled Using a Single Mi.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.12%20Chemical%20Systems%20That%20Can%20Be%20Modeled%20Using%20a%20Single%20Mi.jpg)
 
 Figure 8.12: Chemical Systems That Can Be Modeled Using a Single Mixture Fraction
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p361_81.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p361_81.jpg)
 
 (b) Diffusion System Using Multiple Oxidant Inlets
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p361_82.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p361_82.jpg)
 
 (c) System Using Multiple Fuel Inlets
 
 <!-- page: 362 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p362_83.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_83.jpg)
 
 (a) System Containing Two Dissimilar Fuel Inlets
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p362_84.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_84.jpg)
 
 (b) System Containing Two Dissimilar Oxidant Inlets
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.14 Premixed Systems That Cannot Be Modeled Using the Non-.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.14%20Premixed%20Systems%20That%20Cannot%20Be%20Modeled%20Using%20the%20Non-.jpg)
 
 Figure 8.14: Premixed Systems That Cannot Be Modeled Using the Non-Premixed Model
 
@@ -12347,7 +12347,7 @@ and
 
 $$ p _ { s e c , e x i t } { = } \frac { \dot { m } _ { s e c } } { \dot { m } _ { s e c } { + } \dot { m } _ { o x } }\tag{8.34} $$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.15 Using the Non-Premixed Model with Flue Gas Recycle.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.15%20Using%20the%20Non-Premixed%20Model%20with%20Flue%20Gas%20Recycle.jpg)
 
 Figure 8.15: Using the Non-Premixed Model with Flue Gas Recycle
 
@@ -12439,7 +12439,7 @@ The following restrictions apply to all diffusion flamelet models in Ansys Fluen
 
 The flamelet concept views the turbulent flame as an ensemble of thin, laminar, locally one-dimensional flamelet structures embedded within the turbulent flow field [77] (p. 1061), [512] (p. 1087), [513] (p. 1087) (see Figure 8.16: Laminar Opposed-Flow Diffusion Flamelet (p. 320)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.16 Laminar Opposed-Flow Diffusion Flamelet.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.16%20Laminar%20Opposed-Flow%20Diffusion%20Flamelet.jpg)
 
 Figure 8.16: Laminar Opposed-Flow Diffusion Flamelet
 
@@ -13427,7 +13427,7 @@ Figure 8.17: The Scalar Dissipation Rate Along The Normalized Reaction Progress 
 
 <!-- page: 395 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.17 The Scalar Dissipation Rate Along The Normalized React.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.17%20The%20Scalar%20Dissipation%20Rate%20Along%20The%20Normalized%20React.jpg)
 
 Figure 8.17: The Scalar Dissipation Rate Along The Normalized Reaction Progress Variable
 
@@ -13687,7 +13687,7 @@ Such effects are considered in the strained flame speed model in Ansys Fluent. I
 
 schematics for flamelet generation is shown in Figure 8.18: Premix Opposed Flow Configuration for the Strained Flame Speed (p. 358).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图8.18 Premix Opposed Flow Configuration for the Strained Fla.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图8.18%20Premix%20Opposed%20Flow%20Configuration%20for%20the%20Strained%20Fla.jpg)
 
 Figure 8.18: Premix Opposed Flow Configuration for the Strained Flame Speed
 
@@ -14123,7 +14123,7 @@ The extent of the conversion of fuel nitrogen to $\mathsf { N O } _ { \mathsf { 
 
 subject to several detailed investigations [441] (p. 1082). Although the route leading to fuel $\mathsf { N O } _ { \mathsf { x } }$ formation and destruction is still not completely understood, different investigators seem to agree on a simplified model:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p418_90.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p418_90.jpg)
 
 Recent investigations [257] (p. 1071) have shown that hydrogen cyanide appears to be the principal product if fuel nitrogen is present in aromatic or cyclic form. However, when fuel nitrogen is present in the form of aliphatic amines, ammonia becomes the principal product of fuel nitrogen conversion.
 
@@ -14137,7 +14137,7 @@ The fuel $\mathsf { N O } _ { \mathsf { x } }$ mechanisms for gaseous and liquid
 
 When HCN is used as the intermediate species:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p418_91.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p418_91.jpg)
 
 The source terms in the transport equations can be written as follows:
 
@@ -14245,7 +14245,7 @@ When $\mathsf { N H } _ { 3 }$ is used as the intermediate species:
 
 Fuel Nitrogen
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p421_92.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p421_92.jpg)
 
 The source terms in the transport equations can be written as follows:
 
@@ -14357,7 +14357,7 @@ When HCN is used as the intermediate species, two variations of fuel $\mathsf { 
 
 The first HCN mechanism assumes that all char N converts to HCN, which is then converted partially to NO [613] (p. 1092). The reaction pathway is described as follows:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p423_93.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p423_93.jpg)
 
 With the first scheme, all char-bound nitrogen converts to HCN. Thus,
 
@@ -14379,7 +14379,7 @@ The second HCN mechanism assumes that all char N converts to NO directly [387] (
 
 <!-- page: 424 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p424_94.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_94.jpg)
 
 According to Lockwood [387] (p. 1079), the char nitrogen is released to the gas phase as NO directly, mainly as a desorption product from oxidized char nitrogen atoms. If this approach is followed, then
 
@@ -14465,7 +14465,7 @@ The first $\mathsf { N H } _ { 3 }$ mechanism assumes that all char N converts t
 
 Char N
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p426_95.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p426_95.jpg)
 
 In this scheme, all char-bound nitrogen converts to $\mathsf { N H } _ { 3 } .$ Thus,
 
@@ -14487,7 +14487,7 @@ The second $\mathsf { N H } _ { 3 }$ mechanism assumes that all char N converts 
 
 Char N
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p426_96.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p426_96.jpg)
 
 According to Lockwood [387] (p. 1079), the char nitrogen is released to the gas phase as NO directly, mainly as a desorption product from oxidized char nitrogen atoms. If this approach is followed, then
 
@@ -14623,7 +14623,7 @@ To calculate the NO depletion rate due to reburning, Ansys Fluent will obtain th
 
 The partial equilibrium approach is based on the model proposed by Kandamby et al. [289] (p. 1073), [21] (p. 1058). The model adds a reduction path to De Soete’s global model [139] (p. 1065) that describes the $\mathsf { N O } _ { \mathsf { X } }$ formation/destruction mechanism in a pulverized coal flame. The additional reduction path accounts for the $\mathsf { N O } _ { \mathsf { X } }$ destruction in the fuel-rich reburn zone by CH radicals (see Figure 9.1: De Soete’s Global NOx Mechanism with Additional Reduction Path (p. 384)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图9.1 De Soete’s Global NOx Mechanism with Additional Reducti.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图9.1%20De%20Soete’s%20Global%20NOx%20Mechanism%20with%20Additional%20Reducti.jpg)
 
 Figure 9.1: De Soete’s Global NOx Mechanism with Additional Reduction Path
 
@@ -14711,7 +14711,7 @@ Several investigators have modeled the process using a large number of elementar
 
 <!-- page: 433 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图9.2 Simplified Reaction Mechanism for the SNCR Process.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图9.2%20Simplified%20Reaction%20Mechanism%20for%20the%20SNCR%20Process.jpg)
 
 Figure 9.2: Simplified Reaction Mechanism for the SNCR Process
 
@@ -16025,7 +16025,7 @@ In order to model knock in a physically realistic manner, the source term is acc
 
 <!-- page: 471 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图10.1 Flame Front Showing Accumulation of Source Terms for t.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图10.1%20Flame%20Front%20Showing%20Accumulation%20of%20Source%20Terms%20for%20t.jpg)
 
 Figure 10.1: Flame Front Showing Accumulation of Source Terms for the Knock Model
 
@@ -16067,7 +16067,7 @@ If the ignition species is less than 1 when using the ignition delay model, the 
 
 In order to model ignition in a physically realistic manner, the source term is accumulated under appropriate conditions in a cell. Consider the one dimensional spray in Figure 10.2: Propagating Fuel Cloud Showing Accumulation of Source Terms for the Ignition Delay Model (p. 426).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图10.2 Propagating Fuel Cloud Showing Accumulation of Source.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图10.2%20Propagating%20Fuel%20Cloud%20Showing%20Accumulation%20of%20Source.jpg)
 
 Figure 10.2: Propagating Fuel Cloud Showing Accumulation of Source Terms for the Ignition Delay Model
 
@@ -16117,15 +16117,15 @@ The model takes mass, momentum, and energy from cells adjoining two boundaries a
 
 <!-- page: 474 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图10.3 Crevice Model Geometry ·Piston.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图10.3%20Crevice%20Model%20Geometry%20·Piston.jpg)
 
 Figure 10.3: Crevice Model Geometry (Piston)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图10.4 Crevice Model Geometry ·Ring.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图10.4%20Crevice%20Model%20Geometry%20·Ring.jpg)
 
 Figure 10.4: Crevice Model Geometry (Ring)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图10.5 Crevice Model “Network” Representation.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图10.5%20Crevice%20Model%20“Network”%20Representation.jpg)
 
 Figure 10.5: Crevice Model “Network” Representation
 
@@ -16367,7 +16367,7 @@ An obvious limitation for the Convective Effects option is that the far-field co
 
 **Figure 11.1: Schematic of the Convective Effect on the Retarded Time Calculation**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p482_104.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p482_104.jpg)
 
 Note the following remarks regarding the applicability of the FW-H integral solution:
 
@@ -17891,7 +17891,7 @@ During coal pyrolysis, the labile bonds between the aromatic clusters in the coa
 
 The CPD model characterizes the chemical and physical processes by considering the coal structure as a simplified lattice or network of chemical bridges that link the aromatic clusters. Modeling the cleavage of the bridges and the generation of light gas, char, and tar precursors is then considered to be analogous to the chemical reaction scheme shown in Figure 12.1: Coal Bridge (p. 476).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.1 Coal Bridge.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.1%20Coal%20Bridge.jpg)
 
 Figure 12.1: Coal Bridge
 
@@ -18485,7 +18485,7 @@ $$ \overline { { \rho } } { = } \rho _ { g } \big ( \overline { { Y } } , \overl
 
 For non-rotating particles, Ansys Fluent provides a model that accounts for the energy loss due to inelastic collision with the wall. The particle rebounds off the boundary in question with a change in its momentum as defined by the coefficient of restitution. (See Figure 12.2: Particle Reflection at Wall (p. 492).)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.2 Particle Reflection at Wall.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.2%20Particle%20Reflection%20at%20Wall.jpg)
 
 Figure 12.2: Particle Reflection at Wall
 
@@ -18499,7 +18499,7 @@ For rotating particles, Ansys Fluent provides a model for estimating a particle 
 
 <!-- page: 539 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.3 Particle-Wall Collision Forces.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.3%20Particle-Wall%20Collision%20Forces.jpg)
 
 Figure 12.3: Particle-Wall Collision Forces
 
@@ -18577,7 +18577,7 @@ The rough wall model can capture more realistic behavior of dispersed flows in c
 
 The rough wall model used in Ansys Fluent is based on the theoretical findings in [617] (p. 1092) and [189] (p. 1067). At the moment of particle-wall collision, the wall face is replaced by a face that is tangential to the virtual rough wall at the point of particle-wall contact.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.4 Particle-Wall Interaction at a Rough Wall.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.4%20Particle-Wall%20Interaction%20at%20a%20Rough%20Wall.jpg)
 
 Figure 12.4: Particle-Wall Interaction at a Rough Wall
 
@@ -18585,7 +18585,7 @@ The inclination angle $\gamma _ { w }$ (that is, the angle between the normal ve
 
 Figure 12.5: Wall Roughness Parameters (p. 495) illustrates how the surface roughness parameters are estimated. For detailed information on statistical surface roughness parameters used in industry, see ISO 4287.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.5 Wall Roughness Parameters.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.5%20Wall%20Roughness%20Parameters.jpg)
 
 Figure 12.5: Wall Roughness Parameters
 
@@ -18639,7 +18639,7 @@ The wall-jet boundary condition provides a range of rebound directions and veloc
 
 **Figure 12.6: "Wall Jet" Boundary Condition for the Discrete Phase**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p543_110.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p543_110.jpg)
 
 The wall-jet type boundary condition assumes an analogy with an inviscid jet impacting a solid wall. Equation 12.202 (p. 497) shows the analytical solution for an axisymmetric impingement assuming an empirical function for the sheet height ( ) as a function of the angle that the drop leaves the impingement ( ).
 
@@ -18687,7 +18687,7 @@ Finally, wall film modeling plays an important role in gas turbine operation and
 
 DPM particles are used to model the wall-film. The wall-film model in Ansys Fluent allows a liquid drop to impinge upon a boundary surface and form a thin film. The model can be broken down into four major subtopics: interaction during the initial impact with a wall boundary, subsequent tracking on surfaces, calculation of film variables, and coupling to the gas phase. Figure 12.7: Mechanisms of Splashing, Momentum, Heat and Mass Transfer for the Lagrangian Wall-Film (p. 498) schematically shows the basic mechanisms considered for the Lagrangian wall-film model.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.7 Mechanisms of Splashing, Momentum, Heat and Mass Trans.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.7%20Mechanisms%20of%20Splashing,%20Momentum,%20Heat%20and%20Mass%20Trans.jpg)
 
 Figure 12.7: Mechanisms of Splashing, Momentum, Heat and Mass Transfer for the Lagrangian Wall-Film
 
@@ -18793,7 +18793,7 @@ The wall interaction is based on the work of Stanton [629] (p. 1093) and O’Rou
 
 <!-- page: 548 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.8 Simplified Decision Chart for Wall Interaction Criteri.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.8%20Simplified%20Decision%20Chart%20for%20Wall%20Interaction%20Criteri.jpg)
 
 Figure 12.8: Simplified Decision Chart for Wall Interaction Criterion
 
@@ -18863,7 +18863,7 @@ Figure 12.9: The Stanton-Rutland Model: Impinging and Splashing (p. 504) graphic
 
 <!-- page: 550 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.9 The Stanton-Rutland Model· Impinging and Splashing.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.9%20The%20Stanton-Rutland%20Model·%20Impinging%20and%20Splashing.jpg)
 
 Figure 12.9: The Stanton-Rutland Model: Impinging and Splashing
 
@@ -19015,7 +19015,7 @@ It is important to note that splashing events are inherently transient, so the s
 
 Figure 12.10: The Kuhnke Impingement Model Regimes (p. 508) shows the impingement map for the Kuhnke [324] (p. 1076) impingement model. The model considers all relevant impingement phenomena by classifying them into four regimes based on the dimensionless variables and $T ^ { * }$ : spread (or deposition), rebound, splash, and dry splash (thermal breakup). The deposition and splash regimes lead to formation of a wall film.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.10 The Kuhnke Impingement Model Regimes.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.10%20The%20Kuhnke%20Impingement%20Model%20Regimes.jpg)
 
 Figure 12.10: The Kuhnke Impingement Model Regimes
 
@@ -19213,7 +19213,7 @@ Note that, conventionally, the impingement and reflection angles are measured di
 
 <!-- page: 559 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p559_115.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p559_115.jpg)
 
 The properties of the splashed particles are calculated as follows.
 
@@ -19287,7 +19287,7 @@ The regime map of the Stochastic Kuhnke model is shown in Figure 12.12: The Regi
 
 <!-- page: 561 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.12 The Regime Map of the Stochastic Kuhnke Model.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.12%20The%20Regime%20Map%20of%20the%20Stochastic%20Kuhnke%20Model.jpg)
 
 Figure 12.12: The Regime Map of the Stochastic Kuhnke Model
 
@@ -19725,7 +19725,7 @@ $Q _ { p , c o n v }$ = the convective heat flux at the film surface
 
 <!-- page: 571 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.13 Assumption of a Bilinear Temperature Profile in the F.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.13%20Assumption%20of%20a%20Bilinear%20Temperature%20Profile%20in%20the%20F.jpg)
 
 Figure 12.13: Assumption of a Bilinear Temperature Profile in the Film
 
@@ -19815,7 +19815,7 @@ The following assumptions are made for the flow and heat transfer in the liquid 
 
 • The film is always in complete contact with the wall.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.14 Convective Wall-Film Heat Transfer· Film Flow Over a.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.14%20Convective%20Wall-Film%20Heat%20Transfer·%20Film%20Flow%20Over%20a.jpg)
 
 Figure 12.14: Convective Wall-Film Heat Transfer: Film Flow Over a Heated Surface
 
@@ -19989,7 +19989,7 @@ For the heat transfer calculations only, the following assumptions are made:
 
 • For the fully turbulent flow regime, both the velocity and temperature profiles in the film are flat (see Figure 12.15: Fully Turbulent Film Flow Regime: Velocity and Temperature Profile Assumptions (p. 531)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.15 Fully Turbulent Film Flow Regime· Velocity and Temper.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.15%20Fully%20Turbulent%20Film%20Flow%20Regime·%20Velocity%20and%20Temper.jpg)
 
 Figure 12.15: Fully Turbulent Film Flow Regime: Velocity and Temperature Profile Assumptions
 
@@ -20345,7 +20345,7 @@ When a liquid particle impinges a wall, the particle may deform and remain in di
 
 For droplet-to-wall heat transfer calculations, the Ansys Fluent discrete phase model assumes that the droplet deforms to a cylinder when impacting the wall (see Figure 12.16: Geometric Parameters of Deformed Impinging Droplet in Heat Transfer Calculations (p. 540)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.16 Geometric Parameters of Deformed Impinging Droplet in.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.16%20Geometric%20Parameters%20of%20Deformed%20Impinging%20Droplet%20in.jpg)
 
 Figure 12.16: Geometric Parameters of Deformed Impinging Droplet in Heat Transfer Calculations
 
@@ -20431,17 +20431,17 @@ Information is organized into the following subsections:
 
 The plain-orifice is the most common type of atomizer and the most simply made. However there is nothing simple about the physics of the internal nozzle flow and the external atomization. In the plain-orifice atomizer model in Ansys Fluent, the liquid is accelerated through a nozzle, forms a liquid jet and then breaks up to form droplets. This apparently simple process is dauntingly complex. The plain orifice may operate in three different regimes: single-phase, cavitating and flipped [618] (p. 1092). The transition between regimes is abrupt, producing dramatically different sprays. The internal regime determines the velocity at the orifice exit, as well as the initial droplet size and the angle of droplet dispersion. Diagrams of each case are shown in Figure 12.17: Single-Phase Nozzle Flow (Liquid Completely Fills the Orifice) (p. 542), Figure 12.18: Cavitating Nozzle Flow (Vapor Pockets Form Just After the Inlet Corners) (p. 543), and Figure 12.19: Flipped Nozzle Flow (Downstream Gas Surrounds the Liquid Jet Inside the Nozzle) (p. 543).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.17 Single-Phase Nozzle Flow ·Liquid Completely Fills the.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.17%20Single-Phase%20Nozzle%20Flow%20·Liquid%20Completely%20Fills%20the.jpg)
 
 Figure 12.17: Single-Phase Nozzle Flow (Liquid Completely Fills the Orifice)
 
 <!-- page: 589 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.18 Cavitating Nozzle Flow ·Vapor Pockets Form Just After.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.18%20Cavitating%20Nozzle%20Flow%20·Vapor%20Pockets%20Form%20Just%20After.jpg)
 
 Figure 12.18: Cavitating Nozzle Flow (Vapor Pockets Form Just After the Inlet Corners)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.19 Flipped Nozzle Flow ·Downstream Gas Surrounds the Liq.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.19%20Flipped%20Nozzle%20Flow%20·Downstream%20Gas%20Surrounds%20the%20Liq.jpg)
 
 Figure 12.19: Flipped Nozzle Flow (Downstream Gas Surrounds the Liquid Jet Inside the Nozzle)
 
@@ -20527,7 +20527,7 @@ $$ C_{d}=C_{ct}=0.611\tag{12.364} $$
 
 Figure 12.20: Decision Tree for the State of the Cavitating Nozzle
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.20 Decision Tree for the State of the Cavitating Nozzle.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.20%20Decision%20Tree%20for%20the%20State%20of%20the%20Cavitating%20Nozzle.jpg)
 
 Figure 12.20: Decision Tree for the State of the Cavitating Nozzle
 
@@ -20619,7 +20619,7 @@ At this point, the droplet size, velocity, and spray angle have been determined 
 
 Another important type of atomizer is the pressure-swirl atomizer, sometimes referred to by the gasturbine community as a simplex atomizer. This type of atomizer accelerates the liquid through nozzles known as swirl ports into a central swirl chamber. The swirling liquid pushes against the walls of the swirl chamber and develops a hollow air core. It then emerges from the orifice as a thinning sheet, which is unstable, breaking up into ligaments and droplets. The pressure-swirl atomizer is very widely used for liquid-fuel combustion in gas turbines, oil furnaces, and direct-injection spark-ignited automobile engines. The transition from internal injector flow to fully-developed spray can be divided into three steps: film formation, sheet breakup, and atomization. A sketch of how this process is thought to occur is shown in Figure 12.21: Theoretical Progression from the Internal Atomizer Flow to the External Spray (p. 548).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.21 Theoretical Progression from the Internal Atomizer Fl.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.21%20Theoretical%20Progression%20from%20the%20Internal%20Atomizer%20Fl.jpg)
 
 Figure 12.21: Theoretical Progression from the Internal Atomizer Flow to the External Spray
 
@@ -20755,7 +20755,7 @@ The flat-fan atomizer is very similar to the pressure-swirl atomizer, but it mak
 
 The flat-fan atomizer is available only for 3D models. An image of the three-dimensional flat fan is shown in Figure 12.22: Flat Fan Viewed from Above and from the Side (p. 553). The model assumes that the fan originates from a virtual origin. You need to provide the location of this origin, which is the intersection of the lines that mark the sides of the fan as well as the location of the center point of the arc from which the fan originates. Ansys Fluent will find the vector that points from the origin to the center point in order to determine the direction of the injection. You also need to provide the half-angle of the fan arc, the width of the orifice (in the normal direction) and the mass flow rate of the liquid to use the flat-fan atomizer model.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.22 Flat Fan Viewed from Above and from the Side.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.22%20Flat%20Fan%20Viewed%20from%20Above%20and%20from%20the%20Side.jpg)
 
 Figure 12.22: Flat Fan Viewed from Above and from the Side
 
@@ -21097,7 +21097,7 @@ diameter for use as $d _ { \theta } .$ When a Rosin-Rammler distribution is spec
 
 A liquid core is approximated by ‘blobs’ [54] (p. 1060) as shown in Figure 12.23: Liquid Core Approximation (p. 563).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.23 Liquid Core Approximation.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.23%20Liquid%20Core%20Approximation.jpg)
 
 Figure 12.23: Liquid Core Approximation
 
@@ -21181,7 +21181,7 @@ In the Madabhushi framework [407] (p. 1080), the effects of primary breakup are 
 
 <!-- page: 612 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.24 Madabhushi Breakup Model.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.24%20Madabhushi%20Breakup%20Model.jpg)
 
 Figure 12.24: Madabhushi Breakup Model
 
@@ -21245,7 +21245,7 @@ $$ u _ { n } { = } 5 \frac { D _ { p a r e n t } } { t _ { b } { ^ { - } } t _ {
 
 **Figure 12.25: Child Droplet Velocity**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p614_129.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p614_129.jpg)
 
 For each of the five droplets, the normal velocity direction angle is randomly chosen in the range [0, 2π].
 
@@ -21273,7 +21273,7 @@ The Madabhushi diameter distribution of the child droplets after breakup compare
 
 <!-- page: 615 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.26 Madabhushi Diameter Distribution.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.26%20Madabhushi%20Diameter%20Distribution.jpg)
 
 Figure 12.26: Madabhushi Diameter Distribution
 
@@ -21579,7 +21579,7 @@ $$ \frac { d x } { d t }   =   \vec { v }\tag{12.489} $$
 
 The DEM implementation is based on the work of Cundall and Strack [126] (p. 1064), and accounts for the forces that result from the collision of particles (the so-called "soft sphere" approach). These forces then enter through the $\vec { F } _ { \mathrm { o t h e r } }$ term in Equation 12.489 (p. 577). The forces from the particle collisions are determined by the deformation, which is measured as the overlap between pairs of spheres (see Figure 12.27: Particles Represented by Spheres (p. 577)) or between a sphere and a boundary. Equation 12.489 (p. 577) is integrated over time to capture the interaction of the particles, using a time scale for the integration that is determined by the rigidity of the materials.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.27 Particles Represented by Spheres.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.27%20Particles%20Represented%20by%20Spheres.jpg)
 
 Figure 12.27: Particles Represented by Spheres
 
@@ -21717,7 +21717,7 @@ For an example of a plot of $\mu ( v _ { \mathrm { r t } } )$ , see Figure 12.28
 
 <!-- page: 627 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.28 An Example of a Friction Coefficient Plot.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.28%20An%20Example%20of%20a%20Friction%20Coefficient%20Plot.jpg)
 
 Figure 12.28: An Example of a Friction Coefficient Plot
 
@@ -21743,7 +21743,7 @@ For typical applications, the computational cost of tracking all of the particle
 
 When evaluating the collisions between parcels, it is too costly to conduct a direct force evaluation that involves all of the parcels. Consider that for parcels, the number of pairs that would need to be inspected for every time step would be on the order of $N ^ { 2 } .$ To address this issue, a geometric approach is used: the domain is divided by a suitable Cartesian mesh (where the edge length of the mesh cells is a multiple of the largest parcel diameter), and then the force evaluation is only conducted for parcels that are in neighboring mesh cells, because particles in more remote cells of the collision mesh are a priori known to be out of reach. See Figure 12.29: Force Evaluation for Parcels (p. 582) for an illustration.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.29 Force Evaluation for Parcels.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.29%20Force%20Evaluation%20for%20Parcels.jpg)
 
 Figure 12.29: Force Evaluation for Parcels
 
@@ -21771,7 +21771,7 @@ For more information, see the following sections:
 
 As the trajectory of a particle is computed, Ansys Fluent keeps track of the heat, mass, and momentum gained or lost by the particle stream that follows that trajectory and these quantities can be incorporated in the subsequent continuous phase calculations. Thus, while the continuous phase always impacts the discrete phase, you can also incorporate the effect of the discrete phase trajectories on the continuum. This two-way coupling is accomplished by alternately solving the discrete and continuous phase equations until the solutions in both phases have stopped changing. This interphase exchange of heat, mass, and momentum from the particle to the continuous phase is depicted qualitatively in Figure 12.30: Heat, Mass, and Momentum Transfer Between the Discrete and Continuous Phases (p. 583). Note that no interchange terms are computed for particles defined as massless, where the discrete phase trajectories have no impact on the continuum.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图12.30 Heat, Mass, and Momentum Transfer Between the Discret.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图12.30%20Heat,%20Mass,%20and%20Momentum%20Transfer%20Between%20the%20Discret.jpg)
 
 Figure 12.30: Heat, Mass, and Momentum Transfer Between the Discrete and Continuous Phases
 
@@ -21973,7 +21973,7 @@ At each time step, a volume-fraction weighted velocity between the particle velo
 
 <!-- page: 636 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图13.1 Fixing Velocities in Fluid Cells Touched by the Partic.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图13.1%20Fixing%20Velocities%20in%20Fluid%20Cells%20Touched%20by%20the%20Partic.jpg)
 
 Figure 13.1: Fixing Velocities in Fluid Cells Touched by the Particle
 
@@ -22181,29 +22181,29 @@ Three-phase flows are combinations of the other flow regimes listed in the previ
 
 <!-- page: 643 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.1 Multiphase Flow Regimes.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.1%20Multiphase%20Flow%20Regimes.jpg)
 
 Figure 14.1: Multiphase Flow Regimes
 
 slug flow
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p643_137.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p643_137.jpg)
 
 bubbly, droplet, or particle-laden flow
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p643_138.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p643_138.jpg)
 
 stratified/free-surface flow
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p643_139.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p643_139.jpg)
 
 pneumatic transport, hydrotransport, or slurry flow
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p643_140.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p643_140.jpg)
 
 sedimentation
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p643_141.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p643_141.jpg)
 
 fluidized bed
 
@@ -22537,7 +22537,7 @@ Ansys Fluent’s control-volume formulation requires that convection and diffusi
 
 In the geometric reconstruction and donor-acceptor schemes, Ansys Fluent applies a special interpolation treatment to the cells that lie near the interface between two phases. Figure 14.2: Interface Calculations (p. 608) shows an actual interface shape along with the interfaces assumed during computation by these two methods.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.2 Interface Calculations.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.2%20Interface%20Calculations.jpg)
 
 Figure 14.2: Interface Calculations
 
@@ -22799,7 +22799,7 @@ where $\hat { n } _ { w }$ and $\hat { t } _ { w }$ are the unit vectors normal 
 
 Figure 14.3: Free Surface Positions With and Without Wall Adhesion (p. 616) shows the position of the free surface when wall adhesion is used with the contact angle of 90 degrees (A) and when wall adhesion is not used (B)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.3 Free Surface Positions With and Without Wall Adhesion.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.3%20Free%20Surface%20Positions%20With%20and%20Without%20Wall%20Adhesion.jpg)
 
 Figure 14.3: Free Surface Positions With and Without Wall Adhesion
 
@@ -23501,7 +23501,7 @@ $$ y = - 0 . 4 + 0 . 8 3 9 3 e ^ { - 0 . 5 6 7 \ln \left( \frac { \omega } { \om
 
 Series of individual wave components are generated for the given frequency range and angular spread. These are then superposed using linear wave theory.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.4 Typical Wave Spectrum.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.4%20Typical%20Wave%20Spectrum.jpg)
 
 Figure 14.4: Typical Wave Spectrum
 
@@ -23755,7 +23755,7 @@ The concept of piecewise linear interface construction (PLIC) is also employed t
 
 5. Find the intersection points between the interface line and the cell boundaries; these intersection points are designated as front points.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.5 Schematic View of the Interface Cut Through the Front.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.5%20Schematic%20View%20of%20the%20Interface%20Cut%20Through%20the%20Front.jpg)
 
 Figure 14.5: Schematic View of the Interface Cut Through the Front Cell
 
@@ -23771,7 +23771,7 @@ b. If the intersection point is beyond the end points of the cut-segment, the sh
 
 <!-- page: 686 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.6 Distance to the Interface Segment.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.6%20Distance%20to%20the%20Interface%20Segment.jpg)
 
 Figure 14.6: Distance to the Interface Segment
 
@@ -24301,13 +24301,13 @@ Figure 14.7: Hybrid Phase Morphology with no Regime Transition (p. 654) shows an
 
 <!-- page: 700 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.7 Hybrid Phase Morphology with no Regime Transition.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.7%20Hybrid%20Phase%20Morphology%20with%20no%20Regime%20Transition.jpg)
 
 Figure 14.7: Hybrid Phase Morphology with no Regime Transition
 
 Figure 14.8: Hybrid Phase Morphology with Regime Transition (p. 654) shows an example of a regime transition in a two-phase flow where air behaves as a hybrid phase, while water can behave as a continuous or hybrid phase. The flow regime may transition between bubbly and slug flows.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.8 Hybrid Phase Morphology with Regime Transition.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.8%20Hybrid%20Phase%20Morphology%20with%20Regime%20Transition.jpg)
 
 Figure 14.8: Hybrid Phase Morphology with Regime Transition
 
@@ -24345,7 +24345,7 @@ Hybrid-Hybrid Phase Pair Interaction
 
 Interactions possible for the Hybrid-Hybrid phase pair are shown in the diagram below.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p701_149.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p701_149.jpg)
 
 Here, = continuous regime, = dispersed regime, = hybrid regime.
 
@@ -24389,7 +24389,7 @@ For Continuous-Dispersed or Dispersed-Continuous interaction, slip velocity is s
 
 Interactions possible for the Continuous-Hybrid phase pair where phase is continuous, and phase is hybrid are shown in the diagram below.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p702_150.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p702_150.jpg)
 
 In this case, $F _ { D C } { = } 0 ,$ and $F _ { D D } = 0$
 
@@ -24399,7 +24399,7 @@ Interactions possible for the Continuous-Dispersed phase pair where phase is hyb
 
 <!-- page: 703 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p703_151.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p703_151.jpg)
 
 In this case, $F _ { D C } { = } 0$ and $F _ { C C } = 0$
 
@@ -24427,7 +24427,7 @@ Figure 14.9: Weighting Functions $f _ { i }$ and $f _ { j }$ (p. 658) (adapted f
 
 <!-- page: 704 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.9 Weighting Functions f _ · i · and f _ · j.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.9%20Weighting%20Functions%20f%20_%20·%20i%20·%20and%20f%20_%20·%20j.jpg)
 
 Figure 14.9: Weighting Functions f _ { i } and f _ { j }
 
@@ -24457,7 +24457,7 @@ Figure 14.10: Weighting Function $f _ { s }$ (p. 659) (adapted from [254] (p. 10
 
 Figure 14.10: Weighting Function $f _ { s }$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.10 Weighting Function $f _ · s ·$.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.10%20Weighting%20Function%20$f%20_%20·%20s%20·$.jpg)
 
 Figure 14.10: Weighting Function $f _ { s }$
 
@@ -26784,19 +26784,19 @@ Tearing off the tops of the crests of large-amplitude roll waves by the turbulen
 
 <!-- page: 764 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p764_154.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_154.jpg)
 
 • Undercutting the liquid film by the gas flow. The gas penetrates the wave which starts to bulge and may eventually break.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p764_155.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_155.jpg)
 
 • Bursting of gas bubbles. The thinning liquid film of the bubble rising to the gas-liquid interface rupture into droplets of various sizes.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p764_156.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_156.jpg)
 
 • Impinging of a wave or droplet onto the film interface. A large amplitude wave may collapse into the liquid body generating droplets. Also, some droplet created by the previous mechanisms may impinge into the liquid phase producing smaller droplets.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p764_157.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_157.jpg)
 
 Ansys Fluent uses the Algebraic Interfacial Area Density (AIAD) approach that offers the universal droplet entrainment model that covers all of the entrainment patterns and predicts the rate of entrainment. The AIAD approach models the momentum exchange dependent on the morphological form of the flow pattern. The model uses the volume fraction values to differentiate between bubbles, droplets, and the interface.
 
@@ -26922,7 +26922,7 @@ The turbulence is strong enough to counter gravity, and the surface tension is n
 
 Figure 14.11: Length-Turbulence Velocity Diagram for Water (p. 722) depicts the length-velocity diagram for water [80] (p. 1061). It shows a prediction of the interface shape in the logarithmic space of the length scale and the liquid turbulence $q { = } \sqrt { 2 k }$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.11 Length-Turbulence Velocity Diagram for Water.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.11%20Length-Turbulence%20Velocity%20Diagram%20for%20Water.jpg)
 
 Figure 14.11: Length-Turbulence Velocity Diagram for Water
 
@@ -26948,7 +26948,7 @@ where is a typical length scale of dominant interface features, and $g _ { n }$ 
 
 Figure 14.12: Droplet Entrainment at the Interface (p. 723) shows an average location of the phase interface. represents a point on the average interface, is the inward unit normal vector, and $\mathbf { u _ { n } }$ is the outward component of the average liquid phase velocity.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.12 Droplet Entrainment at the Interface.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.12%20Droplet%20Entrainment%20at%20the%20Interface.jpg)
 
 Figure 14.12: Droplet Entrainment at the Interface
 
@@ -28452,7 +28452,7 @@ $\nu _ { \nu }$ and $\nu _ { l }$ are the inverse of the density for the vapor a
 
 Based on this differential expression, we can obtain variation of temperature from variation of pressure close to the saturation condition.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.13 The Stability Phase Diagram.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.13%20The%20Stability%20Phase%20Diagram.jpg)
 
 Figure 14.13: The Stability Phase Diagram
 
@@ -28554,7 +28554,7 @@ high-pressure applications in the nuclear industry. However, for low pressure au
 
 To model sub-cooled nucleate boiling at low pressure, bulk evaporation/condensation phenomena is generally combined with the heat transfer augmentation at the wall due to boiling. In Ansys Fluent, the Lee model is used to capture the phase change process both near the wall and in the bulk domain. The heat transfer augmentation at wall is modeled by empirical correlations by Chen [133] (p. 1064).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.14 The Boiling Curve.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.14%20The%20Boiling%20Curve.jpg)
 
 Figure 14.14: The Boiling Curve
 
@@ -28750,7 +28750,7 @@ The two-resistance model has two principal assumptions:
 
 In other words, there exist two “resistances” for species transport between two phases, and they are the diffusions of the species from the two bulk phases $q$ and $p$ to the phase interface, . This situation is illustrated graphically in Figure 14.15: Distribution of Molar Concentration in the Two-Resistance Model (p. 772).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.15 Distribution of Molar Concentration in the Two-Resist.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.15%20Distribution%20of%20Molar%20Concentration%20in%20the%20Two-Resist.jpg)
 
 Figure 14.15: Distribution of Molar Concentration in the Two-Resistance Model
 
@@ -29226,11 +29226,11 @@ The inhomogeneous discrete method is currently limited to breakage and coalescen
 
 <!-- page: 831 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.16 Homogeneous Discrete Method.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.16%20Homogeneous%20Discrete%20Method.jpg)
 
 Figure 14.16: Homogeneous Discrete Method
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.17 Inhomogeneous Discrete Method.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.17%20Inhomogeneous%20Discrete%20Method.jpg)
 
 Figure 14.17: Inhomogeneous Discrete Method
 
@@ -29477,13 +29477,13 @@ where and $V ^ { \prime }$ are the daughter and parent particle volumes, respect
 
 A bubble in a flowing liquid experiences a stress ( ) that deforms the bubble and eventually breaks it once the stress exceeds the restoring effect of the surface tension $( \tau _ { c r i t } )$ as shown in Figure 14.18: Bubble Breakup (p. 791) (adapted from [369] (p. 1078)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.18 Bubble Breakup.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.18%20Bubble%20Breakup.jpg)
 
 Figure 14.18: Bubble Breakup
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p837_166.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p837_166.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p837_167.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p837_167.jpg)
 
 Based on the work of Martínez-Bazán et al. [416] (p. 1081), Liao [369] (p. 1078) proposed to define the breakup frequency of a bubble of size $d _ { i }$ in relation to stress and critical stress $\tau _ { c r i t }$ as follows:
 
@@ -29513,21 +29513,21 @@ where is the surface tension coefficient.
 
 The destroying stress $\tau _ { c r i t }$ that breaks the bubble is caused by the velocity gradient across the bubble’s surface. In a turbulent flow, the velocity variations can result from various mechanisms such as turbulent fluctuation, velocity gradients in a mean flow, turbulent eddies, and interfacial drag [369] (p. 1078) as shown in Figure 14.19: Bubble Breakup Mechanisms in a Turbulent Flow (p. 792) (adapted from [369] (p. 1078)).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.19 Bubble Breakup Mechanisms in a Turbulent Flow.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.19%20Bubble%20Breakup%20Mechanisms%20in%20a%20Turbulent%20Flow.jpg)
 
 Figure 14.19: Bubble Breakup Mechanisms in a Turbulent Flow
 
 Turbulence Fluctuation
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p838_169.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_169.jpg)
 
 Velocity Gradient
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p838_170.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_170.jpg)
 
 Turbulent Eddies
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p838_171.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_171.jpg)
 
 Interfacial Drag
 
@@ -29901,25 +29901,25 @@ Coalescence occurs where two or more fluid particles collides. This can happen f
 
 Figure 14.20: Bubble Collision in a Turbulent Flow
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.20 Bubble Collision in a Turbulent Flow.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.20%20Bubble%20Collision%20in%20a%20Turbulent%20Flow.jpg)
 
 Figure 14.20: Bubble Collision in a Turbulent Flow
 
 Turbulence
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p848_173.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_173.jpg)
 
 Eddy Capture
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p848_174.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_174.jpg)
 
 Velocity Gradient
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p848_175.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_175.jpg)
 
 Body Forces
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p848_176.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_176.jpg)
 
 Wake
 
@@ -30051,7 +30051,7 @@ The solution methods for the inhomogeneous discrete method are based on the disc
 
 Figure 14.21: A Particle Size Distribution as Represented by the Discrete Method
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.21 A Particle Size Distribution as Represented by the Di.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.21%20A%20Particle%20Size%20Distribution%20as%20Represented%20by%20the%20Di.jpg)
 
 Figure 14.21: A Particle Size Distribution as Represented by the Discrete Method
 
@@ -30317,7 +30317,7 @@ Given moments, the coefficients $A _ { i }$ can be found by a globally convergen
 
 <!-- page: 859 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图14.22 Reconstruction of a Particle Size Distribution.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图14.22%20Reconstruction%20of%20a%20Particle%20Size%20Distribution.jpg)
 
 Figure 14.22: Reconstruction of a Particle Size Distribution
 
@@ -30559,7 +30559,7 @@ $$ Y _ { i , \mathrm { s o l } } { = } K _ { i } Y _ { i } [ 1 { - } ( 1 { - } \
 
 In continuous casting processes, the solidified matter is usually continuously pulled out from the computational domain, as shown in Figure 15.1: "Pulling" a Solid in Continuous Casting (p. 821). Consequently, the solid material will have a finite velocity that must be accounted for in the enthalpy-porosity technique.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图15.1 ·Pulling· a Solid in Continuous Casting.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图15.1%20·Pulling·%20a%20Solid%20in%20Continuous%20Casting.jpg)
 
 Figure 15.1: "Pulling" a Solid in Continuous Casting
 
@@ -30589,7 +30589,7 @@ $$ q = \frac{\left( T - T_{w} \right)}{\left( l / k + R_{c} \left( 1 - \beta \ri
 
 where $T , T _ { w } ,$ and are defined in Figure 15.2: Circuit for Contact Resistance (p. 822), is the thermal conductivity of the fluid, $\beta$ is the liquid volume fraction, and $R _ { c }$ is the contact resistance, which has the same units as the inverse of the heat transfer coefficient.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图15.2 Circuit for Contact Resistance.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图15.2%20Circuit%20for%20Contact%20Resistance.jpg)
 
 Figure 15.2: Circuit for Contact Resistance
 
@@ -30845,7 +30845,7 @@ In summary, the nonlinear elasticity structural model is based on following main
 
 The relationship between the initial and deformed state is presented as:
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p878_181.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p878_181.jpg)
 
 Mathematically, the deformation is expressed through the deformation tensor:
 
@@ -31041,7 +31041,7 @@ The thin film assumption is one usually made in both Eulerian and Lagrangian fil
 
 <!-- page: 884 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图17.1 Subgrid Processes That Require a Wall Film Model.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图17.1%20Subgrid%20Processes%20That%20Require%20a%20Wall%20Film%20Model.jpg)
 
 Figure 17.1: Subgrid Processes That Require a Wall Film Model
 
@@ -31113,7 +31113,7 @@ and $\sigma$ is surface tension of the film. The separation criteria become,
 
 $$ \left\{ \begin{aligned} \theta   >   & \theta_{critical } \\ W e_{f}   >  & W e_{critical } \end{aligned} \right.\tag{17.7} $$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图17.2 Separation Criteria.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图17.2%20Separation%20Criteria.jpg)
 
 Figure 17.2: Separation Criteria
 
@@ -31311,7 +31311,7 @@ Equation 17.2 (p. 838) is used to obtain film average velocity through momentum 
 
 As shown in Figure 17.3: Shear-Driven Film Velocity (p. 846), it is assumed that the film velocity varies linearly from the wall to the air-film interface.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图17.3 Shear-Driven Film Velocity.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图17.3%20Shear-Driven%20Film%20Velocity.jpg)
 
 Figure 17.3: Shear-Driven Film Velocity
 
@@ -31329,7 +31329,7 @@ It is assumed that the film movement is entirely controlled by the balance of gr
 
 <!-- page: 893 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图17.4 Gravity-Driven Film Velocity.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图17.4%20Gravity-Driven%20Film%20Velocity.jpg)
 
 Figure 17.4: Gravity-Driven Film Velocity
 
@@ -31475,7 +31475,7 @@ where the subscript represents the center of each edge of a film face, the area 
 
 **Figure 17.5: Spatial Gradient**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p897_186.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p897_186.jpg)
 
 Clearly, at the center of the gradient calculation is how to obtain . The following describes the $\varphi _ { e ^ { \cdot } }$ steps taken in the current implementation.
 
@@ -31551,7 +31551,7 @@ $$ \varphi_{s}=\frac{1}{W}\sum_{i=1}^{n}\left(\varphi_{0}(1-\alpha)+\varphi_{i}\
 
 where $\varphi _ { 0 }$ and $\varphi _ { s }$ refer to original and smoothed values of the film variable $\varphi$ on a given face, respectively; $\varphi _ { i }$ refers to a value of $\varphi$ on the $i ^ { \mathrm { t h } }$ neighbouring face (direct or indirect), as illustrated in Figure 17.6: Face Value Smoothing (p. 853); is a smoothing factor ranging from 0 to 1 (default = 0.5); and is a weighting factor determined by the smoothing algorithm.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p899_187.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p899_187.jpg)
 
 The weighted averaging is repeated as many times as specified by the Smoothing Level input parameter ranging from 1 to 4 (default = 2).
 
@@ -31635,7 +31635,7 @@ The lithium-ion battery model is designed to simulate detailed physics occurring
 
 Lithium-ion battery is typically made by stacking/rolling-up many layers of the electrodes to form a sandwich-like structure. Each electrode consists of the anode current collector, anode, separator, cathode, and cathode current collector as shown in Figure 18.1: Schematic structure of an electrode pair (p. 857).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图18.1 Schematic structure of an electrode pair.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图18.1%20Schematic%20structure%20of%20an%20electrode%20pair.jpg)
 
 Figure 18.1: Schematic structure of an electrode pair
 
@@ -31773,7 +31773,7 @@ For information about using the lithium-ion battery model, see Simulating the Li
 
 The electrolysis and hydrogen (H2) pump model allows you to model polymer electrolyte membrane (PEM), hydrogen pump, and alkaline electrolysis devices [348] (p. 1077). Both PEM electrolysis and alkaline electrolysis produce gaseous hydrogen and oxygen from liquid water, while the hydrogen pump is used to purify and compress hydrogen through an electrochemistry process. With the electrolysis and H2 pump model, both active catalyst layers and ionic conducting electrolyte (also known as the membrane in electrolysis terminology) are included in the computational domain. To determine the physical domains that are included in the electrolysis and H2 pump model, a schematic of typically electrolysis device is shown in Figure 18.2: Schematic of an Electrolysis Device (p. 860).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图18.2 Schematic of an Electrolysis Device.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图18.2%20Schematic%20of%20an%20Electrolysis%20Device.jpg)
 
 Figure 18.2: Schematic of an Electrolysis Device
 
@@ -32278,7 +32278,7 @@ In the Equivalent Circuit Model (ECM), battery electric behavior is mimicked by 
 
 <!-- page: 920 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图19.1 Electric Circuits Used in the ECM Model.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图19.1%20Electric%20Circuits%20Used%20in%20the%20ECM%20Model.jpg)
 
 Figure 19.1: Electric Circuits Used in the ECM Model
 
@@ -32336,7 +32336,7 @@ Figure 19.2: Electrode and Particle Domains in the Newman’s Model (p. 876) sch
 
 **Figure 19.2: Electrode and Particle Domains in the Newman’s Model**
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p922_191.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p922_191.jpg)
 
 During the discharge process, Li diffuses to the surface of negative electrode particles and undergoes an electrochemical reaction. This reaction releases an electron and transfers Li to the electrolyte phase. The Li-ions diffuse and conduct through the electrolyte solution from the negative electrode to the positive electrode, where a similar reaction transfers Li to the positive solid phase. Li is stored inside the positive electrode particles until the cell is later recharged.
 
@@ -32488,7 +32488,7 @@ Figure 19.3: Solution Domain for Two Potential Equations in a Battery Pack Syste
 
 <!-- page: 926 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图19.3 Solution Domain for Two Potential Equations in a Batte.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图19.3%20Solution%20Domain%20for%20Two%20Potential%20Equations%20in%20a%20Batte.jpg)
 
 Figure 19.3: Solution Domain for Two Potential Equations in a Battery Pack System
 
@@ -32508,7 +32508,7 @@ Batteries in a pack can be connected through either “real connections” or �
 
 <!-- page: 927 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p927_193.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p927_193.jpg)
 
 Real connections are busbars that are physically resolved and meshed in the model.
 
@@ -32672,7 +32672,7 @@ Modern batteries, especially lithium-ion batteries, often contain safety mechani
 
 <!-- page: 932 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图19.4 Battery with Safety Mechanism.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图19.4%20Battery%20with%20Safety%20Mechanism.jpg)
 
 Figure 19.4: Battery with Safety Mechanism
 
@@ -32814,7 +32814,7 @@ In Ansys Fluent, the physics-based battery life model considers the aging mechan
 
 <!-- page: 936 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p936_195.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p936_195.jpg)
 
 The following electrochemical reactions are considered in the physics-based battery life model:
 
@@ -32968,7 +32968,7 @@ The physics-based battery swelling model is based on the Newman’s P2D model (s
 
 <!-- page: 940 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图19.6 Physics-Based Battery Swelling Model· Reference and De.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图19.6%20Physics-Based%20Battery%20Swelling%20Model·%20Reference%20and%20De.jpg)
 
 Figure 19.6: Physics-Based Battery Swelling Model: Reference and Deformed Configurations
 
@@ -33062,13 +33062,13 @@ For the Newman's P2D model, the coupling between the structure and battery model
 
 <!-- page: 943 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图19.7 Coupling of the Swelling and FSI Structural Models.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图19.7%20Coupling%20of%20the%20Swelling%20and%20FSI%20Structural%20Models.jpg)
 
 Figure 19.7: Coupling of the Swelling and FSI Structural Models
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p943_198.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p943_198.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p943_199.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p943_199.jpg)
 
 During the simulation, the battery swelling model calculates the effective strain induced by the swelling of the battery sandwich layer embedded within the CFD control volume and passes it to the structural model. In its turn, the structural model calculates the effective external pressure exerted on the battery sandwich layer and passes it to the battery swelling model. In addition, since the battery swelling model is one-dimensional while the FSI structural model is three-dimensional, a directional information (that is, the normal vector of the electrode layer) is passed between the two models to convert the coupling variables back and forth between scalars and tensors.
 
@@ -33182,7 +33182,7 @@ A fuel cell is an energy conversion device that converts the chemical energy of 
 
 To determine the physical domains that are included in the PEMFC module, a schematic of a polymer electrolyte membrane fuel cell (PEMFC) is shown in Figure 20.1: Schematic of a PEM Fuel Cell (p. 902).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.1 Schematic of a PEM Fuel Cell.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.1%20Schematic%20of%20a%20PEM%20Fuel%20Cell.jpg)
 
 Figure 20.1: Schematic of a PEM Fuel Cell
 
@@ -33228,7 +33228,7 @@ The following figure illustrates the boundary conditions that are used to solve 
 
 <!-- page: 950 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.2 Boundary Conditions for the Electric Potentials ·Solid.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.2%20Boundary%20Conditions%20for%20the%20Electric%20Potentials%20·Solid.jpg)
 
 Figure 20.2: Boundary Conditions for the Electric Potentials (Solid and Membrane) — PEM Fuel Cell
 
@@ -33777,7 +33777,7 @@ A fuel cell is an energy conversion device that converts the chemical energy of 
 
 To determine the physical domains that are included in the Fuel Cell and Electrolysis module, a schematic of a polymer electrolyte membrane fuel cell (PEMFC) is shown in Figure 20.3: Schematic of a PEM Fuel Cell (p. 918).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.3 Schematic of a PEM Fuel Cell.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.3%20Schematic%20of%20a%20PEM%20Fuel%20Cell.jpg)
 
 Figure 20.3: Schematic of a PEM Fuel Cell
 
@@ -33863,7 +33863,7 @@ The following figure illustrates the boundary conditions that are used to solve 
 
 <!-- page: 967 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.4 Boundary Conditions for the Electric Potential ·Solid.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.4%20Boundary%20Conditions%20for%20the%20Electric%20Potential%20·Solid.jpg)
 
 Figure 20.4: Boundary Conditions for the Electric Potential (Solid and Membrane) — PEM Fuel Cell
 
@@ -34135,7 +34135,7 @@ A fuel cell is an energy conversion device that converts the chemical energy of 
 
 <!-- page: 975 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.5 Schematic of a Solid Oxide Fuel Cell.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.5%20Schematic%20of%20a%20Solid%20Oxide%20Fuel%20Cell.jpg)
 
 Figure 20.5: Schematic of a Solid Oxide Fuel Cell
 
@@ -34177,7 +34177,7 @@ To model solid oxide fuel cells (SOFC) with unresolved electrolyte, you need to 
 
 <!-- page: 977 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.6 How the SOFC With Unresolved Electrolyte Model Works i.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.6%20How%20the%20SOFC%20With%20Unresolved%20Electrolyte%20Model%20Works%20i.jpg)
 
 Figure 20.6: How the SOFC With Unresolved Electrolyte Model Works in Ansys Fluent
 
@@ -34345,7 +34345,7 @@ $$ S _ { h } { = } i ^ { 2 } { * } R _ { o h m i c }\tag{20.126} $$
 
 In addition, the energy equation needs treatment at the electrode-electrolyte interface to account for the heat generated or lost as the result of electrochemistry and the overpotentials (that is, activation overpotential and ohmic loss through the electrolyte).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图20.7 Energy Balance at the Electrolyte Interface.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图20.7%20Energy%20Balance%20at%20the%20Electrolyte%20Interface.jpg)
 
 Figure 20.7: Energy Balance at the Electrolyte Interface
 
@@ -34891,7 +34891,7 @@ For more information, see the following sections:
 
 #### 22.6.1. Momentum Exchange
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图22.1 Fiber Grid Penetrating Grid of the Gas Flow.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图22.1%20Fiber%20Grid%20Penetrating%20Grid%20of%20the%20Gas%20Flow.jpg)
 
 Figure 22.1: Fiber Grid Penetrating Grid of the Gas Flow
 
@@ -35055,7 +35055,7 @@ Gampert provided analytical and numerical solutions for laminar axisymmetric flo
 
 Note that the curvature is defined as the abscissa in Figure 22.2: Dimensionless Groups of Drag Coefficient and Nusselt Number (p. 953). This correlation is recommended in laminar flows.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图22.2 Dimensionless Groups of Drag Coefficient and Nusselt N.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图22.2%20Dimensionless%20Groups%20of%20Drag%20Coefficient%20and%20Nusselt%20N.jpg)
 
 Figure 22.2: Dimensionless Groups of Drag Coefficient and Nusselt Number
 
@@ -35311,7 +35311,7 @@ With the segregated algorithm, each iteration consists of the steps illustrated 
 
 These steps are continued until the convergence criteria are met.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.1 Overview of the Pressure-Based Solution Methods.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.1%20Overview%20of%20the%20Pressure-Based%20Solution%20Methods.jpg)
 
 Figure 23.1: Overview of the Pressure-Based Solution Methods
 
@@ -35343,7 +35343,7 @@ These steps are continued until the convergence criteria are met.
 
 <!-- page: 1009 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.2 Overview of the Density-Based Solution Method.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.2%20Overview%20of%20the%20Density-Based%20Solution%20Method.jpg)
 
 Figure 23.2: Overview of the Density-Based Solution Method
 
@@ -35421,7 +35421,7 @@ Where $\frac { \partial \rho \varphi } { \partial t } V$ is defined in Temporal 
 
 <!-- page: 1012 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.3 Control Volume Used to Illustrate Discretization of a.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.3%20Control%20Volume%20Used%20to%20Illustrate%20Discretization%20of%20a.jpg)
 
 Figure 23.3: Control Volume Used to Illustrate Discretization of a Scalar Transport Equation
 
@@ -35592,7 +35592,7 @@ First, the normalized cell value of volume fraction, $\tilde { \varphi } _ { c ^
 
 $$ \tilde { \varphi } _ { c } { = } \frac { \varphi _ { D } { - } \varphi _ { U } } { \varphi _ { A } { - } \varphi _ { U } }\tag{23.9} $$
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.5 Cell Representation for Modified HRIC Scheme.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.5%20Cell%20Representation%20for%20Modified%20HRIC%20Scheme.jpg)
 
 Figure 23.5: Cell Representation for Modified HRIC Scheme
 
@@ -35842,7 +35842,7 @@ $$ \bigl ( \nabla \varphi \bigl ) _ { c 0 } \cdot \Delta r _ { i } { = } \bigl (
 
 <!-- page: 1024 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.6 Cell Centroid Evaluation.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.6%20Cell%20Centroid%20Evaluation.jpg)
 
 Figure 23.6: Cell Centroid Evaluation
 
@@ -36236,7 +36236,7 @@ In the iterative scheme, all the equations are solved iteratively, for a given t
 
 <!-- page: 1037 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.7 Overview of the Iterative Time Advancement Solution Me.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.7%20Overview%20of%20the%20Iterative%20Time%20Advancement%20Solution%20Me.jpg)
 
 Figure 23.7: Overview of the Iterative Time Advancement Solution Method For the Segregate Solver
 
@@ -36264,7 +36264,7 @@ The iterative time-advancement scheme requires a considerable amount of computat
 
 <!-- page: 1039 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.8 Overview of the Non-Iterative Time Advancement Solutio.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.8%20Overview%20of%20the%20Non-Iterative%20Time%20Advancement%20Solutio.jpg)
 
 Figure 23.8: Overview of the Non-Iterative Time Advancement Solution Method
 
@@ -36843,7 +36843,7 @@ grid level
 
 O pre-relaxation sweeps
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.9 V-Cycle Multigrid.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.9%20V-Cycle%20Multigrid.jpg)
 
 Figure 23.9: V-Cycle Multigrid
 
@@ -36859,13 +36859,13 @@ O pre-relaxation sweeps
 
 △ post-relaxation sweeps and/or Laplacian smoothings
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.10 W-Cycle Multigrid.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.10%20W-Cycle%20Multigrid.jpg)
 
 Figure 23.10: W-Cycle Multigrid
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1057_218.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1057_218.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1057_219.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1057_219.jpg)
 
 For the V and W cycles, the traversal of the hierarchy is governed by three parameters, $\beta _ { _ 1 } , \beta _ { _ 2 } ,$ and $\beta _ { s ^ { \prime } }$ , as follows:
 
@@ -36979,7 +36979,7 @@ As expected, the F cycle requires more computation than the V cycle, but less th
 
 For the flexible cycle, the calculation and use of coarse grid corrections is controlled in the multigrid procedure by the logic illustrated in Figure 23.11: Logic Controlling the Flex Multigrid Cycle (p. 1015). This logic ensures that coarser grid calculations are invoked when the rate of residual reduction on the current grid level is too slow. In addition, the multigrid controls dictate when the iterative solution of the correction on the current coarse grid level is sufficiently converged and should therefore be applied to the solution on the next finer grid. These two decisions are controlled by the parameters and $\beta$ shown in Figure 23.11: Logic Controlling the Flex Multigrid Cycle (p. 1015), as described in detail below. Note that the logic of the multigrid procedure is such that grid levels may be visited repeatedly during a single global iteration on an equation. For a set of 4 multigrid levels, referred to as 0, 1, 2, and 3, the flex-cycle multigrid procedure for solving a given transport equation might consist of visiting grid levels as 0-1-2-3-2-3-2-1-0-1-2-1-0, for example.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.11 Logic Controlling the Flex Multigrid Cycle.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.11%20Logic%20Controlling%20the%20Flex%20Multigrid%20Cycle.jpg)
 
 Figure 23.11: Logic Controlling the Flex Multigrid Cycle
 
@@ -37089,7 +37089,7 @@ Ansys Fluent’s approach to forming the multigrid grid hierarchy for FAS is sim
 
 <!-- page: 1065 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.12 Node Agglomeration to Form Coarse Grid Cells.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.12%20Node%20Agglomeration%20to%20Form%20Coarse%20Grid%20Cells.jpg)
 
 Figure 23.12: Node Agglomeration to Form Coarse Grid Cells
 
@@ -37215,7 +37215,7 @@ FMG initialization utilizes the Ansys Fluent FAS Multigrid technology (see Full-
 
 <!-- page: 1069 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图23.13 The FMG Initialization.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图23.13%20The%20FMG%20Initialization.jpg)
 
 Figure 23.13: The FMG Initialization
 
@@ -37291,7 +37291,7 @@ This method treats all cell types as polyhedra, and applies a single refinement 
 
 Hanging node adaption is used for 2D meshes, and can be selected for 3D meshes. The meshes produced by this method are characterized by nodes on edges and faces that are not vertices of all the cells sharing those edges or faces, as shown in Figure 24.1: Example of a Hanging Node (p. 1026).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.1 Example of a Hanging Node.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.1%20Example%20of%20a%20Hanging%20Node.jpg)
 
 Figure 24.1: Example of a Hanging Node
 
@@ -37317,35 +37317,35 @@ To maintain accuracy, neighboring cells are not allowed to differ by more than o
 
 <!-- page: 1073 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.2 Hanging Node Adaption of 2D Cell Types.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.2%20Hanging%20Node%20Adaption%20of%202D%20Cell%20Types.jpg)
 
 Figure 24.2: Hanging Node Adaption of 2D Cell Types
 
 Triangle
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.3 Hanging Node Adaption of 3D Cell Types.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.3%20Hanging%20Node%20Adaption%20of%203D%20Cell%20Types.jpg)
 
 Figure 24.3: Hanging Node Adaption of 3D Cell Types
 
 Quadrilateral
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.3 Hanging Node Adaption of 3D Cell Types_2.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.3%20Hanging%20Node%20Adaption%20of%203D%20Cell%20Types_2.jpg)
 
 Figure 24.3: Hanging Node Adaption of 3D Cell Types
 
 Tetrahedron
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1073_227.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1073_227.jpg)
 
 Hexahedron
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1073_228.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1073_228.jpg)
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1073_229.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1073_229.jpg)
 
 Wedge
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1073_230.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1073_230.jpg)
 
 Pyramid
 
@@ -37369,7 +37369,7 @@ The hanging node method has the following limitations:
 
 The polyhedral unstructured mesh adaption (PUMA) method is only available for 3D meshes, and is selected by default. This method generalizes the adaption technique to meshes containing arbitrary polyhedra. Since it does not rely on templates for refinement, it is not limited to particular cell types and can refine any 3D type (polyhedra, tetrahedra, hexahedra, and so on). It also consumes less memory during mesh refinement when compared to the hanging node method.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.4 PUMA Refinement of a Polyhedral Cell.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.4%20PUMA%20Refinement%20of%20a%20Polyhedral%20Cell.jpg)
 
 Figure 24.4: PUMA Refinement of a Polyhedral Cell
 
@@ -37419,11 +37419,11 @@ Only the nodes created in the adaption process (newly created nodes) are project
 
 <!-- page: 1076 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.5 Mesh Before Adaption.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.5%20Mesh%20Before%20Adaption.jpg)
 
 Figure 24.5: Mesh Before Adaption
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.6 Projection of Nodes.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.6%20Projection%20of%20Nodes.jpg)
 
 Figure 24.6: Projection of Nodes
 
@@ -37447,7 +37447,7 @@ The nodes in the first level are projected by a maximum magnitude and the node i
 
 For example, a value of 3 for Levels of Projection Propagation means, the level 1 node is projected by maximum magnitude and level 3 node is projected by minimum magnitude. Figure 24.7: Levels Projection Propagation and Magnitude (p. 1031) illustrates the level of propagation and magnitude of projection of newly created nodes.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.7 Levels Projection Propagation and Magnitude.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.7%20Levels%20Projection%20Propagation%20and%20Magnitude.jpg)
 
 Figure 24.7: Levels Projection Propagation and Magnitude
 
@@ -37467,7 +37467,7 @@ You can read only one surface mesh at a time. The various zones of the surface m
 
 Consider a mesh created for a spherical geometry. The initial mesh is very coarse, resulting in sharp corners (as in Figure 24.8: Coarse Mesh of a Sphere (p. 1032)). It does not represent the spherical geometry accurately. You can recover the original spherical geometry from this coarse mesh by using geometry-based adaption.
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.8 Coarse Mesh of a Sphere.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.8%20Coarse%20Mesh%20of%20a%20Sphere.jpg)
 
 Figure 24.8: Coarse Mesh of a Sphere
 
@@ -37479,13 +37479,13 @@ Boundary adaption only creates new nodes in between the existing nodes to increa
 
 If you adapt the boundary with the Reconstruct Geometry option enabled, the resulting mesh (Figure 24.10: Mesh after Geometry-Based Adaption (p. 1034)) has more cells and less sharp corners at the boundary. In addition, the newly created nodes are projected in a direction such that its shape is closer to the original geometry (that is, a sphere with smooth boundary).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.9 Adapted Mesh Without Geometry Reconstruction.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.9%20Adapted%20Mesh%20Without%20Geometry%20Reconstruction.jpg)
 
 Figure 24.9: Adapted Mesh Without Geometry Reconstruction
 
 <!-- page: 1080 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图24.10 Mesh after Geometry-Based Adaption.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图24.10%20Mesh%20after%20Geometry-Based%20Adaption.jpg)
 
 Figure 24.10: Mesh after Geometry-Based Adaption
 
@@ -37591,7 +37591,7 @@ where
 
 <!-- page: 1084 -->
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1084_238.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1084_238.jpg)
 
 Direction of the total moment vector follows the right hand rule for cross products.
 
@@ -37961,11 +37961,11 @@ For selected surfaces, you can compute and report the values of isentropic and p
 
 The efficiency of any device is never perfect due to both fluid dynamic and thermodynamic losses within the entire system. The losses appear as a difference between actual values from those that would be expected if the process was perfectly isentropic. Consider the processes drawn on the T-s diagrams shown in Figure 25.2: T-s Diagrams for Compression and Expansion Processes (p. 1049).
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/图25.2 T-s Diagrams for Compression and Expansion Processes.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/图25.2%20T-s%20Diagrams%20for%20Compression%20and%20Expansion%20Processes.jpg)
 
 Figure 25.2: T-s Diagrams for Compression and Expansion Processes
 
-![](Ansys Fluent Theory Guide_Ansys_2024 R2_2024---图片/整页图-p1095_240.jpg)
+![](Ansys%20Fluent%20Theory%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1095_240.jpg)
 
 Three efficiency calculation options are available for either process: Total to Total, Total to Static, and Static to Static.
 

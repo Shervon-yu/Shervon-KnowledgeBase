@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 \nsys 2024/R2
 
@@ -607,7 +607,7 @@ The curve for the Morsi & Alexander correlation was obtained using the coeficien
 
 <!-- page: 22 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.1 Comparison of single particle drag laws for dilute flow.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.1%20Comparison%20of%20single%20particle%20drag%20laws%20for%20dilute%20flow.jpg)
 
 Figure 3.1: Comparison of single particle drag laws for dilute flows to experimental data.
 
@@ -677,7 +677,7 @@ When considering the sphero-cylinder length, the hemispherical caps are disregar
 
 <!-- page: 25 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.2 Schematic depiction of some parameters considered in th.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.2%20Schematic%20depiction%20of%20some%20parameters%20considered%20in%20th.jpg)
 
 Figure 3.2: Schematic depiction of some parameters considered in the drag law.
 
@@ -788,13 +788,13 @@ However, in Rocky if the actual slenderness ratio happens to be larger than 0.03
 
 As an illustration, Figure 3.3: Drag resistance in the normal direction, according to the drag law. (p. 28) and Figure 3.4: Drag resistance in the tangential direction, according to the drag law. (p. 29) show plots of for the normal and tangential directions, respectively. In those plots, 4 possible curves are shown in the low Reynolds number regime, for 4 different values of the slenderness ratio.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.3 Drag resistance in the normal direction, according to t.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.3%20Drag%20resistance%20in%20the%20normal%20direction,%20according%20to%20t.jpg)
 
 Figure 3.3: Drag resistance in the normal direction, according to the drag law.
 
 <!-- page: 29 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.4 Drag resistance in the tangential direction, according.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.4%20Drag%20resistance%20in%20the%20tangential%20direction,%20according.jpg)
 
 Figure 3.4: Drag resistance in the tangential direction, according to the drag law.
 
@@ -962,13 +962,13 @@ A comparison among all drag laws for dense flows is presented in Figure 3.5: Com
 
 <!-- page: 35 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.5 Comparison of dense flow drag laws for ·alpha _ · f.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.5%20Comparison%20of%20dense%20flow%20drag%20laws%20for%20·alpha%20_%20·%20f.jpg)
 
 Figure 3.5: Comparison of dense flow drag laws for \alpha _ { f } { = } 0 . 4
 
 <!-- page: 36 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.6 Comparison of dense flow drag laws for ·mathrm·Re·_·p·=.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.6%20Comparison%20of%20dense%20flow%20drag%20laws%20for%20·mathrm·Re·_·p·=.jpg)
 
 Figure 3.6: Comparison of dense flow drag laws for \mathrm{Re}_{p}=1000\ (p.36) shows the variation of these same laws for a fixed \mathrm { R e } _ { p } { = } 1 0 0 0 and a varying fluid volume fraction. The variances are significant and may generate considerable differences in overall particle-fluid interactions during simulations.
 
@@ -1010,7 +1010,7 @@ Figure 3.7: Comparison of virtual mass models as the volume fraction of the soli
 
 <!-- page: 38 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.7 Comparison of virtual mass models as the volume fractio.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.7%20Comparison%20of%20virtual%20mass%20models%20as%20the%20volume%20fractio.jpg)
 
 Figure 3.7: Comparison of virtual mass models as the volume fraction of the solid phase varies.
 
@@ -1078,7 +1078,7 @@ Figure 3.8: Comparison of Saffman and Mei lift laws. (p. 41) compares the shear 
 
 <!-- page: 41 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图3.8 Comparison of Saffman and Mei lift laws.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.8%20Comparison%20of%20Saffman%20and%20Mei%20lift%20laws.jpg)
 
 Figure 3.8: Comparison of Saffman and Mei lift laws.
 
@@ -1326,7 +1326,7 @@ The empirical correlation of Gunn (1978) is useful for calculating the heat tran
 
 Figure Figure 4.1: Comparison of the Gunn correlation with $\alpha _ { f } { = } 0 . 3 7$ and $\mathrm { P r } { = } 0 . 7$ to experimental data for fixed beds of spherical particles. (p. 48) shows a comparison of the Nusselt number prediction using the correlation of Gunn (1978) and experimental results obtained by different authors, for different Reynolds number values. [11] (p. 91), [10] (p. 91), [9] (p. 91),[8] (p. 91).
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图4.1 Comparison of the Gunn correlation with ·alpha _ · f.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.1%20Comparison%20of%20the%20Gunn%20correlation%20with%20·alpha%20_%20·%20f.jpg)
 
 Figure 4.1: Comparison of the Gunn correlation with \alpha _ { f } { = } 0 . 3 7 and \mathrm{Pr}=0.7 to experimental data for fixed beds of spherical particles.
 
@@ -1334,13 +1334,13 @@ Figure 4.1: Comparison of the Gunn correlation with \alpha _ { f } { = } 0 . 3 7
 
 Figures Figure 4.2: Comparison of Nusselt number predictions of different correlations with to experimental data for a single spherical particle in water. (p. 49) and Figure 4.3: Comparison of Nusselt number predictions of different correlations with to experimental data for a single spherical particle in air. (p. 50) compare the predictions of the Nusselt number using the correlation of Ranz and Marshall (1952), Whitaker (1972) and Gunn (1978) to experimental [7] (p. 91) data for a single spherical particle in water and air under different Reynolds numbers.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图4.2 Comparison of Nusselt number predictions of different c.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.2%20Comparison%20of%20Nusselt%20number%20predictions%20of%20different%20c.jpg)
 
 Figure 4.2: Comparison of Nusselt number predictions of different correlations with to experimental data for a single spherical particle in water.
 
 <!-- page: 50 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图4.3 Comparison of Nusselt number predictions of different c.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.3%20Comparison%20of%20Nusselt%20number%20predictions%20of%20different%20c.jpg)
 
 Figure 4.3: Comparison of Nusselt number predictions of different correlations with to experimental data for a single spherical particle in air.
 
@@ -1372,13 +1372,13 @@ For the momentum transfer using CGM, the focus is to respect the first three con
 
 <!-- page: 52 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p52_13.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p52_13.jpg)
 
 The third constraint is related to the pressure drop of the fluid flow when crossing a bed of static particles.
 
 To satisfy this condition, the fluid forces over the parcel should be equal to the sum of the fluid forces on each one of the original particles, which is approximated by the force on a single particle times the number of particles the parcel represents, given by $f _ { { _ { C G M } } ^ { * } }$ Figure 5.2: Fluid force on a CGM parcel is equal to the sum of the forces over the original particles. (p. 52) shows the fluid force acting over the parcel given as the sum of the fluid forces acting over all the original particles it represents. In this example $f _ { _ { C G M } } { = } 2$
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图5.2 Fluid force on a CGM parcel is equal to the sum of the.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.2%20Fluid%20force%20on%20a%20CGM%20parcel%20is%20equal%20to%20the%20sum%20of%20the.jpg)
 
 Figure 5.2: Fluid force on a CGM parcel is equal to the sum of the forces over the original particles.
 
@@ -1430,7 +1430,7 @@ Figure 5.3: The heat exchange conserves the temperature variations of the origin
 
 original system
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p55_15.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p55_15.jpg)
 
 As can be seen in Figure 5.3: The heat exchange conserves the temperature variations of the original system when using CGM. (p. 55), in a similar fashion to the fluid forces, the total heat transfer rate due to convection on the parcel should be equal to the heat transfer rate due to convection on a single original particle times the number of particles the parcel represents, $f _ { { \cal C G M } ^ { * } }$
 
@@ -1522,7 +1522,7 @@ where $V _ { c }$ is the computational cell volume, $V _ { p }$ is the particle 
 
 Figure 6.1: Schematic representation of many particles with volumes smaller than CFD cells, with volume fraction values calculated by represented as cell colors. In this situation the volume fraction distribution is realistic.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p59_16.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p59_16.jpg)
 
 Equation 6.9 (p. 59) is accurate as long as $V _ { p } { \ll } V _ { c } .$ . As the relative sizes of the particles increase compared to the sizes of the cells, however, the discrete representation of particles in the DEM domain cause Equation 6.9 (p. 59) to lose accuracy when mapping solid volume to the CFD domain, as represented by:
 
@@ -1532,7 +1532,7 @@ Figure 6.2: Schematic representation of 3 particles with volumes greater than CF
 
 fraction distribution is unrealistic - there are cells with more than 100% of solid volume while neighboring cells are empty of solid volume.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p60_17.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p60_17.jpg)
 
 In order to refrain from sending unrealistic values of solid volume fraction to the CFD domain, in which the flow is described following an Eulerian approach, a subsequent step that redistributes the solid phase is performed. Rocky provides two options to perform this Lagrangian-to-Eulerian (L-E) mapping: uniform distribution and volumetric diffusion.
 
@@ -1544,7 +1544,7 @@ The mapped information covers the solid fraction, interaction forces and exchang
 
 The uniform distribution is used when the is set to Uniform Distribution in the in Rocky. This method works by considering an averaging radius value that defines a new cell, herein called "super-cell", as shown in Figure 6.3: Schematic depiction of a super-cell and its averaging radius. (p. 60). This supercell is formed by the original cell and all the neighboring cells having their centroids located inside a sphere with radius equal to .
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图6.3 Schematic depiction of a super-cell and its averaging r.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图6.3%20Schematic%20depiction%20of%20a%20super-cell%20and%20its%20averaging%20r.jpg)
 
 Figure 6.3: Schematic depiction of a super-cell and its averaging radius.
 
@@ -1566,15 +1566,15 @@ where $N _ { c }$ and $V _ { c }$ are, respectively, the number and the volume o
 
 Figure 6.4: Addition of contributions of two overlapped super-cells when uniform averaging scheme is used: (a) contribution for the super-cell delimited by the red circle, (b) contribution for the super-cell delimited by the orange circle, (c) added contributions from the two previous super-cells.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p61_19.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p61_19.jpg)
 
 (e)
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p61_20.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p61_20.jpg)
 
 (b)
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p61_21.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p61_21.jpg)
 
 [c)]
 
@@ -1680,7 +1680,7 @@ Maximum Iterations - Maximum number of iterations that must be performed (defaul
 
 Figure 6.5: Representation of 2 iterations of the volumetric diffusion L-E mapping over a regular two-dimensional Cartesian mesh containing in its center cell a particle whose volume is two times greater than the cell's volume. (p. 65) illustrates the application of the with a default Maximum Volume Fraction Target of 65% to a regular two-dimensional Cartesian mesh containing in its center cell a particle whose volume is two times greater than the cell's volume. After two iterations the mapping is complete with a maximum solid volume fraction of 56% over the whole mesh.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图6.5 Representation of 2 iterations of the volumetric diffus.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图6.5%20Representation%20of%202%20iterations%20of%20the%20volumetric%20diffus.jpg)
 
 Figure 6.5: Representation of 2 iterations of the volumetric diffusion L-E mapping over a regular two-dimensional Cartesian mesh containing in its center cell a particle whose volume is two times greater than the cell's volume.
 
@@ -1742,17 +1742,17 @@ This information is constantly updated during the simulation as meshes move rela
 
 Consequently the volumetric diffusion L-E mapping distributes solid volume (and other physical quantities as well as per section Mapping other physical quantities (p. 65)) across the sliding interfaces that were selected by the user, while interfaces that were not selected behave as barriers to the mapping. For illustrating this concept, consider , which represents a particle near to the sliding interface between two meshes that rotate relative to each other.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p67_23.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p67_23.jpg)
 
 If the sliding interface is selected under Mapping Cell Zone Interfaces in the UI, the volumetric diffusion L-E mapping expands solid volume towards the mesh at the other side of the interface as well Figure 6.7: Resulting volume fraction distribution when the situation represented by Figure 6.6 is mapped with the sliding interface selected under Mapping Cell Zone Interfaces. (p. 68). This is the indicated setting when particles are intended to move freely through the sliding interface in the simulation, as the fluids at both sides of the interface are supposed to be equally disturbed by the solid volume.
 
 <!-- page: 68 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/整页图-p68_24.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p68_24.jpg)
 
 If the sliding interface is not selected under Mapping Cell Zone Interfaces in the UI, the mapping does not expand solid volume across the interface Figure 6.8: Resulting volume fraction distribution when the situation represented by Figure 6.6 is mapped with the sliding interface not selected under Mapping Cell Zone Interfaces (p. 68). This is the indicated setting when the interface is intended to act as a free gateway for fluids in the CFD domain while blocking particles in the DEM domain.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图6.8 Resulting volume fraction distribution when the situati.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图6.8%20Resulting%20volume%20fraction%20distribution%20when%20the%20situati.jpg)
 
 Figure 6.8: Resulting volume fraction distribution when the situation represented by Figure 6.6 is mapped with the sliding interface not selected under Mapping Cell Zone Interfaces
 
@@ -1788,7 +1788,7 @@ Figure 6.9: Coupling algorithm. (p. 70) shows schematically the two-way coupling
 
 <!-- page: 70 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图6.9 Coupling algorithm.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图6.9%20Coupling%20algorithm.jpg)
 
 Figure 6.9: Coupling algorithm.
 
@@ -1831,7 +1831,7 @@ $$ \phi _ { n } ^ { i } { = } \phi _ { n } { + } \frac { \phi _ { n + 1 } ^ { i 
 
 Where $n _ { s u b s t e p s }$ is the number of sub-steps defined by the user. Figure 6.11: Sub-stepping linear interpolation. (p. 72) shows the linear Sub-stepping interpolation.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图6.11 Sub-stepping linear interpolation.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图6.11%20Sub-stepping%20linear%20interpolation.jpg)
 
 Figure 6.11: Sub-stepping linear interpolation.
 
@@ -1883,7 +1883,7 @@ Gravity, reference (operating) pressure, pressure reference location (if needed)
 
 Zone Conditions panel inside Ansys Fluent, as shown in Figure 7.1: Operating Conditions panel in Ansys Fluent. (p. 76). Please check the Ansys Fluent documentation to find further information on the modified pressure and reference (operating) values. Some additional care should be taken when defining pressure boundary conditions (such as pressure outlets); in this way, specification of the correct pressure distribution (instead of a constant value) may be needed.
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图7.1 Operating Conditions panel in Ansys Fluent.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图7.1%20Operating%20Conditions%20panel%20in%20Ansys%20Fluent.jpg)
 
 Figure 7.1: Operating Conditions panel in Ansys Fluent.
 
@@ -1925,7 +1925,7 @@ If geometries are shared between the two programs and movement of these geometri
 
 <!-- page: 80 -->
 
-![](Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024---图片/图8.1 Motion settings in Fluent ·top· are automatically conve.jpg)
+![](Rocky%20CFD%20Coupling%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图8.1%20Motion%20settings%20in%20Fluent%20·top·%20are%20automatically%20conve.jpg)
 
 Figure 8.1: Motion settings in Fluent (top) are automatically converted into a new Motion Frame in Rocky (bottom).
 

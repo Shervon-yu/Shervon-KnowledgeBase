@@ -20,7 +20,7 @@ missing: ""
 
 **Ansys 2024/R2**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 POWERING INNOVATION THAT DRIVES HUMAN ADVANCEMENT
 
@@ -1091,7 +1091,7 @@ And you will use these features:
 
 #### 1.1.2. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p24_2.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p24_2.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -1121,11 +1121,11 @@ To begin the steps for this tutorial, do the following:
 
 <!-- page: 25 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p25_3.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p25_3.jpg)
 
 #### 1.1.4. ROCKY INTERFACE (UI)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p25_4.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p25_4.jpg)
 
 The Rocky user interface (UI) is customizable, you can add/remove/reposition any window or panel available. To change back to the default, select View from the main Toolbar, and then click Reset layout.
 
@@ -1151,13 +1151,13 @@ The default layout contains the following components:
 
 To set up any Rocky simulation, from the Data panel under Study, follow the items listed top-down and one-by-one:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p26_5.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p26_5.jpg)
 
 • Study: Change the study name from the default (Study) and add a description.
 
 – Study also enables the activation of two other entities that are hidden by default:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p26_6.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p26_6.jpg)
 
 Regions of Interest
 
@@ -1179,7 +1179,7 @@ Point Cloud
 
 • Materials: Define materials and set densities and other properties.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p27_7.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p27_7.jpg)
 
 • Materials Interactions: Define adhesion and other properties for materials interactions.
 
@@ -1199,7 +1199,7 @@ Point Cloud
 
 The remaining items at the bottom of the Data panel are for post-processing:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p28_8.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p28_8.jpg)
 
 • CFD Coupling: Set up LBM air flow, or define one- or two-way coupling with Ansys Fluent fluid dynamics solver.
 
@@ -1225,13 +1225,13 @@ The Study entity covers the first step of the simulation setup. The purpose is t
 
 1. From the Data panel, click Study.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p29_9.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p29_9.jpg)
 
 2. From the Data Editors panel, enter the project information (as shown).
 
 <!-- page: 30 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p30_10.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p30_10.jpg)
 
 #### 1.1.8. PHYSICS DEFINITION
 
@@ -1241,13 +1241,13 @@ In the Physics step, the Gravity, Momentum, Thermal, and Coarse-Graining tabs ar
 
 <!-- page: 31 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p31_11.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p31_11.jpg)
 
 2. From the Data Editors panel, on the Momentum tab, set the Rolling Resistance Model.
 
 <!-- page: 32 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p32_12.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p32_12.jpg)
 
 #### 1.1.9. GEOMETRY IMPORT
 
@@ -1257,7 +1257,7 @@ The Geometries step enables you to add default geometries, such as conveyors or 
 
 **DATA**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p33_13.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p33_13.jpg)
 
 For this case we will import geometry files in .stl format.
 
@@ -1267,7 +1267,7 @@ For this case we will import geometry files in .stl format.
 
 Import Surface
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p33_14.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p33_14.jpg)
 
 Import System Coupling Wall
 
@@ -1321,7 +1321,7 @@ Unit Scale
 
 Manual Scale
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p35_15.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p35_15.jpg)
 
 Import Scale
 
@@ -1373,7 +1373,7 @@ To share your project, it is very important to always send both parts. Rocky pro
 
 <!-- page: 36 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p36_16.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p36_16.jpg)
 
 • To open it, just click the File menu, and then select Restore archived project.
 
@@ -1389,7 +1389,7 @@ Select an option to deal with the simulation results.
 
 The new project will have the same setup as this one, but without the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p37_17.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p37_17.jpg)
 
 3 - Save as a New Project for Restart. The new project will have the same setup as this one, but without the simulation. The particle configuration at simulation time [7] 0.35 s will be saved.
 
@@ -1407,19 +1407,19 @@ To visualize the freshly imported geometries, do the following:
 
 <!-- page: 38 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p38_18.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p38_18.jpg)
 
 #### 1.1.12. 3D VIEW CONTROL
 
 In the 3D View window, you can use the following controls and shortcuts to modify the view:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p38_19.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p38_19.jpg)
 
 X, Y, Z: Align view with the respective normal axis Shift + (X, Y, Z): Align view with the opposite normal axis
 
 <!-- page: 39 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p39_20.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p39_20.jpg)
 
 #### 1.1.13. INLET DEFINITION
 
@@ -1449,7 +1449,7 @@ chute
 
 feed conveyor
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p39_21.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p39_21.jpg)
 
 receiving conveyor 1
 
@@ -1463,11 +1463,11 @@ Rectangular Surface <01>
 
 <!-- page: 40 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p40_22.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p40_22.jpg)
 
 The surface will be automatically shown as a red box in the 3D View after its creation (as shown below).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p40_23.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p40_23.jpg)
 
 <!-- page: 41 -->
 
@@ -1487,7 +1487,7 @@ A 3D View window can be changed by right-clicking anywhere in the background (ou
 
 • Copy and Save Image: Copy the window and/or save it as a .png, .bmp or .jpg file.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p41_24.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p41_24.jpg)
 
 The color, transparency, and visibility of each part of the geometries can be changed from the Colorings tab.
 
@@ -1509,7 +1509,7 @@ Faces
 
 Property
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p42_25.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p42_25.jpg)
 
 <Solid color>
 
@@ -1519,7 +1519,7 @@ Property
 
 <!-- page: 43 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p43_26.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p43_26.jpg)
 
 #### 1.1.15. MOTION FRAMES
 
@@ -1559,7 +1559,7 @@ Both movements will use the Keep in Place: Global option. This means the particl
 
 • For standard motions like the ones we will create in this tutorial, choosing either option will have the same effect upon the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p44_27.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p44_27.jpg)
 
 Note: Since there is no geometry displacement in this tutorial, we will cover the Motion Preview window in later tutorials.
 
@@ -1597,7 +1597,7 @@ chute O
 
 feed conveyor O
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p46_28.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_28.jpg)
 
 receiving conveyor1
 
@@ -1635,13 +1635,13 @@ Color Scales
 
 **1. From the Data panel, right-click Motion Frames, and then select Create Motion Frame.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p46_29.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_29.jpg)
 
 Geometries
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p46_30.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_30.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p46_31.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_31.jpg)
 
 +
 
@@ -1657,9 +1657,9 @@ A new Frame <01> entry appears in the Data panel.
 
 <!-- page: 47 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p47_32.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p47_32.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p47_33.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p47_33.jpg)
 
 **Motion Frames**
 
@@ -1685,9 +1685,9 @@ From the Data panel, select Frame <01> and then from the Data Editors panel, def
 
 <!-- page: 48 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p48_34.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_34.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p48_35.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_35.jpg)
 
 厂 Enable Periodic Motion
 
@@ -1697,7 +1697,7 @@ Edit Motion
 
 Start Time
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p48_36.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_36.jpg)
 
 Stop Time
 
@@ -1705,7 +1705,7 @@ Type
 
 Input
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p48_37.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_37.jpg)
 
 Create a second Motion Frame by doing the following:
 
@@ -1725,7 +1725,7 @@ This motion will be defined using the velocity components based on the global re
 
 <!-- page: 50 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p50_38.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p50_38.jpg)
 
 厂 Enable Periodic Motion
 
@@ -1745,11 +1745,11 @@ Once both the Motion Frames have been created, they can be assigned to their res
 
 2. From the Data Editors panel, on the Wall tab, select Feed Conveyor Motion from the Motion Frame drop-down list (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_39.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_39.jpg)
 
 3. Repeat the same steps for the receiving conveyor 1 geometry, using the Receiving Conveyor Motion Frame (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_40.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_40.jpg)
 
 #### 1.1.16. MATERIAL DEFINITION
 
@@ -1757,13 +1757,13 @@ The Materials step allows you to define the density, Young's Modulus, and other 
 
 <!-- page: 52 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p52_41.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p52_41.jpg)
 
 For this tutorial, default values for the three default Solid Materials will be used.
 
 <!-- page: 53 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p53_42.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p53_42.jpg)
 
 Once all the Materials have been defined, they must be assigned to the walls and particles.
 
@@ -1773,7 +1773,7 @@ By default, Rocky always assigns the material Default Boundary to any imported w
 
 2. From the Data Editors panel, on the Wall tab, select Default Belt from the Material drop-down list (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p53_43.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p53_43.jpg)
 
 3. Repeat these steps for the receiving conveyor 1 and receiving conveyor 2 geometries.
 
@@ -1797,11 +1797,11 @@ To set the interaction properties, do the following:
 
 <!-- page: 55 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p55_44.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p55_44.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p55_45.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p55_45.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p55_46.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p55_46.jpg)
 
 DATA
 
@@ -1867,13 +1867,13 @@ Color Scales
 
 1. From the Data panel, click Materials Interactions. The Data Editors panel then displays the editable parameters.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p56_47.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p56_47.jpg)
 
 2. From the left drop-down list, select Default Particles, and from the right drop-down list, select one of its pairs: Default Particles, Default Boundary, or Default Belt.
 
 3. Adjust the parameters for each pair combination (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p56_48.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p56_48.jpg)
 
 <!-- page: 57 -->
 
@@ -1881,7 +1881,7 @@ Materials Interactions
 
 Default Boundary
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p57_49.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_49.jpg)
 
 Restitution Coefficient
 
@@ -1889,7 +1889,7 @@ Data Editors
 
 Materials Interactions
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p57_50.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_50.jpg)
 
 Restitution Coefficient
 
@@ -1899,7 +1899,7 @@ The Particles step is where you define particle shapes, sizes, and other attribu
 
 <!-- page: 58 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p58_51.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p58_51.jpg)
 
 To create a new particle group, do the following:
 
@@ -1907,19 +1907,19 @@ To create a new particle group, do the following:
 
 1. From the Data panel, right-click Particles and then select Create Particle. With this, a new Particle <01> entity will appear.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p59_52.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p59_52.jpg)
 
 2. Select this new entity from the Data panel.
 
 3. From the Data Editors panel, on the Size sub-tab, define Size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p59_53.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p59_53.jpg)
 
 4. From the Movement sub-tab, define the Rolling Resistance.
 
 <!-- page: 60 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p60_54.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p60_54.jpg)
 
 5. To visualize the newly created particle, click the View button.
 
@@ -1929,7 +1929,7 @@ A new Particles Details window appears showing the (transparent) particle, its g
 
 Note: The geometric center and center of mass coincide for homogeneous particle, and only the first one can be seen (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p60_55.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p60_55.jpg)
 
 You can close or minimize this window to get back to the 3D View 01 window.
 
@@ -1968,7 +1968,7 @@ The Inlets and Outlets step allows you to define how particles and fluid enter a
 
 <!-- page: 62 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p62_56.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p62_56.jpg)
 
 • Particle Inlet: Releases particles in a continuous stream from the inlet (or Feed Conveyor) that you select. It is also possible to inject fluid (SPH elements).
 
@@ -2006,7 +2006,7 @@ With this, a new Particle Inlet <01> entity appears.
 
 <!-- page: 63 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p63_57.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p63_57.jpg)
 
 Particles
 
@@ -2014,7 +2014,7 @@ Particles
 
 6. From the Time sub-tab, define the Stop time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p63_58.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p63_58.jpg)
 
 Prior to processing your simulation, you can use the Inlets and Outlets Info tab to review how many particles Rocky expects to simulate*.
 
@@ -2022,11 +2022,11 @@ When viewed from the main Inlets and Outlets entity, you can see an estimate for
 
 <!-- page: 64 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p64_59.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p64_59.jpg)
 
 When viewed from an individual Inlet or Outlet, you see an estimate for only that entity's particle contribution.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p64_60.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p64_60.jpg)
 
 *These estimates take into account the release times defined for each Input and the Simulation Duration defined in the Solver step, which is shown on the next slide.
 
@@ -2122,7 +2122,7 @@ Release Particles without Overlap Check
 
 Overlap Particles Delay
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p67_61.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p67_61.jpg)
 
 0.025
 
@@ -2138,7 +2138,7 @@ Note: After defining Solver options, it is also possible to begin processing usi
 
 Start
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p67_62.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p67_62.jpg)
 
 Clear Results
 
@@ -2162,7 +2162,7 @@ To view the Particle states in real time, do the following:
 
 Stop
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p68_63.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p68_63.jpg)
 
 Refresh
 
@@ -2188,7 +2188,7 @@ The speed of the simulation depends upon various factors such as:
 
 <!-- page: 70 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p70_64.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p70_64.jpg)
 
 #### 1.1.24. HELP - USER MANUAL
 
@@ -2200,9 +2200,9 @@ For further information on any topic presented, we suggest searching the User Ma
 
 To access this manual, from the main Toolbar click Help, point to Manuals, and then click User Manual.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p71_65.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p71_65.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p71_66.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p71_66.jpg)
 
 You can use the Search field to quickly find the topic you are interested in:
 
@@ -2274,7 +2274,7 @@ And you will use these features:
 
 • From the Rocky program, click the Open Project button, find the tutorial_01_input_files folder, and then from the tutorial_01_A_pre-processing folder, open the tutorial_01_pre-processing.rocky file.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p73_67.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p73_67.jpg)
 
 • Process the simulation. (From the Simulation toolbar, click the Start button.)
 
@@ -2282,7 +2282,7 @@ And you will use these features:
 
 Now that the project has completed processing, we can begin to analyze it. For example, you can use the Time toolbar in the following ways:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p73_68.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p73_68.jpg)
 
 (1) Select a specific output/time from the drop-down list.
 
@@ -2310,7 +2310,7 @@ There are 3 different ways to color the boundaries and/or the particles:
 
 Use the Coloring service toolbar to color all the boundaries/particles by a property:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p74_69.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p74_69.jpg)
 
 <Solid color>
 
@@ -2322,7 +2322,7 @@ Use the Coloring tab by doing the following:
 
 • From the Data Editors panel, select the Coloring tab, expand Faces (for boundaries) or Nodes (for particles) and then select the desired property to color. This way, only the selected item will be colored (not all of them as with the other options).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p74_70.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p74_70.jpg)
 
 Use the Properties tab by dragging and dropping the desired property over a 3D View window.
 
@@ -2347,7 +2347,7 @@ For this tutorial, we want to color our particles by velocity.
 |  | Camera Preset: +X 30 |  |  |
 | と | Camera Preset: +Y 30 |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p75_71.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_71.jpg)
 
 #### 1.2.5. ANIMATION
 
@@ -2357,13 +2357,13 @@ Rocky will interpolate between the created key frames using the available output
 
 1. To show the Animation panel, from the Tools menu, select Animation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p75_72.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_72.jpg)
 
 <!-- page: 76 -->
 
 #### 1.2.6. ANIMATION PANEL
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p76_73.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p76_73.jpg)
 
 (1) Frames per Second (FPS) will change the playback speed of the animation. At least 30 FPS is recommended. To create a smooth animation, the Time Interval should not be greater than 1/FPS.
 
@@ -2407,7 +2407,7 @@ For this tutorial, a simple animation using only 2 Key Frames in real time will 
 
 <!-- page: 78 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p78_74.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p78_74.jpg)
 
 #### 1.2.8.TIME-DEPENDENT PLOTS
 
@@ -2433,7 +2433,7 @@ In order to create a Time Plot or a Multi Time Plot, you must select one of the 
 
 Particles and Solver each contain a Curves tab, which includes several pre-defined curves that can be plotted without applying any additional operations.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p79_75.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p79_75.jpg)
 
 <!-- page: 80 -->
 
@@ -2478,7 +2478,7 @@ To create a Multi Time Plot, do the following:
 
 1. From the Windows panel (if not visible, point to View, and click on Windows), select New Multi Time Plot, or use the shortcut Ctrl+M (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p81_76.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p81_76.jpg)
 
 2. From the Data panel, select Particles and then from the Data Editors panel, select the Curves tab.
 
@@ -2488,9 +2488,9 @@ To create a Multi Time Plot, do the following:
 
 <!-- page: 82 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p82_77.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_77.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p82_78.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_78.jpg)
 
 5. In the top left corner of the plot, you can select Configure Window to edit text display, colors, axes limits, units and other related options.
 
@@ -2522,7 +2522,7 @@ Rocky User Processes are used to divide and analyze Particles, Geometries, and F
 
 To illustrate the use of these tools, a Cube and a Plane User Process will be used to analyze the mass unbalance on the receiving conveyor.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p83_79.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p83_79.jpg)
 
 One Cube and two Planes will be used: the Cube to isolate the receiving conveyor and the Planes to divide those particles into two subsets: left (orange) and right (green).
 
@@ -2534,11 +2534,11 @@ The first User Process will be the Cube. To create it, do the following:
 
 <!-- page: 84 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p84_80.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p84_80.jpg)
 
 2. From the Data Editors panel, in the Cube tab, use the values shown in the image for Center, Magnitude, Method, and Rotation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p84_81.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p84_81.jpg)
 
 3. From the Windows panel, select the 3D View <01> window.
 
@@ -2546,13 +2546,13 @@ The first User Process will be the Cube. To create it, do the following:
 
 4. From the Coloring tab, select Solid Color as Nodes | Property, and ensure the Node color is set to red and the Visible checkbox is selected.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p85_82.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p85_82.jpg)
 
 Note: User Processes can be manually changed using the 3D View, or adjusted using the parameters displayed in the Data Editors panel. For this tutorial, we defined exact parameters in the Data Editors panel.
 
 <!-- page: 86 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p86_83.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p86_83.jpg)
 
 Once the cube has been created, the subset of particles inside this region can be used to create specific plots, new properties and also to create new subsets derived from it.
 
@@ -2568,19 +2568,19 @@ To create the first plane, do the following:
 
 2. From the Data Editors panel, select the Plane tab and then define the Name, Plane Origin and Orientation values (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p87_84.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p87_84.jpg)
 
 3. From the Coloring tab, set also the Node color to orange.
 
 <!-- page: 88 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p88_85.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p88_85.jpg)
 
 When a User Process is selected in the Data panel, Rocky highlights the association between it and other User Processes by displaying the parent User Process name in Bold.
 
 For example, when you select Cube <01>, Particles will be displayed in bold letters. And when you select the Left plane, Cube <01> will be bold.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p88_86.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p88_86.jpg)
 
 <!-- page: 89 -->
 
@@ -2588,21 +2588,21 @@ The second Plane is exactly the opposite of the previous, so we will create a co
 
 1. From the Data panel, right-click Left and then select Duplicate.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p89_87.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p89_87.jpg)
 
 2. From the Data Editors panel, select the Plane tab and then modify the Name and Plane Orientation | Angle value.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p89_88.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p89_88.jpg)
 
 3. From the Coloring tab, set also the Node color to green.
 
 <!-- page: 90 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p90_89.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p90_89.jpg)
 
 Tip: You can visualize the planes in the 3D View window by ensuring that the eye icons for Left and Right are turned on.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p90_90.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p90_90.jpg)
 
 The next step is to create a Time Plot comparing the unbalance between both sides of the conveyor.
 
@@ -2626,7 +2626,7 @@ Histograms
 
 Motion Preview
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p91_91.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p91_91.jpg)
 
 Multi Time Plots
 
@@ -2646,13 +2646,13 @@ Space Plots
 
 <!-- page: 92 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p92_92.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p92_92.jpg)
 
 Note: Properties will either be Instantaneous or will have resulted from a Statistical analysis. This categorization will be shown in the Evaluation column.
 
 4. A new dialog will be displayed asking which operation you want to apply to the properties to turn it into a curve. Select only Sum, and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p92_93.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p92_93.jpg)
 
 <!-- page: 93 -->
 
@@ -2660,7 +2660,7 @@ Note: Properties will either be Instantaneous or will have resulted from a Stati
 
 The Time Plot that appears shows that there is a balance difference between the two sides of the conveyor, which can cause operational problems and lead to additional wear on the belt surface.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p93_94.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p93_94.jpg)
 
 #### 1.2.15. POST PROCESSING - EXPORT IMAGES
 
@@ -2670,7 +2670,7 @@ It is possible to Export Rocky plots and Save 3D views as images.
 
 <!-- page: 94 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p94_95.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p94_95.jpg)
 
 2. From the Image dialog, choose the Snapshot Size, and then click OK.
 
@@ -2686,7 +2686,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 95 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p95_96.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p95_96.jpg)
 
 #### 1.2.17. CONCLUSION
 
@@ -2756,7 +2756,7 @@ Even though this tutorial involves running only one SAOR test, other simulations
 
 #### 2.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p98_97.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p98_97.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -2778,7 +2778,7 @@ To start the tutorial, let's create a new project:
 
 • From the Rocky program, click the New Project button, or from the File menu, click New Project (Ctrl+N).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p98_98.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p98_98.jpg)
 
 <!-- page: 99 -->
 
@@ -2786,7 +2786,7 @@ To start the tutorial, let's create a new project:
 
 The Study entity covers the first step of the simulation setup. The purpose is to define any useful information for the project.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p99_99.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p99_99.jpg)
 
 1. From the Data panel, click Study.
 
@@ -2794,7 +2794,7 @@ The Study entity covers the first step of the simulation setup. The purpose is t
 
 <!-- page: 100 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p100_100.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p100_100.jpg)
 
 #### 2.1.6. PHYSICS DEFINITION
 
@@ -2802,7 +2802,7 @@ For the Physics step, we will be adding a rolling resistance model and an adhesi
 
 <!-- page: 101 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p101_101.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p101_101.jpg)
 
 1. From the Data panel, select Physics.
 
@@ -2810,7 +2810,7 @@ For the Physics step, we will be adding a rolling resistance model and an adhesi
 
 <!-- page: 102 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p102_102.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p102_102.jpg)
 
 **Important:**
 
@@ -2822,11 +2822,11 @@ For the Geometries step, we will import geometry files in .stl format.
 
 <!-- page: 103 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p103_103.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p103_103.jpg)
 
 1. From the Data panel, right-click Geometries and then click Import Wall.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p103_104.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p103_104.jpg)
 
 + Create Rectangular Surface
 
@@ -2844,7 +2844,7 @@ ConveyorTemplates
 
 4. From the Import File Info dialog, select "mm" as Import Unit, ensure that the option Convert Y and Z axes is cleared (unchecked), and then click OK (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p104_105.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p104_105.jpg)
 
 #### 2.1.8.VIEW GEOMETRY - CHANGE PROJECTION
 
@@ -2854,13 +2854,13 @@ After the geometry is imported, you can view the results in a 3D View window:
 
 <!-- page: 105 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p105_106.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p105_106.jpg)
 
 #### 2.1.9. BOUNDARY MOVEMENT
 
 In this tutorial, after the cylinder container has been filled with particles, it slowly moves up and away from the tray, which allows the particles to spread out and form a pile.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p105_107.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p105_107.jpg)
 
 <!-- page: 106 -->
 
@@ -2888,7 +2888,7 @@ To add a new Motion Frame, do the following:
 
 DATA
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p107_108.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p107_108.jpg)
 
 Angles of Repose
 
@@ -2948,7 +2948,7 @@ Create Cone CrusherFrame
 
 At this point, you may not be able to see the entire Data Editors panel by default (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p108_109.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p108_109.jpg)
 
 **Tip:**
 
@@ -2956,7 +2956,7 @@ To display more of the panel, you can drag and drop it by its header, double cli
 
 <!-- page: 109 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p109_110.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p109_110.jpg)
 
 ▲ □ Enable Periodic Motion
 
@@ -2974,7 +2974,7 @@ To display more of the panel, you can drag and drop it by its header, double cli
 
 <!-- page: 110 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p110_111.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p110_111.jpg)
 
 厂 Enable Periodic Motion
 
@@ -2998,7 +2998,7 @@ Once the Motion Frame has been created, it can be assigned to the Cylinder geome
 
 2. From the Data Editors panel, on the Wall tab, from the Motion Frame drop-down list, select Container Cylinder Motion (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p111_112.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p111_112.jpg)
 
 #### 2.1.15. MOTION PREVIEW
 
@@ -3008,11 +3008,11 @@ For this tutorial, since the geometry has a motion with displacement assigned, t
 
 2. From the Data Editors panel, click Preview (as shown). A new window will appear showing the geometry and the created Frame.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p111_113.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p111_113.jpg)
 
 <!-- page: 112 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p112_114.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p112_114.jpg)
 
 Tip:
 
@@ -3020,7 +3020,7 @@ You can define the axes size for better visualization with the Default axes size
 
 The Time toolbar can be used to play the preview. The yellow color of the slider indicates that the simulation has not yet been processed.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p112_115.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p112_115.jpg)
 
 #### 2.1.16. MATERIAL DEFINITIONS
 
@@ -3032,11 +3032,11 @@ Modify these two Materials as follows:
 
 <!-- page: 113 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p113_116.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p113_116.jpg)
 
 2. From the Data panel, under Materials select Default Particles and then from the Data Editors panel, change the following: Bulk Density.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p113_117.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p113_117.jpg)
 
 <!-- page: 114 -->
 
@@ -3044,19 +3044,19 @@ Modify these two Materials as follows:
 
 **Now let's set the interaction properties for the materials:**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p114_118.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p114_118.jpg)
 
 1. Select Materials Interactions from the Data panel. The Data Editors panel then displays the editable parameters.
 
 <!-- page: 115 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p115_119.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p115_119.jpg)
 
 2. From the left drop-down list, select Default Particles, and from the right drop-down list, select one of these pairs: Default Boundary or Default Particles.
 
 3. Adjust the parameters for each pair combination according to the values shown as follows:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p115_120.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p115_120.jpg)
 
 <!-- page: 116 -->
 
@@ -3064,7 +3064,7 @@ Default Particles
 
 DynamicFriction
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p116_121.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p116_121.jpg)
 
 Adhesive Distance
 
@@ -3078,31 +3078,31 @@ For the Particles step, we will create a new sphere-shaped particle group with s
 
 <!-- page: 117 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p117_122.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p117_122.jpg)
 
 1. From the Data panel, right-click Particles and then select Create Particle. A new particle group is created under Particles.
 
 <!-- page: 118 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p118_123.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p118_123.jpg)
 
 2. Select the newly created Particle <01> entry, and then from the Data Editors panel, modify the parameters as specified on the following steps.
 
 3. From the Size sub-tab, define Size (in m).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p118_124.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p118_124.jpg)
 
 4. From the Movement sub-tab, define Rolling Resistance.
 
 <!-- page: 119 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p119_125.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p119_125.jpg)
 
 5. To visualize the new particle, click View. A new Particle Details window will appear showing you the (transparent) particle geometry, its geometric center (yellow dot), and its center of mass (blue dot).
 
 <!-- page: 120 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p120_126.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p120_126.jpg)
 
 Note:
 
@@ -3114,13 +3114,13 @@ For the Inlets and Outlets step, we will create a Volumetric Inlet input, which 
 
 Particle Layers are Built Around Seed Coordinate
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p120_127.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p120_127.jpg)
 
 When compared with the original Particle Inlet method (used in Tutorial 01), using Volumetric Inlet has the primary benefit of ensuring that the particle bed will already be formed in the cylinder at the start of the simulation.
 
 <!-- page: 121 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p121_128.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p121_128.jpg)
 
 When defining a Volumetric Inlet input, it is important to understand the following components:
 
@@ -3142,13 +3142,13 @@ For this tutorial, we'll create a Volumetric Inlet constrained only by the Cylin
 
 <!-- page: 122 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p122_129.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p122_129.jpg)
 
 1. From the Data panel, right-click Inlets and Outlets and then select Create Volumetric Inlet. A new Volumetric Inlet <01> entry is created under Inlets and Outlets.
 
 <!-- page: 123 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p123_130.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p123_130.jpg)
 
 2. Select the newly created Volumetric Inlet <01> entry, and then from the Data Editors panel, modify the parameters as specified below:
 
@@ -3158,7 +3158,7 @@ For this tutorial, we'll create a Volumetric Inlet constrained only by the Cylin
 
 • Leave the Gap Scale Factor as 1 (default) so that the particles are injected as closely together as possible.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p123_131.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p123_131.jpg)
 
 3. From the Region sub-tab, define the Seed Coordinates.
 
@@ -3168,7 +3168,7 @@ For this tutorial, we'll create a Volumetric Inlet constrained only by the Cylin
 
 <!-- page: 124 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p124_132.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p124_132.jpg)
 
 You can visualize the Seed Point you configured in the previous step in a 3D View window.
 
@@ -3180,21 +3180,21 @@ Since the Seed Coordinates were set to be inside the cylinder, we first have to 
 
 <!-- page: 125 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p125_133.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p125_133.jpg)
 
 3. From the Data Editors panel, select the Coloring tab and then enable the Transparency checkbox.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p125_134.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p125_134.jpg)
 
 **4. From the Data panel, reselect the Volumetric Inlet <01>.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p125_135.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p125_135.jpg)
 
 You can now visualize the Seed Point (blue dot) and geometry bounds (white box) in the 3D View window.
 
 <!-- page: 126 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p126_136.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p126_136.jpg)
 
 #### 2.1.21. SOLVER DEFINITION
 
@@ -3206,13 +3206,13 @@ Now let's set the Solver parameters:
 
 <!-- page: 127 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p127_137.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p127_137.jpg)
 
 3. From the General sub-tab, select CPU (or GPU/Multi GPU) as Simulation Target, and then set the Number of Processors (or Target GPU(s)). For this tutorial, CPU will be faster due to the low particle count.
 
 4. Click the Start button to begin processing.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p127_138.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p127_138.jpg)
 
 <!-- page: 128 -->
 
@@ -3220,7 +3220,7 @@ Once you click Start, the Simulation Summary window will be displayed.
 
 This window will disappear on its own, then processing begins.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p128_139.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p128_139.jpg)
 
 **Tip:**
 
@@ -3248,7 +3248,7 @@ The speed of the simulation depends upon various factors such as:
 
 • Frequency of file output
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p129_140.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p129_140.jpg)
 
 #### 2.1.23. HELP – USER MANUAL
 
@@ -3260,7 +3260,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 130 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p130_141.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p130_141.jpg)
 
 #### 2.1.24. CONCLUSION
 
@@ -3340,7 +3340,7 @@ e. Process the simulation. (From the Simulation toolbar, click the Start button.
 
 <!-- page: 132 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p132_142.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p132_142.jpg)
 
 #### 2.2.3. POST-PROCESSING: MANUAL METHOD
 
@@ -3372,7 +3372,7 @@ To create the Cross Plot, do all of the following:
 
 4. From the Select Source Curves window that appears, select Coordinate: X from the Domain drop-down list, and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p133_143.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p133_143.jpg)
 
 Unlike the (Multi) Time Plot, which shows a single value per output for all the Particles, the Cross Plot shows all the Particles' values, but for only a single Output.
 
@@ -3382,7 +3382,7 @@ Select the Time at 4.6 s to measure the Static Repose Angles.
 
 The result is shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p133_144.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p133_144.jpg)
 
 #### 2.2.5. PLOT SETTINGS
 
@@ -3520,7 +3520,7 @@ Title Font
 
 Tahoma-10
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p138_145.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_145.jpg)
 
 Axis Values
 
@@ -3614,7 +3614,7 @@ Save Current Configuration in Settings
 
 #### 2.2.7. MEASURING RESULTS – MANUAL METHOD
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p140_146.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p140_146.jpg)
 
 • SAOR (1): Δx= 0.220 m; Δy= 0.155 m
 
@@ -3658,9 +3658,9 @@ In this method, the Static Angle of Repose (SAOR) will be calculated using the f
 
 • Using the average of the collected maximum heights for each cell, a regression line is created and the Static Angle of Repose is calculated.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p141_147.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p141_147.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p141_148.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p141_148.jpg)
 
 #### 2.2.10. PREPOST SCRIPT PANEL
 
@@ -3678,7 +3678,7 @@ For this tutorial, we will focus on using a previously created script.
 
 <!-- page: 142 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p142_149.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p142_149.jpg)
 
 • (1) Scripts shared across projects: Lists the scripts that can be used for any Rocky project.
 
@@ -3717,7 +3717,7 @@ Now, let's add the provided script to this panel and run it:
 
 2. Click the Open Scripts Directory button. This should take you to the Scripts folder listed above.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p143_150.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p143_150.jpg)
 
 3. From dem_tut02_files folder you downloaded earlier, find the script folder and then copy and paste the provided script script_calibration_SAOR.py to the folder you just opened.
 
@@ -3725,7 +3725,7 @@ Now, let's add the provided script to this panel and run it:
 
 5. With this new script selected, click the Playback Script button (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p143_151.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p143_151.jpg)
 
 #### 2.2.11. SCRIPT RESULTS
 
@@ -3733,7 +3733,7 @@ After the script finishes the calculation, the resulting plot will be displayed:
 
 <!-- page: 144 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p144_152.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p144_152.jpg)
 
 The dashed regression lines are used to compute the SAOR of the pile.
 
@@ -3747,7 +3747,7 @@ This script was designed for cases with higher particle counts than what was sim
 
 In addition, a Results folder is created in the same place as the Rocky project.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p144_153.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p144_153.jpg)
 
 This folder contains the following files:
 
@@ -3759,7 +3759,7 @@ This folder contains the following files:
 
 <!-- page: 145 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p145_154.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p145_154.jpg)
 
 #### 2.2.13. SCRIPT RESULTS
 
@@ -3791,35 +3791,35 @@ The Rocky Calibration Suite contains:
 
 <!-- page: 146 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_155.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_155.jpg)
 
 Static Angle of Repose with Cylinder
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_156.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_156.jpg)
 
 FT4 Rheometer
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_157.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_157.jpg)
 
 Drained Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_158.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_158.jpg)
 
 Ring Shear Cell
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_159.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_159.jpg)
 
 Loose Bulk Density
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_160.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_160.jpg)
 
 Dynamic Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_161.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_161.jpg)
 
 Pour Static Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_162.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_162.jpg)
 
 Inclined Plane Test
 
@@ -3859,7 +3859,7 @@ To modify the script, do the following:
 
 2. From the directory dialog, right-click the script file you want to edit, and then open it with your favorite Python editor. (For example, Visual Studio Code.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p147_163.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p147_163.jpg)
 
 3. Modify it as desired, and then save the file as a .py extension.
 
@@ -3875,7 +3875,7 @@ To access it, from the Rocky Help menu, point to Manuals, and then click PrePost
 
 <!-- page: 148 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p148_164.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p148_164.jpg)
 
 To see the list of classes and methods available for scripting, navigate through the Class Reference section.
 
@@ -4004,7 +4004,7 @@ To avoid recreating these new projects from scratch, we will create a copy of th
 
 2. From the Save Options dialog, click Save as a New Project WITHOUT copying Simulation Results, and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p151_165.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p151_165.jpg)
 
 We want to save the project in another folder so the current Results folder won't be rewritten by the newly created project results.
 
@@ -4016,7 +4016,7 @@ To accomplish these tasks, do the following:
 
 1. From the Save File window, create a new folder named friction_03 in the same location as the original project (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p152_166.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p152_166.jpg)
 
 2. Double-click the new folder to open it.
 
@@ -4032,7 +4032,7 @@ In this way, you can create dynamic relationships between parameters, and then c
 
 1. First, enable the Expressions/Variables panel by selecting it from the Tools menu.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p152_167.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p152_167.jpg)
 
 2. From the Expressions/Variables panel, ensure the Input tab is selected, and then click the Add button.
 
@@ -4054,15 +4054,15 @@ To assign the variable to the interaction properties, do the following:
 
 <!-- page: 154 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p154_168.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p154_168.jpg)
 
 When you click away from this field, the Static Friction field will show the value you set for the ff variable (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p154_169.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p154_169.jpg)
 
 **4. Repeat for the Dynamic Friction.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p154_170.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p154_170.jpg)
 
 Whenever you use an Input Variable to define a parameter, the Expressions/Variables panel lists which variables were used for which parameters (as shown).
 
@@ -4105,7 +4105,7 @@ To do so, we must save it in the Project scripts tab, and then define it as a Po
 
 Note: only project scripts are available to be run before or after a simulation.Open PrePost Scripts Panel
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p156_171.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p156_171.jpg)
 
 In this way, you can further automate your setup and post-processing tasks, especially when running many similar kinds of cases.
 
@@ -4117,17 +4117,17 @@ Now, we will set this script to automatically run right after the simulation com
 
 <!-- page: 157 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p157_172.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p157_172.jpg)
 
 2. From the PrePost Scripts panel, select the Project scripts tab and then click the Open Scripts Directory button (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p157_173.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p157_173.jpg)
 
 3. From the dem_tut02_files folder you downloaded earlier, find the script folder, and then copy and paste the provided script script_calibration_SAOR.py into the directory you just opened.
 
 The new script will appear in the PrePost Script panel on the Project scripts tab (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p157_174.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p157_174.jpg)
 
 #### 2.3.8. POST SCRIPT
 
@@ -4139,7 +4139,7 @@ Now, we will set this script to automatically run right after the simulation com
 
 2. From the Data Editors panel, within the Run after simulation list, enable the Calibration 1: SAOR checkbox (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p158_175.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p158_175.jpg)
 
 3. Save the project.
 
@@ -4159,7 +4159,7 @@ We already have the first copy defined (tutorial_02_friction_03.rocky), so let's
 
 <!-- page: 159 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p159_176.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p159_176.jpg)
 
 5. From the File menu, click Save project.
 
@@ -4173,7 +4173,7 @@ We already have the first copy defined (tutorial_02_friction_03.rocky), so let's
 
 – tutorial_02_friction_09.rocky: both frictions equal to 0.9
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p159_177.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p159_177.jpg)
 
 7. Once these cases are created, you can close Rocky.
 
@@ -4207,27 +4207,27 @@ Therefore, you are limited by your Rocky license as to how many Jobs you can pro
 
 <!-- page: 161 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p161_178.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p161_178.jpg)
 
 1. To set up the Scheduler, from the Resources section, click the Add Resource (green plus) button.
 
 <!-- page: 162 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p162_179.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p162_179.jpg)
 
 • The Add Resource dialog appears with a Resource Type list that shows all the resources available on your computer (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p162_180.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p162_180.jpg)
 
 2. From the Add Resource dialog, set the Resource Type to CPU, enter the Caption and Number of Processors (as shown), and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p162_181.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p162_181.jpg)
 
 The resource you defined now appears on the Resources list.
 
 <!-- page: 163 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p163_182.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p163_182.jpg)
 
 Next, we will add our three projects to the Jobs queue:
 
@@ -4235,13 +4235,13 @@ Next, we will add our three projects to the Jobs queue:
 
 <!-- page: 164 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p164_183.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p164_183.jpg)
 
 2. From the Choose Rocky project files dialog, select the tutorial_02_friction_03.rocky project we created previously, and then click Open.
 
 3. Repeat this process for the tutorial_02_friction_05.rocky and tutorial_02_friction_09.rocky files. The three new jobs appear in the queue (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p164_184.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p164_184.jpg)
 
 To assign the same Resource to all three jobs, do the following:
 
@@ -4251,11 +4251,11 @@ To assign the same Resource to all three jobs, do the following:
 
 2. While holding the Shift key, double-click the last selected of the three Click to assign resources bars (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p165_185.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_185.jpg)
 
 3. From the Assign Resources dialog, enable the Main Resource checkbox, and then click OK (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p165_186.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_186.jpg)
 
 All three jobs should now list the same Resource (as shown).
 
@@ -4263,7 +4263,7 @@ Now, let's start the simulations:
 
 1. Click the Start Scheduler button (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p165_187.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_187.jpg)
 
 <!-- page: 166 -->
 
@@ -4279,7 +4279,7 @@ The first job in the list begins processing. You can view the Progress column to
 
 ERROR shows when processing can't continue due to errors.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p166_188.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p166_188.jpg)
 
 **Tip:**
 
@@ -4295,7 +4295,7 @@ The angles.json files are shown below.
 
 <!-- page: 167 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p167_189.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p167_189.jpg)
 
 **Note:**
 
@@ -4305,7 +4305,7 @@ From the values provided in the four .json files, a graph can be built outside o
 
 <!-- page: 168 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p168_190.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p168_190.jpg)
 
 **Note:**
 
@@ -4331,35 +4331,35 @@ The Rocky Calibration Suite contains:
 
 <!-- page: 169 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_191.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_191.jpg)
 
 Static Angle of Repose with Cylinder
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_192.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_192.jpg)
 
 FT4 Rheometer
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_193.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_193.jpg)
 
 Drained Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_194.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_194.jpg)
 
 Ring Shear Cell
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_195.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_195.jpg)
 
 Loose Bulk Density
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_196.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_196.jpg)
 
 Dynamic Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_197.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_197.jpg)
 
 Pour Static Angle of Repose
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p169_198.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p169_198.jpg)
 
 Inclined Plane Test
 
@@ -4379,7 +4379,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 170 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p170_199.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p170_199.jpg)
 
 #### 2.3.14. CONCLUSION
 
@@ -4447,7 +4447,7 @@ If you are unsure which version of Rocky you have, ask your IT department, or co
 
 #### 3.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p172_200.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p172_200.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -4467,7 +4467,7 @@ To begin the steps for this tutorial, do the following:
 
 4. From the Rocky program, click the New Project button, or from the File menu, click New Project (Ctrl+N).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p172_201.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p172_201.jpg)
 
 <!-- page: 173 -->
 
@@ -4475,7 +4475,7 @@ To begin the steps for this tutorial, do the following:
 
 The Study entity covers the first step of the simulation setup. The purpose is to define any useful information for the project.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p173_202.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p173_202.jpg)
 
 1. From the Data panel, click Study.
 
@@ -4483,7 +4483,7 @@ The Study entity covers the first step of the simulation setup. The purpose is t
 
 <!-- page: 174 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p174_203.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p174_203.jpg)
 
 #### 3.1.6. PHYSICS DEFINITION
 
@@ -4495,7 +4495,7 @@ Lowering the numerical softening factor may cause excessive overlaps between par
 
 <!-- page: 175 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p175_204.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_204.jpg)
 
 1. From the Data panel, select Physics.
 
@@ -4503,7 +4503,7 @@ Lowering the numerical softening factor may cause excessive overlaps between par
 
 <!-- page: 176 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p176_205.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p176_205.jpg)
 
 #### 3.1.7. GEOMETRY IMPORT
 
@@ -4511,7 +4511,7 @@ For the Geometries step, we will import a Wall geometry file in .stl format, and
 
 <!-- page: 177 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p177_206.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p177_206.jpg)
 
 1. From the Data panel, right-click Geometries and then click Import Wall.
 
@@ -4525,7 +4525,7 @@ For the Geometries step, we will import a Wall geometry file in .stl format, and
 
 <!-- page: 178 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p178_207.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p178_207.jpg)
 
 #### 3.1.8.VIEW GEOMETRY
 
@@ -4533,7 +4533,7 @@ After importing the geometry, you can visualize it in a new 3D View window. To d
 
 1. Drag and drop the Geometries entity from the Data panel onto the Workspace. A new 3D View window appears showing the geometries that you imported (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p178_208.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p178_208.jpg)
 
 <!-- page: 179 -->
 
@@ -4547,11 +4547,11 @@ Now let's define the inlet Surface:
 
 3. From the Data Editors panel, on the Rectangular Surface sub-tab, define: Center Coordinates and Width (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p179_209.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p179_209.jpg)
 
 #### 3.1.10. BOUNDARY MOVEMENT
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p179_210.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p179_210.jpg)
 
 <!-- page: 180 -->
 
@@ -4613,7 +4613,7 @@ For a simple linear oscillation, the frame would move in the following manner:
 
 4. Frame completes the cycle by reversing direction again back to the original position
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p181_211.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p181_211.jpg)
 
 Changing the Initial Phase will change the motion start position. A value of 90 degrees moves the starting point of the sine wave to the maximum amplitude.
 
@@ -4625,7 +4625,7 @@ In the simple linear oscillation example:
 
 3. Frame reverses again to end its cycle at the maximum amplitude position
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p181_212.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p181_212.jpg)
 
 #### 3.1.14.VIBRATION OSCILLATION
 
@@ -4639,11 +4639,11 @@ We also want a constant oscillation so will be setting both our Frequency and Am
 
 Follow the directions to define this motion in a new Motion Frame.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p182_213.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p182_213.jpg)
 
 1. To add a new Motion Frame, from the Data panel, right-click Motion Frames, and then select Create Motion Frame.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p182_214.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p182_214.jpg)
 
 Create Motion Frame
 
@@ -4665,7 +4665,7 @@ You can adjust the Frame axes size by changing the Default axes size parameter.
 
 6. Define Type and Direction.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p183_215.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_215.jpg)
 
 <!-- page: 184 -->
 
@@ -4677,17 +4677,17 @@ In Rocky, parameters can be set as variables by typing names instead of numerica
 
 • Define Initial Frequency as Frequency, click outside the field, and define Initial Value as 15 Hz
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p184_216.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p184_216.jpg)
 
 • Define Initial Amplitude as Amplitude, with Initial Value of 0.02 m
 
 <!-- page: 185 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p185_217.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p185_217.jpg)
 
 • From Menu | Tools, enable the Expressions/Variables panel and check your Variables values in the Input tab
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p185_218.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p185_218.jpg)
 
 Once the Motion Frame has been created, it must be assigned to the screen.
 
@@ -4697,7 +4697,7 @@ Once the Motion Frame has been created, it must be assigned to the screen.
 
 <!-- page: 186 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p186_219.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p186_219.jpg)
 
 For this tutorial, since the geometry has a motion with displacement assigned, the movement can be previewed using the Motion Preview window.
 
@@ -4709,7 +4709,7 @@ For the Materials step, only two materials will be used: one for all the geometr
 
 <!-- page: 187 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p187_220.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p187_220.jpg)
 
 For this tutorial, keep all the values as default for these Materials.
 
@@ -4721,7 +4721,7 @@ To set the interaction properties, do the following:
 
 DATA
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p188_221.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p188_221.jpg)
 
 ☑Vibrating Screen
 
@@ -4771,9 +4771,9 @@ Color Scales
 
 <!-- page: 189 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p189_222.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p189_222.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p189_223.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p189_223.jpg)
 
 #### 3.1.18. PARTICLE GROUP DEFINITION
 
@@ -4781,11 +4781,11 @@ For the Particles step, we will create a new sphere-shaped particle group that i
 
 <!-- page: 190 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p190_224.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p190_224.jpg)
 
 1. From the Data panel, right-click Particles, and then select Create Particle.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p190_225.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p190_225.jpg)
 
 A new particle group is created under Particles.
 
@@ -4803,7 +4803,7 @@ For this tutorial, the PSD shown below is used, where the smallest particle is 0
 
 From the PSD provided, 50% of the sample mass is below 0.15 m.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p191_226.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p191_226.jpg)
 
 | Particle Size[m] | Cumulative % Lessthan Indicated Size[%] |
 |---|---|
@@ -4823,7 +4823,7 @@ To set up the particles for this simulation, follow these steps:
 
 <!-- page: 192 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p192_227.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p192_227.jpg)
 
 Size
 
@@ -4845,7 +4845,7 @@ Info
 
 Enable Rotations
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p192_228.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p192_228.jpg)
 
 0.35
 
@@ -4853,7 +4853,7 @@ Enable Rotations
 
 <!-- page: 193 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p193_229.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p193_229.jpg)
 
 Note:
 
@@ -4867,7 +4867,7 @@ For the Inlets and Outlets step, we will create a Particle Inlet and then associ
 
 DATA
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p194_230.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p194_230.jpg)
 
 ☑ Vibrating Screen
 
@@ -4937,7 +4937,7 @@ a. Click the green plus button to add a new particle mass flow rate row.
 
 b. From the Particle column, select the Particle <01> from the drop-down list and then define the Mass Flow Rate in t/h (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p195_231.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p195_231.jpg)
 
 Rectangular Surface <01>
 
@@ -4955,7 +4955,7 @@ Particles
 
 <!-- page: 196 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p196_232.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p196_232.jpg)
 
 #### 3.1.22. DOMAIN SETTINGS
 
@@ -4969,19 +4969,19 @@ Doing this will allow Rocky to compute the particles in the Overflow region.
 
 • These default settings would not work for the vibrating screen as the particles would be eliminated before they reached the Overflow area.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p196_233.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p196_233.jpg)
 
 To set the boundary limits:
 
 <!-- page: 197 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p197_234.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p197_234.jpg)
 
 2. From the Data Editors panel, clear the Use Boundary Limits checkbox, and then define the Min and Max Values (as shown).
 
 <!-- page: 198 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p198_235.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_235.jpg)
 
 #### 3.1.23. SOLVER DEFINITION
 
@@ -4993,7 +4993,7 @@ Now let's set up the solver:
 
 <!-- page: 199 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p199_236.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p199_236.jpg)
 
 **Tip:**
 
@@ -5003,7 +5003,7 @@ Saving the outputs more frequently will provide a better view of the vibrations.
 
 <!-- page: 200 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p200_237.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p200_237.jpg)
 
 **Note:**
 
@@ -5017,7 +5017,7 @@ The Simulation Summary screen appears. This window will disappear on its own, th
 
 Property
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p201_238.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p201_238.jpg)
 
 Initializing
 
@@ -5033,7 +5033,7 @@ You can also review this information from the Solver | Summary tab.
 
 #### 3.1.24. SIMULATION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p202_239.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p202_239.jpg)
 
 To visualize the simulation as it's processing:
 
@@ -5061,15 +5061,15 @@ After the simulation is finished processing, it will be clear that the original 
 
 • This can be seen by observing that many particles did not leave the domain at the end of the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p203_240.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_240.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p203_241.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_241.jpg)
 
 2. From the Extend Simulation window, define the Extend by value (as shown), and then click OK.
 
 <!-- page: 204 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p204_242.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_242.jpg)
 
 | ContinuousInjection | Start Time | Stop Time | Extend By |
 |---|---|---|---|
@@ -5078,7 +5078,7 @@ After the simulation is finished processing, it will be clear that the original 
 |  |  |  |  |
 | Motion Frame Vibration Motion V |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p204_243.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_243.jpg)
 
 3. On the Data Editors panel, from the Solver | Time tab, note that the Simulation Duration has been updated to show the new total time of 25 s.
 
@@ -5086,7 +5086,7 @@ After the simulation is finished processing, it will be clear that the original 
 
 <!-- page: 205 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p205_244.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p205_244.jpg)
 
 #### 3.1.26. SOLVER DEFINITION
 
@@ -5094,7 +5094,7 @@ The Simulation Summary screen appears again. This will disappear on its own, the
 
 **Simulation Summary**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p205_245.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p205_245.jpg)
 
 #### 3.1.27. SCREEN VERIFICATION
 
@@ -5102,7 +5102,7 @@ At the end of the newly extended simulation (25 s), no particles are left on the
 
 <!-- page: 206 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p206_246.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p206_246.jpg)
 
 This means that we are ready to analyze the results of the simulation.
 
@@ -5116,7 +5116,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 207 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p207_247.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p207_247.jpg)
 
 #### 3.1.29. CONCLUSION
 
@@ -5208,7 +5208,7 @@ In this tutorial, the Screen Efficiency will be calculated. As the sieve size of
 
 • Particles with diameter <180 mm will be considered Undersized Particles
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p209_248.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p209_248.jpg)
 
 Screen Efficiency based on Oversized:
 
@@ -5230,7 +5230,7 @@ To calculate the necessary variables, the particles must be sampled using the fo
 
 <!-- page: 210 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p210_249.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p210_249.jpg)
 
 #### 3.2.5. USER PROCESS – CUBE
 
@@ -5240,7 +5240,7 @@ The first User Process will be a Cube. To create it, follow these steps:
 
 2. From the Data Editors panel, ensure that the Cube tab is selected and then change the Name to Underflow and use the values shown in the image below to define the Center, Magnitude, Orientation | Method and Rotation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p210_250.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p210_250.jpg)
 
 <!-- page: 211 -->
 
@@ -5252,11 +5252,11 @@ To create the second Cube, do the following:
 
 3. For this new Cube entry, change the Name to Overflow and use the values shown in the image for Center and Magnitude (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p211_251.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p211_251.jpg)
 
 At this point in the tutorial, when you select one of the Cubes in the Data panel, the 3D View should show the cubes in blue.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p211_252.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p211_252.jpg)
 
 <!-- page: 212 -->
 
@@ -5280,7 +5280,7 @@ A new Property <01> entry is created beneath Underflow.
 
 2. For this new entry, change the Name to Undersized in Feed and use the values shown in the image for Property, Type and Maximum value.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p212_253.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p212_253.jpg)
 
 3. For the second Property, right-click Undersized in Feed in Data panel, and then select Duplicate. A new Undersized in Feed <01> entry appears with the same values you set earlier.
 
@@ -5288,19 +5288,19 @@ A new Property <01> entry is created beneath Underflow.
 
 <!-- page: 213 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p213_254.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p213_254.jpg)
 
 5. For the third Property, right-click Overflow (Cube), point to Processes, and then select Property. A new Property <01> entry appears.
 
 6. For this one, change the Name to Oversized in Overflow and use the values shown in the image for Property, Type, Minimum value, and Maximum value.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p213_255.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p213_255.jpg)
 
 <!-- page: 214 -->
 
 Please take a moment to verify that each of the three Property User Processes matches the settings in the images below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p214_256.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p214_256.jpg)
 
 #### 3.2.7. INCLUDING REMOVED PARTICLES
 
@@ -5326,7 +5326,7 @@ To create a custom curve for this tutorial:
 
 2. From the Data Editors panel, on the Curves tab, select the Add new custom curve icon (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p215_257.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p215_257.jpg)
 
 3. From the Add new window that appears, enter the Name and Output unit (as shown).
 
@@ -5336,7 +5336,7 @@ To create a custom curve for this tutorial:
 
 <!-- page: 216 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p216_258.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p216_258.jpg)
 
 The Custom Curves window appears with the new Curve selected.
 
@@ -5352,9 +5352,9 @@ Continue defining the Curve as follows:
 
 <!-- page: 217 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p217_259.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p217_259.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p217_260.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p217_260.jpg)
 
 Expression | (cumsum(A)*(1000/3600))*OUTPUT_FREQUENCY
 
@@ -5371,7 +5371,7 @@ OK
 
 The new Total Mass In (Custom) Curve is now available in the Curves tab, under custom.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p217_261.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p217_261.jpg)
 
 Tip:
 
@@ -5413,13 +5413,13 @@ The Time Plot should now show four data sets (as shown).
 
 <!-- page: 219 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p219_262.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p219_262.jpg)
 
 The order that you add the curves affects the column order of the Table tab (shown below).
 
 5. For further optimization analysis (Part C), select the Output tab of Expressions/Variables panel (enabled in Part A), and drag and drop the same four curves (Total Mass In (Custom) for Underflow, Oversized in Overflow, Undersized in Feed and Oversized in Feed User Processes) into the Output Variables field.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p219_263.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p219_263.jpg)
 
 | Name | Value | Details |
 |---|---|---|
@@ -5454,27 +5454,27 @@ Rocky allows you to use a Table view to create Formulas in the Time Plot.
 
 Please take a moment to ensure that data in the Element row matches the column order of the screenshot. The three efficiencies will be calculated based upon this order.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p220_264.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p220_264.jpg)
 
 **1. To define each formula, click Add Formula, and then from the Add Expression window, fill in the Curve Caption and Curve Expression values as shown below.**
 
 <!-- page: 221 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p221_265.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p221_265.jpg)
 
 2. In the Add Expression window, define all three equations as shown below. Keep in mind that the column order matters, so ensure the $\mathbf { E _ { U } }$ and $\mathbf { E _ { 0 } }$ are correctly defined in the order specified.
 
 $$ E _ { U } { = } \frac { m a s s _ { U _ { U _ { U } { \it N D E R F L O W } } } } { m a s s _ { U _ { F E E D } } }\tag{3.4} $$
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p221_266.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p221_266.jpg)
 
 $$ E_{O}=\frac{m a s s_{O_{O_{O V E R F L O W}}}}{m a s s_{O_{F E E D}}}\tag{3.5} $$
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p221_267.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p221_267.jpg)
 
 $$ E { = } E _ { U } { * } E _ { O }\tag{3.6} $$
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p221_268.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p221_268.jpg)
 
 <!-- page: 222 -->
 
@@ -5516,7 +5516,7 @@ Achieving 1 (max value) on the undersized efficiency (Eu) means that every under
 
 • In this case, $\mathsf { E } _ { \mathsf { U } } = 0 . 6 9 0 7 2 5 ,$ , which means that not all of the Undersized particles passed through the screen. Looking at the 3D View, we can see that many smaller particles exited with the bigger particles in the Overflow area.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p223_269.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p223_269.jpg)
 
 • An adjustment in vibration may improve the screening efficiency, as may a screen redesign.
 
@@ -5536,7 +5536,7 @@ The first Particles Time Selection will be created for the whole domain, so this
 
 3. Change the Name to PSD_Feed and to include the entire time range, from the Domain Range drop-down list, select All.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p224_270.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p224_270.jpg)
 
 Repeat the same procedure for the Overflow Cube.
 
@@ -5546,17 +5546,17 @@ Repeat the same procedure for the Overflow Cube.
 
 3. From the Domain Range drop-down list, select All (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p224_271.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p224_271.jpg)
 
 <!-- page: 225 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p225_272.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p225_272.jpg)
 
 Please take a moment to verify that both Particles Time Selections match the settings in the images.
 
 <!-- page: 226 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p226_273.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p226_273.jpg)
 
 <!-- page: 227 -->
 
@@ -5578,7 +5578,7 @@ The results are shown below.
 
 <!-- page: 228 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p228_274.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p228_274.jpg)
 
 1. The default settings provide a plot that is difficult to analyze. To improve the analysis, click the Configure histogram icon at the top left of the Histogram window.
 
@@ -5594,7 +5594,7 @@ The cumulative PSD distribution plot is linear with the mass plotted between the
 
 <!-- page: 229 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p229_275.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p229_275.jpg)
 
 #### 3.2.13. PSD HISTOGRAM
 
@@ -5606,7 +5606,7 @@ It can also be seen that particles smaller than the screen aperture have left th
 
 <!-- page: 230 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p230_276.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p230_276.jpg)
 
 #### 3.2.14. HELP – USER MANUAL
 
@@ -5690,7 +5690,7 @@ To begin the steps for the optiSLang project creation, do the following:
 
 New Project
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p232_277.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p232_277.jpg)
 
 Guided Wizard guided project setup.
 
@@ -5700,7 +5700,7 @@ Empty Create a new project.
 
 <!-- page: 233 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p233_278.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p233_278.jpg)
 
 4. From the Select project file dialog, go to your project directory and select your Tutorial 03 project file.
 
@@ -5718,7 +5718,7 @@ Your project Schematic in optiSLang should now look like the image:
 
 <!-- page: 234 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p234_279.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p234_279.jpg)
 
 And your project directory should look similar to the image below.
 
@@ -5748,13 +5748,13 @@ You can access the Wizards panel through the optiSLang user interface, in the to
 
 <!-- page: 235 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p235_280.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p235_280.jpg)
 
 Follow the steps below to configure optimization settings.
 
 1. From the Wizards panel, drag and drop the Optimization wizard onto the Parametric solver system box in the project Schematic.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p235_281.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p235_281.jpg)
 
 The Optimization Wizard dialog box shows up to Parametrize Inputs.
 
@@ -5764,7 +5764,7 @@ optiSLang loads Rocky inputs that we defined as variables in Part A of this tuto
 
 2. Set the Range for both parameters according to the following image and click Next >:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p235_282.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p235_282.jpg)
 
 Cancel
 
@@ -5825,23 +5825,23 @@ Criteria
 
 Create new
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_283.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_283.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_284.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_284.jpg)
 
 Objective
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_285.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_285.jpg)
 
 Constraint
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_286.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_286.jpg)
 
 Limit state
 
 Instant visualizationRemove selected criteria
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_287.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_287.jpg)
 
 < Back
 
@@ -5863,7 +5863,7 @@ For this tutorial, we will define the maximum number of simulations to be proces
 
 1. Define the Maximum number of design evaluations and click Next >.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p238_288.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p238_288.jpg)
 
 2. On Additional options, you can choose to visualize the postprocessing during the optimization processing or when it finishes. For this tutorial purposes, we only need to visualize it on termination, so you might let the settings as default and click Finish.
 
@@ -5877,7 +5877,7 @@ Show postprocessing during algorithm run
 
 how Postprocessing on algorithm termination
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p239_289.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p239_289.jpg)
 
 < Back
 
@@ -5887,7 +5887,7 @@ Cancel
 
 Help
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p239_290.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p239_290.jpg)
 
 Your project Schematic should now look similar to the image below.
 
@@ -5899,7 +5899,7 @@ After passing through every section of the wizard, we are ready to run the optim
 
 1. In the top left corner of the optiSLang user interface, click the Run button to run the optimization analysis.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p240_291.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p240_291.jpg)
 
 **Note:**
 
@@ -5907,7 +5907,7 @@ For each design point evaluated, Rocky opens to set the Amplitude and Frequency 
 
 You can check the progress of your analysis in optiSLang user interface.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p240_292.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p240_292.jpg)
 
 When the algorithm finishes running the analysis, a post-processing window opens automatically. If you reopen your project, you can access the same data by double-clicking Postprocessing in the project Schematic.
 
@@ -5917,13 +5917,13 @@ By default, optiSLang shows four post-processing result panels (as shown): Histo
 
 <!-- page: 241 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p241_293.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p241_293.jpg)
 
 Each one of these panels will be detailed below.
 
 **1. History**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p241_294.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p241_294.jpg)
 
 <!-- page: 242 -->
 
@@ -5935,13 +5935,13 @@ You can click on each (design) point in the plot and see its results in the othe
 
 **2. Response values**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p242_295.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p242_295.jpg)
 
 This panel shows the resulting values of each Rocky Output Variable for the selected design point in the first panel.
 
 **3. Design parameter**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p242_296.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p242_296.jpg)
 
 <!-- page: 243 -->
 
@@ -5949,7 +5949,7 @@ This panel shows the values of Rocky Input Variables (Amplitude and Frequecy) fo
 
 **4. Criteria data**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p243_297.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p243_297.jpg)
 
 This panel shows the numerical values of the variables defined in the Criteria step of the Optimization wizard for the selected design point.
 
@@ -6051,7 +6051,7 @@ If you are unsure which version of Rocky you have, ask your IT department, or co
 
 #### 4.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p247_298.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p247_298.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -6073,11 +6073,11 @@ To start the tutorial, you have to create a new project:
 
 4. From the Rocky program, click the New Project button, or from the File menu, click New Project (Ctrl+N).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p248_299.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p248_299.jpg)
 
 #### 4.1.5. PROJECT DETAILS
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p248_300.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p248_300.jpg)
 
 The Study entity covers the first step of the simulation setup. The purpose is to define any useful information for the project.
 
@@ -6087,11 +6087,11 @@ The Study entity covers the first step of the simulation setup. The purpose is t
 
 <!-- page: 249 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p249_301.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p249_301.jpg)
 
 #### 4.1.6. PHYSICS DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p249_302.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p249_302.jpg)
 
 <!-- page: 250 -->
 
@@ -6105,13 +6105,13 @@ Lowering the softening factor may cause excessive overlaps between particles and
 
 2. From the Data Editors panel, select the Momentum sub-tab, and then set the Rolling Resistance Model and change the Numerical Softening Factor.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p250_303.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p250_303.jpg)
 
 <!-- page: 251 -->
 
 #### 4.1.7. MODULES DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p251_304.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p251_304.jpg)
 
 For the Modules step, we will be turning on the collection of some additional data.
 
@@ -6233,7 +6233,7 @@ To enable the modules for this tutorial, do the following:
 
 2. From the Data Editors panel, under Modules enable the following checkboxes:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p254_305.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p254_305.jpg)
 
 For this tutorial, we are primarily interested in the power- and energy-related data that will be collected by these Modules.
 
@@ -6251,7 +6251,7 @@ Let's start by defining what data we want for Boundary Collision Statistics:
 
 2. From the Data Editors panel, enable the Intensities checkbox (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p255_306.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p255_306.jpg)
 
 **Note:**
 
@@ -6273,7 +6273,7 @@ Normal Impact Velocity:
 
 □
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p256_307.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p256_307.jpg)
 
 Impact Energy: □
 
@@ -6287,7 +6287,7 @@ With Energy Dissipation enabled, Rocky will collect the energy dissipation value
 
 <!-- page: 257 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p257_308.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p257_308.jpg)
 
 **Note:**
 
@@ -6349,7 +6349,7 @@ c. Number of Bins
 
 <!-- page: 259 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p259_309.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_309.jpg)
 
 Repeat similar steps for the Particles Energy Spectra module:
 
@@ -6359,7 +6359,7 @@ Repeat similar steps for the Particles Energy Spectra module:
 
 <!-- page: 260 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p260_310.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p260_310.jpg)
 
 #### 4.1.12. MODULE-SPECIFIC PARAMETERS
 
@@ -6369,13 +6369,13 @@ For each item listed below, you can determine whether it will participate in the
 
 **Each wall component.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p260_311.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p260_311.jpg)
 
 **• Each particle group.**
 
 <!-- page: 261 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p261_312.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p261_312.jpg)
 
 **Note:**
 
@@ -6383,7 +6383,7 @@ Geometry and particle group setup will be covered later in this tutorial. Howeve
 
 #### 4.1.13. GEOMETRY IMPORT
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p261_313.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p261_313.jpg)
 
 <!-- page: 262 -->
 
@@ -6409,7 +6409,7 @@ After the geometry is imported, you can view the results in a 3D View window:
 
 1. Clicking and drag the Geometries entity from the Data panel to the Workspace. A new 3D View window appears showing the geometries that you imported.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p262_314.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p262_314.jpg)
 
 Because this geometry is aligned with the global Z-direction (no surfaces on the XY plane), it can be hard to see in the 3D View window if your projection is set to Orthogonal instead of perspective.
 
@@ -6421,7 +6421,7 @@ a. Select the 3D View window.
 
 b. From the Camera Visualization toolbar, click the Change projection:Default/Orthogonal button until it shows the Default (perspective) projection.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p263_315.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p263_315.jpg)
 
 Your geometry should appear clearly now.
 
@@ -6437,11 +6437,11 @@ Doing so helps you avoid any potential wear issues that can occur to triangles (
 
 If you do choose to include these triangles, Rocky will disable them by default. However, this disabling can itself lead to other wear calculation instabilities. Therefore, it is best to just avoid including these triangles in the first place.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p263_316.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p263_316.jpg)
 
 <!-- page: 264 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p264_317.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p264_317.jpg)
 
 #### 4.1.16. MOTION FRAME
 
@@ -6449,7 +6449,7 @@ For the Motion Frames step, we will create two separate Rotation motions within 
 
 <!-- page: 265 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p265_318.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p265_318.jpg)
 
 Contacts
 
@@ -6471,7 +6471,7 @@ To add a new Motion Frame, do the following:
 
 Motio
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p265_319.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p265_319.jpg)
 
 Materi
 
@@ -6495,7 +6495,7 @@ To define the first motion frame:
 
 3. Define the Stop Time, Type and Angular Acceleration (and units).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p266_320.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p266_320.jpg)
 
 Tip:
 
@@ -6511,7 +6511,7 @@ Now let's create a second motion within the same Frame:
 
 2. Define Start Time, Type and Initial Angular Velocity (and units).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p267_321.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p267_321.jpg)
 
 #### 4.1.19. MOTION FRAME
 
@@ -6523,7 +6523,7 @@ Once the Motion Frame has been created, it must be assigned to the geometry.
 
 <!-- page: 268 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p268_322.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p268_322.jpg)
 
 #### 4.1.20. MOTION PREVIEW
 
@@ -6533,7 +6533,7 @@ For this tutorial, since the geometry has a motion with displacement assigned, t
 
 2. From the Data Editors panel, click Preview. A new window will appear showing the geometry and the created Frame.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p268_323.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p268_323.jpg)
 
 **Tip:**
 
@@ -6557,7 +6557,7 @@ To enable this model, do all of the following:
 
 <!-- page: 270 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p270_324.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p270_324.jpg)
 
 Wear will start at 10 [s] because of the configuration on the Solver.
 
@@ -6567,7 +6567,7 @@ When analyzing wear, it is very important to set the geometry parameters correct
 
 <!-- page: 271 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p271_325.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p271_325.jpg)
 
 The number of triangles defines how refined the mesh will be when computing wear (and other geometry results).
 
@@ -6593,7 +6593,7 @@ Initial Geometry
 
 Well meshed geometry results in better surface wear
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p272_326.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p272_326.jpg)
 
 #### 4.1.24. CHANGE TRIANGLE SIZE
 
@@ -6605,7 +6605,7 @@ To change this value, do the following:
 
 1. Select Mill from the Data panel, and on the Data Editors, from the main Wall tab, select the Transform sub-tab and then define Triangle Size (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p273_327.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p273_327.jpg)
 
 #### 4.1.25. REFERENCE GEOMETRY
 
@@ -6621,13 +6621,13 @@ Since the original geometry will be modified by the wear model, we will create a
 
 4. Finally, from the Modules sub-tab, clear both the checkboxes.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p274_328.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p274_328.jpg)
 
 <!-- page: 275 -->
 
 #### 4.1.26. MATERIAL DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p275_329.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p275_329.jpg)
 
 For the Materials step, we will create two new Materials:
 
@@ -6653,7 +6653,7 @@ To create the new Materials, complete the following instructions:
 
 <!-- page: 276 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p276_330.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p276_330.jpg)
 
 Steel Material
 
@@ -6675,17 +6675,17 @@ Rock Material
 
 Poisson's ratio
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p276_331.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p276_331.jpg)
 
 <!-- page: 277 -->
 
 #### 4.1.27. INTERACTION BETWEEN MATERIALS
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p277_332.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p277_332.jpg)
 
 **福 MaterialsInteractions**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p277_333.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p277_333.jpg)
 
 Now let's set the interaction properties for the materials:
 
@@ -6695,9 +6695,9 @@ Now let's set the interaction properties for the materials:
 
 <!-- page: 278 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p278_334.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p278_334.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p278_335.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p278_335.jpg)
 
 3. Let the values as default for the other combinations.
 
@@ -6705,7 +6705,7 @@ Now let's set the interaction properties for the materials:
 
 #### 4.1.28. PARTICLE GROUP DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p279_336.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p279_336.jpg)
 
 For the Particles step, we will create two new sphere-shaped particle groups with some added rolling resistance. These will represent the ore and grinding media.
 
@@ -6721,19 +6721,19 @@ To create the Rock particle group, do the following:
 
 4. From the Movement sub-tab, define Rolling Resistance.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p280_337.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p280_337.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p280_338.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p280_338.jpg)
 
 +×
 
 <!-- page: 281 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p281_339.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p281_339.jpg)
 
 5. To visualize the newly created particle, the click the View button. A new Particles Details window will appear showing the particle geometry.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p281_340.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p281_340.jpg)
 
 For the Steel Particles, do the following:
 
@@ -6747,7 +6747,7 @@ a. On the main Particle tab, define the Name and Material.
 
 b. From the Size sub-tab, define Size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p282_341.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p282_341.jpg)
 
 c. From the Movement sub-tab, define Rolling Resistance.
 
@@ -6755,15 +6755,15 @@ c. From the Movement sub-tab, define Rolling Resistance.
 
 Particle Layers are Built Around Seed Coordinate
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p283_342.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p283_342.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p283_343.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p283_343.jpg)
 
 #### 4.1.29. PARTICLE INLET – VOLUMETRIC INLET
 
 For the Inlets and Outlets step, we will create a Volumetric Inlet, which enables us to fill a spherical region with closely packed particles into the simulation all at one time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p283_344.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p283_344.jpg)
 
 When compared with the traditional Particle Inlet method, using Volumetric Inlet has the primary benefit of ensuring that the particle bed will already be formed in the mill at the start of the simulation.
 
@@ -6781,21 +6781,21 @@ When defining a Volumetric Inlet, it is important to understand the following co
 
 • The limits may also include the walls of one or more Geometries within your simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p284_345.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p284_345.jpg)
 
 Seed Coordinate Location and Boundary Box Dimensions Specified
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p284_346.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p284_346.jpg)
 
 Particles Layers Build Around Seed Coordinate within Box and According to Mass Defined (0.0 s)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p284_347.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p284_347.jpg)
 
 Particles Immediately Respond to Simulation Criteria (Gravity, Geometry Bounds, etc.) (1.5 s)
 
 <!-- page: 285 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p285_348.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p285_348.jpg)
 
 #### 4.1.30. INLET DEFINITION
 
@@ -6807,7 +6807,7 @@ For this tutorial, we'll create a Volumetric Inlet constrained only by the mill 
 
 Create Particle Inlet
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p285_349.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p285_349.jpg)
 
 Create Particle Custom Inlet
 
@@ -6825,7 +6825,7 @@ A new entry will be created under Inlets and Outlets.
 
 3. For each row, select the Particle group name from the drop down list and then define the Mass in t.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p286_350.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p286_350.jpg)
 
 From the Region sub-tab, do the following:
 
@@ -6837,7 +6837,7 @@ From the Region sub-tab, do the following:
 
 <!-- page: 287 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p287_351.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p287_351.jpg)
 
 **Tip:**
 
@@ -6845,13 +6845,13 @@ You can visualize the Seed Point (blue dot) and geometry bounds (white box) in a
 
 <!-- page: 288 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p288_352.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p288_352.jpg)
 
 <!-- page: 289 -->
 
 #### 4.1.31. CONTACTS COLLECTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p289_353.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p289_353.jpg)
 
 A Contact in Rocky refers to a specific location on a geometry or particle that has experienced a collision with another particle during the simulation.
 
@@ -6865,7 +6865,7 @@ For this tutorial, we will enable the collection of the Contacts data so that we
 
 <!-- page: 290 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p290_354.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p290_354.jpg)
 
 #### 4.1.32. DOMAIN SETTINGS – PERIODIC
 
@@ -6877,7 +6877,7 @@ For the Domain Settings step, we will define a Cartesian Periodic Domain to recy
 
 • These domain settings would not work for the mill slice as all particles would quickly be eliminated through the open ends of the geometry (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p290_355.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p290_355.jpg)
 
 Geometry Limits (Default)
 
@@ -6889,13 +6889,13 @@ To do this, we will define a Cartesian Periodic Domain at the extreme ends of th
 
 By doing so, any particles that leave one side of the mill slice are introduced back into the simulation from the other side (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p291_356.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p291_356.jpg)
 
 To define this domain, do to the following:
 
 <!-- page: 292 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p292_357.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p292_357.jpg)
 
 1. From the Data panel, click Domain Settings.
 
@@ -6964,7 +6964,7 @@ Time Interval
 
 Solver Curves Frequency
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p294_358.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p294_358.jpg)
 
 Every 1 interval(s)
 
@@ -6998,13 +6998,13 @@ For this tutorial, CPU will be faster due to the low particle count.
 
 <!-- page: 295 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p295_359.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p295_359.jpg)
 
 Once you click Start, the Simulation Summary window will be displayed.
 
 <!-- page: 296 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p296_360.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p296_360.jpg)
 
 Once initialization is complete, this screen will close automatically and Rocky will process your simulation.
 
@@ -7018,7 +7018,7 @@ Click the Refresh button (or use the Auto Refresh checkbox) to see the results i
 
 <!-- page: 297 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p297_361.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p297_361.jpg)
 
 Particle states can be viewed in real time as the simulation progresses.
 
@@ -7044,7 +7044,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 298 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p298_362.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p298_362.jpg)
 
 #### 4.1.36. CONCLUSION
 
@@ -7146,7 +7146,7 @@ After processing is complete, the geometry surface will appear to be worn away d
 
 Comparing the profiles of the worn geometry with the reference geometry you duplicated in Part A (as shown) can help you better identify what changed.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_363.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_363.jpg)
 
 **Tip:**
 
@@ -7166,19 +7166,19 @@ For example, to identify the regions in which the surface wear was most severe, 
 
 2. From the Data Editors panel, select the Properties tab and then from the upper right corner, click the Add new custom property button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p301_364.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p301_364.jpg)
 
 3. From the Add new dialog, define the Name and Output unit; from the Inputs box, enable the checkboxes for Displacement : X and Displacement : Y; and then click OK.
 
 <!-- page: 302 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p302_365.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p302_365.jpg)
 
 **4. From the Custom Property dialog, enter the Expression (as shown), and then click OK.**
 
 <!-- page: 303 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p303_366.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p303_366.jpg)
 
 Expression | sqrt(A*A+B*B)
 
@@ -7193,7 +7193,7 @@ OK
 
 5. From the Properties tab for the Mill geometry, drag-and-drop the newly created Radial Displacement (Custom) property onto the 3D View.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p303_367.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p303_367.jpg)
 
 **Tip:**
 
@@ -7247,19 +7247,19 @@ You can also analyze the Radial Displacement on a cut plane of the liner profile
 
 3. From the Data Editors panel, on the main Plane tab, define the Plane Origin and Orientation | Angle and Vector (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p306_368.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p306_368.jpg)
 
 4. From the Coloring tab, expand the Edges section, and then define the Property and Width values (as shown).
 
 <!-- page: 307 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p307_369.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p307_369.jpg)
 
 You can view the results in a 3D View window (as shown).
 
 <!-- page: 308 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p308_370.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p308_370.jpg)
 
 **Tip:**
 
@@ -7275,11 +7275,11 @@ One final way you can analyze your worn geometry is by exporting it out of Rocky
 
 <!-- page: 309 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p309_371.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p309_371.jpg)
 
 3. From the Select output unit dialog, define the Output Unit (as shown), and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p309_372.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p309_372.jpg)
 
 4. From the Select target STL file dialog, enter a File name and choose a location to save your file, and then click Save.
 
@@ -7287,7 +7287,7 @@ You can now open your saved .stl file in a CAD program, such as Ansys SpaceClaim
 
 <!-- page: 310 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_373.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_373.jpg)
 
 #### 4.2.7. POST PROCESSING – PARTICLES TRAJECTORY
 
@@ -7301,19 +7301,19 @@ To analyze the path of the particles, follow these steps:
 
 <!-- page: 311 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p311_374.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p311_374.jpg)
 
 4. Set the value for the Starting Timestep by doing the following:
 
 a. From the Time toolbar, select the Output from which you want to begin particle trajectories (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p311_375.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p311_375.jpg)
 
 b. From the Particle Trajectory tab, click the Update Particles Selection button.
 
 The Timestep you choose now appears in the Starting Timestep field (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p311_376.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p311_376.jpg)
 
 Number of Timesteps: Defines how many future timesteps for which you want to track the particles. The higher the value, the longer the trajectory will be.
 
@@ -7327,7 +7327,7 @@ Now to visualize the trajectories, we'll show them in a 3D View:
 
 1. From the Data panel under User Processes, right-click Particles Trajectory <01>, point to Show in new, and then click 3D View.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p312_377.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p312_377.jpg)
 
 The default view that appears is not ideal for viewing trajectories for the following reasons:
 
@@ -7345,13 +7345,13 @@ Note that even if you hid Particles on your first 3D View, you will have to repe
 
 <!-- page: 313 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p313_378.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p313_378.jpg)
 
 3. To change the background color, right-click on the 3D View, point to Background color, and then click White.
 
 4. To change the font color, right-click on the 3D View, point to Font color, and then click Black.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p313_379.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p313_379.jpg)
 
 #### 4.2.8. EULERIAN STATISTICS
 
@@ -7361,7 +7361,7 @@ By using the Eulerian Statistics User Process, discrete Properties can be conver
 
 Eulerian Statistics can only be created for a Cube or a Cylinder User Process.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p314_380.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p314_380.jpg)
 
 #### 4.2.9. USER PROCESS – CYLINDER
 
@@ -7375,7 +7375,7 @@ The Cylinder (and Cube) User Processes can be manually changed using the 3D view
 
 <!-- page: 315 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p315_381.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p315_381.jpg)
 
 #### 4.2.10. EULERIAN STATISTICS
 
@@ -7385,11 +7385,11 @@ The Cylinder (and Cube) User Processes can be manually changed using the 3D view
 
 <!-- page: 316 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p316_382.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p316_382.jpg)
 
 This will discretize the Cylinder into 36 circular sectors, each one divided in 20 bins in the radial direction. A single bin is defined in the axial direction, as shown on the following slide.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p316_383.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p316_383.jpg)
 
 **Note:**
 
@@ -7425,7 +7425,7 @@ Structured Partitions
 
 Boundary
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p317_384.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p317_384.jpg)
 
 Property
 
@@ -7439,7 +7439,7 @@ Edges
 
 <!-- page: 318 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p318_385.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p318_385.jpg)
 
 **Note:**
 
@@ -7455,9 +7455,9 @@ To better visualize the data, you can adjust the limits of the color scale.
 
 <!-- page: 319 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p319_386.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p319_386.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p319_387.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p319_387.jpg)
 
 To see a continuous display of the plotted Properties, you can also enable Shown on Node? option.
 
@@ -7467,9 +7467,9 @@ To see a continuous display of the plotted Properties, you can also enable Shown
 
 **2. Under Faces, enable the Show on Node? checkbox (as shown).**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p320_388.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p320_388.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p320_389.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p320_389.jpg)
 
 <!-- page: 321 -->
 
@@ -7535,7 +7535,7 @@ For further information on any topic presented, we suggest searching the User Ma
 
 To access this manual, from the main Toolbar click Help, point to Manuals, and then click User Manual.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p323_390.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p323_390.jpg)
 
 #### 4.2.14. CONCLUSION
 
@@ -7645,7 +7645,7 @@ To demonstrate how to evaluate breakage rate using an Energy Spectra curve, cons
 
 <!-- page: 326 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p326_391.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p326_391.jpg)
 
 The blue dashed line defines the minimum specific energy for a certain particle to break.
 
@@ -7701,7 +7701,7 @@ To plot the curves, follow these steps:
 
 4. Change the axis display option by right-clicking the grid and then under Axes Layout, choosing By Quantity.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p328_392.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p328_392.jpg)
 
 1. Right-click in the plot area and then select Settings.
 
@@ -7715,13 +7715,13 @@ To plot the curves, follow these steps:
 
 <!-- page: 329 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p329_393.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p329_393.jpg)
 
 The resulting plot is shown on the next slide.
 
 <!-- page: 330 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p330_394.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p330_394.jpg)
 
 #### 4.3.7. CONTACTS ENERGY SPECTRA
 
@@ -7731,7 +7731,7 @@ Repeat this same procedure to show Energy : Impact values:
 
 <!-- page: 331 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p331_395.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p331_395.jpg)
 
 **Note:**
 
@@ -7741,7 +7741,7 @@ The Logarithmic Scale is enabled only for the horizontal axis in the plots shown
 
 Add lines to your points by right-clicking a point on the plot and then choosing the Edit option. From the Edit Curves dialog that appears, choose the line options you want under Pen Style. Here, Solid Line is selected for both Curves.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p331_396.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p331_396.jpg)
 
 2. Also under Energy : Impact, create a new Cross Plot of the Rate : Impact between Rock Particles and Mill (only). (Resulting plot shown.)
 
@@ -7789,11 +7789,11 @@ For this tutorial, we will use Output Variables to compute the terms of these eq
 
 <!-- page: 333 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p333_397.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_397.jpg)
 
 2. From the Expressions/Variables panel, select the Output tab (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p333_398.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_398.jpg)
 
 #### 4.3.9. ENERGY BALANCE – SUPPLIED POWER
 
@@ -7809,15 +7809,15 @@ This Curve is available only if the Intensities checkbox is enabled on the Bound
 
 3. From the Output tab, select the newly added Power entry, and then click the Edit button (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p333_399.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_399.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p333_400.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_400.jpg)
 
 <!-- page: 334 -->
 
 4. From the Edit Properties dialog, enter the Name and Domain Range (as shown), and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p334_401.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p334_401.jpg)
 
 The power supplied by the mill during the last timestep is shown in the Output tab.
 
@@ -7851,13 +7851,13 @@ To calculate the mechanical energy balance, follow these steps:
 
 <!-- page: 335 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p335_402.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p335_402.jpg)
 
 **3. From the Add new dialog, define the Name and Output Unit, and then click OK (as shown).**
 
 <!-- page: 336 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_403.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_403.jpg)
 
 4. From the Custom Curves dialog, enter the Expression, and then click OK (as shown).
 
@@ -7867,7 +7867,7 @@ Select Element
 
 Power (Mechanical Energy)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p337_404.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p337_404.jpg)
 
 Expression A/OUTPUT_FREQUENCY
 
@@ -7958,13 +7958,13 @@ First, to calculate $P _ { d i s s i p a t e d }$ using Energy : Dissipation (be
 
 1. From the Data panel, select Particles, and from the Data Editors panel, select the Curves tab and click the Add new custom curve button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p339_405.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p339_405.jpg)
 
 2. From the Add new dialog, define the Name and the Output Unit, and then under Inputs, enable all the Energy : Dissipation Curves between pairs (as shown), and then click OK.
 
 <!-- page: 340 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p340_406.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p340_406.jpg)
 
 **Tip:**
 
@@ -7980,7 +7980,7 @@ Dissipated Power (pairs of groups)
 
 Power (Mechanical Energy)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p341_407.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p341_407.jpg)
 
 Expression | (A+B+C+D+E)/OUTPUT_FREQUENCY
 
@@ -8007,7 +8007,7 @@ OK
 
 <!-- page: 342 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p342_408.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p342_408.jpg)
 
 The Dissipated Power during the last timestep is shown on the Output tab.
 
@@ -8046,7 +8046,7 @@ Follow the steps below to compare the dissipated power obtained by the Energy Sp
 
 2. From the Edit Properties dialog box, set Operation on Curve and Domain Range (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p343_409.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p343_409.jpg)
 
 3. For the Particles entity, from the Data Editors panel, select the Curves tab.
 
@@ -8112,7 +8112,7 @@ For further information on any topic presented, we suggest searching the User Ma
 
 To access this manual, from the main Toolbar click Help, point to Manuals, and then click User Manual.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p345_410.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p345_410.jpg)
 
 #### 4.3.14. CONCLUSION
 
@@ -8188,7 +8188,7 @@ If you are unsure which version of Rocky you have, ask your IT department, or co
 
 #### 5.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p348_411.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p348_411.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -8232,13 +8232,13 @@ To start the tutorial, let's create a new project:
 
 4. From the Rocky program, click the New Project button, or from the File menu, click New Project (Ctrl+N).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p349_412.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p349_412.jpg)
 
 <!-- page: 350 -->
 
 #### 5.1.6. PROJECT DETAILS
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p350_413.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p350_413.jpg)
 
 The Study entity covers the first step of the simulation setup. The purpose is to define any useful information for the project.
 
@@ -8248,7 +8248,7 @@ The Study entity covers the first step of the simulation setup. The purpose is t
 
 <!-- page: 351 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p351_414.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p351_414.jpg)
 
 Data Editors
 
@@ -8280,7 +8280,7 @@ Upscaling
 
 #### 5.1.7. PHYSICS DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p352_415.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p352_415.jpg)
 
 For the Physics step, from the Gravity tab, you are able to define the gravity components and the time during which gravity is applied during the simulation.
 
@@ -8345,13 +8345,13 @@ The next step is to define a geometry Surface from which to release particles in
 
 3. From the Data Editors panel, on the Circular Surface sub-tab, define the Center Coordinates and Max Radius.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p355_416.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p355_416.jpg)
 
 <!-- page: 356 -->
 
 #### 5.1.10. BOUNDARY MOVEMENT
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p356_417.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p356_417.jpg)
 
 For this test, the drop weight is raised to a prescribed height and then dropped.
 
@@ -8371,7 +8371,7 @@ The current (i.e., instantaneous) orientation is represented in the Motion Previ
 
 <!-- page: 357 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p357_418.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p357_418.jpg)
 
 In this version of Rocky, all Frames use only an implicit local reference, which uses the current orientation of the selected Frame to define the next movement.
 
@@ -8381,11 +8381,11 @@ Let's look at an example.
 
 #### 5.1.12. MOTION FRAME – EXAMPLE 1
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p357_419.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p357_419.jpg)
 
 <!-- page: 358 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p358_420.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p358_420.jpg)
 
 In this next example, the Motion Frame is oriented so that the y axis points upwards.
 
@@ -8409,7 +8409,7 @@ With the Free Body Motion set to the y direction and the minimum limit in the y 
 
 <!-- page: 359 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p359_421.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p359_421.jpg)
 
 #### 5.1.14. MOTION FRAME – EXAMPLE 3
 
@@ -8419,13 +8419,13 @@ If the minimum y limit is still set to -0.3 m and the maximum y limit is set to 
 
 <!-- page: 360 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_422.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_422.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_423.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_423.jpg)
 
 #### 5.1.15. MOTION FRAME
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_424.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_424.jpg)
 
 To define a Motion Frame, do the following:
 
@@ -8433,7 +8433,7 @@ To define a Motion Frame, do the following:
 
 Motion Frames
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_425.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_425.jpg)
 
 Create Motion Frame
 
@@ -8457,15 +8457,15 @@ Now we'll define the motion for this frame:
 
 <!-- page: 362 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_426.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_426.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_427.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_427.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_428.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_428.jpg)
 
 Data Editors
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_429.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_429.jpg)
 
 三 Frame
 
@@ -8521,7 +8521,7 @@ Once the Motion Frame has been created, it must be assigned to the geometry.
 
 2. From the Data Editors panel, on the Wall tab, and then select Drop Weight Motion from the Motion Frame drop-down list.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p363_430.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p363_430.jpg)
 
 **Note:**
 
@@ -8535,7 +8535,7 @@ Once the Free Body Motion is enabled, the mass properties of the moving boundary
 
 <!-- page: 364 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p364_431.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p364_431.jpg)
 
 **Tip:**
 
@@ -8547,7 +8547,7 @@ The drop weight will be raised to a prescribed height, according to the experime
 
 <!-- page: 365 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p365_432.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p365_432.jpg)
 
 #### 5.1.17. MOTION PREVIEW
 
@@ -8555,7 +8555,7 @@ To visualize the newly created Frame, from the Data panel click Motion Frames an
 
 <!-- page: 366 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p366_433.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p366_433.jpg)
 
 **Tip:**
 
@@ -8571,17 +8571,17 @@ For the Materials step, only two materials will be used: one for all geometry pa
 
 <!-- page: 367 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p367_434.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p367_434.jpg)
 
 **2. For Default Particles, change only the Young's Modulus.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p367_435.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p367_435.jpg)
 
 <!-- page: 368 -->
 
 #### 5.1.19. INTERACTION BETWEEN MATERIALS
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p368_436.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p368_436.jpg)
 
 Now let's check the interaction properties for the materials:
 
@@ -8593,17 +8593,17 @@ Now let's check the interaction properties for the materials:
 
 <!-- page: 369 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_437.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_437.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_438.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_438.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_439.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_439.jpg)
 
 **DATA EDITORS**
 
 □ ×
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_440.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_440.jpg)
 
 H Materials Interactions
 
@@ -8645,7 +8645,7 @@ V
 
 **DATA EDITORS**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_441.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_441.jpg)
 
 Materials Interactions
 
@@ -8683,7 +8683,7 @@ Restitution Coefficient
 
 #### 5.1.20. PARTICLE GROUP DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p370_442.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p370_442.jpg)
 
 For the Particles step, we will create a new (rock-like) polyhedron-shaped particle group and will define the Ab-T10 breakage parameters for it.
 
@@ -8691,7 +8691,7 @@ For the Particles step, we will create a new (rock-like) polyhedron-shaped parti
 
 <!-- page: 371 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p371_443.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p371_443.jpg)
 
 A new particle group is created under Particles.
 
@@ -8701,15 +8701,15 @@ A new particle group is created under Particles.
 
 4. From the Size sub-tab, define Size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p371_444.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p371_444.jpg)
 
 5. From the Shape sub-tab, define the Superquadric Degree.
 
 <!-- page: 372 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p372_445.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p372_445.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p372_446.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p372_446.jpg)
 
 6. To visualize the newly created particle, click View, next to the particle name.
 
@@ -8755,7 +8755,7 @@ Criteria
 
 Fragments
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p373_447.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p373_447.jpg)
 
 **• Limits:**
 
@@ -8777,17 +8777,17 @@ To define the breakage model for the Particle <01> group, do the following:
 
 2. From the Criteria sub-sub-tab, define Reference Minimum Specific Energy and Selection Function Coefficient.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p374_448.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p374_448.jpg)
 
 3. From the Fragments sub-sub-tab, define the Minimum Absolute Size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p374_449.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p374_449.jpg)
 
 <!-- page: 375 -->
 
 #### 5.1.23. MASS FLOW DEFINITION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p375_450.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p375_450.jpg)
 
 For the Inlets and Outlets step, we will create a Particle Inlet and then set our inlet as the location from which we want particles to enter the simulation.
 
@@ -8795,7 +8795,7 @@ For the Inlets and Outlets step, we will create a Particle Inlet and then set ou
 
 <!-- page: 376 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p376_451.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p376_451.jpg)
 
 A new entry is created under Inlets and Outlets.
 
@@ -8807,7 +8807,7 @@ A new entry is created under Inlets and Outlets.
 
 5. From the Particle column, select Particle <01> from the drop-down list and then define the Mass Flow Rate in t/h.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p376_452.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p376_452.jpg)
 
 | Particle | Mass Flow Rate | Temperature |
 |---|---|---|
@@ -8822,7 +8822,7 @@ For this simulation, the small Mass Flow Rate combined with the small injection 
 
 6. From the Time sub-tab, enter the Stop time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p377_453.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p377_453.jpg)
 
 #### 5.1.24. SOLVER DEFINITION
 
@@ -8914,7 +8914,7 @@ Release Particles without Overlap Check
 
 Overlap Particles Delay
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p379_454.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p379_454.jpg)
 
 0.025
 
@@ -8936,7 +8936,7 @@ Once initialization is complete, this screen will close automatically and Rocky 
 
 <!-- page: 380 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p380_455.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p380_455.jpg)
 
 **Tip:**
 
@@ -8956,7 +8956,7 @@ Hide or make Transparent the wall geometry to better visualize the particle.
 
 <!-- page: 381 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p381_456.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p381_456.jpg)
 
 The speed of the simulation depends on various factors such as:
 
@@ -8980,7 +8980,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 382 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p382_457.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p382_457.jpg)
 
 #### 5.1.28. CONCLUSION
 
@@ -9068,7 +9068,7 @@ To evaluate the fragments' Particle Size Distribution (PSD), a Histogram will be
 
 4. From the Configure Histogram dialog, change the parameters and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p384_458.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p384_458.jpg)
 
 <!-- page: 385 -->
 
@@ -9078,7 +9078,7 @@ The resulting histogram is displayed below.
 
 These values correspond to the last output time (1 s).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p385_459.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_459.jpg)
 
 #### 5.2.5. BROKEN PARTICLES
 
@@ -9088,7 +9088,7 @@ The number of resulting fragments can be evaluated using a Time Plot and creatin
 
 2. From the Data panel, select Particles and then from the Data Editors panel, from the Curves tab drag and drop Fragments Count within the plot. Results are shown.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p385_460.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_460.jpg)
 
 <!-- page: 386 -->
 
@@ -9106,15 +9106,15 @@ Lastly, we will use a Multi Time Plot to evaluate both the velocity and the disp
 
 The resulting plots are shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p386_461.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p386_461.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p386_462.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p386_462.jpg)
 
 You can open a 3D View to better understand the resulting Multi Time Plot.
 
 <!-- page: 387 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p387_463.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p387_463.jpg)
 
 Note how the distance L corresponds to the difference between the Free Body Motion Limits and the final dropweight position.
 
@@ -9130,7 +9130,7 @@ To access this manual, from the main Toolbar click Help, point to Manuals, and t
 
 <!-- page: 388 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p388_464.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p388_464.jpg)
 
 #### 5.2.8. CONCLUSION
 
@@ -9202,7 +9202,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 6.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p390_465.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p390_465.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -9264,7 +9264,7 @@ Refer to Tutorial 04 – SAG Mill | Part A: Project Setup and Processing for fur
 
 #### 6.1.6. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p392_466.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p392_466.jpg)
 
 Besides importing the HPGR components, a Feed Conveyor will be added to this tutorial, which will come from a Conveyor Template included by default within Rocky.
 
@@ -9292,13 +9292,13 @@ The Feed Conveyor can input the particles if you associate an inlet to it, so yo
 
 <!-- page: 393 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p393_467.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p393_467.jpg)
 
 <!-- page: 394 -->
 
 #### 6.1.8. BOUNDARY MOVEMENT
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p394_468.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p394_468.jpg)
 
 For the Motion Frames step, we will create three separate Motion Frames: one each for the HPGR rolls, and one for the deflector plate.
 
@@ -9466,7 +9466,7 @@ With a 3D View opened, your Data and Workspace should look similar to the image 
 
 <!-- page: 398 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p398_469.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p398_469.jpg)
 
 #### 6.1.15. SOLVER DEFINITION
 
@@ -9501,7 +9501,7 @@ The Simulation Summary window will be displayed, and then processing begins.
 
 <!-- page: 400 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p400_470.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p400_470.jpg)
 
 Tip:
 
@@ -9595,7 +9595,7 @@ As particles pass through the rolls of the HPGR, they break into fragments.
 
 By creating a Cube User Process under the rolls, we can collect these fragments and then analyze them by size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p402_471.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p402_471.jpg)
 
 1. To start this first analysis, use the information in the table that follows.
 
@@ -9637,7 +9637,7 @@ Note that more than 50% of the particle mass accounted for within the Cube is of
 
 <!-- page: 404 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p404_472.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p404_472.jpg)
 
 #### 6.2.5. DISPLACEMENT
 
@@ -9674,7 +9674,7 @@ The results should show only the triangles of the deflector surface that had dis
 
 <!-- page: 405 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p405_473.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p405_473.jpg)
 
 Tip:
 
@@ -9698,7 +9698,7 @@ The resulting plot should look similar to the one below.
 
 <!-- page: 406 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p406_474.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p406_474.jpg)
 
 #### 6.2.7. COLOR MAP OF SHEAR WEAR
 
@@ -9723,7 +9723,7 @@ The color map should look similar to the image below.
 
 <!-- page: 407 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_475.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_475.jpg)
 
 You can use the Time slider to see how shear intensity changes over time.
 
@@ -9747,7 +9747,7 @@ The results should look similar to the plot below.
 
 This is a useful way to compare the results with real data and to calibrate the material properties correctly.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p408_476.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p408_476.jpg)
 
 #### 6.2.9. CONCLUSION
 
@@ -9817,7 +9817,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 7.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p410_477.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p410_477.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -9872,7 +9872,7 @@ Also for the Physics step, we will be enabling both the Thermal Model and a Cond
 
 <!-- page: 412 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_478.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_478.jpg)
 
 • Adding a conduction correction model helps to avoid over-predictions on the contact area in these cases.
 
@@ -9882,19 +9882,19 @@ For more information about these models and when to apply them, refer to the The
 
 1. From the Thermal sub-tab, mark the Enable Thermal checkbox, and then define the Conduction Correction Model (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_479.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_479.jpg)
 
 #### 7.1.6. PROJECT SETUP
 
 For the Geometries step, we will import the following 7 files in .stl format.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_480.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_480.jpg)
 
 Ball.stl
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_481.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_481.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_482.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_482.jpg)
 
 Lid.stl
 
@@ -9902,7 +9902,7 @@ Short Screw.stl
 
 Central Shaft.stl
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_483.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_483.jpg)
 
 Valve.stl
 
@@ -9938,7 +9938,7 @@ For this case, three separate Rotations will be created:
 
 <!-- page: 414 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p414_484.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p414_484.jpg)
 
 #### 7.1.8. MOTION FRAME
 
@@ -10015,7 +10015,7 @@ A new Motion Preview window appears.
 
 For this tutorial, since the geometries have motions with displacement assigned (Keep in Place is Disabled), the movement can be previewed using the Motion Preview window.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p416_485.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p416_485.jpg)
 
 **Tip:**
 
@@ -10037,7 +10037,7 @@ In order to evaluate the heating of the Particles that come into contact with th
 
 2. From the Data Editors panel, select the Wall tab, and then from the Thermal sub-tab, define Thermal Boundary Type and Temperature (and unit).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p417_486.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p417_486.jpg)
 
 #### 7.1.11. MATERIAL DEFINITION
 
@@ -10090,9 +10090,9 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 419 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p419_487.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p419_487.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p419_488.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p419_488.jpg)
 
 #### 7.1.14. SIMULATE PROJECT
 
@@ -10127,7 +10127,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 421 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p421_489.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p421_489.jpg)
 
 Tip:
 
@@ -10225,7 +10225,7 @@ For this tutorial, we will use the Fit menu (shown in yellow) and mouse to chang
 
 <!-- page: 424 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p424_490.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_490.jpg)
 
 Let's start by making the Full View preset.
 
@@ -10235,11 +10235,11 @@ Let's start by making the Full View preset.
 
 a. With the new window selected, ensure the Change projection button is set to Orthogonal (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p424_491.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_491.jpg)
 
 Change projection: Default
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p424_492.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_492.jpg)
 
 Change projection: Orthogonal
 
@@ -10257,7 +10257,7 @@ f. Use your mouse's right button to drag the geometry towards the right side of 
 
 The results are shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p425_493.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p425_493.jpg)
 
 3. With your new view changed (as shown), from the Custom Presets toolbar, click the Add preset button (green plus) (as shown).
 
@@ -10281,7 +10281,7 @@ Full View
 
 Select a Preset
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p425_494.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p425_494.jpg)
 
 FullView
 
@@ -10295,13 +10295,13 @@ Now, let's create the Shaft View preset:
 
 3. Use your mouse's right button to drag the geometry towards the right side of the window, leaving an empty area on the left (results shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p426_495.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p426_495.jpg)
 
 4. From the Custom Presets toolbar, click the Add preset button (green plus).
 
 5. From the Create new preset dialog, enter the name (as shown) and click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p426_496.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p426_496.jpg)
 
 Finally, let's create the Valve view preset:
 
@@ -10315,13 +10315,13 @@ Finally, let's create the Valve view preset:
 
 4. Use your mouse's right button to drag the geometry up until the valve is fully in view and only the bottom third of the tank is visible. (Results shown.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p427_497.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p427_497.jpg)
 
 5. From the Custom Presets toolbar, click the Add preset button (green plus).
 
 6. From the Create new preset dialog, enter the name (as shown) and click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p427_498.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p427_498.jpg)
 
 Next, create two more 3D View windows (Ctrl+D) and apply the other two presets to those.
 
@@ -10329,7 +10329,7 @@ You should now have three separate windows, each with a different preset view (a
 
 <!-- page: 428 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p428_499.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p428_499.jpg)
 
 Now that these views and windows are set up exactly the way we want, let's export that setup criteria so that we can re-use it in a similar project later.
 
@@ -10355,11 +10355,11 @@ Before we start, let's organize the windows on our Workspace.
 
 <!-- page: 429 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p429_500.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p429_500.jpg)
 
 2. From the Windows panel, use the checkboxes to disable all but the 3D View windows (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p429_501.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p429_501.jpg)
 
 3. From the Window menu, select Tile 2 Columns (as shown).
 
@@ -10381,7 +10381,7 @@ Before we start, let's organize the windows on our Workspace.
 |  | Tile 4 Columns |  |  |
 |  | Save image |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p430_502.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p430_502.jpg)
 
 Your Workspace should now contain only neatly organized 3D View windows.
 
@@ -10389,13 +10389,13 @@ Your Workspace should now contain only neatly organized 3D View windows.
 
 <!-- page: 431 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p431_503.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p431_503.jpg)
 
 2. From the Save project context dialog, choose a location and enter a File name for the.rocky_template file, and then click Save.
 
 The Finished exporting context window appears, confirming the items exported (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p431_504.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p431_504.jpg)
 
 When you are ready to re-use this setup information, open a similar project, and then from the File menu, point to Import project context, click From file, navigate to and select the .rocky_template file you want, and then click Open.
 
@@ -10413,7 +10413,7 @@ For the next analysis, let's use the Full View preset with transparent geometrie
 
 3. From the Data Editors panel, select the Colorings tab, and then enable the Transparency checkbox (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p432_505.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p432_505.jpg)
 
 #### 7.2.7. EVALUATING PARTICLE TEMPERATURE
 
@@ -10421,7 +10421,7 @@ We can analyze properties data like temperature by coloring simulation component
 
 <!-- page: 433 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p433_506.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p433_506.jpg)
 
 1. From the Data panel, select Particles and then from the Data Editors panel, select the Properties tab.
 
@@ -10439,19 +10439,19 @@ We can analyze properties data like temperature by coloring simulation component
 
 2. In the Color-scale dialog that appears, a predefined Color-scale can be selected or a custom one created by moving and/or changing the color of the dots. For this tutorial, click the ... button and select the blue-to-red color scale (as shown), and then click OK.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p434_507.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p434_507.jpg)
 
 3. Back on the Coloring tab, the Limits options can be set manually by selecting User Defined from the drop down list. For this tutorial, define the Limits values and the Color-scale unit (as shown).
 
 <!-- page: 435 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p435_508.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p435_508.jpg)
 
 #### 7.2.9. EVALUATING PARTICLE TEMPERATURE
 
 Use the Time toolbar to display the Temperature at different Output times.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p435_509.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p435_509.jpg)
 
 #### 7.2.10.TIME PLOT
 
@@ -10476,7 +10476,7 @@ The Temperature property can also be used in plot to analyze the uniformity of t
 
 From the Select The Statistics to Plot dialog box, clear any other checkbox that is possible enabled.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p436_510.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p436_510.jpg)
 
 The results are shown below.
 
@@ -10490,7 +10490,7 @@ For this tutorial, two Particles will be located when motion starts and then the
 
 <!-- page: 437 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p437_511.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p437_511.jpg)
 
 To find the two particles you will use:
 
@@ -10508,15 +10508,15 @@ To find the two particles you will use:
 
 <!-- page: 438 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p438_512.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p438_512.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p438_513.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p438_513.jpg)
 
 7. With the Valve view window selected, repeat this process to create another Cell Inspector User Process identifying a particle at the bottom of the Cone (i.e., ID 334). Change the Name of this process to Bottom of Cone.
 
 <!-- page: 439 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p439_514.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p439_514.jpg)
 
 8. From the Properties sub-tab, clear the Hide unchecked items checkbox (as shown).
 
@@ -10524,7 +10524,7 @@ To find the two particles you will use:
 
 <!-- page: 440 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p440_515.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p440_515.jpg)
 
 10. From the Data panel, under User Processes, select the Top-center of Cone inspector.
 
@@ -10544,7 +10544,7 @@ Up until 4 seconds, the particle at the bottom of the cone experienced heating d
 
 <!-- page: 441 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p441_516.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p441_516.jpg)
 
 — Cell:Temperature (Conical Dryer - Bottom of Cone) — Cell:Temperature (Conical Dryer - Top-center of Cone)
 
@@ -10614,7 +10614,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 8.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p444_517.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p444_517.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -10674,23 +10674,23 @@ With Intensities enabled, Rocky will collect the average dissipation and impact 
 
 For the Geometries step, we will import the following six separate geometry files in .stl format, disable the Feed Hopper geometry during initial particle release, and then add a surface (to associate with an inlet) to release particles into the domain.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_518.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_518.jpg)
 
 Concave.stl
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_519.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_519.jpg)
 
 Feed Hopper.stl
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_520.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_520.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_521.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_521.jpg)
 
 housing.stl Mantle Cone.stl
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_522.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_522.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p445_523.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_523.jpg)
 
 Mantle Shaft.stl Transmission Axis.stl
 
@@ -10720,7 +10720,7 @@ These motions can be created in Rocky with a special Cone Crusher Frame that is 
 
 <!-- page: 447 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p447_524.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p447_524.jpg)
 
 When the new Cone Crusher Frame is added to your project, the following options are available in the Data Editors panel:
 
@@ -10748,7 +10748,7 @@ These two motions include the following:
 
 • Cone Crusher <01> (Shaft) for the Mantle Shaft geometry.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p448_525.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p448_525.jpg)
 
 How to calculate Initial Orientation:
 
@@ -10764,7 +10764,7 @@ For the Motion Frames step, we will add a type of motion frame that is specific 
 
 1. From the Data panel, right-click Motion Frames, and then select Create Cone Crusher Frame.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p448_526.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p448_526.jpg)
 
 Create Motion Frame
 
@@ -10806,7 +10806,7 @@ When you play the preview, no motions will be seen before 2.5 s.
 
 <!-- page: 450 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p450_527.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p450_527.jpg)
 
 #### 8.1.8. MATERIAL DEFINITION
 
@@ -10854,7 +10854,7 @@ For this tutorial, we will change the orientation of the particles as they are i
 
 <!-- page: 452 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p452_528.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p452_528.jpg)
 
 • By default, particles are injected into the domain perpendicular to the inlet (top image).
 
@@ -10870,7 +10870,7 @@ To set the orientation of the particle:
 
 1. From the Orientation sub-tab, enable the Random Angle checkbox, and then define the Half Range (x,y,z) values (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p453_529.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p453_529.jpg)
 
 **Tip:**
 
@@ -10900,7 +10900,7 @@ $$ n = 2 $$
 
 $$ n = 3 $$
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p454_530.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p454_530.jpg)
 
 Breakage
 
@@ -10918,7 +10918,7 @@ To set the Breakage Model:
 
 <!-- page: 455 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p455_531.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p455_531.jpg)
 
 Breakage will start at 10 [s] because of the configuration on the Solver.
 
@@ -10952,7 +10952,7 @@ Distribution model
 
 Distribution
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p456_532.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p456_532.jpg)
 
 |  | n | Alpha | Beta |
 |---|---|---|---|
@@ -11033,7 +11033,7 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 | 5 |  |  |  |
 | ColorScales |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p457_533.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p457_533.jpg)
 
 #### 8.1.16. SIMULATE PROJECT
 
@@ -11068,7 +11068,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 459 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p459_534.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p459_534.jpg)
 
 Tip:
 
@@ -11176,7 +11176,7 @@ We will do this by:
 
 • Plotting the resulting Particle Size data in a Histogram.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p462_535.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p462_535.jpg)
 
 1. Use the information in the table below to set up the Cube and Particles Time Selection User Processes.
 
@@ -11205,7 +11205,7 @@ If you run into settings or procedures in these tables that you are not yet fami
 | Cumulative Bins | (Enabled) |  |  |
 | Percent Values | (Enabled) |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p463_536.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p463_536.jpg)
 
 — Cumulative Particle Size (Fraction) (Cone Crusher - Particles Time Selection <01>)
 
@@ -11217,7 +11217,7 @@ Using the Divisions Tagging Calculation of the Particles in the hopper, we can i
 
 <!-- page: 464 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p464_537.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p464_537.jpg)
 
 For this case, we will create a Cylinder User Process at an Output Time far enough into the simulation that the Hopper is full of particles.
 
@@ -11237,7 +11237,7 @@ This will generate divisions within the cylinder that was selected, the result o
 
 <!-- page: 465 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p465_538.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p465_538.jpg)
 
 4. From the Data panel, under Calculations, select the new Divisions Tagging (Cylinder <01>) entry.
 
@@ -11279,7 +11279,7 @@ You should now see all of the following:
 
 <!-- page: 467 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p467_539.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p467_539.jpg)
 
 Lastly for this analysis, a Cube will be added to separate the accumulated Fragments from the rest of the Particles.
 
@@ -11307,11 +11307,11 @@ Then, another Histogram will be created to show the hopper region from which the
 | Min | 0.5 [-] |  |  |  |
 | Max | 12.5 [-] |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p468_540.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p468_540.jpg)
 
 <!-- page: 469 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p469_541.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p469_541.jpg)
 
 Divisions Tagging (Cylinder <01>) {t=3 [s] to the end, v=1, s=0} <01> (-)
 
@@ -11367,7 +11367,7 @@ Then, to visualize in a 3D View window only the filtered fragments:
 
 #### 8.2.8. POST PROCESS - ISOLATE FRAGMENTS
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p471_542.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p471_542.jpg)
 
 The view now shows only the particles that have broken (fragments).
 
@@ -11406,7 +11406,7 @@ First, let's define $t _ { i n i t i a l } .$
 
 The plot shows the operation conditions start after 2.5 seconds (in which the breakage starts), so $t _ { i n i t i a l } = 2 . 5 s$
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p472_543.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p472_543.jpg)
 
 Now, let's apply the Average Power Draw formula to the Power curve.
 
@@ -11535,7 +11535,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 9.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p476_544.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p476_544.jpg)
 
 The primary geometry used in this tutorial is the Drum, shown above.
 
@@ -11618,7 +11618,7 @@ For the Particles step, we will create a custom polyhedron particle set by impor
 
 1. Select the new <Particle <01> entry, and then from the main Particle tab, define the Shape as Custom Polyhedron.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p478_545.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p478_545.jpg)
 
 2. From the Select file to import dialog, navigate to the dem_tut09_files folder that you previously downloaded, find the geometry folder, select the Tablet.stl file, and then click Open.
 
@@ -11677,17 +11677,17 @@ To set the particle size, do the following:
 
 1. From the Size sub-tab, select Original Size Scale from the Size Type list.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p480_546.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p480_546.jpg)
 
 2. To visualize the newly created particle, click the View button. A new Particles Details window will appear showing the (transparent) particle geometry, its geometric center (yellow dot), and its center of mass (blue dot).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p480_547.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p480_547.jpg)
 
 3. From the Coloring tab, enable the Edges checkbox to see the meshing in the Particle Details view.
 
 <!-- page: 481 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p481_548.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p481_548.jpg)
 
 **Tip:**
 
@@ -11720,7 +11720,7 @@ For this tutorial, we will enable the collection of the Contacts data so that we
 
 <!-- page: 482 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p482_549.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p482_549.jpg)
 
 #### 9.1.11. SOLVER DEFINITION
 
@@ -11741,9 +11741,9 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 483 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p483_550.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_550.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p483_551.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_551.jpg)
 
 #### 9.1.13. SIMULATION SUMMARY
 
@@ -11753,7 +11753,7 @@ The Simulation Summary screen appears, then processing begins.
 
 <!-- page: 484 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p484_552.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p484_552.jpg)
 
 **Tip:**
 
@@ -11761,7 +11761,7 @@ You can use the Auto Refresh checkbox to view in a 3D View window the results du
 
 <!-- page: 485 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p485_553.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p485_553.jpg)
 
 #### 9.1.14. CONCLUSION
 
@@ -11791,11 +11791,11 @@ Rocky categorizes even mostly convex shapes as concave if there is even the smal
 
 • In a concave shape, a similar line connecting two faces may have portions that fall outside the shape (b).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p486_554.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p486_554.jpg)
 
 (a)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p486_555.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p486_555.jpg)
 
 (b)
 
@@ -11885,13 +11885,13 @@ For this tutorial, two Polyhedron User Processes, representing two elliptic spra
 
 Representation of the Tablet Coating Process with Nozzles and Spray Cone:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p488_556.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p488_556.jpg)
 
 <!-- page: 489 -->
 
 Drum Showing Newly Imported Polyhedron User Process Shape:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p489_557.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p489_557.jpg)
 
 #### 9.2.5. USER PROCESS – POLYHEDRON 1
 
@@ -11953,7 +11953,7 @@ Cancel
 
 <!-- page: 491 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p491_558.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p491_558.jpg)
 
 #### 9.2.6. USER PROCESS – POLYHEDRON 2
 
@@ -11965,11 +11965,11 @@ To import the second Polyhedron:
 
 <!-- page: 492 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p492_559.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p492_559.jpg)
 
 After this second import you should have two Polyhedrons representing the spray nozzles.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p492_560.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p492_560.jpg)
 
 <!-- page: 493 -->
 
@@ -11979,7 +11979,7 @@ Now that we have imported the two cones, we can apply the Residence TimeParticle
 
 1. From the Data panel, right-click Particles, point to Particles Calculations, point to Residence Time, and then select Polyhedron <01> (as shown). A new Calculations entity named Residence Time (Polyhedron <01>) will be created.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p493_561.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p493_561.jpg)
 
 2. Repeat this step for the Polyhedron <02> User Process.
 
@@ -12012,11 +12012,11 @@ You may have to hide the Polyhedrons user processes using the eye icons on the D
 
 As shown in the screenshots below, some particles spend more time in the spray zone than others. At 60 $S ,$ the coating is still rather uneven as seen by the presence of many different colored particles.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p494_562.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p494_562.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p494_563.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p494_563.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p494_564.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p494_564.jpg)
 
 #### 9.2.8. POST PROCESSING – INTER TABLET VARIABILITY (COV)
 
@@ -12044,7 +12044,7 @@ To create the CoV analysis, we need to start with a Time Plot. Follow the instru
 
 <!-- page: 495 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p495_565.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p495_565.jpg)
 
 Now, let's calculate the Coefficient of Variability (CoV) by creating a new Formula in the Time Plot.
 
@@ -12092,7 +12092,7 @@ Interpolate Values
 
 <!-- page: 497 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p497_566.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p497_566.jpg)
 
 5. From the Plot tab, right-click the Time axis, and then click Customize Axis.
 
@@ -12119,7 +12119,7 @@ When you configure the graph with the CoV results in a log-log plot (right and b
 
 <!-- page: 498 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p498_567.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p498_567.jpg)
 
 A common analysis is to extrapolate the CoV results to estimate the time needed for a specific value of CoV.
 
@@ -12147,7 +12147,7 @@ Average:Total Residence Time (Custom) (Coater - Particles)
 
 0 Std. Deviation:Total Residence Time (Custom) (Coater - Particles)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p499_568.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p499_568.jpg)
 
 Merge Domains
 
@@ -12173,7 +12173,7 @@ where:
 
 <!-- page: 500 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p500_569.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p500_569.jpg)
 
 According to the literature (Boehling et al., 2016 [1] (p. 529)), the value of the exponential constant should be close to -0.5.
 
@@ -12193,7 +12193,7 @@ For this case, a Cylinder will be created.
 
 <!-- page: 501 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p501_570.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p501_570.jpg)
 
 #### 9.2.12. USER PROCESS – CYLINDER
 
@@ -12239,7 +12239,7 @@ Ensure the Visible checkbox is enabled.
 
 2. From the Data panel, click the Particles eye icon to hide the previous particle calculation. Updated results shown.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p502_571.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p502_571.jpg)
 
 <!-- page: 503 -->
 
@@ -12253,7 +12253,7 @@ To evaluate the maximum shear stress during the bed cycles, do the following:
 
 2. From the top right of the selected tab, click the icon for Add and edit time statistics properties (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p503_572.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p503_572.jpg)
 
 3. From the Edit time statistics properties dialog, click the Add button (green plus).
 
@@ -12261,11 +12261,11 @@ To evaluate the maximum shear stress during the bed cycles, do the following:
 
 <!-- page: 504 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p504_573.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p504_573.jpg)
 
 **Properties**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p504_574.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p504_574.jpg)
 
 5. Click OK again on the Edit time statistics properties window.
 
@@ -12273,7 +12273,7 @@ To evaluate the maximum shear stress during the bed cycles, do the following:
 
 <!-- page: 505 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p505_575.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p505_575.jpg)
 
 This average analysis helps identify the location in the coater where particles experience a higher value of Stress.
 
@@ -12328,7 +12328,7 @@ This shows the average collision frequency per particle recorded in different re
 
 <!-- page: 507 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p507_576.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p507_576.jpg)
 
 #### 9.2.16. INTER-PARTICLE COLLISION STATISTICS
 
@@ -12350,7 +12350,7 @@ On the next slides, the Impact Velocity will be analyzed to show potential momen
 
 <!-- page: 508 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p508_577.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p508_577.jpg)
 
 **Tip:**
 
@@ -12438,21 +12438,21 @@ The window's focus will act like a nozzle and the visible particles will be expo
 
 Representation of the tablet coating process with nozzles and spray region:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p510_578.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p510_578.jpg)
 
 Region of interest (in yellow) where the 3D View window should be focused:
 
 <!-- page: 511 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p511_579.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p511_579.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p511_580.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p511_580.jpg)
 
 Particles Visibility (camera view)
 
 <!-- page: 512 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p512_581.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p512_581.jpg)
 
 The visibility computation is available only through the Coating Visibility Wizard.
 
@@ -12506,9 +12506,9 @@ Nozzles Previewr
 
 150
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p513_582.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p513_582.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p513_583.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p513_583.jpg)
 
 Calculate
 
@@ -12522,7 +12522,7 @@ Close
 
 script_coating_visibility_wizard.py.files
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p513_584.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p513_584.jpg)
 
 script_coating_visibility_wizard.py
 
@@ -12538,7 +12538,7 @@ To run the Coating Visibility Wizard, do the following:
 
 1. Click the Playback Script button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p514_585.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p514_585.jpg)
 
 **Note:**
 
@@ -12618,11 +12618,11 @@ Drum rotation view
 
 -100
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p515_586.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p515_586.jpg)
 
 150x
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p515_587.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p515_587.jpg)
 
 Cakculate
 
@@ -12646,7 +12646,7 @@ This wizard supports masks for the visibility calculation in case you want to ca
 
 • White core vertical length
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p516_588.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p516_588.jpg)
 
 **Note:**
 
@@ -12656,13 +12656,13 @@ The darker the pixel, the higher the opacity. Thus, the black borders of the ima
 
 <!-- page: 517 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p517_589.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p517_589.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p517_590.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p517_590.jpg)
 
 <!-- page: 518 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p518_591.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p518_591.jpg)
 
 On the General sub-tab, you can define options for the Spray Time and Post Processing.
 
@@ -12692,7 +12692,7 @@ Create cumulative properties:
 
 ☑
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p519_592.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p519_592.jpg)
 
 Calculate
 
@@ -12706,7 +12706,7 @@ FILE TEMPLATE
 
 Manual
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p519_593.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p519_593.jpg)
 
 Nozzle Injection Spray Mask
 
@@ -12726,7 +12726,7 @@ The wizard calculates the visibility at each separate output. Because of that, i
 
 After the wizard finishes its calculations, a confirmation message will appear (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p520_594.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p520_594.jpg)
 
 OK
 
@@ -12764,7 +12764,7 @@ Extrapolate
 
 CoV Plot
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p521_595.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p521_595.jpg)
 
 Close
 
@@ -12812,7 +12812,7 @@ The Coating Visibility Wizard shows the CoV results in a log-log plot (vertical 
 
 <!-- page: 523 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p523_596.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p523_596.jpg)
 
 A common analysis is to extrapolate the CoV results to be able to estimate the time needed for a specific value of CoV.
 
@@ -12888,7 +12888,7 @@ To access the Particles Visibility property:
 
 3. To visualize the Particles Visibility, drag and drop Instantaneous Visibility Coater onto a 3D View window (results shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p525_597.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p525_597.jpg)
 
 To visualize the Cumulative Visibility:
 
@@ -12898,7 +12898,7 @@ To visualize the Cumulative Visibility:
 
 <!-- page: 526 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p526_598.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p526_598.jpg)
 
 For this tutorial, we are mainly interested in the Cumulative Visibility, which is directly proportional to the injected mass.
 
@@ -12908,7 +12908,7 @@ Use the Time slider to see how the property changes over time.
 
 As shown in the screenshots below, some particles spend more time in the spray zone than others. At 60 s, the coating is still rather uneven as seen by the presence of different colored particles.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p526_599.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p526_599.jpg)
 
 #### 9.3.9. POST PROCESSING – TRIANGLE VISIBILITY
 
@@ -12930,15 +12930,15 @@ Particles Details <01>
 
 Particle <01>
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p527_600.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p527_600.jpg)
 
 <!-- page: 528 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p528_601.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p528_601.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p528_602.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p528_602.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p528_603.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p528_603.jpg)
 
 The results show that at 60 seconds into the simulation, most parts of the particle achieved some amount of coating coverage, with the highest values concentrated on the corners as well as the the upper and lower flat regions of the particle.
 
@@ -13016,7 +13016,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 10.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p532_604.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p532_604.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -13040,11 +13040,11 @@ The remaining components will be imported as .stl files, all of which can be fou
 
 <!-- page: 533 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p533_605.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p533_605.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p533_606.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p533_606.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p533_607.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p533_607.jpg)
 
 #### 10.1.4. PROJECT CREATION
 
@@ -13137,7 +13137,7 @@ Now that all of the geometries are included in your project, you can visualize t
 
 <!-- page: 535 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p535_608.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p535_608.jpg)
 
 #### 10.1.6. BOUNDARY MOVEMENT
 
@@ -13155,7 +13155,7 @@ For the Motion Frames step, we will accomplish the first two steps above by crea
 
 <!-- page: 536 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p536_609.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p536_609.jpg)
 
 The complex bucket motion can be defined on a single frame using four separate motions:
 
@@ -13173,7 +13173,7 @@ In Rocky, this motion repetition is done via Periodic Motions.
 
 <!-- page: 537 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p537_610.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p537_610.jpg)
 
 The four separate motions within the frame will be defined using the bucket velocity and belt length.
 
@@ -13199,7 +13199,7 @@ This value will be important both when setting up Periodic Motions and Geometry 
 
 #### 10.1.7. PERIODIC MOTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p538_611.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p538_611.jpg)
 
 When Enable Periodic Motion is turned on for a frame, the full list of motions contained within that frame will be repeated as soon as the Periodic Motion Period completes.
 
@@ -13249,7 +13249,7 @@ The completed Motion Frame setup should now look similar to the image below.
 
 For this tutorial, since the geometry has a motion with displacement assigned, the movement can be previewed using the Motion Preview window.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p540_612.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p540_612.jpg)
 
 Tip:
 
@@ -13287,7 +13287,7 @@ For this tutorial, the Replicate Geometry option will be activated for the Bucke
 
 3. To have the buckets appear in the correct location, enter the full periodic motion period (8.98148 s) for the Replication Period.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p541_613.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p541_613.jpg)
 
 The results are shown below.
 
@@ -13295,7 +13295,7 @@ As seen in the Motion Preview (and/or 3D View) window, the single bucket has now
 
 <!-- page: 542 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p542_614.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p542_614.jpg)
 
 #### 10.1.10. CONTINUE PROJECT SETUP
 
@@ -13353,7 +13353,7 @@ These bursts are defined via the following parameters:
 
 <!-- page: 544 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p544_615.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p544_615.jpg)
 
 Rocky calculates the particle mass released in each periodic burst by equally dividing the total particle mass by the total number of bursts during the simulation.
 
@@ -13381,7 +13381,7 @@ Rocky calculates the particle mass released in each periodic burst by equally di
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the below image.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p545_616.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p545_616.jpg)
 
 #### 10.1.15. SIMULATE PROJECT
 
@@ -13417,7 +13417,7 @@ Cancel
 
 <!-- page: 547 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p547_617.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p547_617.jpg)
 
 **Tip:**
 
@@ -13509,7 +13509,7 @@ Let's start by viewing the contributions from each separate inlet.
 
 <!-- page: 550 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p550_618.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p550_618.jpg)
 
 Each inlet's contribution is represented by a separate color.
 
@@ -13531,9 +13531,9 @@ Another way to evaluate the effect of the surges is to plot the particles count.
 
 <!-- page: 551 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p551_619.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p551_619.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p551_620.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p551_620.jpg)
 
 We can also filter the particles by the Particle Boundary property and plot the Particles Count for each Inlet separately.
 
@@ -13574,7 +13574,7 @@ The resulting plot shows two more curves:
 
 <!-- page: 553 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p553_621.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p553_621.jpg)
 
 #### 10.2.6. EVALUATING BUCKET MASS
 
@@ -13604,7 +13604,7 @@ Due to the assigned motion frames, the cubes will accompany the buckets for the 
 
 <!-- page: 554 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p554_622.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p554_622.jpg)
 
 #### 10.2.7.TIME PLOT
 
@@ -13626,7 +13626,7 @@ The resulting plot represents the Particle Mass in each Cube region.
 
 <!-- page: 555 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p555_623.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p555_623.jpg)
 
 **Note:**
 
@@ -13638,15 +13638,15 @@ The relevant values are the ones that keep constant for more than a second in th
 
 <!-- page: 556 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p556_624.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p556_624.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p556_625.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p556_625.jpg)
 
 The particle mass carried by the buckets varies between 2.6 kg (at the beginning, with few particles on the Hopper) and 16 kg.
 
 <!-- page: 557 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p557_626.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p557_626.jpg)
 
 **Note:**
 
@@ -13692,7 +13692,7 @@ Your Starting Timestep value should be updated accordingly.
 
 Hide Particles from the view by using its Data panel eye icon.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p558_627.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p558_627.jpg)
 
 #### 10.2.10. CONCLUSION
 
@@ -13740,7 +13740,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 11.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p560_628.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p560_628.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -13847,7 +13847,7 @@ To set up the CFD Coupling, do the following:
 
 2. From the Data Editors panel, from the Coupling Mode list, select the LBM (Particle → Fluid) option under 1-Way.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p562_629.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p562_629.jpg)
 
 A new entry is created under CFD Coupling.
 
@@ -13857,7 +13857,7 @@ A new entry is created under CFD Coupling.
 
 <!-- page: 563 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p563_630.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p563_630.jpg)
 
 **Note:**
 
@@ -13891,7 +13891,7 @@ To learn more about setting boundary limits for your domain, refer to Tutorial 0
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the below image.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p564_631.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p564_631.jpg)
 
 #### 11.1.9. SIMULATE PROJECT
 
@@ -13901,9 +13901,9 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 565 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p565_632.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p565_632.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p565_633.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p565_633.jpg)
 
 You can use the Auto Refresh checkbox to view in a 3D View window the results during processing.
 
@@ -13985,13 +13985,13 @@ One way to visualize the effects of particles upon the air flow is to use vector
 
 <!-- page: 568 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p568_634.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p568_634.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p568_635.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p568_635.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p568_636.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p568_636.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p568_637.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p568_637.jpg)
 
 Data Editors
 
@@ -14033,7 +14033,7 @@ Normalized vectors □
 
 <!-- page: 569 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p569_638.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p569_638.jpg)
 
 #### 11.2.5. USER PROCESS – PLANE
 
@@ -14045,9 +14045,9 @@ You can also analyze the velocity contours of a cross section of the air flow by
 
 <!-- page: 570 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p570_639.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p570_639.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p570_640.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p570_640.jpg)
 
 <!-- page: 571 -->
 
@@ -14057,7 +14057,7 @@ Tip:
 
 To see only the velocity contour, use the Data panel eye icons hide Particles and the 1-Way LBM vectors from the view.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p571_641.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p571_641.jpg)
 
 #### 11.2.6. USER PROCESS – PROPERTY
 
@@ -14081,7 +14081,7 @@ Tip:
 
 To see only the selected cells and Particles, you may need to use the eye icons on the Data panel to hide the Plane <01> User Process and show the Particles entity.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p572_642.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p572_642.jpg)
 
 #### 11.2.7. CONCLUSION
 
@@ -14179,7 +14179,7 @@ To ensure you have the correct components for this tutorial, do the following:
 
 <!-- page: 577 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p577_643.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p577_643.jpg)
 
 **Important:**
 
@@ -14189,11 +14189,11 @@ If, by chance, you install Rocky without this component, you must reinstall the 
 
 <!-- page: 578 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p578_644.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p578_644.jpg)
 
 #### 12.1.4. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p578_645.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p578_645.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -14209,7 +14209,7 @@ This geometry has been saved with the support components hidden as Rocky require
 
 #### 12.1.5. GEOMETRY PREPARATION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p579_646.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_646.jpg)
 
 To begin setting up the project, do the following:
 
@@ -14225,11 +14225,11 @@ To begin setting up the project, do the following:
 
 <!-- page: 580 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p580_647.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_647.jpg)
 
 6. Right-click Geometry, point to Import Geometry, and then click Browse....
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p580_648.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_648.jpg)
 
 7. From the dialog that appears, locate the geometry folder inside dem_tut12_files you downloaded, select the input file Geometry.scdoc, and then click Open.
 
@@ -14249,13 +14249,13 @@ Dropping the Rocky block onto the Geometry component will automatically generate
 
 <!-- page: 581 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p581_649.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_649.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p581_650.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_650.jpg)
 
 2. From the Toolbox, under Analysis Systems, drag and drop the Static Structural component onto the Results component of the Rocky block.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p581_651.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_651.jpg)
 
 • This creates an extra connection between the Results component on the Rocky block and the Model component on the Static Structural block that is not needed for this tutorial.
 
@@ -14263,7 +14263,7 @@ Dropping the Rocky block onto the Geometry component will automatically generate
 
 3. Right-click the purple line connecting Results and Model, and then click Delete.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p581_652.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_652.jpg)
 
 <!-- page: 582 -->
 
@@ -14277,7 +14277,7 @@ In this next step, Workbench will open Rocky for you, and you will get errors if
 
 1. From the Rocky block, right-click Setup, and then click Edit.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p582_653.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p582_653.jpg)
 
 **Note:**
 
@@ -14287,7 +14287,7 @@ The Rocky interface opens automatically with the linked geometries already set u
 
 <!-- page: 583 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p583_654.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p583_654.jpg)
 
 #### 12.1.7. PROJECT SETUP
 
@@ -14305,11 +14305,11 @@ Because the Rocky project is connected to Ansys Mechanical through Workbench, th
 
 <!-- page: 584 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p584_655.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p584_655.jpg)
 
 2. From the Data Editors panel, verify that the Forces for FEM Analysis checkbox is enabled.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p584_656.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p584_656.jpg)
 
 #### 12.1.8. GEOMETRY MESH
 
@@ -14321,7 +14321,7 @@ For the Geometries step, you will notice that the geometries are automatically i
 
 <!-- page: 585 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p585_657.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p585_657.jpg)
 
 Since a coupled simulation with Ansys Mechanical will be carried out for this geometry part, it is important to refine the mesh so that the pressure field transferred to Mechanical has an adequate resolution for the desired structural analysis.
 
@@ -14333,7 +14333,7 @@ Refine the mesh as follows, then continue setting up your Rocky project:
 
 1. From the Wall tab, on the Transform sub-tab, change the Triangle Size to 0.1 [m] (results shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p585_658.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p585_658.jpg)
 
 2. Use the information in the table that follows to continue setting up your Rocky project.
 
@@ -14360,7 +14360,7 @@ If you run into settings or procedures in these tables that you are not yet fami
 
 #### 12.1.10. EXTERNAL COUPLING
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p586_659.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p586_659.jpg)
 
 For this Tutorial, static loads on the bin geometry will be exported to Ansys Static Structural - Mechanical.
 
@@ -14372,7 +14372,7 @@ Because the loads are static, we need only to export the last output.
 
 2. From the Data Editors panel, under Select Walls, select the surface checkbox, and then ensure the remaining options match the image below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p587_660.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p587_660.jpg)
 
 #### 12.1.11. FINISH PROJECT SETUP
 
@@ -14385,7 +14385,7 @@ Because the loads are static, we need only to export the last output.
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the image shown.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p587_661.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p587_661.jpg)
 
 <!-- page: 588 -->
 
@@ -14417,7 +14417,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 589 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p589_662.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p589_662.jpg)
 
 Tip:
 
@@ -14437,15 +14437,15 @@ We will expose this parameter to Workbench by making it available on the Output 
 
 <!-- page: 590 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p590_663.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p590_663.jpg)
 
 4. Select the newly added output, and then click the edit button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p590_664.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p590_664.jpg)
 
 **5. From the Edit Properties dialog, define the values for Domain Range, and then click OK.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p590_665.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p590_665.jpg)
 
 OK
 
@@ -14571,7 +14571,7 @@ Before we set up the Mechanical project, we need to update the results:
 
 1. From your Workbench project, on the Rocky block, right-click Results, and then click Update (as shown). Repeat this and click Refresh also.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p593_666.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p593_666.jpg)
 
 <!-- page: 594 -->
 
@@ -14581,7 +14581,7 @@ Then, to initialize a static structural analysis using the DEM results:
 
 2. From the Static Structural block, right-click Model, and then click Edit (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p594_667.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p594_667.jpg)
 
 Ansys Mechanical opens with the linked geometry already included (shown on next screen).
 
@@ -14593,7 +14593,7 @@ Now, let's set up the Mechanical project.
 
 2. In the Details of "Geometry" panel, under Update Options, define the Assign Default Material option.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p594_668.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p594_668.jpg)
 
 **3. From the Outline panel, under Model | Geometry, select surface\surface.**
 
@@ -14613,7 +14613,7 @@ Create the first of two Named Selections by doing the following:
 
 1. In the view, with the Face selection, multi-select the three lower faces of the support (as shown in red).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p596_669.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p596_669.jpg)
 
 2. Right-click in the view, and then select Create Named Selection.
 
@@ -14625,7 +14625,7 @@ Create the second of two Named Selections by doing the following:
 
 <!-- page: 597 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p597_670.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p597_670.jpg)
 
 2. Right-click in the view, and then select Create Named Selection.
 
@@ -14637,7 +14637,7 @@ Now, let's generate the mesh.
 
 2. Select the new Sizing entry, and then define the Scoping Method, Named Selection, and Element Size.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p597_671.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p597_671.jpg)
 
 | 日 | Scope |  |
 |---|---|---|
@@ -14654,15 +14654,15 @@ You can view the generated mesh by selecting Mesh from the Outline panel.
 
 <!-- page: 598 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p598_672.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p598_672.jpg)
 
 Define the imported pressure:
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p598_673.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p598_673.jpg)
 
 1. From the Outline panel, under Model | Static Structural, right-click Imported Load (B4), point to Insert, and then click Pressure.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p598_674.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p598_674.jpg)
 
 2. Select the newly added Imported Pressure entry.
 
@@ -14672,19 +14672,19 @@ Define the imported pressure:
 
 <!-- page: 599 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p599_675.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p599_675.jpg)
 
 5. In the Definition section, define Apply To and Define By.
 
 6. From the Data View window, define: X Component (Pa), Y Component (Pa), and Z Component (Pa) from the drop down lists (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p599_676.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p599_676.jpg)
 
 7. From the Outline panel, right-click Imported Pressure, and then select Import Load.
 
 8. From the Outline panel, select Imported Pressure to show the vector plot of the imported load.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p599_677.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p599_677.jpg)
 
 <!-- page: 600 -->
 
@@ -14696,7 +14696,7 @@ Next, define the fixed supports:
 
 3. From the Details of "Fixed Support" section, define the Scoping Method and Named Selection.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p600_678.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p600_678.jpg)
 
 Now, let's define which solutions we want to analyze:
 
@@ -14704,11 +14704,11 @@ Now, let's define which solutions we want to analyze:
 
 <!-- page: 601 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p601_679.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p601_679.jpg)
 
 2. Right-click Solution again, point to Insert, point to Stress, and then click Equivalent (von-Mises).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p601_680.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p601_680.jpg)
 
 3. Select the newly added Total Deformation entry.
 
@@ -14716,13 +14716,13 @@ Now, let's define which solutions we want to analyze:
 
 <!-- page: 602 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p602_681.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p602_681.jpg)
 
 5. Repeat the sequence for Equivalent Stress.
 
 <!-- page: 603 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p603_682.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p603_682.jpg)
 
 #### 12.2.6. MECHANICAL – POST-PROCESSING
 
@@ -14734,7 +14734,7 @@ We also want to add a forces resultant in order to validate the coupling between
 
 <!-- page: 604 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p604_683.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p604_683.jpg)
 
 Now we can solve the FEA portion of the coupled project.
 
@@ -14750,9 +14750,9 @@ When the simulation concludes, the effects caused by the particles on the surfac
 
 C: Static Structural Total Deformation Type: Total Deformation Unit: m Time: 1 s 12/4/2023 12:15 PM
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p605_684.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p605_684.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p605_685.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p605_685.jpg)
 
 The static structural analysis provides the stress and deformation responses given the particle load for the assessment of the structural integrity of the bin.
 
@@ -14795,7 +14795,7 @@ Now that our initial simulations are complete, let's view what parameters we can
 
 <!-- page: 607 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p607_686.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p607_686.jpg)
 
 2. From the Parameter Set tab, select the Outline of All Parameters window.
 
@@ -14859,13 +14859,13 @@ Let's start by defining a new Direct Optimization study.
 
 2. From the Toolbox panel, under Design Exploration, drag Direct Optimization onto the Project Schematic, and drop it under the Parameter Set block.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p608_687.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p608_687.jpg)
 
 3. From the new Direct Optimization block, right-click the Optimization component, and then click Edit.
 
 <!-- page: 609 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p609_688.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p609_688.jpg)
 
 4. From the Outline of Schematic D2: Optimization window, select the first Optimization item.
 
@@ -15052,7 +15052,7 @@ When all the cases are complete, we can view the final results.
 |  |  |  |  |  |  |  | PS (x10º) [Pa] |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p612_689.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p612_689.jpg)
 
 • The three cases with values most closely aligning with the objective and constraints are considered Candidates.
 
@@ -15156,7 +15156,7 @@ Ansys Fluent Coupling Support
 
 Ansys Workbench Addin
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p617_690.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p617_690.jpg)
 
 Current selection requires at least 1,387.2 MB of disk space.
 
@@ -15168,13 +15168,13 @@ In addition, under Ansys Workbench Addin Integration, ensure that you have selec
 
 <!-- page: 618 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p618_691.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p618_691.jpg)
 
 **Select Additional Tasks**
 
 Which additional tasks should be performed?
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p618_692.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p618_692.jpg)
 
 Select the additional tasks you would like Setup to perform while installing Ansys Rocky 2024R1de%,then click Next.
 
@@ -15206,7 +15206,7 @@ Cancel
 
 #### 13.1.4. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p619_693.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p619_693.jpg)
 
 The geometry for Part A of this tutorial includes the following component:
 
@@ -15260,7 +15260,7 @@ The geometry will be composed of a solid (fluid volume for CFD) and a surface (w
 
 <!-- page: 621 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p621_694.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p621_694.jpg)
 
 For this tutorial, we want Rocky to import only the Surface of the geometry, as this is the only part that will be interacting with the particles.
 
@@ -15276,7 +15276,7 @@ Rocky imports only the non-hidden components.
 
 <!-- page: 622 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p622_695.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p622_695.jpg)
 
 #### 13.1.6.WORKBENCH SETUP
 
@@ -15294,13 +15294,13 @@ Then set the parameters for the Fluent Mesh:
 
 <!-- page: 623 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p623_696.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p623_696.jpg)
 
 #### 13.1.7. MESH
 
 1. From the Outline panel, under Model | Geometry, right-click Geom\Surface, and then click Surppress Body.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p623_697.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p623_697.jpg)
 
 Define the inlet and outlet boundary conditions by creating two Named Selections as follows:
 
@@ -15308,19 +15308,19 @@ Define the inlet and outlet boundary conditions by creating two Named Selections
 
 <!-- page: 624 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p624_698.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p624_698.jpg)
 
 2. Select the upper face of the pipe, and then do the following:
 
 <!-- page: 625 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p625_699.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p625_699.jpg)
 
 You should now have two entries under Named Selections (as shown).
 
 <!-- page: 626 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p626_700.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p626_700.jpg)
 
 Name
 
@@ -15427,7 +15427,7 @@ The mesh for the CFD analysis is now ready.
 
 <!-- page: 628 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p628_701.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p628_701.jpg)
 
 #### 13.1.8. FLUENT SETUP
 
@@ -15447,11 +15447,11 @@ Fluent allows parallel processing, which means that separate solver resources ca
 
 <!-- page: 629 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p629_702.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p629_702.jpg)
 
 Ansys Fluent will open with a new project and the meshed geometry already imported.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p629_703.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p629_703.jpg)
 
 #### 13.1.9. MODELS
 
@@ -15461,7 +15461,7 @@ Then, define the Model settings:
 
 <!-- page: 630 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p630_704.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p630_704.jpg)
 
 2. On the Viscous Model dialog, under Model, select k-epsilon (2 eqn).
 
@@ -15477,7 +15477,7 @@ Later in this tutorial, we will run the one-way coupled case with the Thermal Mo
 
 2. From the Energy dialog, enable the Energy Equation checkbox (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p631_705.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p631_705.jpg)
 
 **3. Click OK.**
 
@@ -15495,11 +15495,11 @@ In this tutorial, we want constant values set for the fluid thermal properties. 
 
 1. From the Outline View tree panel, under Setup | Materials | Fluid, double-click air.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p632_706.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p632_706.jpg)
 
 2. From the Create/Edit Materials dialog, verify that both Cp (Specific Heat) and Thermal Conductivity are defined as constant.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p632_707.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p632_707.jpg)
 
 3. Click Close (no changes).
 
@@ -15511,15 +15511,15 @@ Next, let's define the boundary conditions:
 
 <!-- page: 633 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_708.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_708.jpg)
 
 **2. From the Velocity Inlet dialog, on the Momentum tab, define the Velocity Magnitude (as shown).**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_709.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_709.jpg)
 
 **3. On the Thermal tab, define the Temperature (as shown).**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_710.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_710.jpg)
 
 **4. Click Apply and then click Close.**
 
@@ -15533,7 +15533,7 @@ To initialize the Fluent case, do the following:
 
 2. From the Task Page, click Initialize (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p634_711.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p634_711.jpg)
 
 #### 13.1.13. SOLUTION
 
@@ -15545,15 +15545,15 @@ Finally, solve the Fluid case by doing the following:
 
 **2. From the Run Calculation Task Page, define the Number of Iterations (as shown), and then click Calculate.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p635_712.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p635_712.jpg)
 
 The Scaled Residuals window appears (as shown).
 
 <!-- page: 636 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p636_713.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p636_713.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p636_714.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p636_714.jpg)
 
 #### 13.1.14. RESULTS
 
@@ -15567,7 +15567,7 @@ Once the calculation is finished and the fluid results are available, it is poss
 
 3. From the New Surface list, click Plane....
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p637_715.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p637_715.jpg)
 
 4. On the Plane Surface dialog, do all of the following:
 
@@ -15579,7 +15579,7 @@ b. Under Method, select Point and Normal (as shown).
 
 c. Under both Point and Normal, define the x, y, and z values (as shown), and then click Create.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p638_716.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p638_716.jpg)
 
 d. Click Close.
 
@@ -15587,7 +15587,7 @@ d. Click Close.
 
 <!-- page: 639 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p639_717.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p639_717.jpg)
 
 **6. Close the Contours dialog.**
 
@@ -15699,7 +15699,7 @@ Rocky and Ansys Workbench integration is currently supported only on Windows.
 
 #### 13.2.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p642_718.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p642_718.jpg)
 
 The geometries for Part B of this tutorial includes:
 
@@ -15886,7 +15886,7 @@ This option is especially useful for irregular objects, as it allows the particl
 
 <!-- page: 647 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p647_719.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p647_719.jpg)
 
 1. Use the information in the tables that follow to define each of these four particle shapes.
 
@@ -15960,7 +15960,7 @@ For illustration purposes, we will first run the case without fluid flow.
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the image shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p649_720.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p649_720.jpg)
 
 #### 13.2.12. PROCESS SIMULATION
 
@@ -15970,11 +15970,11 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 650 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p650_721.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p650_721.jpg)
 
 Simulation Summary
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p650_722.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p650_722.jpg)
 
 | Property |  | Value |
 |---|---|---|
@@ -16000,7 +16000,7 @@ Simulation Summary
 
 <!-- page: 651 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p651_723.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p651_723.jpg)
 
 Tip:
 
@@ -16034,7 +16034,7 @@ Let's start by looking at particle trajectory through the pipe.
 
 3. Use the options on the Time toolbar to see the particles' trajectory through the pipe.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p652_724.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p652_724.jpg)
 
 Notice that without fluid effects, all particle groups fall downwards through the pipe.
 
@@ -16051,7 +16051,7 @@ Now, let's look at temperature.
 
 <!-- page: 653 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p653_725.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p653_725.jpg)
 
 Notice that even over time, without fluid effects, all particles maintain their same initial temperature.
 
@@ -16063,7 +16063,7 @@ An easy way to delete the results in Rocky is to use the Clear Results button.
 
 1. From the Simulation toolbar, select the Clear Results button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p653_726.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p653_726.jpg)
 
 2. A Dialog will appear asking whether you want to delete the results. Click Yes to delete the results.
 
@@ -16147,7 +16147,7 @@ Rocky and Ansys Workbench integration is currently supported only on Windows.
 
 #### 13.3.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p656_727.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p656_727.jpg)
 
 As a reminder, the geometry for Part C of this tutorial is composed of:
 
@@ -16195,7 +16195,7 @@ Let's start by connecting the Fluent results with Rocky in Workbench.
 
 This action will automatically generate a link between the CFD results and the Rocky project.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p657_728.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p657_728.jpg)
 
 2. From the Rocky block, double-click the Setup component.
 
@@ -16203,7 +16203,7 @@ This action will automatically generate a link between the CFD results and the R
 
 <!-- page: 658 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p658_729.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p658_729.jpg)
 
 #### 13.3.5. CFD COUPLING
 
@@ -16223,7 +16223,7 @@ This drag law was selected because it is suitable for both spherical and non-sph
 
 <!-- page: 659 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p659_730.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p659_730.jpg)
 
 #### 13.3.6. CFD VISUALIZATION
 
@@ -16262,9 +16262,9 @@ The colored vectors within the slice of pipe indicate that the fluid moves up an
 
 <!-- page: 661 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p661_731.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p661_731.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p661_732.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p661_732.jpg)
 
 #### 13.3.7. SOLVER DEFINITION
 
@@ -16272,7 +16272,7 @@ As the previous iteration did not include CFD results, it is necessary to run th
 
 <!-- page: 662 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p662_733.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p662_733.jpg)
 
 1. Use the information in the table below to ensure your solver parameters are correct.
 
@@ -16317,7 +16317,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 663 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p663_734.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p663_734.jpg)
 
 Tip:
 
@@ -16353,7 +16353,7 @@ Both particles and geometries will be analyzed in this comparison. Use the eye i
 
 <!-- page: 665 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p665_735.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p665_735.jpg)
 
 In the particle-fluid simulation (on the right), the lighter Wood and Paper particles are carried up the pipe due to the fluid flow.
 
@@ -16374,7 +16374,7 @@ A similar comparison can be made with Temperature.
 
 <!-- page: 666 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p666_736.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p666_736.jpg)
 
 In the particle-fluid simulation (right), heat is transferred from the fluid to the particles.
 
@@ -16399,7 +16399,7 @@ We can now evaluate how the drag force affects the particles.
 
 <!-- page: 667 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p667_737.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p667_737.jpg)
 
 We can further evaluate the drag force by comparing its effects on different groups of particles.
 
@@ -16456,7 +16456,7 @@ At this point, we have successfully filtered the particles that we want to evalu
 
 <!-- page: 669 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p669_738.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p669_738.jpg)
 
 1. Use the table below to configure the output variables you just created.
 
@@ -16486,7 +16486,7 @@ You can also color your Metal Smalls and Stone Smalls by Drag Force (as shown).
 
 <!-- page: 671 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p671_739.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p671_739.jpg)
 
 1. Use the information in the table below to check your results.
 
@@ -16536,7 +16536,7 @@ Using these two Cubes, we can now create a Particle Time Selection to evaluate w
 
 <!-- page: 673 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p673_740.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p673_740.jpg)
 
 1. Use the table below to create the Particles Time Selection User Processes.
 
@@ -16576,7 +16576,7 @@ Results of the Histogram are shown. Take note the following:
 
 <!-- page: 675 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p675_741.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p675_741.jpg)
 
 • The lighter and flatter Paper and Wood particles were more affected by the drag force than by the gravity force, and were therefore carried up the pipe.
 
@@ -16644,7 +16644,7 @@ This ADVANCED tutorial assumes that you are already familiar with the Ansys Flue
 
 #### 14.1.3. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p678_742.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p678_742.jpg)
 
 <!-- page: 679 -->
 
@@ -16672,7 +16672,7 @@ Important:
 
 Double Precision and 3D are required for coupling with Rocky.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p679_743.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p679_743.jpg)
 
 **3. Click Start.**
 
@@ -16827,7 +16827,7 @@ For further information on the topic presented, we suggest searching the CFD Cou
 
 To access it, from the Rocky Help menu, point to Manuals, and then click CFD Coupling Technical Manual.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p683_744.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p683_744.jpg)
 
 For further information about Ansys Fluent, please refer to the Ansys Fluent user documentation.
 
@@ -16895,7 +16895,7 @@ This ADVANCED tutorial assumes that you are already familiar with the following 
 
 #### 14.2.3. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p686_745.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p686_745.jpg)
 
 As a reminder, the walled rectangular container used in this tutorial is composed of the following geometries:
 
@@ -16963,7 +16963,7 @@ The walls may be already set as Adiabatic for Step D.
 
 #### 14.2.6.VOLUMETRIC INLET
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p688_746.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p688_746.jpg)
 
 Next, we will create a Volumetric Inlet and will constrain it to achieve a flat pile.
 
@@ -16996,7 +16996,7 @@ Where you place your Seed Coordinate and how you constrain your fill affects the
 
 <!-- page: 690 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p690_747.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p690_747.jpg)
 
 #### 14.2.8.VISUALIZE Volumetric Inlet BOUNDS
 
@@ -17008,7 +17008,7 @@ Important:
 
 <!-- page: 691 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p691_748.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p691_748.jpg)
 
 The Seed Coordinate must be located within your Box Bounds.
 
@@ -17064,9 +17064,9 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 693 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p693_749.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p693_749.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p693_750.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p693_750.jpg)
 
 **Tip:**
 
@@ -17078,7 +17078,7 @@ Once the simulation is done processing, do the following:
 
 1. From the Coloring service toolbar, color the Particles by Velocity : Translational : Absolute (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p693_751.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p693_751.jpg)
 
 <Solid color
 
@@ -17090,7 +17090,7 @@ Velocity : Translational : Absolute
 
 a. Click the Play simulation button or use the Next timestep button to move through the simulation output times. You will see the particle pile settle (slightly) due to gravity.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p694_752.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p694_752.jpg)
 
 b. Click the Pause simulation button, and then click the Last timestep button to go to the end of the simulation.
 
@@ -17123,7 +17123,7 @@ Select an option to deal with the simulation results.
 
 2 - Save as a New Project WITHOUT copying Simulation Results. The new project will have the same setup as this one, but without the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p695_753.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p695_753.jpg)
 
 This will save the project (setup and current particle location information) at the timestep you have selected, which for this example, should be the last time step.
 
@@ -17131,7 +17131,7 @@ This will save the project (setup and current particle location information) at 
 
 The newly saved project should now have the same bed of particles with the timestep reset to zero.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p695_754.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p695_754.jpg)
 
 This is the Rocky project with which we will now two-way couple with Fluent.
 
@@ -17139,7 +17139,7 @@ This is the Rocky project with which we will now two-way couple with Fluent.
 
 #### 14.2.14. IMPORTING CFD SOLUTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p696_755.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p696_755.jpg)
 
 For the CFD Coupling step, we will select the 2-Way Fluent option.
 
@@ -17149,7 +17149,7 @@ This option in Rocky takes into account fluid forces acting on particles and tra
 
 <!-- page: 697 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p697_756.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p697_756.jpg)
 
 2. From the Select Fluent CAS file dialog, navigate to and select the same Fluent .cas file you used earlier to import geometries*, and then click Open.
 
@@ -17167,7 +17167,7 @@ Validating 2-Way file, please wait.
 
 Mesh Validation
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p697_757.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p697_757.jpg)
 
 **1. From the Data panel under CFD Coupling, select the new 2-Way Fluent option.**
 
@@ -17175,7 +17175,7 @@ From the Data Editors panel, on the main 2-Way Fluent tab, there are five sub-ta
 
 <!-- page: 698 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p698_758.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p698_758.jpg)
 
 • Interactions: This is where the particle-fluid correlations are defined, and where you will set the turbulent dispersion force (if applied).
 
@@ -17195,7 +17195,7 @@ For this tutorial, we will define only the Interactions and Fluent tab options.
 
 <!-- page: 699 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p699_759.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p699_759.jpg)
 
 3. From the Data Editors panel, select the Fluent sub-tab, and then do all of the following:
 
@@ -17207,7 +17207,7 @@ c. Set the Files to keep option set to 2. This saves only the last two Fluent .d
 
 <!-- page: 700 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p700_760.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p700_760.jpg)
 
 Data Editors
 
@@ -17270,7 +17270,7 @@ In Fluent, there is no need to refresh to see the results.
 
 In Rocky, use the Refresh button or Auto Refresh checkbox to see the updated results in your 3D View window.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p701_761.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p701_761.jpg)
 
 #### 14.2.16. HELP
 
@@ -17393,9 +17393,9 @@ Using the buttons on the Time toolbar, you can view how particles in the bed seg
 
 Segregation: The bigger particles settle to the bottom while the smaller particles rise to the top of the bed.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p704_762.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p704_762.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p704_763.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p704_763.jpg)
 
 #### 14.3.5. ROCKY – POST-PROCESSING – DIVISIONS TAGGING
 
@@ -17423,9 +17423,9 @@ To start this analysis, do all of the following:
 
 Particles inside the Cube have now been subdivided into 5 different axial divisions based on their position at t=0s.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p705_764.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p705_764.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p705_765.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p705_765.jpg)
 
 3. Use the Data panel eye icons to hide Divisions Tagging(Cube <01>), hide Cube <01>, and show Particles.
 
@@ -17433,9 +17433,9 @@ Particles inside the Cube have now been subdivided into 5 different axial divisi
 
 5. From the Data Editors panel, select the Coloring tab, and then under Nodes, select Divisions Tagging (Cube <01>) as the Property to be colored.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p705_766.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p705_766.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p705_767.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p705_767.jpg)
 
 6. Notice how particles are distributed at the beginning of the simulation and advance in time to observe mixing.
 
@@ -17443,7 +17443,7 @@ Observe mixing: Based upon the particles' initial position (t=0), you can watch 
 
 <!-- page: 706 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p706_768.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p706_768.jpg)
 
 #### 14.3.6. ROCKY – POST-PROCESSING – CREATING A NEW CUBE
 
@@ -17467,7 +17467,7 @@ This new Cube should encompass the 4th axial division and should therefore conta
 
 <!-- page: 707 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p707_769.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p707_769.jpg)
 
 #### 14.3.7. ROCKY – POST-PROCESSING – CREATING A HISTOGRAM Let's verify:
 
@@ -17490,15 +17490,15 @@ The results (shown below) verify that at initial time (t=0), the 4th bin contain
 
 <!-- page: 708 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_770.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_770.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_771.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_771.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_772.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_772.jpg)
 
 The results are shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_773.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_773.jpg)
 
 At the final output time (3 s), particles that originated from other divisions are more evenly distributed into the 4th axial segment of the bed.
 
@@ -17510,9 +17510,9 @@ Your results may differ slightly from the ones presented in this tutorial.
 
 Press Shift+Click over a curve point to inspect its values
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p709_774.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p709_774.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p709_775.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p709_775.jpg)
 
 #### 14.3.8. ROCKY – POST-PROCESSING – CREATING A PROPERTY
 
@@ -17540,7 +17540,7 @@ At the start of fluidization, particles in section 4 were pushed out of their in
 
 <!-- page: 710 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p710_776.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p710_776.jpg)
 
 1. Use the information in the table below to continue with this analysis.
 
@@ -17556,7 +17556,7 @@ This expression represents the ratio between the mass of particles that were ini
 
 The new curve (green) enables you to observe how the mass fraction of particles with Tagging 4 inside the Cube <02> has changed with time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p710_777.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p710_777.jpg)
 
 #### 14.3.10. ROCKY – POST-PROCESSING – PARTICLE TEMPERATURE
 
@@ -17578,7 +17578,7 @@ We can also analyze the Particles cooling down due to interactions with the flui
 
 In this plot, we can see how the average temperature of the particles decreases with time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p711_778.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p711_778.jpg)
 
 We can also visualize both the particle and fluid temperature in a 3D View window.
 
@@ -17596,7 +17596,7 @@ The temperature of the particles is shown.
 
 <!-- page: 712 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p712_779.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p712_779.jpg)
 
 Let's adjust the temperature scale to match the tutorial minimum and maximum limits, which are equal to the initial temperatures of the inlet (in Fluent) and particles (in Rocky), respectively.
 
@@ -17622,9 +17622,9 @@ The temperature of the fluid is shown along with the particles.
 
 <!-- page: 713 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p713_780.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p713_780.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p713_781.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p713_781.jpg)
 
 Tip:
 
@@ -17654,7 +17654,7 @@ You should now have two Cubes at each end of the container (as shown).
 
 <!-- page: 715 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p715_782.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p715_782.jpg)
 
 Now, lets plot the fluid pressure in both Cubes.
 
@@ -17676,7 +17676,7 @@ Now, lets plot the fluid pressure in both Cubes.
 
 4. At the top of the plot, click both Average data lines to turn off their displays (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p716_783.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p716_783.jpg)
 
 The results show that after ~1 s, the system reaches a stabilized state. This period of time can be used to estimate an average pressure drop.
 
@@ -17705,7 +17705,7 @@ A property that can be analyzed within the divisions is the Solid Volume Fractio
 
 3. Click Shift+Y to see the instantaneous Solid Volume Fraction in the flow direction (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p717_784.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p717_784.jpg)
 
 <!-- page: 718 -->
 
@@ -17719,7 +17719,7 @@ It is also interesting to visualize the fluid instantaneous velocity.
 
 2. Use the slider bar from the Time Toolbar to see how the fluid velocity changes with the time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p718_785.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p718_785.jpg)
 
 You can make Particles visible to see their influence on fluid behavior.
 
@@ -17729,7 +17729,7 @@ Also note that the fluid gets decelerated by the particles due to energy dissipa
 
 <!-- page: 719 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p719_786.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p719_786.jpg)
 
 Often we need to extract time averaged statistics instead of instantaneous information to compare against experimental data. This can be easily accomplished by using the Eulerian Statistics tool.
 
@@ -17751,7 +17751,7 @@ We choose a time interval that represents a steady state for the system to calcu
 
 <!-- page: 720 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p720_787.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p720_787.jpg)
 
 Note that, on average, the flow velocity is higher when passing through the particles area.
 
@@ -17861,7 +17861,7 @@ To ensure you have the correct components for this tutorial, do the following:
 
 <!-- page: 725 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p725_788.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p725_788.jpg)
 
 **Important:**
 
@@ -17903,7 +17903,7 @@ Cancel
 
 #### 15.1.4. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p727_789.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p727_789.jpg)
 
 The geometries in this tutorial include the following components:
 
@@ -17929,7 +17929,7 @@ To begin setting up the project, do the following:
 
 3. Open Ansys Workbench 2024 R2 (or later version).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p728_790.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p728_790.jpg)
 
 4. Save the empty Workbench Project from the File, Save As... menu item.
 
@@ -17988,9 +17988,9 @@ To visualize and refine the mesh, do the following:
 
 <!-- page: 730 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p730_791.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p730_791.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p730_792.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p730_792.jpg)
 
 | Step | Data Entity | Editors Location | Parameter or Action | Settings |
 |---|---|---|---|---|
@@ -18014,11 +18014,11 @@ To visualize and refine the mesh, do the following:
 
 <!-- page: 731 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p731_793.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p731_793.jpg)
 
 This will automatically create a new variable for this parameter, as indicated by the Variable Creation dialog.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p731_794.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p731_794.jpg)
 
 2. For the Initial value, input 3 m/s (as shown), and then click Create variable.
 
@@ -18032,7 +18032,7 @@ Verify the new input variable as follows:
 
 <!-- page: 732 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p732_795.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p732_795.jpg)
 
 2. On the Expressions/Variables panel, the new BeltSpeed variable and value you defined is shown.
 
@@ -18044,7 +18044,7 @@ Variables
 
 +×x
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p732_796.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p732_796.jpg)
 
 Expressions
 
@@ -18114,7 +18114,7 @@ For this Tutorial, transient loads on only the chute geometry will be exported t
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the below image.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p734_797.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p734_797.jpg)
 
 #### 15.1.14. SIMULATE PROJECT
 
@@ -18124,11 +18124,11 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 735 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p735_798.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p735_798.jpg)
 
 Simulation Summary
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p735_799.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p735_799.jpg)
 
 |  |  |  |
 |---|---|---|
@@ -18155,7 +18155,7 @@ Simulation Summary
 
 <!-- page: 736 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p736_800.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p736_800.jpg)
 
 Tip:
 
@@ -18177,7 +18177,7 @@ One analysis you can do after the simulation is done processing is to quantify t
 
 • The result will be a new time plot showing the summed nodal forces observed by the Chute wall over the duration of the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p737_801.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p737_801.jpg)
 
 #### 15.1.16. POST PROCESS – OUTPUT
 
@@ -18339,17 +18339,17 @@ Step A is only necessary if you are using the already set-up tutorial_15_A_proce
 | G | mL Imported LoadL Imported Pressure | Scope | Geometry | With the Mode of Box Select, select thewhole chute (as shown)(35 faces) and then Apply |
 | Definition | Define By | Components ▼ |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p741_802.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p741_802.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p741_803.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p741_803.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p741_804.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p741_804.jpg)
 
 2. From the Data View panel, fill in the Imported Pressure table by defining the following components for each output recorded (X Component (Pa), Y Component (Pa), and Z Component (Pa)) as described below.
 
 <!-- page: 742 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p742_805.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p742_805.jpg)
 
 3. In the directory to which you have saved your Workbench files, navigate to the ../dp0/RockyEx/Rocky folder.
 
@@ -18359,7 +18359,7 @@ Step A is only necessary if you are using the already set-up tutorial_15_A_proce
 
 6. Return to Ansys Mechanical, and then on the first column and line of the Imported Pressure table, paste all of the information you copied. (Results shown below.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p742_806.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p742_806.jpg)
 
 Using this method enables you to skip defining the components for each exported file manually.
 
@@ -18388,13 +18388,13 @@ When the simulation concludes, the effects caused by the particles colliding wit
 
 C: Transient Structural Total Deformation Type: Total Deformation Unit: m Time: 10. s 2/28/2023 2:28 PM
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p743_807.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p743_807.jpg)
 
 2. Repeat for Equivalent Stress (as shown).
 
 <!-- page: 744 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p744_808.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p744_808.jpg)
 
 Use the Graph and the Tabular Data panel to see how the results vary through the simulation time.
 
@@ -18417,7 +18417,7 @@ The last part of this tutorial is to make use of Workbench's Design Points featu
 
 <!-- page: 745 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p745_809.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p745_809.jpg)
 
 2. From the Parameter Set tab, select the Outline Of All Parameters window.
 
@@ -18501,7 +18501,7 @@ We will do this in the Table of Design Points by adding two new Design Points (D
 
 <!-- page: 747 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p747_810.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p747_810.jpg)
 
 The new DPs will be run in both Rocky and Mechanical, and the resulting output parameters will be shown in this table for analysis.
 
@@ -18589,7 +18589,7 @@ This ADVANCED tutorial assumes that you are already familiar with the Ansys Flue
 
 #### 16.1.3. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p750_811.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p750_811.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -18619,7 +18619,7 @@ Double Precision and 3D are required for coupling with Rocky.
 
 **3. Click Start.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p751_812.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p751_812.jpg)
 
 #### 16.1.5. IMPORT CASE
 
@@ -18631,7 +18631,7 @@ Both regions will be solved together by a sliding interface approach in Fluent.
 
 <!-- page: 752 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p752_813.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p752_813.jpg)
 
 For this tutorial, the mesh interface is already created in the provided Fluent file. Follow the steps below to open it.
 
@@ -18806,7 +18806,7 @@ b. For air Phase, on the Multiphase tab, change the Backflow Volume Fraction to 
 
 Every remaining surface is modeled as a non-slipping boundary.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p756_814.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p756_814.jpg)
 
 <!-- page: 757 -->
 
@@ -18929,7 +18929,7 @@ You can change the outputs to be less frequent than this minimum in your Rocky s
 
 At this point in your Fluent setup, your program screen should look similar to the image shown.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p759_815.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p759_815.jpg)
 
 #### 16.1.18. CALCULATE PROJECT
 
@@ -18939,7 +18939,7 @@ At this point in your Fluent setup, your program screen should look similar to t
 
 <!-- page: 760 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p760_816.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p760_816.jpg)
 
 **3. Stop processing the case.**
 
@@ -19019,7 +19019,7 @@ This ADVANCED tutorial assumes that you are already familiar the the following p
 
 #### 16.2.3. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p762_817.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p762_817.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -19201,7 +19201,7 @@ The Additional Argument is optional but enables the Fluent portion of the couple
 
 #### 16.2.9. IMPORTED MOTION FRAME
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p767_818.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p767_818.jpg)
 
 Now that the .cas file is imported, we can see a new entry in the Data panel under Motion Frames called "movingregion" Motion Frame.
 
@@ -19211,9 +19211,9 @@ When this item is viewed in the Data Editors panel, a Rotation motion is already
 
 <!-- page: 768 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p768_819.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p768_819.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p768_820.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p768_820.jpg)
 
 Note that the options are all disabled. This is to ensure that the motion in Rocky matches exactly the motion in Fluent.
 
@@ -19264,9 +19264,9 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 770 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p770_821.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p770_821.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p770_822.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p770_822.jpg)
 
 #### 16.2.13. SIMULATE PROJECT
 
@@ -19278,9 +19278,9 @@ A new dialog also appears due to the 2-Way Fluent coupling calculations (as show
 
 <!-- page: 771 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_823.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_823.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_824.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_824.jpg)
 
 Simulation Summary
 
@@ -19292,7 +19292,7 @@ After getting all information from Fluent, the black dialog closes. In Rocky you
 
 <!-- page: 772 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p772_825.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p772_825.jpg)
 
 #### 16.2.15. POST-PROCESSING OPTIONS
 
@@ -19390,7 +19390,7 @@ Even though this tutorial makes use of CFD results from Ansys Fluent, you are no
 
 #### 17.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p776_826.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p776_826.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -19436,13 +19436,13 @@ Ensure that you have this component by doing the following:
 
 1. At the top of the Fluent program window, see if you have listed the Rocky Export menu (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p777_827.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p777_827.jpg)
 
 <!-- page: 778 -->
 
 2. If you do not see this menu in Fluent, then do the following: From the Rocky program's Options menu, point to Ansys and then click Install Fluent/Rocky export (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p778_828.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p778_828.jpg)
 
 It is also possible to couple Fluent and Rocky through the Ansys Workbench program. (See also Tutorial - Windshifter (p. 615)).
 
@@ -19454,7 +19454,7 @@ It is also possible to couple Fluent and Rocky through the Ansys Workbench progr
 
 3. After the calculation completes, from the Rocky Export menu, point to Export one-way data, and then click Export current data to Rocky (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p778_829.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p778_829.jpg)
 
 The .f2r file will be automatically saved in the same location as the .cas file.
 
@@ -19516,9 +19516,9 @@ This factor is multiplied by the original particle size to obtain an easier-to-p
 
 The job of a single, scaled-up parcel is to represent many original-sized particles while retaining the same interaction behaviors as the smaller particles it represents.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p780_830.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p780_830.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p780_831.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p780_831.jpg)
 
 To achieve this latter goal, the CGM Scale Factor is also used to adjust the contact, adhesion, thermal, drag, and other interaction properties of the scaled-up parcel so that it behaves more like the originalsized particles.
 
@@ -19589,11 +19589,11 @@ Next, we will define a surface that will be used as an inlet to release the part
 
 • Reminder: The Particles Details window always reflects the size of the largest particle in the set. (In this case 7.5e-05 m.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p782_832.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p782_832.jpg)
 
 <!-- page: 783 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p783_833.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p783_833.jpg)
 
 #### 17.1.15. ROCKY PROJECT SETUP
 
@@ -19621,7 +19621,7 @@ Now, let's see how many particles are estimated if we simulate at this (original
 
 <!-- page: 784 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p784_834.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p784_834.jpg)
 
 **Note:**
 
@@ -19647,7 +19647,7 @@ To make this simulation more reasonable to process, we will now set a higher CGM
 | 2.5e-05 | 50 |
 |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p785_835.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p785_835.jpg)
 
 By viewing again the particle estimates in Inlets and Outlets, a significant reduction of particles can be seen.
 
@@ -19657,7 +19657,7 @@ By viewing again the particle estimates in Inlets and Outlets, a significant red
 
 <!-- page: 786 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p786_836.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p786_836.jpg)
 
 Now ranging in only the tens of thousands of particles, this case should be much easier to process. In addition, the corrections made by the Coarse-Graining will ensure that the interactions closely approximate those of the original case.
 
@@ -19713,7 +19713,7 @@ The colored vectors show that the fluid enters the domain through two inlets, (l
 
 <!-- page: 788 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p788_837.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p788_837.jpg)
 
 To see the vectors, you might need to make the wall geometry transparent or hidden.
 
@@ -19735,7 +19735,7 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 789 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p789_838.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p789_838.jpg)
 
 #### 17.1.21. SIMULATE PROJECT
 
@@ -19747,7 +19747,7 @@ The Simulation Summary screen appears, then processing begins.
 
 Initializing
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p790_839.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p790_839.jpg)
 
 Tip:
 
@@ -19854,7 +19854,7 @@ We will do this by measuring the Particles Count curve over time.
 | A | Window (menu) | Create a New Time Plot |  |  |
 | B | Particles | Curves \| Particles Count | Drag and drop onto open Time Plot <01> window |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p793_840.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p793_840.jpg)
 
 The resulting time plot shows that after approximately 0.5 seconds, the amount of particles inside the domain remains stable.
 
@@ -19885,7 +19885,7 @@ It is now possible to visualize the cubes in a 3D View.
 
 <!-- page: 794 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p794_841.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p794_841.jpg)
 
 #### 17.2.6. MASS FLOW CALCULATION
 
@@ -19923,7 +19923,7 @@ In order to measure the total mass that passed through each cube once a steady s
 | Number of Bins | 3 |  |  |  |
 | Percent Values | (Enabled) |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p795_842.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p795_842.jpg)
 
 The Histogram shows the mass fraction of three ranges of particle sizes.
 
@@ -20020,7 +20020,7 @@ The new Cumulative Shear Work (Custom) property will appear on the Properties ta
 
 <!-- page: 798 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p798_843.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p798_843.jpg)
 
 To highlight the surface triangles that are most affected by wear, we will create a Property process to filter them out.
 
@@ -20045,7 +20045,7 @@ The results shown below are for the last output time: [100] 1 s
 
 <!-- page: 799 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p799_844.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p799_844.jpg)
 
 Now we will manually define the limits of the color scale and see how the surface wear changes over time.
 
@@ -20055,7 +20055,7 @@ Now we will manually define the limits of the color scale and see how the surfac
 
 <!-- page: 800 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p800_845.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p800_845.jpg)
 
 3. From the Calculate limits for the time range dialog, click OK.
 
@@ -20080,7 +20080,7 @@ The results are shown below.
 
 <!-- page: 801 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p801_846.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p801_846.jpg)
 
 As shown in the images below, most of the shear work happens on the bottom portion of the main pipe.
 
@@ -20092,7 +20092,7 @@ Of the bottom portion of the main pipe, the regions of highest shear work are:
 
 As the shear work is more severe in these regions, they are the most susceptible to wear.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p801_847.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p801_847.jpg)
 
 #### 17.2.9. CONCLUSION
 
@@ -20184,7 +20184,7 @@ b. Linux: ~/.Rocky / Modules
 
 #### 18.1.4. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p805_848.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p805_848.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -20218,13 +20218,13 @@ For the Modules step, we will be enabling the Liquid Bridge Model module.
 
 • Because the default values already represent water, we will be leaving most of the Liquid Bridge settings as default for this tutorial.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p806_849.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p806_849.jpg)
 
 **Tip:**
 
 More information about this module can be found in its Help File.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p806_850.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p806_850.jpg)
 
 #### 18.1.7. LIQUID BRIDGE DEFINITION
 
@@ -20250,7 +20250,7 @@ Joint Statistics
 
 Liquid Bridge Model
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p807_851.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p807_851.jpg)
 
 Particle Instantaneous Energies
 
@@ -20276,7 +20276,7 @@ To see the parameters you are able to set:
 
 <!-- page: 808 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p808_852.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p808_852.jpg)
 
 In addition to those listed in the module itself, additional Liquid Bridge parameters will be available in other locations of the Rocky setup, including:
 
@@ -20346,7 +20346,7 @@ Minimum Separation Ratio: Defines the minimum separation ratio between the pair 
 
 <!-- page: 810 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p810_853.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p810_853.jpg)
 
 **Note:**
 
@@ -20441,7 +20441,7 @@ The Particle set listed here is defined on the Particles sub-tab.
 
 <!-- page: 813 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p813_854.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p813_854.jpg)
 
 Now, we'll create a Volumetric Inlet that injects the Dry Powder particles, and will finish setting up the rest of our project.
 
@@ -20471,7 +20471,7 @@ We want the Dry Powder particles to be completely dry at the time of injection, 
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the below image.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p814_855.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p814_855.jpg)
 
 #### 18.1.12. SIMULATE PROJECT
 
@@ -20481,11 +20481,11 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 815 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p815_856.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p815_856.jpg)
 
 Simulation Summary
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p815_857.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p815_857.jpg)
 
 | Property |  | Value |
 |---|---|---|
@@ -20510,7 +20510,7 @@ Simulation Summary
 
 <!-- page: 816 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p816_858.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p816_858.jpg)
 
 Tip:
 
@@ -20620,7 +20620,7 @@ You might need to make the Tank geometry transparent (or hidden) to see the part
 
 <!-- page: 819 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p819_859.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p819_859.jpg)
 
 #### 18.2.5. EVALUATION OF MIXING DEGREE
 
@@ -20632,7 +20632,7 @@ Each discrete volume (cell) will represent a different sample of our mixture.
 
 <!-- page: 820 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p820_860.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p820_860.jpg)
 
 To compare the degree of uniformity between samples, we can calculate their Additive Mass Fraction Variance.
 
@@ -20709,7 +20709,7 @@ To select a group of particles, we will create a new Property User Process that 
 
 <!-- page: 822 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p822_861.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p822_861.jpg)
 
 #### 18.2.8.TAGGING ADDITIVE PARTICLES
 
@@ -20761,7 +20761,7 @@ Cylinder
 
 Eulerian Statistics
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p823_862.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p823_862.jpg)
 
 1. Use the information in the table that follows to set up the processes.
 
@@ -20800,7 +20800,7 @@ First we need to calculate both the sum of all particles mass and the Wet Additi
 
 From the Properties tab of the Eulerian Statistics <01> entity, the two new custom properties appear.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p824_863.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p824_863.jpg)
 
 The last step to visualize the mass fraction is to divide the Sum of Mass If Additive (Custom) by the Sum of Particle Mass using a new Custom Property.
 
@@ -20827,7 +20827,7 @@ The newly created property will be available on the Properties tab for the Euler
 
 2. By using the slider on the Time toolbar, you can see how the Mass Fraction is distributed in the cells over time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p825_864.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p825_864.jpg)
 
 #### 18.2.12. FILTERING
 
@@ -20869,7 +20869,7 @@ You can view the limits by clicking the Load Limits button on the Property tab w
 
 <!-- page: 827 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p827_865.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p827_865.jpg)
 
 The plot represents S ^ { 2 } ) , Additive Mass Fraction Variance, represented by:
 
@@ -20879,7 +20879,7 @@ Where is the number of cells, $w _ { i }$ is the Additive Mass Fraction in the c
 
 2. From the Sample LMI entity, on the Properties tab, right-click Number of Particles, point to Time Plot, point to Show in selected Time Plot, and then click Average. (Resulting plot shown.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p827_866.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p827_866.jpg)
 
 If we recall from the setup in Part A, the System Additive Mass Fraction ( w _ { s y s t e m } ) is 15%.
 
@@ -20915,7 +20915,7 @@ Make sure that the B column represents the Variance: Additive Mass Fraction (Cus
 
 If you switch to the Plot tab, you can now see how the Lacey Mixing Index (orange dashed line) changes over time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p828_867.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p828_867.jpg)
 
 Change the Axes Layout to By Quantity to facilitate visualization.
 
@@ -20931,7 +20931,7 @@ Your results might differ from the ones shown in this tutorial.
 
 Press and hold the Shift key and then left-click the curves with your mouse to see specific values.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p829_868.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p829_868.jpg)
 
 It is also possible to see this result from the Table tab.
 
@@ -21045,7 +21045,7 @@ Earlier in Part A we enabled the Liquid Bridge adhesion model, which performs th
 
 • (3) After particles separate (bridge ruptures), redistributes liquid
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p832_869.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p832_869.jpg)
 
 After processing the simulation, a new property is available for Particles:
 
@@ -21065,13 +21065,13 @@ We can use this new property to see how the dry particles were affected by the w
 
 The Liquid Mass of the particles is shown.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_870.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_870.jpg)
 
 To change the color scale, do the following:
 
 1. Right-click the color scale, and then select Edit.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_871.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_871.jpg)
 
 2. From the Data Editors panel, click the ... button next to Color-scale.
 
@@ -21079,9 +21079,9 @@ To change the color scale, do the following:
 
 <!-- page: 834 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p834_872.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p834_872.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p834_873.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p834_873.jpg)
 
 5. The Color-scale should now show white-to-blue.
 
@@ -21093,11 +21093,11 @@ To change the color scale, do the following:
 
 Note: Editing settings shared with all projects will also affect other projects with the same configuration.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p835_874.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p835_874.jpg)
 
 Use the slider on the Time toolbar to see how the liquid from the Wet Additive (blue) is transferred to the Dry Powder (white) over time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p835_875.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p835_875.jpg)
 
 We can also plot the average Liquid Mass of both the dry and wet particles on a Time Plot.
 
@@ -21130,7 +21130,7 @@ If you completed Part B of this tutorial, you can skip steps A and B since you a
 
 The resulting Time Plot shows that by the end of the simulation, the liquid that was initially only in the wet particles is after mixing, evenly distributed throughout both the wet and dry particles.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p836_876.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p836_876.jpg)
 
 #### 18.3.5. LIQUID DISPERSION
 
@@ -21144,7 +21144,7 @@ Now let's analyze the liquid dispersion, starting from the beginning of the simu
 
 3. From the Data Editors panel, on the Properties tab, right-click Liquid Mass, point to Histogram, and then click Show in new Histogram.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p837_877.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p837_877.jpg)
 
 4. Use the information in the table that follows to configure the histogram:
 
@@ -21162,17 +21162,17 @@ The resulting Histogram (at 1 s) shows that at the very beginning of the simulat
 
 <!-- page: 838 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p838_878.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_878.jpg)
 
 You can explore how the liquid spreads over time by moving the Time slider forward.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p838_879.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_879.jpg)
 
 By the end of the simulation, the liquid content is gathering around the average. (Results shown at 10 s.)
 
 <!-- page: 839 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p839_880.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p839_880.jpg)
 
 #### 18.3.6. CONCLUSION
 
@@ -21254,7 +21254,7 @@ This ADVANCED tutorial assumes that you are already familiar the the following p
 
 #### 19.1.3. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p842_881.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p842_881.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -21286,7 +21286,7 @@ The primary benefits of 2-Way Coupling Rocky with Ansys Motion as compared to us
 
 #### 19.1.5. FMU OVERVIEW
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p843_882.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p843_882.jpg)
 
 Containsall:
 
@@ -21298,11 +21298,11 @@ Containsall:
 
 **Generated in Ansys Motion**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p843_883.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p843_883.jpg)
 
 **Imported into Rocky**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p843_884.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p843_884.jpg)
 
 <!-- page: 844 -->
 
@@ -21342,7 +21342,7 @@ This step should only be necessary if you are logged in as an administrator and 
 
 <!-- page: 845 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p845_885.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p845_885.jpg)
 
 Setup - Ansys Rocky - Ansys Motion Coupling
 
@@ -21368,7 +21368,7 @@ Select Components
 
 Which components should be installed?
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p845_886.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p845_886.jpg)
 
 Select the components you want to install; clear the components you do not want to install. Click Next when you are ready to continue.
 
@@ -21388,7 +21388,7 @@ c. On the Select Additional Tasks, enable the Ansys Motion 2024 R2 Module checkb
 
 <!-- page: 846 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p846_887.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p846_887.jpg)
 
 4. Follow the remaining steps in the wizard to complete the installation.
 
@@ -21406,7 +21406,7 @@ STEP 2: Open the Ansys Motion project you want to couple with Rocky.
 
 5. From the Open dialog, from the All Available Files list, select All Files (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p846_888.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p846_888.jpg)
 
 <!-- page: 847 -->
 
@@ -21414,7 +21414,7 @@ STEP 2: Open the Ansys Motion project you want to couple with Rocky.
 
 The backhoe loader model appears in the view (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p847_889.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p847_889.jpg)
 
 #### 19.1.8. ANSYS MOTION SETUP - PREPARE SUBSYSTEM
 
@@ -21428,7 +21428,7 @@ To verify that gravity is set in the Y direction, do the following:
 
 To view this panel, from the main Home tab on the Window toolbar, click the Properties button.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p847_890.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p847_890.jpg)
 
 <!-- page: 848 -->
 
@@ -21442,7 +21442,7 @@ We plan to have a 12s simulation in Rocky. Verify that the simulation time in An
 
 1. From the main toolbar, review the simulation time (T) value (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p848_891.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_891.jpg)
 
 #### 19.1.9. ANSYS MOTION SETUP - EXPORT FILES
 
@@ -21450,7 +21450,7 @@ STEP 4: Export the files needed for Ansys Motion Coupling.
 
 1. From the Co-Simulator tab, click the Generate Information button on the Rocky Coupling toolbar (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p848_892.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_892.jpg)
 
 This version of Ansys Motion Coupling supports particle interactions on only rigid bodies without beam elements.
 
@@ -21478,7 +21478,7 @@ b. From the Input column, enable only the Bucket checkbox.
 
 c. Click Export.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p849_893.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p849_893.jpg)
 
 <!-- page: 850 -->
 
@@ -21594,7 +21594,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 19.2.3. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p853_894.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p853_894.jpg)
 
 As a reminder, the geometries in this tutorial are composed of:
 
@@ -21672,7 +21672,7 @@ a. Leave the Communication step size control as Automatic. (For each Ansys Motio
 
 b. Click the FMU filename: button (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p855_895.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p855_895.jpg)
 
 3. From the Select file to import dialog, do one of the following:
 
@@ -21764,7 +21764,7 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 858 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p858_896.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p858_896.jpg)
 
 #### 19.2.11. SIMULATE PROJECT
 
@@ -21804,7 +21804,7 @@ Initializing
 
 Cancel
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p859_897.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_897.jpg)
 
 #### 19.2.12. FORCE ANALYSIS - CURVES
 
@@ -21818,7 +21818,7 @@ For example, we can plot the Instantaneous Force in the Y direction:
 
 2. From the Data Editors panel, select the Curves tab, right-click Force : Y : Instantaneous, and then click Show Curve in new Plot.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p860_898.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p860_898.jpg)
 
 Results show the reaction force of the particles over the bucket surface during the ground digging phase (1-3 s) and the weight of the scooped material until the unloading phase (3-10 s).
 
@@ -21840,7 +21840,7 @@ This results in a Cube (blue outline, as shown) encompassing the full bucket.
 
 <!-- page: 861 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p861_899.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p861_899.jpg)
 
 #### 19.2.14. OUTPUT VALUE
 
@@ -21874,7 +21874,7 @@ You can also visualize stresses on the Bucket geometry in a 3D View window:
 
 2. From the Data panel, under Geometries, multi-select all components except for the Bucket component, and then click the eye icon to hide all but the bucket from the view (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p862_900.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p862_900.jpg)
 
 3. Repeat this process to hide the main Particles entity.
 
@@ -21882,7 +21882,7 @@ Only the Bucket geometry should be visible now (as shown).
 
 <!-- page: 863 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p863_901.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p863_901.jpg)
 
 4. From the Data panel, select the Bucket component.
 
@@ -21892,7 +21892,7 @@ Only the Bucket geometry should be visible now (as shown).
 
 7. Adjust the limit of the color scale to optimize the mapping (for example, from 0 to 10000 Pa, as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p863_902.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p863_902.jpg)
 
 This analysis shows the shear stress caused by the interactions between particles and the bucket geometry, and therefore identifies zones that are prone to wear.
 
@@ -21916,7 +21916,7 @@ Physics
 
 V Modules
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p864_903.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p864_903.jpg)
 
 Ansys Motion Coupling
 
@@ -21926,7 +21926,7 @@ DATA EDITORS
 
 Ansys Motion Coupling
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p864_904.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p864_904.jpg)
 
 FMU filename:
 
@@ -22026,7 +22026,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 20.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p868_905.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p868_905.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -22106,9 +22106,9 @@ A simulation without air resistance results in particles spreading much farther 
 
 <!-- page: 870 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p870_906.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p870_906.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p870_907.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p870_907.jpg)
 
 To represent this behavior, we will make use the 1-Way Constant CFD coupling method, which has the following key benefits:
 
@@ -22126,13 +22126,13 @@ Define this coupling method by doing the following:
 
 <!-- page: 871 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p871_908.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p871_908.jpg)
 
 3. From the Data panel, select the newly created 1-Way Constant item.
 
 4. From the Interactions tab, select the 3mm item from the Particle list (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p871_909.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p871_909.jpg)
 
 <!-- page: 872 -->
 
@@ -22142,7 +22142,7 @@ For this tutorial, the CFD Laws for both particle groups will be left as they we
 
 **5. Select the Fluid Flow tab.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p872_910.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p872_910.jpg)
 
 Since we want to simulate still air and the default values already represent this condition, no changes will be made.
 
@@ -22165,9 +22165,9 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 873 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_911.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_911.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_912.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_912.jpg)
 
 #### 20.1.8. SIMULATE PROJECT
 
@@ -22199,7 +22199,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 874 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p874_913.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p874_913.jpg)
 
 **Tip:**
 
@@ -22291,7 +22291,7 @@ To evaluate the performance of the spreader, it is useful to measure the fertili
 
 The Cumulative Mass Field that results from the spreader operating at steady-state as simulated in this tutorial can be used to extrapolate the mass distribution across the entire crop field.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p876_914.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p876_914.jpg)
 
 To accomplish the cumulative mass field, we will need to layer different User Processes on top of each other.
 
@@ -22321,7 +22321,7 @@ We can obtain that information by plotting the Particles Count and then selectin
 
 2. Press the Shift key while left-clicking the top of the Curve to see the values (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p877_915.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p877_915.jpg)
 
 We can see that steady-state is reached after about 0.7 (s).
 
@@ -22376,13 +22376,13 @@ c. Under Nodes, define the Point size as 2.
 
 <!-- page: 879 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p879_916.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p879_916.jpg)
 
 The 3D View now shows all the particles that passed through the domain from 1s to 2s.
 
 Each particle was recorded in its last position either just prior to its leaving the domain or wherever it was at the last timestep, including any particles that were still traveling through the air at that time.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p879_917.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p879_917.jpg)
 
 #### 20.2.8. LAYER 2 - CUBE
 
@@ -22406,7 +22406,7 @@ Therefore, we are going to create a Cube user process over Particles Time Select
 
 The 3D View now shows the particles of the Particles Time Selection <01> that are next to the ground, inside the Cube <01>.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p880_918.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p880_918.jpg)
 
 #### 20.2.9. LAYER 3 - EULERIAN STATISTICS
 
@@ -22441,7 +22441,7 @@ Tip:
 
 You may need to use the eye icons on the Data panel to hide the other User Processes.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p881_919.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_919.jpg)
 
 #### 20.2.10. LAYER 4 - PROPERTY
 
@@ -22466,13 +22466,13 @@ To achieve that, we are going to apply a Property User Process over the Eulerian
 
 Hide Eulerian Statistics <01> by using its Data panel eye icon.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p882_920.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p882_920.jpg)
 
 We can then smooth out the faces visualization of the property by enabling Show on Node option.
 
 1. From the Data Editors panel, select the Coloring tab, enable the Show on Node? checkbox, and then clear the Edges checkbox.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p882_921.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p882_921.jpg)
 
 #### 20.2.11. CUMULATIVE MASS FIELD - EXTENSIONS
 
@@ -22542,7 +22542,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 21.1.3. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p886_922.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p886_922.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -22626,13 +22626,13 @@ Manual Method: Use the values in the table below to create and assign these addi
 
 a. From the Tools menu, ensure that the Python Shell checkbox is enabled.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p888_923.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p888_923.jpg)
 
 b. Navigate to the dem_tut21_files folder that you previously downloaded, find the script folder, and then open the tutorial_21_script.txt file.
 
 c. In the text reader, press Ctrl+A to select all the content, and then copy and paste it into the Python Shell panel (as shown). The commands run automatically.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p888_924.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p888_924.jpg)
 
 All the thirteen Motion Frames should now be created and assigned to their respective belts. In addition, each belt should have their Material correctly set to Default Belt.
 
@@ -22661,7 +22661,7 @@ Now that the Motion Frames are defined, we can continue setting up our project.
 
 1. From the Convert to Convex? dialog, select 1 - Keep the shape as is., and then click OK (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p889_925.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p889_925.jpg)
 
 In this case, we want Rocky to treat the particle as Concave in order to preserve its shape.
 
@@ -22697,7 +22697,7 @@ You may compute these values using CAD software.
 
 <!-- page: 891 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p891_926.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p891_926.jpg)
 
 Enable Rotations
 
@@ -22707,7 +22707,7 @@ We'll leave the X, Y and Z directions as default since our Bottle is already app
 
 5. From the Size tab, ensure Sieve Size is selected for Size Type and then enter the Size (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p891_927.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p891_927.jpg)
 
 | Size | Cumulative % |
 |---|---|
@@ -22720,7 +22720,7 @@ It is important that we ensure the volume produced by this sieve size matches th
 
 6. From the Info tab, verify the Volume value.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p892_928.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p892_928.jpg)
 
 7. Now that the size is set, it is important to View the Particles Details window and note the minimum Y-coordinate (as shown).
 
@@ -22732,7 +22732,7 @@ In this particle view, the Geometric Center (orange dot) is in (0,0,0) position,
 
 <!-- page: 893 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p893_929.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p893_929.jpg)
 
 #### 21.1.9. PARTICLE CUSTOM INLET DEFINITION
 
@@ -22789,7 +22789,7 @@ Under File Info, we can verify summarized info, such as the Number of Particles 
 
 <!-- page: 896 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p896_930.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p896_930.jpg)
 
 **Note:**
 
@@ -22801,7 +22801,7 @@ In this tutorial, the height of the bottles is higher than the Rail height (as s
 
 <!-- page: 897 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p897_931.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p897_931.jpg)
 
 As a consequence, a portion of the particles would be outside of the domain if we use the geometries limits as boundaries.
 
@@ -22824,7 +22824,7 @@ With a 3D View window opened, your Data panel and Workspace should look similar 
 
 <!-- page: 898 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p898_932.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p898_932.jpg)
 
 #### 21.1.13. SIMULATE PROJECT
 
@@ -22858,7 +22858,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 900 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p900_933.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p900_933.jpg)
 
 **Tip:**
 
@@ -22944,7 +22944,7 @@ A simple way to identify if there are any major obstructions somewhere inside th
 
 1. From the Particles entity, on the Curves tab, right-click Particles Count, and then click Show curve in new Plot.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p902_934.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p902_934.jpg)
 
 The time plot shows that between approximately 13s (when the first bottle exits the domain) and 23s (when the last bottle is injected), the amount of particles inside the domain remains stable.
 
@@ -22962,7 +22962,7 @@ Therefore, the Maximum Residence Time of a given timestep should be stable. Let'
 
 <!-- page: 903 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p903_935.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p903_935.jpg)
 
 The maximum Residence Time curve shows that during the continuous operation period, each particle spent around 14s inside the domain.
 
@@ -22980,7 +22980,7 @@ Now we will check if there are any bottles that fall or flip during transport, w
 
 <!-- page: 904 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p904_936.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p904_936.jpg)
 
 Considering that the Y-coordinate for the particles into the simulation domain is measured from the bottom (as shown below), we can assume that:
 
@@ -22988,7 +22988,7 @@ Considering that the Y-coordinate for the particles into the simulation domain i
 
 • A bottle lying on the rail has a Y-coordinate of 0.032 m.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p904_937.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p904_937.jpg)
 
 To perform this analysis, do the following:
 
@@ -23004,7 +23004,7 @@ You may get different results from the ones presented in this tutorial due to th
 
 If your plot is showing any peak or valley with values with a relevant difference if compared with the initial ones, you can check which bottle(s) fell in the rail at the time that the peak or valley ocurred in a 3D View.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p905_938.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p905_938.jpg)
 
 The resulting plot shows that the minimum particle Coordinate : Y is approximately the expected value for all outputs, which indicates that all the bottles remained upright.
 
@@ -23026,9 +23026,9 @@ To start this analysis, do the following:
 
 2. To see the exact time in which that impact happens, select the Table tab (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p906_939.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p906_939.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p906_940.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p906_940.jpg)
 
 The table shows that the maximum velocity impact occurs at 25.19 s.
 
@@ -23045,7 +23045,7 @@ Your results may differ from these ones. Select the Time properly.
 
 <!-- page: 907 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p907_941.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p907_941.jpg)
 
 The view shows that the highest impact velocity occurs near the final "S-curve" of the rails, when the bottles are conveyed by the fastest belt.
 
@@ -23125,7 +23125,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 22.1.3. GEOMETRIES
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p910_942.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p910_942.jpg)
 
 The geometries in this tutorial are composed of:
 
@@ -23195,7 +23195,7 @@ For the Particles step, we will create a Custom Fiber, which is defined in a .tx
 
 In this tutorial, we will create a Custom Fiber with four segments of different diameters, which the bottom segment is Frozen (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p912_943.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p912_943.jpg)
 
 The structure of the .csv file we will use to define this shape is shown below:
 
@@ -23238,7 +23238,7 @@ Let's now create a Custom Fiber and import the .csv file that defines it.
 
 5. From the Size sub-tab, set the Size Type.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p913_944.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p913_944.jpg)
 
 6. From the Data Editors panel, click the View button.
 
@@ -23246,7 +23246,7 @@ Let's now create a Custom Fiber and import the .csv file that defines it.
 
 The particle shape representing a Grass Fiber is shown in a Particle Details window.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p914_945.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p914_945.jpg)
 
 #### 22.1.6. PARTICLE SHAPE EXPORT
 
@@ -23256,7 +23256,7 @@ Luckily, Rocky enables us to export Particle shapes to .stl files. Let's try it:
 
 1. From the Data panel, under Particles, right-click Grass Particle, point to Export and then click Rendered Shape.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p914_946.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p914_946.jpg)
 
 2. From the Select output unit dialog, click OK.
 
@@ -23274,7 +23274,7 @@ For this tutorial, we want the grass Fibers to have a random orientation around 
 
 2. Enable the Random Angle checkbox and set the Half Angle (x,y,z).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p915_947.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p915_947.jpg)
 
 In this way, we have defined the Y-angle limit within which Rocky will randomly orient each individual particle within the Particle set.
 
@@ -23292,19 +23292,19 @@ We will enable both these features by composing the Fiber of Multiple Elements.
 
 • Flexibility and breakage both happen at the Joints that connect the Elements to each other.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p916_948.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p916_948.jpg)
 
 For this tutorial, we want the number of Elements equal to the number of Segments making up the Fiber (4), so we will set the Target to a value less than or equal to this number.
 
 1. From the Data Editors panel, select the Composition sub-tab, and then from the Composition list, select Multiple Elements.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p916_949.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p916_949.jpg)
 
 <!-- page: 917 -->
 
 2. We can then verify the number of Elements Rocky will calculate on the Info tab. From the Info sub-tab, view the Elements value (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p917_950.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p917_950.jpg)
 
 For Multi-Element particles, Rocky provides five model options for joint breakage:
 
@@ -23326,7 +23326,7 @@ Further information on these models can be found in the Rocky DEM Technical Manu
 
 3. From the Data Editors panel, select the Breakage sub-tab, and then define the Model and Shear Stress Limit (as shown).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p918_951.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p918_951.jpg)
 
 #### 22.1.8. INPUT DEFINITION
 
@@ -23338,7 +23338,7 @@ By previously defining the bottom Segment of our grass Fiber as frozen, we will 
 
 <!-- page: 919 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p919_952.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p919_952.jpg)
 
 1. To define the custom input, use the following information:
 
@@ -23361,7 +23361,7 @@ Under File Info, we can verify summarized info of the Properties that were defin
 
 <!-- page: 920 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p920_953.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p920_953.jpg)
 
 File Info
 
@@ -23397,7 +23397,7 @@ Doing this ensures all the Fiber's Segments start the simulation with the same v
 
 With a 3D View window opened, your Data panel and Workspace should look similar to the below image.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p921_954.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p921_954.jpg)
 
 #### 22.1.11. SIMULATE PROJECT
 
@@ -23435,7 +23435,7 @@ The Simulation Summary screen appears (as shown), then processing begins.
 
 <!-- page: 923 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p923_955.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p923_955.jpg)
 
 **Tip:**
 
@@ -23529,11 +23529,11 @@ Initially, at 0 s into the simulation, each grass Fiber is whole (unbroken).
 | B | Particles | Coloring | Nodes | (Enabled) |
 | Property | Particle Mass |  |  |  |
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p925_956.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p925_956.jpg)
 
 <!-- page: 926 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p926_957.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p926_957.jpg)
 
 **Note:**
 
@@ -23671,7 +23671,7 @@ Now we want the Average values.
 
 <!-- page: 929 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p929_958.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p929_958.jpg)
 
 6. From the Data Editors panel, drag-and-drop the Torque (Custom) Curve and the Power Curve onto the Output tab again.
 
@@ -23725,7 +23725,7 @@ Now we have exactly the right Torque and Power values we need to choose an appro
 
 <!-- page: 930 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p930_959.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p930_959.jpg)
 
 | Name | Value | Details |
 |---|---|---|
@@ -23787,7 +23787,7 @@ $A _ { k } \; ( { \sf m } ^ { 2 } )$ is the Area : Cell, which is the area of th
 
 <!-- page: 932 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p932_960.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p932_960.jpg)
 
 #### 22.2.9. CONCLUSION
 
@@ -23901,7 +23901,7 @@ Tip:
 
 The SDK and Modules package contains the 2024 R2 Solver SDK and modules, and is available in Ansys Customer Portal.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p935_961.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p935_961.jpg)
 
 1. Download the SDK and Modules package for Windows.
 
@@ -23927,7 +23927,7 @@ STEP 2: Create an environment variable called RockySDK_DIR
 
 The folder path should be the folder were the SDK files were extracted in Step 1.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p936_962.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p936_962.jpg)
 
 The environment variable will now be listed in the System variables section.
 
@@ -23965,7 +23965,7 @@ x86_64
 
 Version
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p937_963.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p937_963.jpg)
 
 10
 
@@ -24005,7 +24005,7 @@ Installation Instructions:
 
 <!-- page: 938 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p938_964.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p938_964.jpg)
 
 System Check
 
@@ -24088,7 +24088,7 @@ STEP 5: Download and install Visual Studio Build Tools.
 
 3. Choose the license that fits better foi you, and click Install.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p939_965.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p939_965.jpg)
 
 **4. From the Installing screen:**
 
@@ -24098,7 +24098,7 @@ STEP 5: Download and install Visual Studio Build Tools.
 
 • Ensure that build tools, Windows SDK and C++ CMake tools for Windows (under Optional on the Installation details panel)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p940_966.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p940_966.jpg)
 
 5. Click Install and finish installation accordingly.
 
@@ -24130,7 +24130,7 @@ STEP 7: (OPTIONAL) Create an environment variable called ROCKY_PLUGINS_PATH
 
 compiled module files will be created. (For this tutorial, it is the %HOMEPATH%/Documents/Rocky/Compiled_Modules folder.)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p941_967.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p941_967.jpg)
 
 **Note:**
 
@@ -24160,7 +24160,7 @@ STEP 2: Create an environment variable called RockySDK_DIR in the bashrc file.
 
 <!-- page: 942 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p942_968.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p942_968.jpg)
 
 4. To refresh your environment variables, enter source /.bashrc
 
@@ -24313,7 +24313,7 @@ Based upon on the core processes of a standard DEM simulation, you can add or mo
 
 <!-- page: 947 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p947_969.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p947_969.jpg)
 
 #### 23.2.4. EXAMPLE MODULE OVERVIEW
 
@@ -24359,7 +24359,7 @@ Reminder: In Part A, we created a working folder for this purpose called Compile
 
 The SDK and Modules package contains the 2024 R2 SDK and modules, and is available in Ansys Customer Portal.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p948_970.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p948_970.jpg)
 
 1. From the package files you downloaded, go to the Source Codes folder, and then to the Simple Modules one.
 
@@ -24397,7 +24397,7 @@ If you want to make a multiline Description you must indent the lines after the 
 
 #### 23.2.5.4. STEP 3: REVIEW PYTHON FILE
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p951_971.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p951_971.jpg)
 
 Your module's Python file (spherical_region.py) specifies which are the module parameters that must be displayed in the Rocky UI.
 
@@ -24433,7 +24433,7 @@ Key parts of this file are explained below.
 
 <!-- page: 953 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p953_972.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p953_972.jpg)
 
 • [Line 43] Includes the SphericalRegionModule class, which defines the module as a new Rocky plugin and hooks the module specifications to Rocky.
 
@@ -24451,7 +24451,7 @@ Key parts of this file are explained below.
 
 #### 23.2.5.5. STEP 4: REVIEW CUDA FILE
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p954_973.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p954_973.jpg)
 
 Your module's CUDA file (spherical_region.cu) includes all the C++ code that implements the module's intended functionality during the simulation.
 
@@ -24479,7 +24479,7 @@ Key parts of this file are explained below.
 
 • [Line 19] ROCKY_PLUGIN(): Initializes the plugin, defining the name and version. This is a mandatory definition.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p955_974.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p955_974.jpg)
 
 • [Lines 23-37] ROCKY_PLUGIN_CONFIGURE(): Hook used to acquire the inputs for the module that will appear in the Rocky UI, the definition of which includes:
 
@@ -24491,7 +24491,7 @@ Key parts of this file are explained below.
 
 • [Line 36] This pointer is converted to a void pointer in order to assign it to the function argument data, which Rocky will store and make available in the subsequent stages of the simulation.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p956_975.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p956_975.jpg)
 
 • [Lines 39-47] ROCKY_PLUGIN_SETUP(): Hook used to allocate resources for the simulation, which in this case defines only a particle scalar variable that will be used to mark particles inside the spherical region. Specifically:
 
@@ -24507,7 +24507,7 @@ In this example module, all parameters are lengths, which means they are nondime
 
 <!-- page: 957 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p957_976.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p957_976.jpg)
 
 • [Lines 64-72] ROCKY_PLUGIN_INITIALIZE_CUDA(): Hook used to copy module data to the GPU. This kind of operation is mandatory when a module is intended for execution in single or multi-GPU configurations.
 
@@ -24521,7 +24521,7 @@ In this example module, all parameters are lengths, which means they are nondime
 
 <!-- page: 958 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p958_977.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p958_977.jpg)
 
 • [Lines 103-107] ROCKY_PLUGIN_TEAR_DOWN(): Performs any end-of-simulation actions required, such as to de-allocate memory or output any final/cumulative values.
 
@@ -24529,13 +24529,13 @@ In this example module, all parameters are lengths, which means they are nondime
 
 • [Line 117] ROCKY_PLUGIN_END: Mandatory for finalizing the module's declaration.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p958_978.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p958_978.jpg)
 
 <!-- page: 959 -->
 
 #### 23.2.5.6. STEP 5: REVIEW PDF FILE
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p959_979.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p959_979.jpg)
 
 Your module's (optional) PDF file (.pdf) enables you to provide usage instructions and/or technical references for the module's end users.
 
@@ -24629,7 +24629,7 @@ When you select Modules from the Data panel, a checkbox for your new module shou
 
 <!-- page: 963 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p963_980.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p963_980.jpg)
 
 DATA
 
@@ -24685,7 +24685,7 @@ Regions of Interest
 
 **DATA EDITORS**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p964_981.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p964_981.jpg)
 
 Spherical Region
 
@@ -24723,7 +24723,7 @@ Inside Sphere Flag
 
 All the particles that enter the spherical region specified by the Spherical Region module will be assigned with Inside Sphere Flag equal to 1.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p965_982.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p965_982.jpg)
 
 #### 23.2.11. HELP - SOLVER SDK MANUAL
 
@@ -24735,7 +24735,7 @@ To access it, from Rocky Help menu, point to Manuals, and then click Solver SDK 
 
 <!-- page: 966 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p966_983.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p966_983.jpg)
 
 #### 23.2.12. CONCLUSION
 
@@ -24807,7 +24807,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 24.1.3. GEOMETRY INTRODUCTION
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p968_984.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p968_984.jpg)
 
 The wall geometries in this tutorial are composed of:
 
@@ -24865,7 +24865,7 @@ Make the three imported walls transparent to make the visualization better.
 
 For this tutorial, one Translation movement will be created for the gate in order to release the water that will be filling the space limited by the container and gate.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p969_985.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p969_985.jpg)
 
 To create and assign the Motion Frame for the gate, follow the table below.
 
@@ -24883,7 +24883,7 @@ To create and assign the Motion Frame for the gate, follow the table below.
 
 To visualize the gate movement, preview it in a Motion Preview window (from Motion Frames, click the Preview button).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p970_986.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p970_986.jpg)
 
 #### 24.1.7. FLUID DEFINITION
 
@@ -24891,7 +24891,7 @@ For the Materials step, default values for the boundaries (Default Boundary) wil
 
 1. From the Materials entity, select Default Fluid and define the Name in the Data Editors panel.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p970_987.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p970_987.jpg)
 
 <!-- page: 971 -->
 
@@ -24909,7 +24909,7 @@ For this tutorial, default options for the Fluid Dynamics, Wall Boundary Conditi
 
 <!-- page: 972 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p972_988.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p972_988.jpg)
 
 **Tip:**
 
@@ -24946,7 +24946,7 @@ In a 3D View it is possible to visualize the region to be filled when Water Fill
 
 You can also set the dimensions and center of the region with the mouse by clicking and dragging the slider handles attached to each face or to the center of the cubic region (for this tutorial, please keep the values you just defined).
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p973_989.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p973_989.jpg)
 
 #### 24.1.10. DOMAIN SETTINGS
 
@@ -24987,7 +24987,7 @@ With a 3D View opened, your Data panel and Workspace should look similar to the 
 
 <!-- page: 975 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p975_990.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p975_990.jpg)
 
 #### 24.1.13. SIMULATION SUMMARY
 
@@ -24997,9 +24997,9 @@ The Simulation Summary appears, then processing begins.
 
 <!-- page: 976 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p976_991.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p976_991.jpg)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p976_992.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p976_992.jpg)
 
 #### 24.1.14. CONCLUSION
 
@@ -25077,7 +25077,7 @@ Let's start by coloring our fluid elements by velocity.
 
 2. Select Velocity and then drag and drop it onto the 3D View window.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p978_993.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p978_993.jpg)
 
 #### 24.2.4. EULERIAN SOLUTION VIEW
 
@@ -25093,7 +25093,7 @@ We will first color the cells by Velocity, in order to compare the results we ha
 
 3. Use the eye icons to make Eulerian Solution visible and hide everything else but the Velocity color scale.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p979_994.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p979_994.jpg)
 
 **Note:**
 
@@ -25133,7 +25133,7 @@ Finally, let's visualize and compare the fluid views between SPH (discrete) and 
 
 3. On the Data panel, from Color Scales, select Velocity, and from the Data Editors panel, ensure Limits options is defined as Automatic PER View.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p980_995.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p980_995.jpg)
 
 4. Use the mouse to adjust the views in a way you can compare them (as shown).
 
@@ -25145,7 +25145,7 @@ If you are using a full screen in the workspace, use the button located on the u
 
 5. Use the slider from the time bar to choose the timestep you want to analyze.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p981_996.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p981_996.jpg)
 
 #### 24.2.6.WATER SURFACE - WEIGHT PROPERTY
 
@@ -25167,7 +25167,7 @@ To represent it, we will restrict Eulerian Solution data based upon a value for 
 
 To better understand how the Weight is calculated, see the images below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p981_997.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p981_997.jpg)
 
 <!-- page: 982 -->
 
@@ -25179,7 +25179,7 @@ To better understand how the Weight is calculated, see the images below.
 
 – As the volume around C is half empty, half full of elements, Weight tends to return 0.5. (see the Color Scale in the reproduced scheme into Rocky below)
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p982_998.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p982_998.jpg)
 
 #### 24.2.7.WATER SURFACE
 
@@ -25204,7 +25204,7 @@ Ensure that Faces checkbox is enabled and the other ones are disabled for Proper
 
 You can visualize the resulting surface for all timesteps in a 3D View.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p983_999.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p983_999.jpg)
 
 #### 24.2.8. FLUID ANIMATION
 
@@ -25245,7 +25245,7 @@ We will also visualize the maximum fluid force in a column triangle in order to 
 
 The resulting plot is shown below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p984_1000.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p984_1000.jpg)
 
 #### 24.2.10. PROPERTY VISUALIZATION
 
@@ -25273,7 +25273,7 @@ You can visualize the point where the maximum fluid force occurs in the 3D View 
 
 The maximum force occurs when the water first collides with the column, in the base of the column. You can use the shortcut Shift+X to see the face in a normal view.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p985_1001.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p985_1001.jpg)
 
 #### 24.2.11. CONCLUSION
 
@@ -25347,7 +25347,7 @@ This ADVANCED tutorial contains fewer details, screenshots, and procedures than 
 
 #### 25.1.3. GEOMETRY
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p988_1002.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p988_1002.jpg)
 
 The geometry in this tutorial is composed of:
 
@@ -25490,7 +25490,7 @@ For the SPH step, we will use default values for every parameter but the Element
 
 <!-- page: 992 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p992_1003.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p992_1003.jpg)
 
 The Element Size is roughly 1/3 of the smallest Particle to ensure proper interaction between the SPH and DEM physics.
 
@@ -25519,7 +25519,7 @@ In a 3D View it is possible to visualize the Region to be filled (white box) and
 
 <!-- page: 994 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p994_1004.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p994_1004.jpg)
 
 #### 25.1.12. DOMAIN AND SOLVER
 
@@ -25546,7 +25546,7 @@ For the Solver step, we will prefer to use a GPU in order to reduce the simulati
 
 With a 3D View opened, your Data panel and Workspace should look similar to the image below.
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p995_1005.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p995_1005.jpg)
 
 #### 25.1.14. SIMULATION SUMMARY
 
@@ -25584,7 +25584,7 @@ Cancel
 
 <!-- page: 997 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p997_1006.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p997_1006.jpg)
 
 #### 25.1.15. HELP - USER MANUAL
 
@@ -25704,7 +25704,7 @@ Material Collection
 
 Bulk Solid Fraction forMaterials
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1000_1007.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1000_1007.jpg)
 
 DATA EDITORS
 
@@ -25817,7 +25817,7 @@ The resulting plot is shown below. The black line represents the Supplied Power.
 
 <!-- page: 1003 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1003_1008.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1003_1008.jpg)
 
 **Note:**
 
@@ -25848,7 +25848,7 @@ Later in this tutorial, results for different values of will be presented, and t
 
 **3. Define the Name, Operation on Curve and Domain Range.**
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1004_1009.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1004_1009.jpg)
 
 4. Click OK and see the resulting value on the Output tab.
 
@@ -25866,7 +25866,7 @@ In the next section, we will visualize the slurry behavior for different values 
 
 <!-- page: 1005 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1005_1010.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1005_1010.jpg)
 
 • Example of pooling ( = 3)
 
@@ -25880,7 +25880,7 @@ These (07) 3D View results were obtained from the same setup of this tutorial fo
 
 <!-- page: 1006 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1006_1011.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1006_1011.jpg)
 
 #### 25.2.12. POWER ANALYSIS
 
@@ -25888,7 +25888,7 @@ By following the procedures from POWER ANALYSIS (p. 1003) for these 07 cases, it
 
 <!-- page: 1007 -->
 
-![](Rocky Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1007_1012.jpg)
+![](Rocky%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1007_1012.jpg)
 
 It is possible to see that the Supplied Power starts to reduce for > 1.5 as pooling takes place.
 

@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 Ansys 2024/R2
 
@@ -1389,7 +1389,7 @@ Use the REMOTING_PORTS environment variable to specify the ports for starting th
 
 <!-- page: 31 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p31_2.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p31_2.jpg)
 
 **Example:**
 
@@ -1503,7 +1503,7 @@ b. Specify the appropriate settings in the Fluent Launcher and click Start to la
 
 #### 1.3.2. Using the Help System
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p33_3.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p33_3.jpg)
 
 Use the help menu ( ) icon in the upper right-hand corner of the workspace to access its documentation. Some workspaces even have field-level user assistance that provide information and guidance about a particular field.
 
@@ -1517,7 +1517,7 @@ File → Preferences...
 
 <!-- page: 34 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.3 Preferences Dialog Box.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.3%20Preferences%20Dialog%20Box.jpg)
 
 Figure 1.3: Preferences Dialog Box
 
@@ -1553,7 +1553,7 @@ For example, if you request 10 iterations and interrupt at the 4th iteration, wh
 
 If you are running from a script/journal file, Interrupt will cancel the run and the remaining commands will not be executed.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.4 Actions Ribbon Tab.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.4%20Actions%20Ribbon%20Tab.jpg)
 
 Figure 1.4: Actions Ribbon Tab
 
@@ -1573,11 +1573,11 @@ To modify the solution methods or controls:
 
 <!-- page: 36 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.6 Example Solution Methods.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.6%20Example%20Solution%20Methods.jpg)
 
 Figure 1.6: Example Solution Methods
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.7 Example Solution Controls.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.7%20Example%20Solution%20Controls.jpg)
 
 Figure 1.7: Example Solution Controls
 
@@ -1589,7 +1589,7 @@ To modify convergence conditions:
 
 1. Select Residuals in the tree. This opens the Properties - Remote SessionX: Residuals or Properties - Remote SessionX: Controls.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.8 Example Residuals Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.8%20Example%20Residuals%20Properties.jpg)
 
 Figure 1.8: Example Residuals Properties
 
@@ -1605,7 +1605,7 @@ The graphics window lets you interact with and visualize your model. You can use
 
 <!-- page: 38 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.9 Creating a Contour Via the Context Menu.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.9%20Creating%20a%20Contour%20Via%20the%20Context%20Menu.jpg)
 
 Figure 1.9: Creating a Contour Via the Context Menu
 
@@ -1669,7 +1669,7 @@ Surfaces created in the Remote Visualization Client may end up with a different 
 
 <!-- page: 40 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p40_10.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p40_10.jpg)
 
 • Move the point tool ( ) to the location in the domain where you want the point surface created. Refer to Using the Point Tool in the Fluent User's Guide for additional information.
 
@@ -1709,7 +1709,7 @@ Results → Surfaces New → Rake
 
 To create a rake surface, use the Figure 1.12: Properties of a Rake Surface (p. 13).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.12 Properties of a Rake Surface.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.12%20Properties%20of%20a%20Rake%20Surface.jpg)
 
 Figure 1.12: Properties of a Rake Surface
 
@@ -1753,7 +1753,7 @@ To create a plane surface, use the Figure 1.13: Properties of a Plane Surface (p
 
 <!-- page: 43 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.13 Properties of a Plane Surface.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.13%20Properties%20of%20a%20Plane%20Surface.jpg)
 
 Figure 1.13: Properties of a Plane Surface
 
@@ -1819,7 +1819,7 @@ Surfaces created in the Remote Visualization Client may end up with a different 
 
 <!-- page: 45 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p45_13.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p45_13.jpg)
 
 2. Drag the plane tool to the desired location, as shown in The Plane Tool for the Three Points Method in the Fluent User's Guide.
 
@@ -1831,7 +1831,7 @@ Instead of creating plane surfaces one at a time as described above, you have th
 
 Results → Surfaces Create Multiple Planes...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.14 Create Multiple Planes Dialog Box.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.14%20Create%20Multiple%20Planes%20Dialog%20Box.jpg)
 
 Figure 1.14: Create Multiple Planes Dialog Box
 
@@ -1875,7 +1875,7 @@ To create an iso-surface, use the Figure 1.15: Properties of an Iso-Surface (p. 
 
 **Figure 1.15: Properties of an Iso-Surface**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p46_15.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_15.jpg)
 
 Display
 
@@ -1929,7 +1929,7 @@ Instead of iso-surfaces one at a time as described above, you have the option to
 
 Results → Surfaces Create Multiple Iso-Surfaces...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p48_16.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_16.jpg)
 
 Figure 1.16: Create Multiple Iso-Surfaces Dialog Box
 
@@ -2061,7 +2061,7 @@ You can also create new graphics objects by right-clicking in the graphics windo
 
 2. Specify all of the required fields in the Properties - RemoteSessionX: <graphics object name>.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.17 Example Graphics Object Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.17%20Example%20Graphics%20Object%20Properties.jpg)
 
 Figure 1.17: Example Graphics Object Properties
 
@@ -2075,7 +2075,7 @@ You can remove a graphics object from the remote client session by right-clickin
 
 1. Click New XY Plot... Actions ribbon tab (Plots group box).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p51_18.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_18.jpg)
 
 Actions → Plots → New XYPlot...
 
@@ -2085,7 +2085,7 @@ You can also create new plots objects by right-clicking XY Plots, in the Outline
 
 <!-- page: 52 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.18 Example Plot Object Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.18%20Example%20Plot%20Object%20Properties.jpg)
 
 Figure 1.18: Example Plot Object Properties
 
@@ -2109,13 +2109,13 @@ Results → Scene New...
 
 <!-- page: 53 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.19 Scene Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.19%20Scene%20Properties.jpg)
 
 Figure 1.19: Scene Properties
 
 3. Click in the Graphics Objects field to open the Scene dialog box.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.20 Scene Dialog Box.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.20%20Scene%20Dialog%20Box.jpg)
 
 Figure 1.20: Scene Dialog Box
 
@@ -2149,7 +2149,7 @@ Results → Graphics | Plots → <graphics type> → <graphics object name>
 
 You can change how graphics objects are displayed in the graphics window of the Remote Visualization Client directly in the graphics window and via the Viewing ribbon tab.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.21 Viewing Ribbon Tab.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.21%20Viewing%20Ribbon%20Tab.jpg)
 
 Figure 1.21: Viewing Ribbon Tab
 
@@ -2201,7 +2201,7 @@ To send text commands to the server:
 
 1. Open the Send Command to Server dialog box by clicking Send Command... in the Actions ribbon tab (Connection group box).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p55_23.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p55_23.jpg)
 
 Actions → Connection → Send Command...
 
@@ -2213,7 +2213,7 @@ Actions → Connection → Send Command...
 
 If you want the text command to be run in the background without the client waiting for it to complete, then you can add an & to the end of the command. For example, define/units velocity cm/s 0.01&.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.22 Example of Sending a Command· Changing the Velocity Un.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.22%20Example%20of%20Sending%20a%20Command·%20Changing%20the%20Velocity%20Un.jpg)
 
 Figure 1.22: Example of Sending a Command: Changing the Velocity Units to cm/s
 
@@ -2237,7 +2237,7 @@ You can write case and data files from the client.
 
 <!-- page: 57 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图1.23 Writing Case and·or Data from the Client.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图1.23%20Writing%20Case%20and·or%20Data%20from%20the%20Client.jpg)
 
 Figure 1.23: Writing Case and/or Data from the Client
 
@@ -2247,7 +2247,7 @@ Writing a case and/or data file:
 
 2. Enter the name and location where the file(s) will be saved in the File name field.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p57_26.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_26.jpg)
 
 3. (Optional) Enable Write binary files to write binary files instead of text files. Binary files take up less space and Fluent can read them and write them faster than text files.
 
@@ -2285,7 +2285,7 @@ To disconnect a client from within the server you must shutdown the server.
 
 Shut down the server by selecting Shutdown Server in the File ribbon tab.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p58_27.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p58_27.jpg)
 
 You can also shutdown the server by entering the server/shutdown-server text command in the console.
 
@@ -2321,7 +2321,7 @@ flremote -R <scriptName>
 
 • Through the File menu:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p59_28.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p59_28.jpg)
 
 File → Read Script File...
 
@@ -2713,7 +2713,7 @@ Any post-processing tool (Viewmerical, CFD-Post, EnSight) also consumes a licens
 
 <!-- page: 71 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p71_29.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p71_29.jpg)
 
 **Scheduler Options**
 
@@ -2727,7 +2727,7 @@ For details on how to start Ansys Fluent, see Starting and Executing Ansys Fluen
 
 ### 2.5. Fluent Icing Graphical User Interface Layout
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.1 The Fluent Icing Graphical User Interface.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.1%20The%20Fluent%20Icing%20Graphical%20User%20Interface.jpg)
 
 Figure 2.1: The Fluent Icing Graphical User Interface
 
@@ -2823,13 +2823,13 @@ The Solution workspaces can be set to their own individual consoles by enabling 
 
 <!-- page: 75 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p75_31.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_31.jpg)
 
 **Note:**
 
 To send a text command to the solver, right-click the simulation case in the Outline View and choose Send Command.... Alternately the fcmd(“command”) python command can be used from the Console to send a command to the current remote workspace.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p75_32.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_32.jpg)
 
 **Layout Menu**
 
@@ -2875,13 +2875,13 @@ When enabled, the console is hidden, and accessible through the message window. 
 
 message window, click the message indicator at the bottom right of the main window
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p76_33.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p76_33.jpg)
 
 The indicator icon changes if there are warning or errors.
 
 When disabled, the console panel is displayed again.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p76_34.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p76_34.jpg)
 
 <!-- page: 77 -->
 
@@ -2965,7 +2965,7 @@ There are three ribbon commands, Project, Simulation and Workspaces.
 
 **• Project**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p78_35.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p78_35.jpg)
 
 **– New...**
 
@@ -3015,11 +3015,11 @@ Saves the current settings to the Fluent case file stored in the simulation.
 
 Workspaces
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p79_36.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p79_36.jpg)
 
 Solution
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p79_37.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p79_37.jpg)
 
 Options
 
@@ -3071,7 +3071,7 @@ Creates new post-processing objects. See Basic Graphics Generation.
 
 #### 2.5.1. Using the Help System
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p80_38.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p80_38.jpg)
 
 Use the help menu ( ) icon in the upper right-hand corner of the workspace to access its documentation. Some workspaces even have field-level user assistance that provide information and guidance about a particular field.
 
@@ -3083,7 +3083,7 @@ In addition to Online Technical Resources..., and the Product Improvement Progra
 
 The Fluent Icing project framework is used to organize simulations and runs and to allow their easy access from within the user interface.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.2 Hierarchical Structure of a Project Folder.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.2%20Hierarchical%20Structure%20of%20a%20Project%20Folder.jpg)
 
 Figure 2.2: Hierarchical Structure of a Project Folder
 
@@ -3091,19 +3091,19 @@ Figure 2.2: Hierarchical Structure of a Project Folder
 
 Upon startup, Fluent Icing has no project loaded, and presents an empty project window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p81_40.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p81_40.jpg)
 
 <!-- page: 82 -->
 
 Project → New… or File → New Project… creates a new project. A window will appear prompting you to set a location and name for the new project folder. A project file (projectname.flprj) and folder (projectname.cffdb/) is then written to the disk in the location selected, and the new project opens in Fluent Icing. Since this is a new project, Project View remains empty. Once the project is open, the Simulation commands become available.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p82_41.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_41.jpg)
 
 #### 2.6.2. Opening a Fluent Icing Project
 
 Project → Open… or File → Open Project… opens a preexisting Fluent Icing project. A window appears allowing you to navigate to and select a preexisting project file (projectname.flprj). All simulations contained within the project will be displayed in the left-side Project View.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p82_42.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_42.jpg)
 
 #### 2.6.3. Project Library
 
@@ -3111,11 +3111,11 @@ Project Library displays a list of projects that were previously opened in Fluen
 
 <!-- page: 83 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p83_43.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p83_43.jpg)
 
 In the project Library, newly opened projects are added to the Recent folder.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p83_44.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p83_44.jpg)
 
 The following options are available when right-clicking a given project in the project Library window:
 
@@ -3157,7 +3157,7 @@ Opens a window that shows the project location in the disk. This window also all
 
 The Project Library will list the recent projects in the Recent folder as ordered by date of access. Additionally, separate folders (virtual folders) can be created and used to store projects. These new folders affect only the layout of the project library to help organization. They are not created on the disk, and projects inside them are not relocated in the disk.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p84_45.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p84_45.jpg)
 
 **• Create Subfolder**
 
@@ -3165,7 +3165,7 @@ Adds a new folder, allowing projects to be moved in the new folder using drag-an
 
 <!-- page: 85 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p85_46.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p85_46.jpg)
 
 **Rename**
 
@@ -3239,13 +3239,13 @@ If a new project has been created, Fluent Icing will have no cases loaded and di
 
 <!-- page: 87 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p87_47.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p87_47.jpg)
 
 A new Fluent Icing simulation can be created by importing (copy) a case file.
 
 **Import Case**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p87_48.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p87_48.jpg)
 
 Select Simulation → Import Case to import a case file.
 
@@ -3257,7 +3257,7 @@ After a case file has been selected, a window will appear requesting a name for 
 
 <!-- page: 88 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p88_49.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p88_49.jpg)
 
 **• Load in Solver**
 
@@ -3273,7 +3273,7 @@ This option will show the Fluent Launcher and therefore enabling to configure th
 
 When the case import is complete, the new simulation folder appears in your Project View. This folder contains the case file that has been imported. If you selected Load in Solver, a solver session is loaded in the background, and the simulation folder is listed with (loaded) next to its name.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p88_50.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p88_50.jpg)
 
 <!-- page: 89 -->
 
@@ -3287,11 +3287,11 @@ From the Project View, you can load a simulation by right clicking a simulation 
 
 **Load in Solver**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p89_51.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p89_51.jpg)
 
 By default, Load in Solver will launch a solver on the same machine where Fluent Icing is open with your default number of CPUs. Once the simulation is loaded, (loaded) will appear next to the simulation folder name in your Project View, and the Fluent Icing ribbon will switch to the Simulation tab and display the Outline View on the left-side panel.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p89_52.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p89_52.jpg)
 
 The latest solution files will be loaded upon the simulation load, and they will be shown in bold characters.
 
@@ -3305,7 +3305,7 @@ By default, when you create or load a simulation using Import Case or Load in So
 
 To do this, go to File → Preferences..., select Icing and check to enable Use Custom Solver Launch Settings. Alternately, use Project → Workspaces → Options → Use Custom Solver Launch Settings.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p90_53.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p90_53.jpg)
 
 If Use Custom Solver Launch Settings is enabled, the Import Case or Load in Solver command will first open a Fluent Launcher window, where additional settings can be applied to determine how the solver is launched. This allows you to load the solver on a different machine than where Fluent Icing is open, or to use a job scheduler to launch the solver on a cluster with a queuing system or with a different number of CPUs than what is specified in the initial launcher used to start Fluent
 
@@ -3313,7 +3313,7 @@ If Use Custom Solver Launch Settings is enabled, the Import Case or Load in Solv
 
 Icing. If this option is disabled, the options provided in the initial Fluent Launcher will apply (Solver Processes and Scheduler options, if any).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p91_54.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p91_54.jpg)
 
 Inside the Fluent Launcher settings, it is required to enable Dimension → 3D and Options → Double Precision. It is not possible to use Load ACT, Start Server or Solver GPGPUs per Machine.
 
@@ -3331,7 +3331,7 @@ The contextual menu from the simulation object in the Outline View provides opti
 
 <!-- page: 92 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p92_55.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p92_55.jpg)
 
 **• Show Solution Workspace**
 
@@ -3367,13 +3367,13 @@ Fluent Icing allows you to create a new simulation by duplicating another simula
 
 **Duplicate**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p93_56.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p93_56.jpg)
 
 First, select the simulation folder that you would like to duplicate. Next, select Simulation → Duplicate Simulation in the Project ribbon tab. Alternatively, right-click a simulation and select Duplicate.
 
 A New simulation window appears requesting a name for the new simulation, as well as other duplicate options.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p93_57.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p93_57.jpg)
 
 **• Set Active Run**
 
@@ -3422,7 +3422,7 @@ Each simulation that is (loaded) will consume its own license and CPU processes.
 
 <!-- page: 95 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p95_58.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p95_58.jpg)
 
 • If any part of the object tree of a simulation is selected, that simulation will become the currently selected simulation.
 
@@ -3432,7 +3432,7 @@ For example, in the image below, Particles is selected in the Simulation_1 objec
 
 <!-- page: 96 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p96_59.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p96_59.jpg)
 
 Simulation 2 (loaded) Setup Airflow Particles Ice Boundary Conditions Solution Results
 
@@ -3462,7 +3462,7 @@ Once a simulation is loaded, a simulation tree appears in the Outline View. The 
 
 Setup, Solution and Results.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p97_60.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p97_60.jpg)
 
 **Setup**
 
@@ -3514,7 +3514,7 @@ Therefore, five combinations of simulation types are supported:
 
 • Stand-alone CHT simulation, with an Airflow, Particles, and Ice solution already loaded.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p98_61.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p98_61.jpg)
 
 Disabling a Simulation Type from the Setup window will hide its relevant settings from the Outline View.
 
@@ -3617,7 +3617,7 @@ If Fluent has been selected as the Airflow solver in the Airflow window, the Flu
 
 <!-- page: 102 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p102_62.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p102_62.jpg)
 
 For more information regarding recommendations on how to set-up air properties and physical models in Fluent, consult Recommended Settings (p. 76).
 
@@ -3645,7 +3645,7 @@ Select which Fluent solver type to use: Pressure-based or Density-based. Refer t
 
 Access the following commands by right-clicking Fluent, located in Setup → Airflow → Fluent.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p103_63.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p103_63.jpg)
 
 **• Set to Default Air Properties**
 
@@ -3697,7 +3697,7 @@ If FENSAP is selected as the airflow solver in the Airflow window, the following
 
 <!-- page: 105 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p105_64.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p105_64.jpg)
 
 In this new window, you can specify the most common physical models of air used in icing simulations.
 
@@ -3723,7 +3723,7 @@ Default numerical convergence settings are applied to all turbulence models of F
 
 #### 2.8.1.2. Particles
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p106_65.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p106_65.jpg)
 
 The Particles window defines the type of particles to simulate and the activation of the particle thermal equation that models the temperature and phase change of particles. The particle thermal equation would be important when solving flows with hot exhausts, and internal flows in turbomachinery components.
 
@@ -3795,7 +3795,7 @@ When Particle Reinjection is enabled, reinjected particles can hit the wall seve
 
 If Droplets is selected as a particle Type in the Particles window, the following Droplets window appears when you click Setup → Particles → Droplets.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p108_66.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p108_66.jpg)
 
 In this window, you can specify the ambient/reference conditions of water droplets, the type and size distribution, and the drag model.
 
@@ -3879,9 +3879,9 @@ An arbitrary droplet diameter distribution can be set by using the View button o
 | 610.0 | 10.4 |
 | 5.0 | 6.2 |
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p111_67.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p111_67.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p111_68.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p111_68.jpg)
 
 Edit: The Edit button is for read-only distributions (Langmuir or Appendix O (SLD)) and permit to toggle the distribution in Edit mode, the distribution setting is then set to Custom.
 
@@ -3905,7 +3905,7 @@ If the Appendix Conditions is set to Appendix O (SLD), the Droplet Distribution 
 
 The selected distribution can be viewed using the View button, right side of the distribution menu. The Appendix O (SLD) distribution depends on the environment (freezing drizzle, freezing rain) or diameter range (larger or lower than 40 microns) selected in its Particles Distribution panel.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p112_69.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p112_69.jpg)
 
 **Model**
 
@@ -4001,7 +4001,7 @@ Only one Appendix can be activated at a time. For more information regarding App
 
 <!-- page: 116 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p116_70.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p116_70.jpg)
 
 **Crystal Distributions**
 
@@ -4067,7 +4067,7 @@ If Advanced Settings are enabled through File → Preferences... → Icing, Turb
 
 The Ice window defines the icing conditions and the icing physical models to use during the ice accretion simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p118_71.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p118_71.jpg)
 
 **Ice Accretion Conditions**
 
@@ -4227,13 +4227,13 @@ Ice accretion simulations require inlet airflow and particles boundary condition
 
 The following figures show each Inlet boundary type supported by Fluent Icing when all particles type are enabled.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.3 Pressure Far Field and Velocity Inlet Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.3%20Pressure%20Far%20Field%20and%20Velocity%20Inlet%20Properties.jpg)
 
 Figure 2.3: Pressure Far Field and Velocity Inlet Properties
 
 <!-- page: 124 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.4 Mass Flow Inlet and Pressure Inlet Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.4%20Mass%20Flow%20Inlet%20and%20Pressure%20Inlet%20Properties.jpg)
 
 Figure 2.4: Mass Flow Inlet and Pressure Inlet Properties
 
@@ -4505,7 +4505,7 @@ Ice accretion simulations require appropriate airflow, vapor and icing wall boun
 
 <!-- page: 132 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p132_74.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p132_74.jpg)
 
 **Airflow**
 
@@ -4616,17 +4616,17 @@ The examples below illustrate how the options of Disabled, Disabled-Sliding, and
 
 <!-- page: 136 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.5 Wall Disabled.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.5%20Wall%20Disabled.jpg)
 
 Figure 2.5: Wall Disabled
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.6 Wall Disabled-Sliding.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.6%20Wall%20Disabled-Sliding.jpg)
 
 Figure 2.6: Wall Disabled-Sliding
 
 <!-- page: 137 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.7 Wall Enabled for Icing.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.7%20Wall%20Enabled%20for%20Icing.jpg)
 
 Figure 2.7: Wall Enabled for Icing
 
@@ -4650,7 +4650,7 @@ Pressure Outlet is currently the only outlet type supported by Fluent Icing.
 
 <!-- page: 138 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p138_78.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_78.jpg)
 
 Three fields can be modified through the properties window of that boundary condition. The Reference Frame, Backflow Total Temperature [K] and Pressure [Pa]. Reference Frame allows the outlets to be defined relative to a cell zone motion or in absolute reference frame. This does not apply to fixed cell zones. However, if a rotating domain is defined, the outlet properties can be defined relative to the domain motion. Temperature then controls the backflow air properties when reversed flow occurs and pressure corresponds to the absolute pressure at the outlet, the absolute pressure is the result of adding the operating pressure to the gauge pressure in Fluent. The absolute pressure is equal to the static pressure variable used in FENSAP to specify a subsonic outlet.
 
@@ -4680,13 +4680,13 @@ solver settings will allow you to conduct the five simulation scenarios mentione
 
 The Solution window provides the multi-shot and general settings for all Fluent Icing modules.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p139_79.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p139_79.jpg)
 
 **• Multi-shot**
 
 The Multi-shot menu under Solution is only available when all three solver types have been selected in the Setup window. See Multi-Shot (p. 138). The total time of icing will be the sum of individual icing times set for each shot. By default, this is a uniform distribution and the per-shot time is entered in Solution → Ice. The shot time distribution can be modified by updating Settings from Uniform to Custom (beta). It is possible to restart from a step of a shot, by right-clicking an already partly or fully completed shot on the project panel and choosing Set Restart Shot:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p139_80.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p139_80.jpg)
 
 **• Global Settings**
 
@@ -4929,7 +4929,7 @@ By enabling this option, the roughness distribution computed by the beads model 
 
 **Airflow Commands**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p145_81.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p145_81.jpg)
 
 Built-in airflow commands are available by right-clicking the Airflow icon under Solution in the Outline View. The following commands are currently supported.
 
@@ -4943,13 +4943,13 @@ Launches the simulation of the Airflow module. If a solution is loaded, the simu
 
 If a run has already been performed in the simulation, a window will appear asking if you would like to continue the current run. If Yes, the calculation will continue in the current run folder. Once complete, a new solution file will overwrite the previous solution.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p145_82.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p145_82.jpg)
 
 <!-- page: 146 -->
 
 If No is selected, a window appears asking for a Name of the new run. If OK is selected, a new run folder is created inside the simulation folder. This new folder contains a run settings file and all future solution files will be written in it.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p146_83.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_83.jpg)
 
 If a solution is loaded in memory, the simulation will use it as an initial solution. Otherwise, Calculate will first Initialize and then compute the Airflow module.
 
@@ -4981,7 +4981,7 @@ Removes the airflow solution from memory. Reset will also remove the green check
 
 #### 2.8.3.2. Particles
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p147_84.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p147_84.jpg)
 
 The Particles panel contains the most common steady-state solver, initialization and monitoring settings of the Fluent Icing Particles solver, DROP3D.
 
@@ -5079,11 +5079,11 @@ The Global - Particles residual graph is a combined plot of all the residual plo
 
 <!-- page: 151 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p151_85.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p151_85.jpg)
 
 **Particles Commands**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p151_86.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p151_86.jpg)
 
 Built-in particles commands are available by right-clicking the Particles icon under Solution in the Outline View. The following commands are currently supported.
 
@@ -5095,11 +5095,11 @@ Executes the Particles module.
 
 If a run has already been performed in the simulation, a window will appear asking if Calculate should continue in the current run folder. If Yes is selected, the calculation will continue in the current run folder, and once complete, a new solution file will overwrite the previous solution.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p152_87.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p152_87.jpg)
 
 If No is selected, a window appears asking for a Name of the new run. If OK is selected, a new run folder is created inside the simulation folder. This new folder contains a run settings file and all future solution files will be written in it.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p152_88.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p152_88.jpg)
 
 If a solution is loaded before Calculate is selected, the simulation will continue from that loaded solution. Otherwise, Calculate will first initialize and then solve Particles.
 
@@ -5155,7 +5155,7 @@ This command enables you to hide unused graphics objects in the list For example
 
 #### 2.8.3.3. Ice
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p154_89.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p154_89.jpg)
 
 The Ice window contains the most common solver settings of ICE3D to obtain the new 3D computational domain over the ice shape.
 
@@ -5239,7 +5239,7 @@ Fluent Meshing will use the parameters of the surface meshing step to compute a 
 
 The figure below shows a layout where these meshing parameters are applied inside the computational domain.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p157_90.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p157_90.jpg)
 
 Below is a brief description of the parameters that are exposed in Fluent Icing. If a parameter requires more than one entry, separate each entry by a comma and add brackets around them (example:
 
@@ -5287,7 +5287,7 @@ Number of cells are filled between two proximal surfaces. This parameter is usef
 
 <!-- page: 159 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p159_91.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p159_91.jpg)
 
 It’s also applied to close some small gaps inside the complex iced surface.
 
@@ -5325,7 +5325,7 @@ The ratio of the top layer prism height as a percent of the tetrahedron height j
 
 A point located in the area where you would like to create the volume mesh. Specify its location using cartesian coordinates, example [x, y, z]. Fluent Meshing will use the material point to define the domain, around which a surface mesh will be created and 3D cells will be filled. In the case of 2.5D meshes, the material point must be defined at a location close to the trailing edge and at the middle of the z-span.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图2.8 Defined at a Location Close to TE and at the Middle of.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图2.8%20Defined%20at%20a%20Location%20Close%20to%20TE%20and%20at%20the%20Middle%20of.jpg)
 
 Figure 2.8: Defined at a Location Close to TE and at the Middle of Z-Span
 
@@ -5468,7 +5468,7 @@ Currently, the Fluent Icing user interface does not provide a direct method to v
 
 **Ice Commands**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p165_93.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_93.jpg)
 
 Some built-in commands are available by right-clicking the Ice icon under Solution in the Outline View.
 
@@ -5478,7 +5478,7 @@ Executes the Ice module.
 
 After clicking Calculate, a window appears asking for a Name of the new run. If OK is selected, a new run folder is created inside the simulation folder. This new folder contains a run settings file and all future solution files will be written in it.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p165_94.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_94.jpg)
 
 Calculate will execute the Ice module using null values for ice accretion rate and water film height and adiabatic wall temperatures as initial quantities.
 
@@ -5488,7 +5488,7 @@ Once Ice begins to run, (running) will be displayed next to Ice in the object tr
 
 **Solution**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p166_95.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p166_95.jpg)
 
 Airflow
 
@@ -5532,7 +5532,7 @@ A multi-shot run executes the three solvers (Airflow, Particles, Ice) in sequenc
 
 This option allows the control of the number of quasi-steady shots to simulate and saving output files of Airflow, Particles and Ice at each shot, if needed.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p167_96.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p167_96.jpg)
 
 **• Number of Shots**
 
@@ -5544,7 +5544,7 @@ Enabled by default, all the solution files for each solver step (Airflow, Partic
 
 If disabled, only the Ice solution files are saved at each shot and can be post-processed. The final Case file (mesh with the final ice shape using grid displacement or remeshing) is also saved. If Save Files at Each Shot is disabled, the Restart Shot feature cannot be used, as the required restart files are not present.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p167_97.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p167_97.jpg)
 
 **• Airflow Restart**
 
@@ -5625,7 +5625,7 @@ file and select Load Case, or use the File → Open menu and select the appropri
 
 **Multi-shot Restart**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p170_98.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p170_98.jpg)
 
 It is possible to restart an interrupted multi-shot run from a specific step. To accomplish this,
 
@@ -5680,7 +5680,7 @@ Full Navier-Stokes
 
 Iterations per CHT Loop
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p171_99.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p171_99.jpg)
 
 ©Output
 
@@ -5718,7 +5718,7 @@ Anti-icing CHT is a steady-state solution method where the model inputs heating 
 
 #### 2.8.4. Results
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p173_100.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p173_100.jpg)
 
 The Results branch in the Outline View provides access to the core Fluent post-processing options as presented in the Remote Visualization Client and offers the same options as in Fluent’s user interface.
 
@@ -5742,7 +5742,7 @@ Displays contours of solution fields over surfaces. The results of Fluent Icing 
 
 <!-- page: 174 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p174_101.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p174_101.jpg)
 
 **• Vectors**
 
@@ -5760,7 +5760,7 @@ Displays all 3D elements at once, drawing each element semi-transparently accord
 
 <!-- page: 175 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_102.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_102.jpg)
 
 Creates repeating copies, or periodic instances, of selected boundaries in the workspace.
 
@@ -5788,37 +5788,37 @@ New...
 
 or use the command buttons in the Results window of the Ribbon.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_103.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_103.jpg)
 
 New Mesh...
 
 **Graphics**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_104.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_104.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_105.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_105.jpg)
 
 New Contour...
 
 New Pathline...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_106.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_106.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_107.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_107.jpg)
 
 New Vector...
 
 New Periodic Instance...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_108.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_108.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_109.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_109.jpg)
 
 New Volume Rendering...
 
 New Scene...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p175_110.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_110.jpg)
 
 Mirror Planes...
 
@@ -5826,7 +5826,7 @@ Mirror Planes...
 
 <!-- page: 176 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p176_111.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p176_111.jpg)
 
 • Select Display in the contextual menu of the new object to output the result in the Graphics window.
 
@@ -5834,7 +5834,7 @@ Mirror Planes...
 
 **Results**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p177_112.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p177_112.jpg)
 
 **mesh-1**
 
@@ -6006,7 +6006,7 @@ A single quick-view item can be displayed at a time in the Graphics window and w
 
 Selecting a Quick-View will reset the current view. To update the current Quick-View with the latest solution, use the Display command from the contextual menu in the Outline View.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p180_113.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p180_113.jpg)
 
 For more information regarding Viewmerical and CFD-Post, consult Post Processing with Viewmerical and CFD-Post from Fluent Icing (p. 182).
 
@@ -6020,7 +6020,7 @@ When a simulation is not yet loaded, the following options are available:
 
 <!-- page: 181 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p181_114.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p181_114.jpg)
 
 **• Load in Solver**
 
@@ -6064,7 +6064,7 @@ Access the Notes panel. Notes are stored in the project.
 
 Opens a Properties window showing the Metadata and properties of a simulation. The figure below shows an example of the Properties window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p182_115.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p182_115.jpg)
 
 In the above figure,
 
@@ -6162,7 +6162,7 @@ Opens a Properties window showing the Metadata and properties of a run. A run’
 
 #### 2.9.3. Case File Commands
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p185_116.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p185_116.jpg)
 
 **• View Case**
 
@@ -6206,7 +6206,7 @@ Opens a Properties window showing the Metadata and properties of the case file.
 
 #### 2.9.4. Solution File Commands
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p186_117.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p186_117.jpg)
 
 **• Load**
 
@@ -6266,7 +6266,7 @@ All results files that are currently loaded in memory will be displayed in Bold.
 
 <!-- page: 188 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p188_118.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p188_118.jpg)
 
 When a Reset or Initialize command is used on a Solution component in the Outline View, the results files associated with that component will no longer be in bold to signify that these files are not currently loaded in memory.
 
@@ -6276,7 +6276,7 @@ Multi-shot is an exception. When running a Multi-shot simulation, the results fi
 
 The Project View window can be sorted in various ways to help with file organization. By default, the Project View only displays the Name column in the Project View file organization panel. Rightclicking the Name column header will display additional file organization settings. The same menu is available in Project → Project → View Options.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p188_119.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p188_119.jpg)
 
 **• Select Columns…**
 
@@ -6328,21 +6328,21 @@ By default, Project View only displays the Name column, which displays the Name 
 
 <!-- page: 190 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p190_120.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p190_120.jpg)
 
 Right-click the Name column header and choose Select columns… to open the column display window. Alternatively, this window can be accessed by selecting Display → Columns in the Project ribbon menu.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p190_121.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p190_121.jpg)
 
 A window appears showing the list of metadata settings that can be selected to display as a column in the Project View. For example, Droplets::D-Diam and Droplets::LWC can be selected to display the Droplet Diameter and Liquid Water Content associated with a run.
 
 <!-- page: 191 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p191_122.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p191_122.jpg)
 
 The selected information will then be displayed in a new column to the right of the Name column. If the file contains a value associated with a displayed column, the value will be shown in the associated cell. If the file does not contain a property associated with a displayed column, the associated cell will be empty. In the image below, the columns show that 3 particle ran with different droplet diameters (20, 30 and 40 microns), but with the same Liquid Water Content (0.0001 kg/m3).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p191_123.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p191_123.jpg)
 
 **Hidden Items in Project View**
 
@@ -6350,17 +6350,17 @@ By default, the Project View only displays a selected list of case files, simula
 
 <!-- page: 192 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p192_124.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p192_124.jpg)
 
 However, there are additional files associated with a project that you may want to interact which are hidden by default. To display these files, right-click the Name column header and select Show hidden items.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p192_125.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p192_125.jpg)
 
 Hidden folders and files will be shown. Hidden folders will be displayed in grey.
 
 <!-- page: 193 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p193_126.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p193_126.jpg)
 
 Some of the hidden files include the following:
 
@@ -6420,17 +6420,17 @@ In the Project View, select a solution or case file and choose View Results in t
 
 <!-- page: 195 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p195_127.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p195_127.jpg)
 
 A solution file is loaded along its matching case or grid file.
 
 To load a solution file that is not visible in the Project View, go to the Results ribbon and select Load Dataset....
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p195_128.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p195_128.jpg)
 
 In this mode, browse to the location in the disk where the solution file is located and select its corresponding case and solution files.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p195_129.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p195_129.jpg)
 
 Typically, in a regular Fluent simulation, the .cas file is alongside the .dat file with a similar name. Whereas, in a Fluent Icing project folder, the simulation folder contains the master case (.cas) file. The run subfolders of Airflow type contains the Fluent Solution (.dat) file only. If the run has the Post Solution (.dat.post) output mode enabled, it will also contain the Post Case (.cas.post)
 
@@ -6488,7 +6488,7 @@ Once all datasets are loaded into Post-Analysis, each dataset can be post-proces
 
 <!-- page: 197 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p197_130.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p197_130.jpg)
 
 Load Dataset...
 
@@ -6518,7 +6518,7 @@ XY Plots
 
 Copy Objects to Other Datasets...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p197_131.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p197_131.jpg)
 
 naca0012.02
 
@@ -6546,27 +6546,27 @@ This command enables you to hide unused graphics objects in the list For example
 
 <!-- page: 198 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p198_132.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_132.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p198_133.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_133.jpg)
 
 #### 2.10.3. Graphics Window Commands
 
 The following graphics display control icons are available at the left side of the Post-Analysis graphics window:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p198_134.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_134.jpg)
 
 **Set Layout**
 
 This menu can be used to split the graphics window into multiple viewports
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p198_135.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_135.jpg)
 
 **Set Active Viewport**
 
 This menu can be used to select the active viewport for graphical operations. Alternatively, the display or addition to a specific viewport can be set from the contextual menu on the graphical item by choosing Display In → Viewport-#
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p198_136.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_136.jpg)
 
 **Link Viewports**
 
@@ -6693,7 +6693,7 @@ Each loaded dataset will have the following graphical objects available in Post-
 
 <!-- page: 202 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p202_137.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p202_137.jpg)
 
 **• Surfaces**
 
@@ -6741,7 +6741,7 @@ Create 2D XY plots of your results for analyzing one variable with respect to an
 
 The Ice cover of a single or multi-shot icing solution can be viewed by selecting View Ice from the standalone Ice solution or from View Results from the multi-shot run in the Project View.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_138.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_138.jpg)
 
 The display of the Ice Cover is a Scene (The Scene object is named icecover-*) containing:
 
@@ -6749,19 +6749,19 @@ The display of the Ice Cover is a Scene (The Scene object is named icecover-*) c
 
 Wall zones of the original grid, in gray.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_139.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_139.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_140.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_140.jpg)
 
 multishot-ALE - shot.01 - Surface Grid
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_141.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_141.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_142.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_142.jpg)
 
 Meshes
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p203_143.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_143.jpg)
 
 Mesh Outline
 
@@ -6771,13 +6771,13 @@ In a multi-shot, the original surface mesh is the original case file (input of m
 
 <!-- page: 204 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p204_144.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_144.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p204_145.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_145.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p204_146.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_146.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p204_147.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p204_147.jpg)
 
 Wall zones that contain the ice layer that is displayed by default in white. Only the iced surface is displayed. Surfaces with near zero ice growth are not displayed. The shading properties of the ice can be configured in the icecover mesh object.
 
@@ -6835,19 +6835,19 @@ Allows to create an arbitrary line in the volume.
 
 Creates a curve by intersecting an iso-surface to a list of Surfaces.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p205_148.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p205_148.jpg)
 
 In the example above, a Z cutting plane (Iso-Surface) is selected at the middle of the domain and intersects a list of walls that represent an airfoil. This creates a curve that is located at the center of the airfoil.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p205_149.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p205_149.jpg)
 
 In the XY plot panel, select the 1 D Surfaces to display, the Field, and the X / Y / Z Plot Direction.
 
 <!-- page: 206 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p206_150.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p206_150.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p206_151.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p206_151.jpg)
 
 You can select multiple items in the Outline View to perform a bulk function (such as using Delete to remove multiple surfaces at a time).
 
@@ -6859,7 +6859,7 @@ For more information on graphical objects, see Graphics Objects.
 
 When multiple results can be loaded into Post-Analysis concurrently, the Case Comparison feature can be used to easily create side by side comparisons of different datasets.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p207_152.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p207_152.jpg)
 
 **• Display (Case Comparison)**
 
@@ -6867,7 +6867,7 @@ When more than one dataset is loaded into Post-Analysis, create a graphics objec
 
 <!-- page: 208 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p208_153.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p208_153.jpg)
 
 A maximum of 4 datasets will be displayed at a time. The Case Comparison object can be used to adjust datasets that are currently selected.
 
@@ -6877,7 +6877,7 @@ Properties - Case Comparison
 
 Active
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p208_154.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p208_154.jpg)
 
 Datasets
 
@@ -6893,9 +6893,9 @@ A Multi-Shot simulation produces a sequence of solutions of the same type. This 
 
 <!-- page: 209 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p209_155.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p209_155.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p209_156.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p209_156.jpg)
 
 This command will offer the choice to load one of the available solution groups:
 
@@ -6905,7 +6905,7 @@ In the case of Ice, Ice Solution or Ice Cover can be selected. Ice Solution is t
 
 When a sequence of solutions is loaded, use the Dataset - Sequence ribbon to display each solution of the sequence. In the case of a multi-shot solution, Shot #1 corresponds to time step 0.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p209_157.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p209_157.jpg)
 
 The selection of a graphic object (Mesh, Contour, etc.) or Scene containing an item that is part of a sequence of solutions enables the possibility to create an animation using the Save Animation...
 
@@ -6913,7 +6913,7 @@ The selection of a graphic object (Mesh, Contour, etc.) or Scene containing an i
 
 button. This option is available at the bottom of the Properties panel for the selected graphical object or scene.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p210_158.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p210_158.jpg)
 
 The animation feature (Saving Animations) enables you to save a movie file with a frame for each sequence step of the dataset.
 
@@ -6923,7 +6923,7 @@ In addition to the post processing options available directly from the Outline V
 
 #### 2.11.1.Viewmerical
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p210_159.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p210_159.jpg)
 
 Viewmerical is the post-processor of FENSAP-ICE and can read icing solutions directly. Its usage is described in detail in Post-Processing.
 
@@ -6949,7 +6949,7 @@ It is also possible to launch Viewmerical from the Project View panel by right-c
 
 It is possible to compare multiple solutions using a single Viewmerical post-processing window launched from the Project View panel of Fluent Icing. To do this, first launch Viewmerical by rightclicking a solution file that you would like to use in your comparison and selecting View Results With… → Viewmerical. Then, right-click the second solution that you would like to compare and select View Results With… → Viewmerical. A dialog will appear.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p211_160.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p211_160.jpg)
 
 Choosing Append will add the solution to the most recently opened Viewmerical window, in this case, your first solution. It is therefore possible to add multiple solutions to the same Viewmerical window by right-clicking solution files and appending them to Viewmerical.
 
@@ -6959,9 +6959,9 @@ Choosing New Instance will open the solution in a new Viewmerical window. This n
 
 #### 2.11.2. CFD-Post
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p212_161.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p212_161.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p212_162.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p212_162.jpg)
 
 CFD-Post is a general post-processor for Ansys Fluids and can read icing solutions directly via a command file. Usage is detailed in CFD-Post User's Guide.
 
@@ -6985,7 +6985,7 @@ It is also possible to launch CFD-Post from the Project View by right-clicking a
 
 #### 2.11.3. EnSight
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p213_163.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p213_163.jpg)
 
 EnSight is a general post-processor for Ansys Fluids and can read icing solutions directly via a command file or by selecting the files in its own Open File dialog. Usage is detailed in the Ansys EnSight User Manual.
 
@@ -7003,7 +7003,7 @@ The Icing preferences are available from the File → Preferences... menu.
 
 <!-- page: 214 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p214_164.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p214_164.jpg)
 
 Fluent Icing launch options are set up in this window:
 
@@ -7939,7 +7939,7 @@ In the following sections, a step-by-step process for each method will be shown.
 
 <!-- page: 235 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p235_165.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p235_165.jpg)
 
 2. Specify the appropriate options for the following settings:
 
@@ -7957,7 +7957,7 @@ The following image shows a typical setup for a Slurm type queue.
 
 <!-- page: 236 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p236_166.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p236_166.jpg)
 
 **3. Click Start.**
 
@@ -8001,7 +8001,7 @@ a. Example call-sbatch.sh:
 
 <!-- page: 238 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p238_167.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p238_167.jpg)
 
 In the Custom Script mode, the $1, $2 and $3 arguments are required, and they are automatically passed to the call-sbatch.sh file by Fluent Icing. They correspond to the path to the simulation directory, the path to the fluent executable, and the standard fluent launch arguments setup by fluent aero, respectively.
 
@@ -8009,7 +8009,7 @@ call-sbatch.sh must be executable (chmod a+x call-sbatch.sh)
 
 **b. Example launch-fluent.sbatch:**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p238_168.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p238_168.jpg)
 
 Again, arguments $1, $2, and $3 are required, and their usage is shown on the last 2 lines of the example file above. Typically, the -cnf argument to specify the compute nodes will be used as well, and is shown in the example file. The rest of the file should be configured to be appropriate to your cluster specific usage.
 
@@ -8027,17 +8027,17 @@ You can set this variable in the terminal where you launch Fluent Launcher, or i
 
 In the Fluent launcher, ensure to specify the correct number of CPUs that you would like to use with your simulation:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p239_169.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p239_169.jpg)
 
 Disable any Scheduler commands in the launcher, as these will be specified in the Custom Script file instead:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p239_170.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p239_170.jpg)
 
 4. In the Project ribbon, Workspaces → Options and disable Use Custom Solver Launch Settings.
 
 <!-- page: 240 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p240_171.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p240_171.jpg)
 
 5. Create or open a Fluent Icing project.
 
@@ -8297,7 +8297,7 @@ fluent/bin/fluent in the ansys_inc/v242 folder.
 
 <!-- page: 249 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p249_172.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p249_172.jpg)
 
 **Note:**
 
@@ -8319,7 +8319,7 @@ The Fluent Aero graphical user interface consists of the following components.
 
 <!-- page: 250 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.1 The Fluent Aero Graphical User Interface.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.1%20The%20Fluent%20Aero%20Graphical%20User%20Interface.jpg)
 
 Figure 3.1: The Fluent Aero Graphical User Interface
 
@@ -8441,7 +8441,7 @@ Alternatively, you can go to the Solution workspace directly using the Workspace
 
 #### 3.5.1. Using the Help System
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p254_174.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p254_174.jpg)
 
 Use the help menu ( ) icon in the upper right-hand corner of the workspace to access its documentation. Some workspaces even have field-level user assistance that provide information and guidance about a particular field.
 
@@ -8481,13 +8481,13 @@ Stacked: Using this layout, the Project View will be displayed as a column to th
 
 <!-- page: 255 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p255_175.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p255_175.jpg)
 
 The indicator icon changes if there are warning or error messages. If disabled, the console panel is displayed again.
 
 • Console – Minimize: Show or minimize the console panel. When minimized, a panel is displayed in the left drawer.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p255_176.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p255_176.jpg)
 
 #### 3.5.3. File Menu
 
@@ -8525,7 +8525,7 @@ There are three ribbon commands: Project, Design Points and Results.
 
 **• Project**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p256_177.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p256_177.jpg)
 
 **– Project**
 
@@ -8597,7 +8597,7 @@ Loads the input 3D blade geometry into a separate SpaceClaim window where the ge
 
 **• Design Points**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p258_178.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p258_178.jpg)
 
 – Input Table: Manages design point entries
 
@@ -8623,19 +8623,19 @@ Loads the input 3D blade geometry into a separate SpaceClaim window where the ge
 
 <!-- page: 259 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p259_179.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_179.jpg)
 
 – Status: Set or refresh the status of design points.
 
 → Set Status: Set the status of a group of design points. This command will open a panel where you can employ various filters to set the status of multiple design points simultaneously. This panel can be used to create a personalized set of design points to update, initialize or to save.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p259_180.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_180.jpg)
 
 • Select DPs: Controls which design point will be selected. Different types of selections are provided.
 
 – All: Changes the status of all design points.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p259_181.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_181.jpg)
 
 <!-- page: 260 -->
 
@@ -8684,7 +8684,7 @@ Failed/Interrupted (xx) shows the number of design points that diverged, failed 
 
 **• Results**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p261_182.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p261_182.jpg)
 
 Dataset: Selects the currently active dataset, which will apply to the other Results ribbon options. The list contains any currently loaded Post-Analysis datasets, and one entry for any currently loaded Fluent simulation. A Post-Analysis dataset can be loaded from disk by using the Load Dataset... command.
 
@@ -8704,13 +8704,13 @@ Plots: Create new line plots of post-processed data. New XY Plot… can be used 
 
 Upon startup, the Fluent Aero application has no project loaded, and presents an empty project window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p262_183.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p262_183.jpg)
 
 Refresh
 
 Project → New… or File → New Project… creates a new project. A window will appear prompting you to set a location and name for the new project folder. A project file (projectname.flprj) and folder (projectname.cffdb/) is then written to the disk in the location selected, and the new project opens in Fluent Aero. Since this is a new project, Project View remains empty. Once the project is open, the simulation commands become available.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p262_184.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p262_184.jpg)
 
 #### 3.6.2. Opening a Fluent Aero Project
 
@@ -8718,23 +8718,23 @@ Project → Open… or File → Open Project… opens a preexisting Fluent Aero 
 
 <!-- page: 263 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p263_185.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p263_185.jpg)
 
 After opening a Project, the project name will be displayed in the bottom left corner of the Fluent Aero window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p263_186.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p263_186.jpg)
 
 #### 3.6.3. Project Library
 
 Project → Library displays a list of projects that were previously opened in Fluent Aero. Doubleclicking a project in this list opens it.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p263_187.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p263_187.jpg)
 
 In the Project Library, newly opened projects are added to the Recent folder.
 
 <!-- page: 264 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p264_188.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p264_188.jpg)
 
 The following options are available when right-clicking a given project in the Project Library window:
 
@@ -8834,7 +8834,7 @@ Fluent Aero requires the following restrictions for the external boundary zones:
 
 In the images below, a hemispherical pressure-far-field type boundary zone (red) with a circular symmetry type boundary zone surrounds the wall zones (grey) defining and aircraft geometry. In this case, no pressure-outlet type boundary zone is used to define the freestream domain.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p267_189.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p267_189.jpg)
 
 **Automatically Setup of a Freestream Group**
 
@@ -8872,7 +8872,7 @@ wall, symmetry or periodic type boundary zones may be used to represent the wind
 
 In the images below, a velocity-inlet type boundary zone (blue), a pressure-outlet type boundary zone (red), wall type (grey) and periodic type (teal) boundary zones define the wind tunnel domain while additional wall type (grey) boundary zones define an airfoil inside the test section.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p269_190.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p269_190.jpg)
 
 **Automatic Setup of a WindTunnel Group**
 
@@ -8896,13 +8896,13 @@ And, the windtunnel-* named zones will be added to the WindTunnel group under Co
 
 <!-- page: 271 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p271_191.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p271_191.jpg)
 
 #### 3.7.3. Creating a New Simulation by Using New Aero Workflow
 
 If a new project has been created, the Fluent Aero application has no case loaded and presents an empty Project View window. A new Fluent Aero simulation can be created by clicking the New Aero Workflow button.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.2 New Aero Workflow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.2%20New%20Aero%20Workflow.jpg)
 
 Figure 3.2: New Aero Workflow
 
@@ -8910,7 +8910,7 @@ Select Simulation → New Aero Workflow to import a case file and create a new s
 
 After a case file has been selected, a window will appear requesting a name for the new simulation. Clicking OK will create a new simulation in the currently open project folder. The case file will be copied into the new simulation folder and will be used as the primary case file for that simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p271_193.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p271_193.jpg)
 
 • Load in Solver: If enabled, the solver is loaded with the selected case file. If disabled, the solver is not loaded, and you can choose to load the solver at a later time.
 
@@ -8918,11 +8918,11 @@ After a case file has been selected, a window will appear requesting a name for 
 
 • Use Custom Solver Launch Settings: If disabled, the solver will be loaded on your local machine and no further input will be required. However, if enabled, a Fluent Launcher window will appear. If so, set the appropriate number of Solver Processes, and, if necessary, specify the Remote machine or Scheduler and click Start.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p272_194.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p272_194.jpg)
 
 When the case import is complete, the new simulation folder appears in your Project View. This folder contains the case file that has been imported. If Load in Solver was selected, a solver session opens in the background, and the simulation folder is listed with (loaded) next to its name.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p272_195.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p272_195.jpg)
 
 The currently selected simulation will be displayed in the bottom left corner of the Fluent Aero window, next to the currently opened project.
 
@@ -8934,13 +8934,13 @@ Aircraft_Demo_2 : Aircraft_Demo
 
 From the Project View, you can load a simulation by right-clicking a simulation folder and selecting Load in solver, by double-clicking it, or by using Project → Simulations → Load Simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p273_196.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p273_196.jpg)
 
 By default, Load in Solver will launch a solver either on the same machine where Fluent Aero is open with your default number of CPUs, or on the requested machine using any other options provided in the initial Fluent Launcher (such as Use Job Scheduler, if any). Alternatively, if Use Custom Solver Launch Options has been enabled in the Preferences, a Fluent Launcher window will appear allowing the specification of different options to launch the solver.
 
 Once the simulation is loaded, (loaded) will appear next to the simulation folder name in your Project View, and the Fluent Aero Setup and Solution branches will be displayed in the Outline View.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p273_197.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p273_197.jpg)
 
 #### 3.7.5. Closing a Simulation
 
@@ -8954,17 +8954,17 @@ In both cases, the solver and the simulation will be closed and (loaded) will no
 
 A panel may appear asking if you would like to save the case file before closing. Selecting Yes is generally recommended, as it ensures that your simulation’s case file will be updated using any recent changes to the simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p274_198.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p274_198.jpg)
 
 #### 3.7.6. Duplicating a Simulation
 
 You can duplicate a simulation by right-clicking a simulation folder in the Project View and selecting Duplicate, or by selecting Duplicate Simulation in the Project ribbon. A simulation may be duplicated if you would like to setup and calculate a new set of results starting from the same settings of your original simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p274_199.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p274_199.jpg)
 
 <!-- page: 275 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p275_200.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p275_200.jpg)
 
 It is only possible to duplicate a simulation when no simulations are currently loaded. When Duplicate is selected, a window will appear where you can enter the name for the new simulation. If Set Active Simulation is enabled, the newly duplicated simulation will be loaded after the duplication is performed.
 
@@ -8972,13 +8972,13 @@ Name of the New Simulation
 
 Aircraft_Demo_Duplicatel
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p275_201.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p275_201.jpg)
 
 ✓Set Active Simulation
 
 A duplicated simulation will contain all the current settings of the original simulation folder, including all the settings applied in the Outline View (Geometric Properties, Simulation Conditions, Component Groups, Solve) and all the settings in the Input: Design Points folder. However, the Results folder will not be copied and none of the solution files will be copied.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p275_202.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p275_202.jpg)
 
 Aircraft_Demo.cas.h5
 
@@ -8988,11 +8988,11 @@ Aircraft_Demo.cas.h5
 
 The image below visually represents the interaction between the Fluent Aero workspace, the solver session and the Fluent Solution workspace.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p276_203.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p276_203.jpg)
 
 When you first open Fluent Aero, the user interface window that is presented is the Fluent Aero workspace. However, when you create or load a Simulation using New Aero Workflow or Load in Solver, a solver session will be loaded. By default, this solver session will be launched and your case file will be loaded in the background on your local machine – the same machine where your Fluent Aero workspace (or client session) is located. However, it is also possible to launch the solver on a different machine or with a different number of processes. In this way, it is possible for you to have the lightweight Fluent Aero workspace (where the majority of the user interaction takes place) located on a local machine with a more capable graphics display, but have the solver session (where the majority of the computational work takes place), located on the compute node of a cluster, which may have more CPU power and memory, but not have access to a graphics display. If you would like to launch the solver on a different machine, you may do so by enabling Use Custom Solver Launch Options. This option can be found in Project → Workspaces → Options or from File → Preferences → Aero.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p276_204.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p276_204.jpg)
 
 ✓ Use Custom Solver Launch Settings
 
@@ -9012,7 +9012,7 @@ Preferences related to the solver session and the Solution workspace are availab
 
 <!-- page: 278 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p278_205.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p278_205.jpg)
 
 Use Custom Solver Launch Settings
 
@@ -9036,7 +9036,7 @@ To do this, go to File → Preferences..., select Aero, and enable Use Custom So
 
 If Use Custom Solver Launch Settings is enabled, the New Aero Workflow or Load in Solver command will first launch a Fluent Launcher window, where additional settings can be applied to determine how the solver is launched. This allows you to load the solver session on a different machine than where Fluent Aero is open, or to specify the Remote Machine or use a Job Scheduler (within Scheduler) to launch the solver on a cluster with a queuing system or with a different number of CPUs than what is specified as default.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p279_206.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p279_206.jpg)
 
 When using Use Custom Solver Launch Settings to Load in Solver, it is required to set the following settings in the Fluent Launcher that appears:
 
@@ -9070,7 +9070,7 @@ Once a simulation is loaded, a simulation tree appears in the Outline View. The 
 
 The Outline View tree contains steps that guide you through the setup of Fluent Aero simulation. These steps should be worked through sequentially to completely set up the problem. In the typical workflow, this tree is composed of six steps. Four steps under Setup (Geometric Properties, Airflow Physics, Simulation Conditions, Component Groups), and two steps under Solution (Files, Solve).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p280_207.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p280_207.jpg)
 
 #### 3.8.1. Geometric Properties
 
@@ -9112,7 +9112,7 @@ This setting defines the cartesian direction that corresponds to the direction o
 
 <!-- page: 282 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p282_208.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p282_208.jpg)
 
 This setting defines which cartesian direction corresponds to the direction of the Pitching Moment. It is setup automatically depending on the Lift and Drag direction settings.
 
@@ -9132,7 +9132,7 @@ This setting defines the reference length in units of square meters, which is us
 
 Enabling this option opens the Projected Surface Areas tool window that allows you to compute the reference area of your geometry. Set the Projection Direction and select the Walls that you would like to use for the reference area computation. Click Compute. If you are satisfied with the value that appears in the Area [m^2] box, click Use as Ref. Area to fill the Reference Area [m^2] box with this value.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p282_209.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p282_209.jpg)
 
 The Geometric Properties step also contains the following optional command:
 
@@ -9140,7 +9140,7 @@ The Geometric Properties step also contains the following optional command:
 
 Setup
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p282_210.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p282_210.jpg)
 
 Geometric Properties
 
@@ -9288,7 +9288,7 @@ This setting allows you to enable or disable reactions as needed. When reactions
 
 <!-- page: 287 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p287_211.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p287_211.jpg)
 
 In the above image, the Setup → Models → Species (Species Transport, Reactions) option within Fluent allows the use of a mixture to model the transport of multiple chemical species in a fluid flow. The Reactions → Volumetric option enables modeling of reactions occurring within the fluid volume. The Chemistry Solver allows you to specify the chemistry model. As for the density-based solver, the recommended option is None – Direct Source due to the strong coupling between the chemistry source terms and species mass equations. Fluent Aero uses the default reaction mechanisms of the selected mixture. To use them, the Turbulence-Chemistry Interaction is set to Finite-Rate/No TCI. Refer to Modeling Hypersonic Flows Using the Two-Temperature Model for more information on default reaction mechanisms.
 
@@ -9348,7 +9348,7 @@ In Fluent Aero, different options are available for Air Properties. This mainly 
 
 The diagram below provides an illustration of the different Air Properties that are available in Fluent Aero, depending on whether reactions are enabled using species and both the Two Temperature model and Case settings are selected.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p289_212.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p289_212.jpg)
 
 <!-- page: 290 -->
 
@@ -9370,25 +9370,25 @@ When selected, Fluent Aero will set an appropriate material property for air tha
 
 <!-- page: 291 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p291_213.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p291_213.jpg)
 
 <!-- page: 292 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p292_214.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p292_214.jpg)
 
 <!-- page: 293 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p293_215.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p293_215.jpg)
 
 Fluent Aero’s alternate default air properties, when the Two Temperature model is enabled, is shown below.
 
 <!-- page: 294 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p294_216.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p294_216.jpg)
 
 <!-- page: 295 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p295_217.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p295_217.jpg)
 
 For more information regarding these air property equations, consult Specific Heat Capacity as a Function of Temperature in the Fluent User's Guide and Modeling Hypersonic Flows Using the Two-Temperature Model in the Fluent User's Guide.
 
@@ -9398,21 +9398,21 @@ When selected, Fluent Aero will set an appropriate material property for CO2 tha
 
 <!-- page: 296 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p296_218.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p296_218.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p296_219.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p296_219.jpg)
 
 <!-- page: 297 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p297_220.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p297_220.jpg)
 
 Fluent Aero’s alternate default air properties, when the Two Temperature model is enabled, is shown below.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p297_221.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p297_221.jpg)
 
 <!-- page: 298 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p298_222.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p298_222.jpg)
 
 For more information regarding these air property equations, consult Specific Heat Capacity as a Function of Temperature in the Fluent User's Guide and Modeling Hypersonic Flows Using the Two-Temperature Model in the Fluent User's Guide.
 
@@ -9451,11 +9451,11 @@ When a mixture is selected in Air Properties, this option sets the mass fraction
 
 <!-- page: 300 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p300_223.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_223.jpg)
 
 To modify the Mass Fractions, click Edit…. A new panel will open where you can set the mass fraction for each species. The mass fraction of the last species will be computed automatically. The sum of species’ mass fractions must equal one. These will be applied at the inlets of the Freestream or WindTunnel groups.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p300_224.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_224.jpg)
 
 **– Air Properties Used During the Conversion of Flight Conditions to Boundary Conditions**
 
@@ -9750,7 +9750,7 @@ If the Distribution is set to Piecewise-Uniform, a Number of Points input is rev
 
 To modify the Piecewise-Uniform Distribution, click Edit.... The Set Piecewise Uniform Distribution dialog opens.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p308_225.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p308_225.jpg)
 
 The following options are available:
 
@@ -9990,7 +9990,7 @@ the ambient flight conditions for each design point. Depending on each parameter
 
 Currently, this option is supported for the following atmospheric regions: Troposphere, Stratosphere, Mesosphere and Thermosphere, up to a maximum of 108,000 meters. Within these regions, static pressure and temperature are obtained using the correlations described in .
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p315_226.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p315_226.jpg)
 
 **– Mars Air Properties**
 
@@ -10004,7 +10004,7 @@ The specific heat for CO2 and the species of Mars - 8 Species is modeled by the 
 
 <!-- page: 316 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p316_227.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p316_227.jpg)
 
 **• Reynolds**
 
@@ -10128,13 +10128,13 @@ This option allows the use of custom input parameters to vary at each design poi
 
 <!-- page: 320 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p320_228.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p320_228.jpg)
 
 The list of custom input parameters will be filled by any input parameters defined in the initial case file using the Fluent Solution workspace’s parameter expression framework. If you would like to add another custom input parameter to your current Fluent Aero session, you can use the Workspaces → Solution button to go to the Solution Workspace window and add new Parameter Expressions that are set to Use as Input Parameter. The image below shows an example Parameter Expression defined in Fluent Solution workspace that works correctly as a custom input in Fluent Aero.
 
 <!-- page: 321 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p321_229.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p321_229.jpg)
 
 **– Customize Output Parameters**
 
@@ -10142,7 +10142,7 @@ This option allows the use of custom output parameters to vary at each design po
 
 <!-- page: 322 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p322_230.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p322_230.jpg)
 
 The list of custom output parameters will be filled with both the custom outputs available in Fluent Aero by default, and by any output parameters defined in the initial case file using the Fluent Solution workspace’s Parameter Expression framework. The following default custom outputs are available in Fluent Aero:
 
@@ -10417,7 +10417,7 @@ The following boundary zone organization commands are available by right-clickin
 
 engine-nozz Rename
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p330_231.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p330_231.jpg)
 
 engine-nozz Type
 
@@ -10461,7 +10461,7 @@ In this example, the Conditions setting of the engine-inlet boundary zone is cur
 
 <!-- page: 331 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p331_232.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p331_232.jpg)
 
 You can right-click the engine-inlet zone and select Reset to Custom Settings to change the Conditions setting to Case settings.
 
@@ -10487,11 +10487,11 @@ Next, you can go to the Fluent Solution workspace using the Workspaces → Solut
 
 <!-- page: 332 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p332_233.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p332_233.jpg)
 
 From the Solution workspace window that appears, you can change the engine-inlet boundary conditions to any custom settings that are required for the simulation. Since the engine-inlet Conditions is set to Case settings, Fluent Aero will use the settings that are defined in the Solution workspace when calculating the solution.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p332_234.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p332_234.jpg)
 
 **Note:**
 
@@ -10509,7 +10509,7 @@ The Component Manager panel can be used to create groups of components and reorg
 
 The Component Groups step allows a user to organize available boundary zones into aircraft component groups. These groups can then be used to facilitate setting up boundary conditions and post processing of results. Within these groups, zone specific boundary conditions can be applied. There are several group types available, each with their own use and restrictions. Use the Component Manager panel to setup the Component Groups.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p333_235.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_235.jpg)
 
 Manage Components
 
@@ -10529,7 +10529,7 @@ The image below shows the Component Manager panel after it has been used to setu
 
 <!-- page: 334 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p334_236.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p334_236.jpg)
 
 The image below shows the corresponding Outline View list of Components, after the Component Manager was used to organize the boundary zones.
 
@@ -10547,7 +10547,7 @@ A General type component has no specific requirements. It features a single comp
 
 The Component Parts of the General type component called fuselage from the example above is shown in the image below:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p335_237.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p335_237.jpg)
 
 Component Parts [0/0]
 
@@ -10573,7 +10573,7 @@ The Component Parts of the Wing type component called wing-01 from the example a
 
 Component Parts [0/0]
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p336_238.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_238.jpg)
 
 wing-main-inner wing-main-outer wing-main-te wing-main-tip
 
@@ -10589,7 +10589,7 @@ An Engine type component contains the following Component Parts with the followi
 
 The Component Parts of the Engine type component called engine-01 from the example above is shown in the image below:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p336_239.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_239.jpg)
 
 #### 3.8.4.2. Applying Component Zone Specific Boundary Conditions
 
@@ -10764,7 +10764,7 @@ The example image below shows the background Solution workspace settings of an e
 
 The Mass Flow Specification Method is set to Mass Flow Rate and the Direction specification Method is set to Normal to Boundary, as described above.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p341_240.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p341_240.jpg)
 
 **• Pressure-inlet**
 
@@ -10849,7 +10849,7 @@ Set the Total Temperature specification method to either Constant, Custom or Cas
 
 <!-- page: 344 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p344_241.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p344_241.jpg)
 
 Setting to Constant allows you to specify a constant value that will be used in all design points.
 
@@ -10889,7 +10889,7 @@ Fluent Aero will automatically set Conditions to Edit and automatically apply th
 
 <!-- page: 345 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p345_242.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p345_242.jpg)
 
 • Velocity-inlet (special case – only directly supported as part of the WindTunnel group)
 
@@ -10899,7 +10899,7 @@ A velocity-inlet type boundary is only directly supported by Fluent Aero when it
 
 Setting Conditions to Edit will cause Fluent Aero to reveal the list of settings available to specify directly inside the properties panel.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p345_243.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p345_243.jpg)
 
 **– Turbulence Specification**
 
@@ -10945,7 +10945,7 @@ When a mixture is selected for Air Properties, Mass Fractions condition can be s
 
 To modify the Mass Fractions, click on the Edit… button beside the Mass Fractions display box. A new panel will open where you can set the mass fraction for each species, and the mass fraction of the last species will be computed automatically. Note that constant mass fractions will be applied to all design points and the sum of species’ mass fractions must equal one.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p347_244.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p347_244.jpg)
 
 **Outlets**
 
@@ -11015,11 +11015,11 @@ The example image below shows the background Solution workspace settings of an e
 
 <!-- page: 350 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p350_245.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p350_245.jpg)
 
 **Mass-flow-outlet**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p350_246.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p350_246.jpg)
 
 **– Conditions**
 
@@ -11059,7 +11059,7 @@ If the Apply to All Walls option is disabled in the Simulation Conditions step, 
 
 <!-- page: 352 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p352_247.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p352_247.jpg)
 
 **– Conditions**
 
@@ -11149,9 +11149,9 @@ The final setup task that the Component Groups step is capable of is to enable c
 
 <!-- page: 355 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p355_248.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p355_248.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p355_249.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p355_249.jpg)
 
 **Manage Outputs**
 
@@ -11175,7 +11175,7 @@ Eng Manage Component Outputs and Monitors
 
 After selecting the command, a Manage Component Outputs panel will appear.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p355_250.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p355_250.jpg)
 
 <!-- page: 356 -->
 
@@ -11233,7 +11233,7 @@ Enable this option to cause the component specific outputs to be monitored so th
 
 Once the solution has been calculated, if any Component Outputs are Active, the values of the Component Outputs will be listed in the Table:Component Outputs
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p357_251.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p357_251.jpg)
 
 #### 3.8.5. Files
 
@@ -11299,9 +11299,9 @@ out.0001.fconverg
 
 Inside Fluent Aero’s Project View, this out.000X.autosave.flprj file will be displayed as a hidden file inside the design point folder.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p359_252.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p359_252.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p359_253.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p359_253.jpg)
 
 DP-1
 
@@ -11479,7 +11479,7 @@ When Default is selected, Fluent Aero will apply a subset of default solution me
 
 <!-- page: 364 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p364_254.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p364_254.jpg)
 
 ✓High Order Term Relaxation
 
@@ -11673,7 +11673,7 @@ The figure below shows the order of operations Fluent Aero uses to apply setting
 
 <!-- page: 372 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p372_255.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p372_255.jpg)
 
 **• Convergence Criteria**
 
@@ -11786,7 +11786,7 @@ The following right-click commands are available by right-clicking the Solve ste
 
 <!-- page: 376 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p376_256.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p376_256.jpg)
 
 **Note:**
 
@@ -11820,13 +11820,13 @@ When Convergence Settings is set to Default, Fluent Aero will automatically appl
 
 If you would like to quickly view which settings are used when Convergence Settings is set to Default, you can use the Show Default Settings command. Clicking this will open a window, where the Flow Range default settings can be selected.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p377_257.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p377_257.jpg)
 
 Clicking Apply will set the Convergence Settings to Custom (which will show all the underlying Solve settings), and set each setting to its default value based on the selected Flow Range. This option can be used to slightly modify the Default settings if convergence difficulties are experienced.
 
 <!-- page: 378 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p378_258.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p378_258.jpg)
 
 **• Show Robust Settings**
 
@@ -11836,7 +11836,7 @@ If you would like to quickly view which settings are used when Convergence Setti
 
 <!-- page: 379 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p379_259.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p379_259.jpg)
 
 Clicking Apply will set the Convergence Settings to Custom (which will show all the underlying Solve settings), and set each setting to its default value based on the selected Flow Range. This option can be used to slightly modify the Robust settings if convergence difficulties are experienced.
 
@@ -11894,7 +11894,7 @@ If Reference Length or Reference Area is modified and at least one design point 
 
 <!-- page: 381 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p381_260.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p381_260.jpg)
 
 If you select Yes, Fluent Aero will immediately update all Aerodynamic Coefficients and Reynolds numbers in all results tables or files of the design points that remain in the same flow regime. If any relevant custom or component output is affected, check Update Custom Outputs and/or Update Component Outputs, Fluent Aero will also load the solution file for these design points, and recompute the custom output value before updating the tables (this process may take some time).
 
@@ -11904,7 +11904,7 @@ If you select No, Fluent Aero will not yet update the Aerodynamic Coefficients, 
 
 • From the panel that appears, check Update Custom Outputs and/or Update Component Outputs if any relevant custom or component output needs to be updated.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p381_261.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p381_261.jpg)
 
 • Click Update. This will update the values of the aerodynamic coefficients, Reynolds number and relevant custom outputs and set the status of each design point back to Updated. It is important to update the results before you close a simulation to ensure that the values are updated appropriately.
 
@@ -11942,7 +11942,7 @@ The image below shows a Convergence window showing the Residuals of Design Point
 
 <!-- page: 383 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p383_262.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p383_262.jpg)
 
 There are two items that can be used to control the content displayed in the Convergence plot window:
 
@@ -11962,13 +11962,13 @@ The value of a point on a curve can be displayed by clicking a curve near the po
 
 <!-- page: 384 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p384_263.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p384_263.jpg)
 
 **• Zoom into a part of the curve**
 
 A section of the curve can be investigated further by zooming onto it using a Shift+Left-Click+Mouse-Drag.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p384_264.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p384_264.jpg)
 
 #### 3.9.2. Results Menu
 
@@ -11976,7 +11976,7 @@ Once a Fluent Aero simulation begins to calculate, a Results component menu will
 
 <!-- page: 385 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p385_265.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_265.jpg)
 
 #### 3.9.2.1. Simulation
 
@@ -11986,11 +11986,11 @@ The Simulation component provides a comprehensive view of aerodynamic coefficien
 
 The Tables component contains commands to display tabulated results of a simulation. These commands are accessible by right-clicking Tables in the Outline View window, or by using a selectable dropdown list or buttons in the Properties - Tables window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p385_266.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_266.jpg)
 
 <!-- page: 386 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p386_267.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p386_267.jpg)
 
 **• Create Results Table**
 
@@ -12024,7 +12024,7 @@ The following image shows an example of the VBM input file created by Fluent Aer
 
 <!-- page: 387 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p387_268.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p387_268.jpg)
 
 **– Header**
 
@@ -12074,7 +12074,7 @@ Refer to the STK Help at for more information on how a .aero file can be used in
 
 This function will display the Table:Forces and Table:Coefficients tables based on the coordinate system selected by the user. Currently, the body-fixed and wind-fixed coordinate systems are supported for displaying aero forces and moments, along with their coefficients. The bodyfixed axes are attached to the object and move with it; however, the wind-fixed axes are fixed with respect to the surrounding air. In both body-fixed and wind-fixed coordinate systems, the origin is the same; however, their orientations differ from each other due to the angle of attack and sideslip.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p388_269.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p388_269.jpg)
 
 **– Default**
 
@@ -12543,7 +12543,7 @@ Show Aerodynamic Coefficient Graphs
 
 Show Drag Polar Graph
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p399_270.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p399_270.jpg)
 
 Show Other Variables Graph
 
@@ -12571,7 +12571,7 @@ Below is an example of Graphs panel showing a Coefficient graph when the Default
 
 can be selected. If the Body-Fixed Axes or Body-Fixed + Wind-Fixed Axes option is selected under Tables->Display Aero Forces, Ca,Cs and Cn become available.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p400_271.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p400_271.jpg)
 
 **• Plot Drag Polar / Show Drag Polar Graph**
 
@@ -12579,7 +12579,7 @@ This function will cause the graphics window to present the lift coefficient wit
 
 <!-- page: 401 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p401_272.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p401_272.jpg)
 
 **• Plot Other Variables / Show Other Variables Graphs**
 
@@ -12587,7 +12587,7 @@ This function will cause the graphics window to present the Graphs window where 
 
 <!-- page: 402 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p402_273.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p402_273.jpg)
 
 **• Plot Ref. Data**
 
@@ -12608,7 +12608,7 @@ The file should be formatted such that there are no spaces between each header v
 
 <!-- page: 403 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p403_274.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p403_274.jpg)
 
 **• Save Plot**
 
@@ -12620,13 +12620,13 @@ This function will open a Parametric Graph panel, where you can setup and plot a
 
 <!-- page: 404 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p404_275.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p404_275.jpg)
 
 Once you select the Parametric Graph settings, and click Plot, a new plot will appear in the Graphs panel. The settings in the above image could result in a plot similar to the below:
 
 <!-- page: 405 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p405_276.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p405_276.jpg)
 
 The following options can be used to construct a Parametric Graph:
 
@@ -12694,7 +12694,7 @@ The file should be formatted such that there are no spaces between each header v
 
 The Design Point component allows you to review the results specific to an individual design point in the graphics window. You can visualize objects such as meshes, contours, vectors, pathlines, XY plots and scenes. You can also create surfaces for further exploration. The component also includes commands to load results for a design point and save graphic images for the current or all updated design points.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p407_277.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_277.jpg)
 
 **• Load Design Point**
 
@@ -12712,7 +12712,7 @@ This function can be used to save images for all updated design points. Similar 
 
 When you execute the Save Current DP Imagesor Save All DPs Images command, the images are registered inside the ProjectView -> Results -> DP-# -> Data folder. However, these images are hidden by default and can be shown by clicking on Project -> ViewOptions -> ShowHiddenItems from the Fluent Aero ribbon.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p408_278.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p408_278.jpg)
 
 The properties panel or right-click menu of a graphics object under Design Point in the outline view tree provides the following commands for efficient management of graphics objects:
 
@@ -12744,13 +12744,13 @@ This command allows you to display the selected graphics object in the Graphics 
 
 This command opens the Save Picture dialog box where you can save an image file of the object with the specified options. For more details, please refer to Save Picture Dialog Box. The Apply button saves the specified options, which will be automatically applied when you save images using the Save Current DP Images or Save All DPs Images command.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p409_279.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p409_279.jpg)
 
 **• Save View**
 
 After displaying the graphic object in the Graphics window and adjusting the view, this command allows you to save it. The view is stored under View inside the properties panel, with the view name formatted as aero-view-<graphic-object-name>. The saved view is automatically applied when you click Display or use the Save Current DP Images and Save All DPs Images commands with the Save Image option enabled.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p409_280.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p409_280.jpg)
 
 **• Views...**
 
@@ -12758,7 +12758,7 @@ This command opens the Views dialog box, where you can manage the views for your
 
 <!-- page: 410 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p410_281.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p410_281.jpg)
 
 Note: When using Save Current DP Images or Save All DPs Images commands, please note that the part of image that is created from applying a mirror plane will not be saved.
 
@@ -12790,7 +12790,7 @@ This allows you to display results at a single point in the domain. For instance
 
 The figure below shows the Properties panel of a point object. For details on each setting, refer to Point Properties (p. 523)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p411_282.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p411_282.jpg)
 
 **Line**
 
@@ -12798,7 +12798,7 @@ A line is a straight segment that extends up to and includes the specified endpo
 
 The figure below shows the Properties panel of a line object. For details on each setting, refer to Line Properties (p. 524)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p411_283.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p411_283.jpg)
 
 **Rake**
 
@@ -12808,7 +12808,7 @@ The figure below shows the Properties panel of a rake object. For details on eac
 
 <!-- page: 412 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p412_284.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_284.jpg)
 
 **Plane**
 
@@ -12818,7 +12818,7 @@ The figure below shows the Properties panel of a plane surface. For details on e
 
 <!-- page: 413 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p413_285.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p413_285.jpg)
 
 There are three types of plane surfaces that you can create (via the Creation Mode):
 
@@ -12832,7 +12832,7 @@ Coordinate system-based: The plane is created in the YX, ZX, or XY directions, b
 
 Instead of creating plane surfaces one at a time as described above, you have the option to create multiple plane surfaces at once using the Create Multiple Planes Dialog Box:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p413_286.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p413_286.jpg)
 
 Results→Design Point →Surfaces→ Create Multiple Planes...
 
@@ -12870,7 +12870,7 @@ Iso-Surfaces can be used to display results on cells that have a constant value 
 
 The figure below shows the Properties panel of an iso-surface. For details on each setting, refer to Iso-Surface Properties (p. 526)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p415_287.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p415_287.jpg)
 
 #### 3.9.2.2.2. Graphics Objects
 
@@ -12890,7 +12890,7 @@ The figure below shows the Properties panel of a mesh object. For details on eac
 
 <!-- page: 416 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p416_288.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p416_288.jpg)
 
 **Contours**
 
@@ -12900,7 +12900,7 @@ The figure below shows the Properties panel of a contour object. For details on 
 
 <!-- page: 417 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p417_289.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p417_289.jpg)
 
 Name
 
@@ -13010,7 +13010,7 @@ Alternatively, you can create a contour directly from the properties panel of Co
 
 When Surfaces is set to Walls in Properties – Contours, a contour will be plotted on all wall boundaries in the domain and the following options are available:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p418_290.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p418_290.jpg)
 
 **• Surfaces – Component Group**
 
@@ -13056,7 +13056,7 @@ The figure below shows the Properties panel of a vector object. For details on e
 
 <!-- page: 420 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p420_291.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p420_291.jpg)
 
 **Pathlines**
 
@@ -13066,7 +13066,7 @@ The figure below shows the Properties panel of a pathlines object. For details o
 
 <!-- page: 421 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p421_292.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p421_292.jpg)
 
 #### 3.9.2.2.3. Plots
 
@@ -13078,7 +13078,7 @@ Clicking the Plots item will cause the Plots properties window to appear.
 
 <!-- page: 422 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p422_293.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p422_293.jpg)
 
 **• Surfaces**
 
@@ -13120,19 +13120,19 @@ This command will create the 2D surface cut plot in the Graphics window. If the 
 
 An example Plot is shown below.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p423_294.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p423_294.jpg)
 
 When Plot is used, a comma separated value file is also created with the x-y data used to generate the plot. This file will be saved to a Data folder inside the design point folder associated with the solution used to generate the plot.
 
 <!-- page: 424 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p424_295.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_295.jpg)
 
 The graphics window will switch to the Plots tab, and the requested plot will be shown. At the top, the Dataset selection will show the name of the plot just generated (example: DP-72: Plot-01), starting with the design point number, and ending with the plot number. If multiple plots have been generated, one can click the drop-down list to select and display previously generated plots. The Curve selection will show the Y-axis variable that was used to generate the plot.
 
 Additionally, a Plot Options window will appear which allows you to modify the line and the point plot display format to use for the plot. Modify any setting and click the Plot button in the Plot Options window to update the plot format.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p424_296.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p424_296.jpg)
 
 <!-- page: 425 -->
 
@@ -13159,7 +13159,7 @@ The file should be formatted such that there are no spaces between each header v
 
 <!-- page: 426 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p426_297.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p426_297.jpg)
 
 | Graph | Convergence | Input:Design Points | Table:Summary | Table:Coefficients | Table:Residuals | Graphs | CutPlots |
 |---|---|---|---|---|---|---|---|
@@ -13182,7 +13182,7 @@ To create a scene, navigate to Results -> DesignPoint -> Scene and click New….
 
 **Results→Design Point →Scene New...**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p427_298.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p427_298.jpg)
 
 Once all the settings are defined, click Display to show the scene plot in the Graphics window. Additionally, commands such as Save Image…,Delete, Copy…, Save View and Views… are available for managing and saving a scene object. These commands can be found either at the bottom of the properties panel or on the right-click menu. For more information on each command, refer to the beginning of section Design Point (p. 379).
 
@@ -13202,7 +13202,7 @@ New Animation from Files...
 
 <!-- page: 428 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p428_299.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p428_299.jpg)
 
 a. Select Images: Click Browse Images… to select the images for your animation. The order in which you select the images determines the order in which they appear in the animation.
 
@@ -13244,7 +13244,7 @@ The image below shows an example of a Results folder.
 
 <!-- page: 430 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p430_300.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p430_300.jpg)
 
 ### 3.10. Using the Project View to Interact with Fluent Aero Simulations
 
@@ -13302,13 +13302,13 @@ Sorts all files in the simulation alphabetically by name. By default, the simula
 
 Opens a Properties window, showing the Notes panel, where you can add text notes to the selection. If a text note is added, the item inside the project view will be displayed with a * icon next to its name, signifying a note has been added.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p432_301.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p432_301.jpg)
 
 **• Properties**
 
 Opens a Properties window showing the Metadata and properties of a simulation. The figure below shows an example of the contents of a simulation Properties window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p432_302.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p432_302.jpg)
 
 In the above figure,
 
@@ -13322,7 +13322,7 @@ In the above figure,
 
 When a simulation is loaded, the following additional options are available:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p433_303.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p433_303.jpg)
 
 **• Close Solver**
 
@@ -13340,7 +13340,7 @@ Launches the cleanup-fluent-* script file associated with the simulation, which 
 
 #### 3.10.2. Case File Commands
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p434_304.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p434_304.jpg)
 
 **• View Case**
 
@@ -13422,7 +13422,7 @@ Opens a Properties window showing the Notes panel, where you can add text notes 
 
 Opens a properties window showing the Metadata and properties of the Results. The figure below shows an example of the contents of a Results properties window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p436_305.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p436_305.jpg)
 
 Hidden contains flags used by the datamodel to know when to expose certain elements of the user interface. This information should not generally be required by you.
 
@@ -13632,7 +13632,7 @@ out.01.cas.h5
 
 out.01.dat.h5
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p443_306.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p443_306.jpg)
 
 out.01.fconverg
 
@@ -13708,25 +13708,25 @@ Collapse All Items
 
 Sort by Column
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p445_307.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p445_307.jpg)
 
 A window appears showing the list of metadata settings that can be selected to display as a column in the Project View. For example, DP::Inputs:Conditions::AOA and DP::Outputs:Conditions::CoefficientLift can be selected to display the Angle of Attack and Lift Coefficient associated with each design point.
 
 <!-- page: 446 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p446_308.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p446_308.jpg)
 
 The selected information will then be displayed in a column to the right of the Name column. If the file contains a value associated with a display column, the value will be shown in the associated cell. If the file does not contain a property associated with a displayed column, the associated cell will be empty. In the image below, the columns show that 4 design points were calculated with different Angles of Attack (0, 3.33, 6.66 and 10 degrees) and resulted in a range of Lift Coefficients.
 
 <!-- page: 447 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p447_309.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p447_309.jpg)
 
 #### 3.10.10. Hidden Items in Project View
 
 By default, the Project View only displays a selected list of case, result and convergence files as well as Simulation, Results and Design Point folders.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p447_310.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p447_310.jpg)
 
 out.01.cas.h5
 
@@ -13744,13 +13744,13 @@ out.02.fconverg
 
 However, there are additional files associated with a project that you may want to interact with that are hidden by default. To display these files, right-click the Name column header and select Show hidden items.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p448_311.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p448_311.jpg)
 
 Hidden folders and files will be shown.
 
 <!-- page: 449 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p449_312.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p449_312.jpg)
 
 Some of the hidden folders include the following:
 
@@ -13804,11 +13804,11 @@ The AET workflow leverages the AnsysFluent Aero workspace project and simulation
 
 Output and save performance lookup table files containing coefficients of lift and drag computed over a wide range of Mach, Reynolds and AoA. These files will be in a format that can be used to define a rotor directly in Ansys Fluent’s Virtual Blade Model.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p451_313.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p451_313.jpg)
 
 <!-- page: 452 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p452_314.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p452_314.jpg)
 
 #### 3.11.1. AET Workflow File Menu and Ribbon Commands
 
@@ -13824,11 +13824,11 @@ The following set of commands are available in the File menu:
 
 The following set of commands are available under AET Workflow:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p452_315.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p452_315.jpg)
 
 AET Workflow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p452_316.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p452_316.jpg)
 
 New...
 
@@ -13912,11 +13912,11 @@ Since this step uses Ansys SpaceClaim, which is only available on Windows, this 
 
 The two images below show selected blade sections extracted along a 3D blade geometry, and the resulting CAD that is produced for each section.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.5 Section Locations Defined Along the 3D Blade.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.5%20Section%20Locations%20Defined%20Along%20the%203D%20Blade.jpg)
 
 Figure 3.5: Section Locations Defined Along the 3D Blade
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.6 2.5D CAD of Section Profile Extracted From the 3D Blade.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.6%202.5D%20CAD%20of%20Section%20Profile%20Extracted%20From%20the%203D%20Blade.jpg)
 
 Figure 3.6: 2.5D CAD of Section Profile Extracted From the 3D Blade
 
@@ -13930,11 +13930,11 @@ Each mesh will consist of about 135k prism and hexahedral cells. A 2.5D mesh ref
 
 circular boundary defined as a symmetry plane in the Z direction. Mesh refinement is made in all directions away from the airfoil to capture wakes produced by all possible AoAs from 0 to 360 degrees.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.7 2.5D Mesh Generated by AET Fluent Meshing Step.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.7%202.5D%20Mesh%20Generated%20by%20AET%20Fluent%20Meshing%20Step.jpg)
 
 Figure 3.7: 2.5D Mesh Generated by AET Fluent Meshing Step
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p455_320.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p455_320.jpg)
 
 **– 4: Setup Airflow Simulations**
 
@@ -13942,7 +13942,7 @@ This step is used to create the Airflow Simulations associated with each airfoil
 
 <!-- page: 456 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p456_321.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p456_321.jpg)
 
 **– Run Airflow Simulations**
 
@@ -13956,7 +13956,7 @@ This step is used to post process the airflow simulations for all airfoils, and 
 
 The Continue... command can be used to restart or continue an already created AET workflow. This command will become available as long as a new AET workflow project was created and at least the Input CAD was imported.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p456_322.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p456_322.jpg)
 
 **• Restart from Step**
 
@@ -13966,13 +13966,13 @@ Select the step from which the AET workflow will be restarted. All later steps t
 
 Select the AET workflow steps to execute after pressing OK.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p456_323.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p456_323.jpg)
 
 **AET Workflow → Interrupt...**
 
 This will immediately interrupt the current AET workflow step that is being executed. After interrupting, you may continue the AET workflow step again starting from the step that was interrupted.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p456_324.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p456_324.jpg)
 
 **AET Workflow → View Input Geometry**
 
@@ -13988,7 +13988,7 @@ For each AET workflow step that is executed, an associated popup dialog menu may
 
 This dialog box will appear if a 3D blade geometry is used, and if step 2: CAD Generation is selected. It is used to select the airfoil sections to be extracted from a 3D blade geometry.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p457_325.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p457_325.jpg)
 
 **• Section Distribution**
 
@@ -14020,7 +14020,7 @@ When selecting the radial positions to extract the airfoils of the 3D blade, it 
 
 This dialog box will appear if 3: Mesh Generation has already been attempted in the project, AET Workflow → Continue... is used and only 3: Mesh Generation is selected. This dialog is used to remesh a selected number of airfoil sections.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p458_326.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p458_326.jpg)
 
 The following options are available:
 
@@ -14104,7 +14104,7 @@ This dialog box is used to define some common initial settings to be used in all
 
 <!-- page: 461 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p461_327.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p461_327.jpg)
 
 **• Simulation Conditions**
 
@@ -14142,9 +14142,9 @@ The Project View directory structure can be used to keep track of the progress o
 
 <!-- page: 463 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p463_328.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p463_328.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p463_329.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p463_329.jpg)
 
 **Name**
 
@@ -14214,7 +14214,7 @@ This folder is associated with 1: Select Input Geometry which is used to import 
 
 **CAD**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p464_330.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p464_330.jpg)
 
 CAD
 
@@ -14360,7 +14360,7 @@ Table:All DPs Summary
 
 Graphics Convergence Table:All DPs Summary Table:All Simulations Summary
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p468_331.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p468_331.jpg)
 
 **Table: All DPs Summary**
 
@@ -14391,7 +14391,7 @@ Once 6: Output Files has been executed, a Table: All Simulations Summary panel w
 
 convergence criteria will be shown. This information can be helpful in identifying the design points that should be recalculated to obtain more reliable results.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p469_332.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p469_332.jpg)
 
 #### 3.11.5. Recalculating Airflow Simulation Design Points and Updating the Output Folder
 
@@ -14415,7 +14415,7 @@ f. Go to the Convergence panel and set the Dataset to Airflow.airfoil-01:DP-5. S
 
 <!-- page: 470 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p470_333.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p470_333.jpg)
 
 g. You could either improve the convergence of this design point or delete the design point from the dataset before recreating the output files. The following steps will show an example of how to potentially improve the convergence.
 
@@ -14499,9 +14499,9 @@ The input geometry file, whether it is a 2D Points file or a 3D Blade file, must
 
 <!-- page: 473 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p473_334.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p473_334.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p473_335.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p473_335.jpg)
 
 **3D Blade File Requirements**
 
@@ -14511,9 +14511,9 @@ The input geometry file, whether it is a 2D Points file or a 3D Blade file, must
 
 <!-- page: 474 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p474_336.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p474_336.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p474_337.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p474_337.jpg)
 
 Remove any unnecessary CAD object from the input CAD:
 
@@ -14525,7 +14525,7 @@ The SpaceClaim script will automatically select all objects inside the input CAD
 
 • The rotation axes of the blade should be aligned with the +Y axis.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p474_338.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p474_338.jpg)
 
 **3D Blade Geometry Limitations**
 
@@ -14539,25 +14539,25 @@ The AET workflow supports 3D blade geometries with large twist angles (-90 and +
 
 Points sharing the same location
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p475_339.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p475_339.jpg)
 
 2. In addition to orienting the blade to the required position, your blade CAD should be cleaned up to ensure a water-tight geometry. Some guidelines are described below:
 
 • In the most ideal case, all blade surfaces should align at common edges, without overlapping and without gaps, as shown in the image below.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p475_340.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p475_340.jpg)
 
 It’s sometimes not possible to ensure a perfect CAD, so the AET workflow is able to automatically repair small gaps between two connecting surfaces. Any gaps with a local tolerance of 0.5% chord length will be automatically closed. However, if there is any gap larger than 0.5% of the local chord length existing in your geometry, the blade CAD should be cleaned up manually to ensure your geometries’ surfaces are watertight.
 
 Points sharing the same location
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p475_341.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p475_341.jpg)
 
 • The AET workflow is also able to automatically repair slight overlapping surfaces. However, if two surfaces are overlapping in a particularly complex manner, it is recommended to clean the blade geometry to remove these overlapping surfaces.
 
 Points sharing the same location
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p475_342.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p475_342.jpg)
 
 <!-- page: 476 -->
 
@@ -14565,13 +14565,13 @@ Complex shapes used to describe the trailing edge (TE) may cause difficulty for 
 
 3. Finally, after you have prepared the 3D blade CAD, you should consider defining the airfoil section cuts you will use in the AET workflow. An overall view of 9 section cuts is shown below:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p476_343.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p476_343.jpg)
 
 • Avoid defining a section at exactly the maximum R value, which represents the blade tip. The highest section cut should be defined far enough away from the blade tip such that a complete airfoil section is obtained.
 
 Avoid defining a section at the blade root, where a geometry may exist for mechanical purposes but does not represent an airfoil shape. Typically, such section should not contribute substantially to the rotor disk load.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p476_344.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p476_344.jpg)
 
 #### 3.11.8. AET Workflow Python Scripting
 
@@ -14647,11 +14647,11 @@ Datasets can be loaded into the Post-Analysis tool in two ways:
 
 <!-- page: 479 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p479_345.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p479_345.jpg)
 
 **oneram6-wing-poly (loaded)**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p479_346.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p479_346.jpg)
 
 out 0001 dat h5
 
@@ -14667,7 +14667,7 @@ View Results With...
 
 2. From the Results ribbon, select Dataset → Load Dataset.... Browse to and select a matching case file and data file.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p479_347.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p479_347.jpg)
 
 Dataset
 
@@ -14701,13 +14701,13 @@ Datasets marked with the prefix Fluent : refer to the currently active dataset a
 
 Load Dataset...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p480_348.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p480_348.jpg)
 
 In the example shown in the images below, two datasets are currently loaded into the Post-Analysis tool: Results – out.0002 (which was loaded by selecting View Results – Post Solution on the DP2 folder in the Project View) using the Project View and out.0001 (which was loaded using the Load Dataset… command in the Results ribbon).
 
 <!-- page: 481 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p481_349.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p481_349.jpg)
 
 The Dataset entry will update as a specific dataset is highlighted in the Post-Analysis area of the Outline View, or if the Results node of a simulation is selected. Each additional dataset loaded to Post-Analysis is loaded using the same background EnSight instance, and will consume additional memory.
 
@@ -14715,7 +14715,7 @@ The following commands are available when left-clicking a Dataset name:
 
 <!-- page: 482 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p482_350.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p482_350.jpg)
 
 Copy Objects to Other Datasets..
 
@@ -14737,7 +14737,7 @@ This command enables you to copy the state of one dataset to another, including 
 
 This command enables you to hide unused graphics objects in the list. For example, if only a Mesh object has been created, Hide Unused Items will reduce the list of objects under the dataset to show only the Meshes object. This can be helpful to reduce visual clutter when working with many datasets. Selecting Show Unused Items will reveal the unused hidden objects.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p482_351.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p482_351.jpg)
 
 #### 3.12.3. Graphics Window Commands
 
@@ -14745,19 +14745,19 @@ The following graphics display control icons are available at the left side of t
 
 <!-- page: 483 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p483_352.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_352.jpg)
 
 **Set Layout**
 
 This menu can be used to split the graphics window into multiple viewports
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p483_353.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_353.jpg)
 
 **Set Active Viewport**
 
 This menu can be used to select the active viewport for graphical operations. Alternatively, the display or addition to a specific viewport can be set from the contextual menu on the graphical item by choosing Display In → Viewport-#
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p483_354.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_354.jpg)
 
 **Link Viewports**
 
@@ -14880,7 +14880,7 @@ Each loaded dataset will have the following graphical objects available in Post-
 
 <!-- page: 486 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p486_355.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p486_355.jpg)
 
 **• Surfaces**
 
@@ -14943,7 +14943,7 @@ To generate XY Plots, it is first required to generate a 1 D graphical object on
 
 In this example, a Z cutting plane is selected at the middle of the domain and restricted to the walls of the domain, leading to a line along the airfoil surface where solution variables may be obtained for an XY Plot.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p487_356.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p487_356.jpg)
 
 <!-- page: 488 -->
 
@@ -14955,35 +14955,35 @@ Create 2D XY plots of your results for analyzing one variable with respect to an
 
 When multiple results can be loaded into Post-Analysis concurrently, the Case Comparison feature can be used to easily create side by side comparisons of different datasets.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p488_357.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p488_357.jpg)
 
 **• Display (Comparison)**
 
 When more than one dataset is loaded into Post-Analysis, create a graphics object, for example a contour, in one of the datasets. Right-click that object and select Display (Comparison). The graphics object will automatically be copied to all datasets, and the Scenes → Current Scene will be automatically adjusted such that the graphics window will display a side-by-side comparison of the datasets.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p488_358.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p488_358.jpg)
 
 <!-- page: 489 -->
 
 A maximum of 4 datasets will be displayed at a time. The Case Comparison object can be used to adjust datasets that are currently selected.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p489_359.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p489_359.jpg)
 
 #### 3.12.6. Dataset Sequences
 
 The entire sequence of design point solutions can be loaded by selecting the Results folder in the Project View and choosing View Results.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p489_360.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p489_360.jpg)
 
 Depending on which solution files are available, the command will offer a choice to load either the Post Solution or the Fluent Solution. In general, it is preferred to load the Post Solution, as these files contain selected variables and are quicker to load into Post-Analysis.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p489_361.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p489_361.jpg)
 
 When a full results folder’s sequence of design point solutions is loaded into Post-Analysis, the Dataset – Sequence ribbon section permits you to change the currently displayed item in the sequence.
 
 <!-- page: 490 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p490_362.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p490_362.jpg)
 
 ### 3.13. Post-processing With CFD-Post and EnSight From Fluent Aero
 
@@ -15027,7 +15027,7 @@ Launch EnSight from the Project View by right-clicking a solution file, and sele
 
 The Aero preferences are available from the File → Preferences... menu.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p491_363.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p491_363.jpg)
 
 Fluent Aero launch options are set up in this window:
 
@@ -15145,7 +15145,7 @@ The Fluent Aero workspace uses the remote client/solver framework to maintain a 
 
 The image below visually represents the interaction between the Fluent Aero workspace (client), and the Fluent Solution workspace (solver).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p494_364.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p494_364.jpg)
 
 1. Fluent Aero Workspace (client)
 
@@ -15211,7 +15211,7 @@ In the following sections, a step-by-step process for each method will be shown.
 
 1. Open the Fluent Launcher window (/fluent/bin/fluent) and select Aero to launch Fluent Aero on your visualization node.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p496_365.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p496_365.jpg)
 
 2. Specify the appropriate options for the following settings:
 
@@ -15229,7 +15229,7 @@ The following image shows a typical setup for a Slurm type queue.
 
 <!-- page: 497 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p497_366.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p497_366.jpg)
 
 **3. Click Start**
 
@@ -15273,7 +15273,7 @@ a. Example call-sbatch.sh:
 
 <!-- page: 499 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p499_367.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p499_367.jpg)
 
 In the Custom Script mode, the $1, $2 and $3 arguments are required, and they are automatically passed to the call-sbatch.sh file by Fluent Icing. They correspond to the path to the simulation directory, the path to the fluent executable, and the standard fluent launch arguments setup by fluent aero, respectively.
 
@@ -15281,7 +15281,7 @@ call-sbatch.sh must be executable (chmod a+x call-sbatch.sh)
 
 **b. Example launch-fluent.sbatch:**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p499_368.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p499_368.jpg)
 
 Again, arguments $1, $2, and $3 are required, and their usage is shown on the last 2 lines of the example file above. Typically, the -cnf argument to specify the compute nodes will be used as well, and is shown in the example file. The rest of the file should be configured to be appropriate to your cluster specific usage.
 
@@ -15299,11 +15299,11 @@ You can set this variable in the terminal where you launch Fluent Launcher, or i
 
 In the Fluent launcher, ensure to specify the correct number of CPUs that you would like to use with your simulation:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p500_369.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p500_369.jpg)
 
 Disable any Scheduler commands in the launcher, as these will be specified in the Custom Script file instead:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p500_370.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p500_370.jpg)
 
 4. In the Project ribbon, Workspaces → Options and disable Use Custom Solver Launch Settings.
 
@@ -15639,7 +15639,7 @@ Figure 3.8: [projectname].flprj File, Detail Showing Portion of aircraft_demo Si
 
 <!-- page: 514 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.9 Project Metadata, Detail Showing Portion of aircraft_de.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.9%20Project%20Metadata,%20Detail%20Showing%20Portion%20of%20aircraft_de.jpg)
 
 Figure 3.9: Project Metadata, Detail Showing Portion of aircraft_demo Simulation Folder
 
@@ -15659,7 +15659,7 @@ An example of some simulation settings associated with a DP folder called DP-1, 
 
 <!-- page: 516 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.12 Project Metadata, Detail Showing Portion of Input Cond.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.12%20Project%20Metadata,%20Detail%20Showing%20Portion%20of%20Input%20Cond.jpg)
 
 Figure 3.12: Project Metadata, Detail Showing Portion of Input Conditions of the DP-1 Folder
 
@@ -15733,7 +15733,7 @@ In the Properties panel and metadata of each Fluent Aero simulation, a ReleaseID
 
 In the image below, the example simulation was created using the Fluent Aero 2022 R1 release, and therefore, a ReleaseID of 22.1 is shown.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p518_373.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p518_373.jpg)
 
 <!-- page: 519 -->
 
@@ -15745,7 +15745,7 @@ Fluent Aero simulations are not forward compatible, for example, a Fluent Aero p
 
 Fluent Aero simulations that were created in a previous version of Fluent Aero may need to be upgraded to support new data structures of new versions. When you try to load a Fluent Aero simulation created in an older release, a window may appear asking if you would like to upgrade the simulation to the new release version.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p519_374.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p519_374.jpg)
 
 After the upgrade is complete, the simulation may be used in the new release version. Since unintended changes could take place to a simulation, it is always advisable to first create a backup copy of the simulation files before performing the upgrade.
 
@@ -15761,7 +15761,7 @@ The following describes the properties of the air-5species-park93 when the Two T
 
 <!-- page: 520 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.13 Mixture Properties for air-5species-park93 with the Tw.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.13%20Mixture%20Properties%20for%20air-5species-park93%20with%20the%20Tw.jpg)
 
 Figure 3.13: Mixture Properties for air-5species-park93 with the Two-Temperature Model Enabled
 
@@ -15779,37 +15779,37 @@ The air-5species-park93 mixture contains 5 fluid-phase species: atomic-nitrogen 
 
 <!-- page: 521 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.14 Constituent Species of air-5species-park93.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.14%20Constituent%20Species%20of%20air-5species-park93.jpg)
 
 Figure 3.14: Constituent Species of air-5species-park93
 
 <!-- page: 522 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.15 Species Properties of Atomic-Nitrogen ·n· Set by the T.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.15%20Species%20Properties%20of%20Atomic-Nitrogen%20·n·%20Set%20by%20the%20T.jpg)
 
 Figure 3.15: Species Properties of Atomic-Nitrogen (n) Set by the Two-Temperature Model
 
 <!-- page: 523 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.16 Species Properties of Atomic-Oxygen ·o· Set by the Two.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.16%20Species%20Properties%20of%20Atomic-Oxygen%20·o·%20Set%20by%20the%20Two.jpg)
 
 Figure 3.16: Species Properties of Atomic-Oxygen (o) Set by the Two-Temperature Model
 
 <!-- page: 524 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.17 Species Properties of Nitrogen-Oxide ·no· Set by the T.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.17%20Species%20Properties%20of%20Nitrogen-Oxide%20·no·%20Set%20by%20the%20T.jpg)
 
 Figure 3.17: Species Properties of Nitrogen-Oxide (no) Set by the Two-Temperature Model
 
 <!-- page: 525 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.18 Species Properties of Oxygen ·o2· Set by the Two-Tempe.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.18%20Species%20Properties%20of%20Oxygen%20·o2·%20Set%20by%20the%20Two-Tempe.jpg)
 
 Figure 3.18: Species Properties of Oxygen (o2) Set by the Two-Temperature Model
 
 <!-- page: 526 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.19 Species Properties of Nitrogen ·n2· Set by the Two-Tem.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.19%20Species%20Properties%20of%20Nitrogen%20·n2·%20Set%20by%20the%20Two-Tem.jpg)
 
 Figure 3.19: Species Properties of Nitrogen (n2) Set by the Two-Temperature Model
 
@@ -15831,35 +15831,35 @@ The default reaction mechanisms of the air-5species-park93 mixture are used by F
 
 <!-- page: 527 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.20 Reaction Mechanisms.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.20%20Reaction%20Mechanisms.jpg)
 
 Figure 3.20: Reaction Mechanisms
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.21 Properties of Reaction - 1.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.21%20Properties%20of%20Reaction%20-%201.jpg)
 
 Figure 3.21: Properties of Reaction - 1
 
 <!-- page: 528 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.22 Properties of Reaction - 2.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.22%20Properties%20of%20Reaction%20-%202.jpg)
 
 Figure 3.22: Properties of Reaction - 2
 
 <!-- page: 529 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.23 Properties of Reaction - 3.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.23%20Properties%20of%20Reaction%20-%203.jpg)
 
 Figure 3.23: Properties of Reaction - 3
 
 <!-- page: 530 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.24 Properties of Reaction - 4.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.24%20Properties%20of%20Reaction%20-%204.jpg)
 
 Figure 3.24: Properties of Reaction - 4
 
 <!-- page: 531 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p531_387.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_387.jpg)
 
 Properties of mars-8species-park and Its Constituent Species
 
@@ -15867,7 +15867,7 @@ The following describes the properties of the mars-8species-park when the Two Te
 
 <!-- page: 532 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.26 Mixture Properties for mars-8species-park with the Two.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.26%20Mixture%20Properties%20for%20mars-8species-park%20with%20the%20Two.jpg)
 
 Figure 3.26: Mixture Properties for mars-8species-park with the Two-Temperature Model Enabled
 
@@ -15891,55 +15891,55 @@ The mars-8species-park mixture contains 8 fluid-phase species: carbon-monoxide (
 
 <!-- page: 533 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.27 Constituent Species of mars-8species-park.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.27%20Constituent%20Species%20of%20mars-8species-park.jpg)
 
 Figure 3.27: Constituent Species of mars-8species-park
 
 <!-- page: 534 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.28 Species Properties of Carbon-Monoxide ·co· Set by the.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.28%20Species%20Properties%20of%20Carbon-Monoxide%20·co·%20Set%20by%20the.jpg)
 
 Figure 3.28: Species Properties of Carbon-Monoxide (co) Set by the Two-Temperature Model
 
 <!-- page: 535 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.29 Species Properties of Carbon ·c· Set by the Two-Temper.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.29%20Species%20Properties%20of%20Carbon%20·c·%20Set%20by%20the%20Two-Temper.jpg)
 
 Figure 3.29: Species Properties of Carbon (c) Set by the Two-Temperature Model
 
 <!-- page: 536 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.30 Species Properties of Oxygen ·o2· Set by the Two-Tempe.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.30%20Species%20Properties%20of%20Oxygen%20·o2·%20Set%20by%20the%20Two-Tempe.jpg)
 
 Figure 3.30: Species Properties of Oxygen (o2) Set by the Two-Temperature Model
 
 <!-- page: 537 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.31 Species Properties of Atomic-Oxygen ·o· Set by the Two.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.31%20Species%20Properties%20of%20Atomic-Oxygen%20·o·%20Set%20by%20the%20Two.jpg)
 
 Figure 3.31: Species Properties of Atomic-Oxygen (o) Set by the Two-Temperature Model
 
 <!-- page: 538 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.32 Species Properties of Carbon-Dioxide ·co2· Set by the.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.32%20Species%20Properties%20of%20Carbon-Dioxide%20·co2·%20Set%20by%20the.jpg)
 
 Figure 3.32: Species Properties of Carbon-Dioxide (co2) Set by the Two-Temperature Model
 
 <!-- page: 539 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.33 Species Properties of Nitrogen-Oxide ·no· Set by the T.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.33%20Species%20Properties%20of%20Nitrogen-Oxide%20·no·%20Set%20by%20the%20T.jpg)
 
 Figure 3.33: Species Properties of Nitrogen-Oxide (no) Set by the Two-Temperature Model
 
 <!-- page: 540 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.34 Species Properties of Atomic-Nitrogen ·n· Set by the T.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.34%20Species%20Properties%20of%20Atomic-Nitrogen%20·n·%20Set%20by%20the%20T.jpg)
 
 Figure 3.34: Species Properties of Atomic-Nitrogen (n) Set by the Two-Temperature Model
 
 <!-- page: 541 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.35 Species Properties of Nitrogen ·n2· Set by the Two-Tem.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.35%20Species%20Properties%20of%20Nitrogen%20·n2·%20Set%20by%20the%20Two-Tem.jpg)
 
 Figure 3.35: Species Properties of Nitrogen (n2) Set by the Two-Temperature Model
 
@@ -15971,61 +15971,61 @@ The default reaction mechanisms of the mars-8species-park mixture are used by Fl
 
 • Figure 3.45: Properties of Reaction - 9 (p. 523)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.36 Reaction Mechanisms.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.36%20Reaction%20Mechanisms.jpg)
 
 Figure 3.36: Reaction Mechanisms
 
 <!-- page: 543 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.37 Properties of Reaction - 1.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.37%20Properties%20of%20Reaction%20-%201.jpg)
 
 Figure 3.37: Properties of Reaction - 1
 
 <!-- page: 544 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.38 Properties of Reaction - 2.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.38%20Properties%20of%20Reaction%20-%202.jpg)
 
 Figure 3.38: Properties of Reaction - 2
 
 <!-- page: 545 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.39 Properties of Reaction - 3.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.39%20Properties%20of%20Reaction%20-%203.jpg)
 
 Figure 3.39: Properties of Reaction - 3
 
 <!-- page: 546 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.40 Properties of Reaction - 4.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.40%20Properties%20of%20Reaction%20-%204.jpg)
 
 Figure 3.40: Properties of Reaction - 4
 
 <!-- page: 547 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.41 Properties of Reaction - 5.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.41%20Properties%20of%20Reaction%20-%205.jpg)
 
 Figure 3.41: Properties of Reaction - 5
 
 <!-- page: 548 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.42 Properties of Reaction - 6.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.42%20Properties%20of%20Reaction%20-%206.jpg)
 
 Figure 3.42: Properties of Reaction - 6
 
 <!-- page: 549 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.43 Properties of Reaction - 7.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.43%20Properties%20of%20Reaction%20-%207.jpg)
 
 Figure 3.43: Properties of Reaction - 7
 
 <!-- page: 550 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.44 Properties of Reaction - 8.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.44%20Properties%20of%20Reaction%20-%208.jpg)
 
 Figure 3.44: Properties of Reaction - 8
 
 <!-- page: 551 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图3.45 Properties of Reaction - 9.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图3.45%20Properties%20of%20Reaction%20-%209.jpg)
 
 Figure 3.45: Properties of Reaction - 9
 
@@ -16683,7 +16683,7 @@ cx.get("aero-show-plots-advanced")()
 
 Upon execution, the Fluent style Plots will be displayed in the Outline View, as shown in the figure below. If you want to switch back to Fluent Aero style Plots, simply re-execute again the python commands provide above.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p563_408.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p563_408.jpg)
 
 #### 3.17.5.3.1. XY Plot Properties
 
@@ -16693,7 +16693,7 @@ To create an XY Plot object, navigate to Results -> Design Point-> Plots -> XY P
 
 <!-- page: 564 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p564_409.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p564_409.jpg)
 
 **Name**
 
@@ -16789,7 +16789,7 @@ Define the name of your scene plot.
 
 Select the graphics objects to include in the scene. You can also adjust the transparency of contour and mesh objects.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p566_410.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p566_410.jpg)
 
 **View**
 
@@ -16995,7 +16995,7 @@ it can be set to match your preferences (as described in Setting User Preference
 
 • it has access to the help system (as described in Using the Help System in the Fluent User's Guide).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p572_411.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p572_411.jpg)
 
 When setting up your simulation, the majority of your actions will start by performing actions in the Ribbon or the Outline View, and the associated Properties panels.
 
@@ -17005,15 +17005,15 @@ The workspace Ribbon represents a horizontal workflow, and is structured similar
 
 In the Ribbon, the simulation can be defined by adding objects from the Setup section of the ribbon.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p572_412.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p572_412.jpg)
 
 Solution-specific options are accessible from the Solution section
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p572_413.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p572_413.jpg)
 
 Data from a complete simulation can be analyzed by adding objects in the Results section. This includes predefined, Quick-view postprocessing objects such as Velocity, Pressure, or Temperature (if applicable) contour plots. In addition, for shell and film applications, Thickness is also available as a quick-view postprocessing object such that, if there are several layers present, you can show the total thickness of all layers, and if there is only a single layer, you can easily plot its thickness.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p572_414.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p572_414.jpg)
 
 <!-- page: 573 -->
 
@@ -17033,31 +17033,31 @@ Right-click an item in the Outline View and use the menu that opens to perform a
 
 The Properties windows are similar to task pages or dialog boxes, in that they allow you to define settings, run the calculation, and postprocess results. Note that your settings are saved as you define them in a Properties window, unlike dialog boxes (which you may open from the Outline View or settings in the Properties window) which require you to click an Ok button.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.1 The Properties Window for a Boundary.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.1%20The%20Properties%20Window%20for%20a%20Boundary.jpg)
 
 Figure 4.1: The Properties Window for a Boundary
 
 Properties that require your attention will be highlighted in red. Valid inputs will be highlighted in green.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p574_416.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p574_416.jpg)
 
 In most cases, explanatory text and/or informational messages can appear at the top of the property window in order to guide you through your workflow.
 
 <!-- page: 575 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p575_417.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p575_417.jpg)
 
 **Note:**
 
 Field-level user assistance (available by hovering next to a field and clicking on the field's exposed help icon - ) is available for many fields of the workspace, however, it is not available on Linux, or when using ACT.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p575_418.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p575_418.jpg)
 
 #### 4.1.5.4. Using the Graphics Window
 
 The graphics window lets you visualize the mesh that you have read into the Fluent Materials Processing workspace. Depending on the task, the graphics window will be updated to show relevant information. For example, when you are setting flow boundary conditions, the mesh outline will be shown and the selected boundary set will change color.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.2 Mesh Display in the Graphics Window.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.2%20Mesh%20Display%20in%20the%20Graphics%20Window.jpg)
 
 Figure 4.2: Mesh Display in the Graphics Window
 
@@ -17109,7 +17109,7 @@ You can specify global settings that are applied whenever you are operating in F
 
 File → Preferences...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.3 Preferences Dialog Box - Materials Processing.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.3%20Preferences%20Dialog%20Box%20-%20Materials%20Processing.jpg)
 
 Figure 4.3: Preferences Dialog Box - Materials Processing
 
@@ -17167,7 +17167,7 @@ The pointer tools allow you to modify the way in which you view your model or se
 
 <!-- page: 579 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_421.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_421.jpg)
 
 • Rotate View lets you rotate your model about a central point in the graphics window. For more information, see Controlling the Mouse Button Functions.
 
@@ -17175,11 +17175,11 @@ $$ \boxdot $$
 
 • Pan allows you to pan horizontally or vertically across the view using the left mouse button. For more information, see Controlling the Mouse Button Functions.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_422.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_422.jpg)
 
 • Zoom In/Out allows you to zoom in to and out of the model by holding the left mouse button down and moving the mouse down or up. For more information, see Controlling the Mouse Button Functions. You can also roll the view by holding the left mouse button down and moving the mouse left or right.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_423.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_423.jpg)
 
 Zoom to Area allows you to focus on any part of your model. After selecting this option, position the mouse pointer at a corner of the area to be magnified, hold down the left mouse button and drag open a box to the desired size, and then release the mouse button. The enclosed area will then fill the graphics window. Note that you must drag the mouse to the right in order to zoom in. To zoom out, you must drag the mouse to the left. For more information, see Controlling the Mouse Button Functions.
 
@@ -17187,35 +17187,35 @@ Zoom to Area allows you to focus on any part of your model. After selecting this
 
 The view tools allow you to modify the way your model is displayed in the graphics window. The following is a description of each of the view tools:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_424.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_424.jpg)
 
 • Perspective or Orthographic View shows the 3D object on your 2D screen approximately how your eye would see it in real life. This button is only available when running the workspace in 3D.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_425.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_425.jpg)
 
 shows 3D objects to scale, ignoring perspective view. When enabled, it makes it so the ruler is accurate. This button is only available when running the workspace in 3D.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_426.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_426.jpg)
 
 • Fit to Window adjusts the overall size of your model to take maximum advantage of the graphics window’s width and height.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_427.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_427.jpg)
 
 • Last View allows you to revert to the displayed object's previous location and orientation in the graphics window.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_428.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_428.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p579_429.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_429.jpg)
 
 • Next View allows you to proceed to the displayed object's next location and orientation in the graphics window, given a collection of views provided by the use of the Last View tool
 
 <!-- page: 580 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_430.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_430.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_431.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_431.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_432.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_432.jpg)
 
 • Set view contains a drop-down of views, allowing you to display the model from the direction of the vector equidistant to all three axes, as well as in different axes orientations.
 
@@ -17225,11 +17225,11 @@ The graphics window in the Fluent Materials Processing workspace consists of one
 
 • Set Layout allows you to select from a collection of viewport arrangements.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_433.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_433.jpg)
 
 • Set Active Viewport allows you to select a viewport and make it active.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_434.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_434.jpg)
 
 • Link Viewports synchronizes the display of the selected viewports.
 
@@ -17237,7 +17237,7 @@ The graphics window in the Fluent Materials Processing workspace consists of one
 
 The visibility tool allow you to modify the appearance of objects in the graphics window. The following is a brief description of the available visibility tool:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p580_435.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_435.jpg)
 
 • Axes Visibility turns the axes display on and off.
 
@@ -17255,7 +17255,7 @@ Arrange the workspace provides you with several application window layout option
 
 <!-- page: 581 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p581_436.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_436.jpg)
 
 • Link to the Ansys Website opens a link to the Ansys home page in your default browser.
 
@@ -17287,7 +17287,7 @@ Setup → Adaptive Meshing → Conditions → condition-1
 
 • Using the Ribbon:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p581_437.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_437.jpg)
 
 Setup → Adaptive Meshing → Condition → New
 
@@ -17309,7 +17309,7 @@ When using time as a variable in an expression, the variable must be called "tim
 
 You can customize the behavior of a quantity or property using expressions. If you are able to apply an expression to a quantity or property in the workspace, a drop-down menu provides you the choice of selecting a constant value or an expression. If you select expression, then you are able to enter an expression using the Fluent expression language.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.5 Accessing Expressions for Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.5%20Accessing%20Expressions%20for%20Properties.jpg)
 
 Figure 4.5: Accessing Expressions for Properties
 
@@ -17593,7 +17593,7 @@ Time cannot be equivalent to 0.
 
 <!-- page: 592 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p592_439.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p592_439.jpg)
 
 **Example:**
 
@@ -17621,7 +17621,7 @@ Time cannot be equivalent to 0.
 
 **Description:**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p593_440.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p593_440.jpg)
 
 **Example:**
 
@@ -17685,7 +17685,7 @@ Time cannot be equivalent to 0.
 
 #### 4.1.5.9. Using the Help System
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p595_441.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p595_441.jpg)
 
 Use the help menu ( ) icon in the upper right-hand corner of the workspace to access its documentation. Some workspaces even have field-level user assistance that provide information and guidance about a particular field.
 
@@ -17751,7 +17751,7 @@ The Fluent Materials Processing workspace is available at the Enterprise, Premiu
 
 **3. Select Materials Processing from the list of workspaces.**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p597_442.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p597_442.jpg)
 
 4. Click Start to start the workspace.
 
@@ -17907,11 +17907,11 @@ Depending on your requirements, there are several types of simulations you can p
 
 The simulation of an internal flow is probably one of the easiest applications of the Fluent Materials Processing workspace. Here, one typically calculates velocity, pressure, possibly temperature fields which develop in the flow in a non-deformable closed domain or in a confined flow through a domain with entry and exit.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.7 An Example of Internal Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.7%20An%20Example%20of%20Internal%20Flow.jpg)
 
 Figure 4.7: An Example of Internal Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p601_444.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p601_444.jpg)
 
 Figure 4.7: An Example of Internal Flow (p. 573) illustrates internal flow in a confined domain with one entry and four exits, with the geometry (left) and typical temperature distributions on the inlet, outlets, and central symmetry plane (right). The flow domain is a distributor with one entry on the top and four exits below. In general, such a calculation provides useful output such as, but not limited to, pressure and temperature. Important components are the following:
 
@@ -17971,7 +17971,7 @@ For an example of internal flow, see Thermal Simulation of the Internal Flow of 
 
 The prediction of extrudate shape (also known as direct extrusion) is one of the flagship applications of the Fluent Materials Processing workspace. Most often, it concerns materials such as molten polymer or uncured rubber. The definition of this application is easy: considering a die with given shape and dimensions, it provides information on the extrudate, based on material properties and boundary conditions.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.8 An Example of Direct Extrusion.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.8%20An%20Example%20of%20Direct%20Extrusion.jpg)
 
 Figure 4.8: An Example of Direct Extrusion
 
@@ -18043,7 +18043,7 @@ Some geometric details of the conveyor belt or conveyor cylinders are discarded:
 
 Figure 4.9: An Extrusion Process Involving a Conveyor Belt (p. 577) illustrates a basic extrusion case involving the use of a conveyor belt. As suggested, the conveyor belt is a plane described by a conveniently selected point P, an outward normal direction N to the plane and a velocity V.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.9 An Extrusion Process Involving a Conveyor Belt.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.9%20An%20Extrusion%20Process%20Involving%20a%20Conveyor%20Belt.jpg)
 
 Figure 4.9: An Extrusion Process Involving a Conveyor Belt
 
@@ -18051,11 +18051,11 @@ Similarly, Figure 4.10: An Extrusion Process Involving Conveyor Rollers (p. 578)
 
 <!-- page: 606 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p606_447.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p606_447.jpg)
 
 In addition, Figure 4.11: Perspective View of a Roller with Geometric Parameters (p. 578) illustrates the geometric details of the roller.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.11 Perspective View of a Roller with Geometric Parameters.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.11%20Perspective%20View%20of%20a%20Roller%20with%20Geometric%20Parameters.jpg)
 
 Figure 4.11: Perspective View of a Roller with Geometric Parameters
 
@@ -18073,7 +18073,7 @@ To avoid excessive global displacement, the model allows the addition of a force
 
 The extrusion of such a profile leads, in general, to a large deviation in the extrudate due to the differences in velocity. The deviation of the jet is produced by a nonzero average transverse velocity (ATV) in the cross-section (for example, at the die exit).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.12 Flow Through an Unbalanced Die.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.12%20Flow%20Through%20an%20Unbalanced%20Die.jpg)
 
 Figure 4.12: Flow Through an Unbalanced Die
 
@@ -18091,7 +18091,7 @@ Furthermore, the component of the force in the flow direction and the component 
 
 **Figure 4.13: Sliced Domain with Force and Torque**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p608_450.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p608_450.jpg)
 
 #### 4.5.2.2.3. Limitations
 
@@ -18111,13 +18111,13 @@ For multiple-jet simulations, the extrusion direction must be the same for all j
 
 <!-- page: 609 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p609_451.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p609_451.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.14 Constraint on the Starting Coordinate.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.14%20Constraint%20on%20the%20Starting%20Coordinate.jpg)
 
 Figure 4.14: Constraint on the Starting Coordinate
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.15 Constraint on Multiple-Jet Problems.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.15%20Constraint%20on%20Multiple-Jet%20Problems.jpg)
 
 Figure 4.15: Constraint on Multiple-Jet Problems
 
@@ -18157,33 +18157,33 @@ For 3D geometries without velocity boundary conditions on the free jet (Figure 4
 
 direction perpendicular to the symmetry plane is not allowed, the force in this direction is imposed to be zero.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.16 2D Geometries.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.16%202D%20Geometries.jpg)
 
 Figure 4.16: 2D Geometries
 
 axis of symmetry
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_455.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_455.jpg)
 
 (b) no velocity imposed on the free jet
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_456.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_456.jpg)
 
 (c) symmetry plane
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_457.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_457.jpg)
 
 (d) belt conveyor
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_458.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_458.jpg)
 
 (a) no symmetry planes
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_459.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_459.jpg)
 
 (b) 1 symmetry plane
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p611_460.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p611_460.jpg)
 
 (c) 2 symmetry planes
 
@@ -18197,7 +18197,7 @@ The Fluent Materials Processing workspace detects these situations automatically
 
 The determination of die lip shape is another application of the Fluent Materials Processing workspace, also known as inverse extrusion. This application most often concerns materials such as molten polymer or uncured rubber. It can be defined as follows: consider a given extrudate profile with specific dimensions, the application provides indications toward the design of die lips needed, based on material properties and boundary conditions.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.18 Example of Inverse Extrusion.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.18%20Example%20of%20Inverse%20Extrusion.jpg)
 
 Figure 4.18: Example of Inverse Extrusion
 
@@ -18267,35 +18267,35 @@ Blow molding is a manufacturing process for forming hollow polymer parts.
 
 There are two main types of blow molding: extrusion blow molding and injection blow molding. In the first process, molten polymer is extruded into a hollow tube, a parison. This tube is closed by pinching it in a mold and is finally blown into the desired hollow part. In the second process, a preform is injection molded and transferred into another mold in which it is inflated into the final article shape. When the inflation of the preform is assisted by a plunger, the process is also called injection stretch blow molding.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.19 Simple Model for an Extrusion Blow Molding Application.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.19%20Simple%20Model%20for%20an%20Extrusion%20Blow%20Molding%20Application.jpg)
 
 Figure 4.19: Simple Model for an Extrusion Blow Molding Application
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p614_463.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p614_463.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.19 Simple Model for an Extrusion Blow Molding Application_2.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.19%20Simple%20Model%20for%20an%20Extrusion%20Blow%20Molding%20Application_2.jpg)
 
 Figure 4.19: Simple Model for an Extrusion Blow Molding Application (p. 586) displays a simple model for extrusion blow molding simulation. Likewise, Figure 4.20: Simple Model for an Injection Stretch Blow Molding Application (p. 587) displays an injection stretch blow molding application.
 
 <!-- page: 615 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p615_465.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p615_465.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.20 Simple Model for an Injection Stretch Blow Molding App.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.20%20Simple%20Model%20for%20an%20Injection%20Stretch%20Blow%20Molding%20App.jpg)
 
 Figure 4.20: Simple Model for an Injection Stretch Blow Molding Application
 
 Thermoforming refers to the forming of a polymer sheet into a 3D shape by using a mold, heat, vacuum/pressure and/or a plunger. Thermoforming is used in a wide variety of applications, such as cups, blisters, trays and covers, packaging items, dash panels, refrigerator liners, etc. Figure 4.21: Simple Model for Thermoforming Application (p. 587) displays a simple model for the thermoforming of a pharmaceutical blister.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.21 Simple Model for Thermoforming Application.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.21%20Simple%20Model%20for%20Thermoforming%20Application.jpg)
 
 Figure 4.21: Simple Model for Thermoforming Application
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p615_468.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p615_468.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p615_469.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p615_469.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p615_470.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p615_470.jpg)
 
 Blow molding and thermoforming simulations make use of the same tools: a shell model for polymer parison/sheet, contact detection when the fluid meets the mold and/or the plunger, the large deformations of the fluid material that renders mesh adaption quite necessary, the geometrical details of the mold that must be captured and the thermal effects.
 
@@ -18349,7 +18349,7 @@ Pressing is a forming process where a force is applied to a material to deform i
 
 Figure 4.22: Example of Pressing (p. 589) displays a sketch of a simple model for glass pressing simulation, where two planes of symmetry have been taken into account.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.22 Example of Pressing.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.22%20Example%20of%20Pressing.jpg)
 
 Figure 4.22: Example of Pressing
 
@@ -18359,7 +18359,7 @@ Figure 4.23: Time Evolution of the Glass Blob With Contours of Velocity (p. 590)
 
 <!-- page: 618 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.23 Time Evolution of the Glass Blob With Contours of Velo.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.23%20Time%20Evolution%20of%20the%20Glass%20Blob%20With%20Contours%20of%20Velo.jpg)
 
 Figure 4.23: Time Evolution of the Glass Blob With Contours of Velocity
 
@@ -18405,7 +18405,7 @@ There are additional resources for exploring this type of simulation:
 
 Mixing and compounding are typically internal flows which involve moving parts. Apart from a few situations, the motion of the moving part is such that the geometric configuration evolves with time. Typical examples are stirring tanks, single- and twin-screw extruders, pistons. With changing geometric configuration, the flows are intrinsically transient, with or without entry and exit. With a setup for mixing and compounding, one typically calculates velocity, pressure, possibly temperature fields which develop in a confined domain that changes with time: an appropriate treatment of overlapping meshes is applied for easily generating the changing flow domain.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.24 Example of a Geometry for a Single-screw Extruder ·p.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.24%20Example%20of%20a%20Geometry%20for%20a%20Single-screw%20Extruder%20·p.jpg)
 
 Figure 4.24: Example of a Geometry for a Single-screw Extruder (p. 591) displays a sketch of a domain for the transient calculation of the flow of a viscous material in a short single screw extruder (left) and a transient temperature field at four instances (right). In the suggested model, the barrel is fixed while the screw rotates with an angular velocity of 60 rpm (or 2π rad/s). In general, such a calculation provides useful output such as, but not limited to, pressure field and temperature rise. Important components are the following:
 
@@ -18457,7 +18457,7 @@ With the motion of the moving part, the geometric configuration is changing thro
 
 The film casting process is an important industrial continuous process to produce polymer films, films that can be made of several layers. As shown in Figure 4.25: Example of Film Casting (p. 593), the molten polymer is extruded in a film through the thin slit of a flat die. The film contains two free surfaces and is then drawn in the flow direction by a higher take-up speed. This causes film width reduction and film edge thickening (so called “neck-in” and “dog-bone” effects), respectively. Both effects must be suppressed since they reduce process productivity.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.25 Example of Film Casting.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.25%20Example%20of%20Film%20Casting.jpg)
 
 Figure 4.25: Example of Film Casting
 
@@ -18533,7 +18533,7 @@ Figure 4.26: An Example of Filling (p. 596) displays a sketch of a domain for th
 
 **Figure 4.26: An Example of Filling**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p624_475.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p624_475.jpg)
 
 Important components are the following:
 
@@ -18621,7 +18621,7 @@ Another way that VOF simulations minimize volume loss is the manner in which the
 
 <!-- page: 627 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.27 A Control Volume Surrounding a Node.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.27%20A%20Control%20Volume%20Surrounding%20a%20Node.jpg)
 
 Figure 4.27: A Control Volume Surrounding a Node
 
@@ -18679,13 +18679,13 @@ The model of foaming should be considered only with extrusion involving free sur
 
 Figure 4.28: Extrusion of a Foamed Profile: Domains and Boundaries (p. 601) displays a sketch of a realistic model for the simulation of an extrusion flow involving foaming. From right to left, the mixture (grey) enters the die channel, flows through the channel, exits the die, and expands freely (extrudate in yellow).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.28 Extrusion of a Foamed Profile· Domains and Boundaries.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.28%20Extrusion%20of%20a%20Foamed%20Profile·%20Domains%20and%20Boundaries.jpg)
 
 Figure 4.28: Extrusion of a Foamed Profile: Domains and Boundaries
 
 <!-- page: 630 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.29 Extrusion of a Foamed Profile· Die Lip Shape Predictio.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.29%20Extrusion%20of%20a%20Foamed%20Profile·%20Die%20Lip%20Shape%20Predictio.jpg)
 
 Figure 4.29: Extrusion of a Foamed Profile: Die Lip Shape Prediction and Bubble Radius Distribution
 
@@ -18767,7 +18767,7 @@ Many consumer products are made of two or more materials, for example to confer 
 
 <!-- page: 633 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.30 An Example of Coextrusion.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.30%20An%20Example%20of%20Coextrusion.jpg)
 
 Figure 4.30: An Example of Coextrusion
 
@@ -18829,7 +18829,7 @@ To some extent, modeling fiber spinning process does not significantly differ fr
 
 <!-- page: 635 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.31 An Example of Fiber Spinning.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.31%20An%20Example%20of%20Fiber%20Spinning.jpg)
 
 Figure 4.31: An Example of Fiber Spinning
 
@@ -18970,13 +18970,13 @@ Activate radiation in the Properties - fluid-zone panel.
 
 **Setup → Cell Zones → fluid-zone**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p639_481.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p639_481.jpg)
 
 Once radiation is activated, you can optionally specify whether the incident radiation field will be calculated (default selection) or frozen to a specified value.
 
 <!-- page: 640 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p640_482.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p640_482.jpg)
 
 #### 4.5.12.2.3. Assigning a Boundary Condition for the Radiation
 
@@ -19011,7 +19011,7 @@ In the Properties panel, under Convergence Strategies, select Radiation if non-l
 
 **Solution → Calculation Activities**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p641_483.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p641_483.jpg)
 
 ### 4.6. Choosing a Simulation Template
 
@@ -19019,7 +19019,7 @@ To use a simulation template in the workspace, click the Use template... button,
 
 <!-- page: 642 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.32 Creating a New Simulation Using the Ribbon.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.32%20Creating%20a%20New%20Simulation%20Using%20the%20Ribbon.jpg)
 
 Figure 4.32: Creating a New Simulation Using the Ribbon
 
@@ -19235,7 +19235,7 @@ When the Fluent Materials Processing workspace reads in a mesh, all topological 
 
 3. Click the Use wizard... button, under the Simulation category, in the Setup Ribbon. This displays the Wizards dialog.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.33 Creating a New Simulation Using the Wizard.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.33%20Creating%20a%20New%20Simulation%20Using%20the%20Wizard.jpg)
 
 Figure 4.33: Creating a New Simulation Using the Wizard
 
@@ -19255,7 +19255,7 @@ Figure 4.33: Creating a New Simulation Using the Wizard
 
 This wizard is available for you to quickly set up and solve a simple internal flow problem for a given mesh. The wizard expects a particular topology as described in Expected Topology for the Simple Internal Flow Wizard (p. 620).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.34 The Simple Internal Flow Wizard.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.34%20The%20Simple%20Internal%20Flow%20Wizard.jpg)
 
 Figure 4.34: The Simple Internal Flow Wizard
 
@@ -19275,13 +19275,13 @@ The Simple Internal Flow Wizard requires a simple topology which includes an inl
 
 <!-- page: 649 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.35 Boundary Zones for Simple Internal Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.35%20Boundary%20Zones%20for%20Simple%20Internal%20Flow.jpg)
 
 Figure 4.35: Boundary Zones for Simple Internal Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p649_488.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p649_488.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p649_489.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p649_489.jpg)
 
 As such, when using the wizard, zones are expected to have specific names:
 
@@ -19325,19 +19325,19 @@ If this option is enabled, once you click Apply and leave the wizard, the worksp
 
 The Simple Direct Extrusion Wizard requires a topology which includes specific zones and boundaries: required zones are a die channel and an extrudate; required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p650_490.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p650_490.jpg)
 
 <!-- page: 651 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p651_491.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p651_491.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p651_492.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p651_492.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.37 Zones for Simple Direct Extrusion.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.37%20Zones%20for%20Simple%20Direct%20Extrusion.jpg)
 
 Figure 4.37: Zones for Simple Direct Extrusion
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.38 Boundary Zones for Simple Direct Extrusion.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.38%20Boundary%20Zones%20for%20Simple%20Direct%20Extrusion.jpg)
 
 Figure 4.38: Boundary Zones for Simple Direct Extrusion
 
@@ -19367,7 +19367,7 @@ In general, all boundaries containing "symm" will be considered as symmetry boun
 
 This wizard is available for you to quickly set up and solve an inverse extrusion problem for a given mesh. The wizard expects a particular topology as described in Expected Topologies for the Simple Inverse Extrusion Wizard (p. 625).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.39 The Simple Inverse Extrusion Wizard.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.39%20The%20Simple%20Inverse%20Extrusion%20Wizard.jpg)
 
 Figure 4.39: The Simple Inverse Extrusion Wizard
 
@@ -19403,15 +19403,15 @@ The Simple Inverse Extrusion Wizard requires a specific topology, depending on t
 
 For fixed/adaptive/constant section configurations, the Simple Inverse Extrusion Wizard requires a topology which includes specific zones and boundaries. Required zones are a die channel made of a fixed, an adaptive and a constant section, as well as an extrudate. Required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p653_496.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p653_496.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.40 Zones for Fixed·Adaptive·Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.40%20Zones%20for%20Fixed·Adaptive·Constant%20Sections.jpg)
 
 Figure 4.40: Zones for Fixed/Adaptive/Constant Sections
 
 <!-- page: 654 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.41 Boundary Zones for Fixed·Adaptive·Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.41%20Boundary%20Zones%20for%20Fixed·Adaptive·Constant%20Sections.jpg)
 
 Figure 4.41: Boundary Zones for Fixed/Adaptive/Constant Sections
 
@@ -19442,21 +19442,21 @@ optional, and while these boundaries may or may not exist, the workspace will us
 
 For fixed/adaptive section configurations, the Simple Inverse Extrusion Wizard requires a topology which includes specific zones and boundaries. Required zones are a die channel made of a fixed and an adaptive section, as well as an extrudate. Required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p655_499.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p655_499.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.42 Zones for Fixed·Adaptive Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.42%20Zones%20for%20Fixed·Adaptive%20Sections.jpg)
 
 Figure 4.42: Zones for Fixed/Adaptive Sections
 
 <!-- page: 656 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.43 Boundary Zones for Fixed·Adaptive Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.43%20Boundary%20Zones%20for%20Fixed·Adaptive%20Sections.jpg)
 
 Figure 4.43: Boundary Zones for Fixed/Adaptive Sections
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p656_502.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p656_502.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p656_503.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p656_503.jpg)
 
 As such, when using the wizard, zones are expected to have specific names:
 
@@ -19484,15 +19484,15 @@ optional, and while these boundaries may or may not exist, the workspace will us
 
 For adaptive/constant section configurations, the Simple Inverse Extrusion Wizard requires a topology which includes specific zones and boundaries. Required zones are a die channel made of an adaptive and an constant section, as well as an extrudate. Required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p657_504.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p657_504.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.44 Zones for Adaptive·Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.44%20Zones%20for%20Adaptive·Constant%20Sections.jpg)
 
 Figure 4.44: Zones for Adaptive/Constant Sections
 
 <!-- page: 658 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.45 Boundary Zones for Adaptive·Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.45%20Boundary%20Zones%20for%20Adaptive·Constant%20Sections.jpg)
 
 Figure 4.45: Boundary Zones for Adaptive/Constant Sections
 
@@ -19522,21 +19522,21 @@ optional, and while these boundaries may or may not exist, the workspace will us
 
 For adaptive section configurations, the Simple Inverse Extrusion Wizard requires a topology which includes specific zones and boundaries. Required zones are a die channel made of an adaptive section, as well as an extrudate. Required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p659_507.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p659_507.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.46 Zones for Adaptive Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.46%20Zones%20for%20Adaptive%20Sections.jpg)
 
 Figure 4.46: Zones for Adaptive Sections
 
 <!-- page: 660 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.47 Boundary Zones for Adaptive Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.47%20Boundary%20Zones%20for%20Adaptive%20Sections.jpg)
 
 Figure 4.47: Boundary Zones for Adaptive Sections
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p660_510.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p660_510.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p660_511.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p660_511.jpg)
 
 As such, when using the wizard, zones are expected to have specific names:
 
@@ -19563,21 +19563,21 @@ optional, and while these boundaries may or may not exist, the workspace will us
 
 For constant section configurations, the Simple Inverse Extrusion Wizard requires a topology which includes specific zones and boundaries. Required zones are a die channel made of a constant section, as well as an extrudate. Required boundaries include an inlet, an outlet, one or several walls, free surface(s), and possibly one or several symmetry planes, as suggested in the following figures:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p661_512.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p661_512.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.48 Zones for Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.48%20Zones%20for%20Constant%20Sections.jpg)
 
 Figure 4.48: Zones for Constant Sections
 
 <!-- page: 662 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.49 Boundary Zones for Constant Sections.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.49%20Boundary%20Zones%20for%20Constant%20Sections.jpg)
 
 Figure 4.49: Boundary Zones for Constant Sections
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p662_515.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p662_515.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p662_516.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p662_516.jpg)
 
 As such, when using the wizard, zones are expected to have specific names:
 
@@ -19606,7 +19606,7 @@ This collection of wizards is available for you to quickly set up and solve blow
 
 Figure 4.50: An Example of a Blow Molding / Thermoforming Wizard
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.50 An Example of a Blow Molding · Thermoforming Wizard.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.50%20An%20Example%20of%20a%20Blow%20Molding%20·%20Thermoforming%20Wizard.jpg)
 
 Figure 4.50: An Example of a Blow Molding / Thermoforming Wizard
 
@@ -19638,7 +19638,7 @@ In Figure 4.51: Example of Graphical Indicators of Mold Body Orientation (p. 636
 
 mold body side check box to reverse the orientation of the darts so that they point into the mold body side.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.51 Example of Graphical Indicators of Mold Body Orientati.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.51%20Example%20of%20Graphical%20Indicators%20of%20Mold%20Body%20Orientati.jpg)
 
 Figure 4.51: Example of Graphical Indicators of Mold Body Orientation
 
@@ -19692,7 +19692,7 @@ d. Specify the $x - , y - ,$ and z-components of the second mold's velocity (Mol
 
 9. Specify the Inflation Pressure. If the workspace identifies the mesh as a parison using topological names, then arrows are used in the graphics window to help you visualize the direction of the inflation pressure.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.52 Example of Graphical Indicators of the Inflation Press.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.52%20Example%20of%20Graphical%20Indicators%20of%20the%20Inflation%20Press.jpg)
 
 Figure 4.52: Example of Graphical Indicators of the Inflation Pressure (-1000 Pa)
 
@@ -19700,7 +19700,7 @@ Changing the sign of the value of the inflation pressure changes the orientation
 
 <!-- page: 666 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.53 Example of Graphical Indicators of the Inflation Press.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.53%20Example%20of%20Graphical%20Indicators%20of%20the%20Inflation%20Press.jpg)
 
 Figure 4.53: Example of Graphical Indicators of the Inflation Pressure (+1000 Pa)
 
@@ -19722,7 +19722,7 @@ The Blow Molding / Thermoforming Wizards require a specific topology, depending 
 
 <!-- page: 667 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.54 Zones for Blow Molding · Thermoforming.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.54%20Zones%20for%20Blow%20Molding%20·%20Thermoforming.jpg)
 
 Figure 4.54: Zones for Blow Molding / Thermoforming
 
@@ -19807,7 +19807,7 @@ Use the Materials node to access materials and their properties of the selected 
 
 <!-- page: 670 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.56 Material Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.56%20Material%20Properties.jpg)
 
 Figure 4.56: Material Properties
 
@@ -19937,7 +19937,7 @@ For more information, see Theory in the Polyflow User's Guide.
 
 Use the Species node within the Materials group box to define the transport of species for your simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.57 Species Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.57%20Species%20Properties.jpg)
 
 Figure 4.57: Species Properties
 
@@ -20112,7 +20112,7 @@ A restrictor is an obstacle placed in the flow channel to better control the pre
 
 When the Type is set to Restrictor part, use the Cell Zones node to access restrictor cell zone definitions for your simulation (Figure 4.63: Restrictor Cell Zone Properties (p. 649)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.63 Restrictor Cell Zone Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.63%20Restrictor%20Cell%20Zone%20Properties.jpg)
 
 Figure 4.63: Restrictor Cell Zone Properties
 
@@ -20134,7 +20134,7 @@ When the Type is set to Moving part, use the Cell Zones node to access moving pa
 
 **Figure 4.64: Moving Part Cell Zone Properties**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p678_525.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p678_525.jpg)
 
 Here, you would typically set the Name, select the appropriate Zones, specify the moving part as a Deformable Part if applicable, and define the assorted Mesh Superposition properties for the moving part. When the moving part is defined as a deformable part, or if thermal effects are taken into account, it is necessary to specify a Solid Material for the moving part.
 
@@ -20521,7 +20521,7 @@ Eventually, under some circumstances, contact release is invoked. This is typica
 
 You should specify the surfaces that will enter in contact with each other (fluid surface and solid surface), other quantities must be entered when appropriate.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.79 Contact Boundary Condition Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.79%20Contact%20Boundary%20Condition%20Properties.jpg)
 
 Figure 4.79: Contact Boundary Condition Properties
 
@@ -20641,7 +20641,7 @@ See Fluid-Solid Interface Boundary Zone Properties (p. 943) for details.
 
 Use the properties of the Guiding Device Boundary Condition object (Figure 4.85: Guiding Device Boundary Condition Properties (p. 664)) to describe the interaction between a Guiding Device and a Free surface in your simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.85 Guiding Device Boundary Condition Properties.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.85%20Guiding%20Device%20Boundary%20Condition%20Properties.jpg)
 
 Figure 4.85: Guiding Device Boundary Condition Properties
 
@@ -20856,7 +20856,7 @@ By default, a contact condition is based on angle and curvature. It refines the 
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.90: Contact Condition Properties of Adaptive Meshing Based on Angle and Curvature (p. 670)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p698_528.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p698_528.jpg)
 
 The following properties are available:
 
@@ -20896,7 +20896,7 @@ A condition can be defined that is based on only the mold curvature. The conditi
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.91: Contact Condition Properties of Adaptive Meshing Based on Curvature (p. 671)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p699_529.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p699_529.jpg)
 
 The following properties are available:
 
@@ -21008,7 +21008,7 @@ In the Outline View, under Setup, select Adaptive Meshing to display general pro
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.93: Properties of Adaptive Meshing for 2D and 3D Pressing Cases (p. 674)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.93 Properties of Adaptive Meshing for 2D and 3D Pressing.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.93%20Properties%20of%20Adaptive%20Meshing%20for%202D%20and%203D%20Pressing.jpg)
 
 Figure 4.93: Properties of Adaptive Meshing for 2D and 3D Pressing Cases
 
@@ -21132,7 +21132,7 @@ A condition can be defined on the basis of the mold curvature only, as is the de
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.94: Properties of Pressing-Related Adaptive Meshing Contact Conditions Based on Curvature (p. 678)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p706_531.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p706_531.jpg)
 
 The following properties are available:
 
@@ -21174,7 +21174,7 @@ In this case, available properties are displayed in the corresponding Properties
 
 <!-- page: 708 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.95 Properties of Pressing-Related Adaptive Meshing Contac.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.95%20Properties%20of%20Pressing-Related%20Adaptive%20Meshing%20Contac.jpg)
 
 Figure 4.95: Properties of Pressing-Related Adaptive Meshing Contact Conditions Based on Distance
 
@@ -21246,7 +21246,7 @@ In this case, available properties are displayed in the corresponding Properties
 
 **Figure 4.96: Properties of a Box-Based Refinement Zone**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p710_533.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p710_533.jpg)
 
 The following properties are available:
 
@@ -21300,7 +21300,7 @@ You can choose the Type of refinement zone to be a sphere, defined by the coordi
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.97: Properties of a Sphere-Based Refinement Zone (p. 683)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.97 Properties of a Sphere-Based Refinement Zone.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.97%20Properties%20of%20a%20Sphere-Based%20Refinement%20Zone.jpg)
 
 Figure 4.97: Properties of a Sphere-Based Refinement Zone
 
@@ -21362,7 +21362,7 @@ In this case, available properties are displayed in the corresponding Properties
 
 **Figure 4.98: Properties of a Boundary Refinement Zone Based on Curvature**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p713_535.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p713_535.jpg)
 
 The following properties are available:
 
@@ -21392,7 +21392,7 @@ In this case, available properties are displayed in the corresponding Properties
 
 **Figure 4.99: Properties of a Boundary Refinement Zone Based on Distance**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p714_536.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p714_536.jpg)
 
 With this method, you only need to specify a simple ramp function that dictates the desired fluid element size versus the distance with respect to the boundary. The ramp function specifies a minimum size for fluid elements below a given distance to the selected boundary, a maximum size for fluid elements beyond a given distance to the selected boundary, and a linearly growing size in between.
 
@@ -21430,7 +21430,7 @@ By default, adaptive meshing for cases involving restrictors or moving parts is 
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.100: General Properties for Adaptive Meshing Cases Involving Restrictors and Moving Parts (p. 687)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.100 General Properties for Adaptive Meshing Cases Involvi.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.100%20General%20Properties%20for%20Adaptive%20Meshing%20Cases%20Involvi.jpg)
 
 Figure 4.100: General Properties for Adaptive Meshing Cases Involving Restrictors and Moving Parts
 
@@ -21468,7 +21468,7 @@ At least one Condition for Overlapping must be Enabled and defined.
 
 In this case, available properties are displayed in the corresponding Properties page (as shown in Figure 4.101: Properties of an Overlapping Condition for Adaptive Meshing Cases Involving Restrictors and Moving Parts (p. 688)).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p716_538.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p716_538.jpg)
 
 Once enabled, additional options are available:
 
@@ -21537,7 +21537,7 @@ See Temperature Initialization Properties (p. 962) for details.
 
 It is necessary to initialize species transport equations wherever they are defined. Species transport can be initialized either by specifying the components of the species initialization equation or by importing a CSV file of a species profile. The species initialization equation is S = A * ( 1 + B $\star \texttt { x } + \texttt { C } \star \texttt { y } )$ for 2D meshes and $\texttt { S } = \texttt { A } ^ { \star } ( \texttt { \scriptsize { l } } + \texttt { \scriptsize { B } } ^ { \star } \texttt { \scriptsize { x } } + \texttt { \scriptsize { C } } ^ { \star } \texttt { \scriptsize { y } } + \texttt { \scriptsize { D } } ^ { \star } \texttt { \scriptsize { Z } } )$ for 3D meshes. For steady or continuation calculation types, species initialization should be as close as possible to the targeted solution to facilitate convergence.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p718_539.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p718_539.jpg)
 
 See Species Properties (p. 902) for details.
 
@@ -21884,7 +21884,7 @@ Consider a simple steady-state free surface flow, where the flow enters from the
 
 **Figure 4.106: Contour: Residence Time Distribution for a Steady-State Free Surface Problem**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p728_540.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p728_540.jpg)
 
 The workspace computes the residence time distribution using the equation
 
@@ -22054,7 +22054,7 @@ The aspect ratio of an element is defined as the ratio of the lengths of the lon
 
 The bend is evaluated based on the cross product between unit normal directions $n _ { 1 }$ and $n _ { 2 }$ defined at two opposite vertices of a quadrilateral defined in the plane or in the space. More precisely, it is defined as $1 - n _ { 1 } \cdot n _ { 2 }$ . Obviously for a triangular face, the bend is always zero and consequently a tetrahedron is never bent. A regular quadrilateral face has also a zero bend; however, the bend of a quadrilateral in the space may equal 1 or 2 when an edge is rotated by 90 or 180 degrees out of the plane of the quadrilateral, respectively. The element displayed in Figure 4.107: Bent Quadrilateral and Unit Normal Directions at Vertices (p. 704) is obtained by lifting one vertex of a square element in the upward direction over a distance that corresponds to 70% of the side length; it exhibits a bend of 0.33. If that same vertex was placed above the diagonally opposite one, at a distance corresponding to the side length, the bend would have been of 1.58. By default, a maximum bend of 0.8 is set.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.107 Bent Quadrilateral and Unit Normal Directions at Vert.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.107%20Bent%20Quadrilateral%20and%20Unit%20Normal%20Directions%20at%20Vert.jpg)
 
 Figure 4.107: Bent Quadrilateral and Unit Normal Directions at Vertices
 
@@ -22062,7 +22062,7 @@ For evaluating the skewness of an element, the transformation that relates the e
 
 <!-- page: 733 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.108 Three Deformation Scenarios.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.108%20Three%20Deformation%20Scenarios.jpg)
 
 Figure 4.108: Three Deformation Scenarios
 
@@ -22080,7 +22080,7 @@ In the first scenario, the segment AB is moved along the x-direction; in the sec
 
 <!-- page: 734 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.109 Skewness Values vs. Element Shape.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.109%20Skewness%20Values%20vs.%20Element%20Shape.jpg)
 
 Figure 4.109: Skewness Values vs. Element Shape
 
@@ -22088,7 +22088,7 @@ Figure 4.109: Skewness Values vs. Element Shape
 
 Use the Methods task to determine specific solution techniques that can be applied to your simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.110 Properties of Methods.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.110%20Properties%20of%20Methods.jpg)
 
 Figure 4.110: Properties of Methods
 
@@ -22102,7 +22102,7 @@ Use the Calculation Activities task to determine what, if any, activities will b
 
 <!-- page: 735 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.111 Properties of Calculation Activities.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.111%20Properties%20of%20Calculation%20Activities.jpg)
 
 Figure 4.111: Properties of Calculation Activities
 
@@ -22166,7 +22166,7 @@ If the CPU time is not dominated by the solver (2D problems, problems with conta
 
 To activate the Out-Of-Core (OOC) storage of the factor's matrix, that is, storage on disk, you can enter the following command for Solver Keywords within the Launch Options group of the Calculation Activities panel
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p737_546.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p737_546.jpg)
 
 where NNN is the in-core (IC) memory value (in MB) to be used before switching to OOC memory for the MUMPS solver. For example, entering MUMPS_AUTO_SWITCH_OOC_MEMORY 500 specifies the MUMPS solver to use 500 MB of in-core memory before switching to out-of-core memory. If the estimated memory evaluated by MUMPS is greater than the value of NNN, then the Out-Of-Core storage will be used by MUMPS.
 
@@ -22198,7 +22198,7 @@ See Monitors Properties (p. 980) for details.
 
 Once you have set up the simulation, use the Run Calculation task in the Outline View to access the Figure 4.114: Properties of Run Calculation (p. 710).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.114 Properties of Run Calculation.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.114%20Properties%20of%20Run%20Calculation.jpg)
 
 Figure 4.114: Properties of Run Calculation
 
@@ -22455,7 +22455,7 @@ Instead of creating plane surfaces one at a time as described above, you have th
 
 Results → Surfaces Create Multiple Planes...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.121 Create Multiple Planes Dialog Box.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.121%20Create%20Multiple%20Planes%20Dialog%20Box.jpg)
 
 Figure 4.121: Create Multiple Planes Dialog Box
 
@@ -22499,7 +22499,7 @@ The new plane surfaces created using the Create Multiple Planes dialog box are a
 
 <!-- page: 745 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.122 Create Multiple Iso-Surfaces Dialog Box.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.122%20Create%20Multiple%20Iso-Surfaces%20Dialog%20Box.jpg)
 
 Figure 4.122: Create Multiple Iso-Surfaces Dialog Box
 
@@ -22507,7 +22507,7 @@ Figure 4.122: Create Multiple Iso-Surfaces Dialog Box
 
 Instead of iso-surfaces one at a time as described above, you have the option to create multiple iso-surfaces at once using the Figure 4.122: Create Multiple Iso-Surfaces Dialog Box (p. 717).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p745_550.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p745_550.jpg)
 
 Results → Surfaces Create Multiple Iso-surfaces...
 
@@ -22587,7 +22587,7 @@ Reports can be printed in the workspace using the Print Report dialog box, acces
 
 <!-- page: 747 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p747_551.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p747_551.jpg)
 
 The following options are available when printing your reports:
 
@@ -22599,7 +22599,7 @@ Indicate specific details of the time step (Current, First, Last, All, or specif
 
 Reports can be saved in the workspace using the Save Report dialog box, accessible from relevant report object property page.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p747_552.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p747_552.jpg)
 
 The following options are available when saving your reports:
 
@@ -22617,7 +22617,7 @@ Reports can be plotted in the workspace using the Plot Report dialog box, access
 
 <!-- page: 748 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p748_553.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p748_553.jpg)
 
 The following options are available when plotting your reports:
 
@@ -22703,7 +22703,7 @@ Results → Graphics → Meshes New...
 
 <!-- page: 750 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p750_554.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p750_554.jpg)
 
 Once you have made your property settings, click Display to visualize the object in the graphics window. You can also click Save Image to save an image file of the object in the graphics window.
 
@@ -22717,7 +22717,7 @@ To create a contour plot, right-click Contours in the Outline View tree and sele
 
 Results → Graphics → Contours New...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p750_555.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p750_555.jpg)
 
 <!-- page: 751 -->
 
@@ -22733,7 +22733,7 @@ To create a vector plot, right-click Vectors in the Outline View tree and select
 
 **Results → Graphics → Vectors New...**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p751_556.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p751_556.jpg)
 
 <!-- page: 752 -->
 
@@ -22749,7 +22749,7 @@ To create a pathline plot, right-click Pathlines in the Outline View tree and se
 
 Results → Graphics → Pathlines New...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p752_557.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p752_557.jpg)
 
 Once you have made your property settings, click Display to visualize the object in the graphics window. You can also click Save Image to save an image file of the object in the graphics window.
 
@@ -22761,7 +22761,7 @@ See Pathlines Properties (p. 994) for details.
 
 Use the Display Settings properties panel to change various attributes of the graphics window display.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p753_558.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p753_558.jpg)
 
 See Display Settings Properties (p. 997) for details.
 
@@ -22771,7 +22771,7 @@ Scenes can be used to display multiple graphics plots within a single window. Fo
 
 To create a new scene, right-click Scenes in the Outline View tree and select New....
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p753_559.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p753_559.jpg)
 
 <!-- page: 754 -->
 
@@ -22787,7 +22787,7 @@ Once you have made your property settings, click Display to visualize the object
 
 Animations can be saved in the workspace using the Save Animations dialog box, accessible from relevant graphics objects (contours, vectors, etc.).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p754_560.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p754_560.jpg)
 
 The following options are available when saving your animations:
 
@@ -22861,13 +22861,13 @@ Mirror planes allow you to define a symmetry plane for a non-symmetric domain fo
 
 To use mirror planes, open the Results tab of the Ribbon and, under Graphics, select Mirror Planes... to open the Mirror Planes dialog.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p755_561.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p755_561.jpg)
 
 HOO Results → Graphics → Mirror Planes...
 
 <!-- page: 756 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p756_562.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p756_562.jpg)
 
 1. Specify whether the mirror plane will be oriented in the X, Y, or Z plane(s).
 
@@ -22883,7 +22883,7 @@ To use material assignments, open the Results tab of the Ribbon and, under Graph
 
 Results → Graphics → Material Assignment...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p756_563.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p756_563.jpg)
 
 1. Specify one or more surfaces from the Surfaces list.
 
@@ -22909,7 +22909,7 @@ XY plots are a valuable postprocessing tool that allow you to plot variables rel
 
 To create an XY plot, right-click XY Plots in the Outline View tree and select New....
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p757_564.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p757_564.jpg)
 
 Once you have set your properties:
 
@@ -22933,7 +22933,7 @@ To create a transient plot, right-click Transient Plots in the Outline View tree
 
 Results → Plots → Transient Plots New...
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p758_565.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p758_565.jpg)
 
 <!-- page: 759 -->
 
@@ -22985,11 +22985,11 @@ Elongational viscosity. Although obtaining data on elongation is difficult and n
 
 These data are not enough to evaluate the relevance of viscoelasticity in a given process. It is also necessary to characterize the flow itself and compare a characteristic time of the material to a characteristic time of the flow. In many situations, the flow can be characterized by a typical shear rate, which can be understood as a wall shear rate in a region of high gradients. For example, in a fiber-spinning process, a typical shear rate will occur at the wall in the vicinity of the die exit. In a contraction or expansion flow (for example, Figure 4.123: Contraction and Expansion Flow (p. 732)), consider the shear rate in the narrow section.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.123 Contraction and Expansion Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.123%20Contraction%20and%20Expansion%20Flow.jpg)
 
 Figure 4.123: Contraction and Expansion Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p760_567.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p760_567.jpg)
 
 In a planar flow (Figure 4.123: Contraction and Expansion Flow (p. 732) a),
 
@@ -23009,7 +23009,7 @@ Note that, due to the technological limitations of some rheometry equipment, it 
 
 <!-- page: 761 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p761_568.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p761_568.jpg)
 
 A typical dimensionless number used to estimate the viscoelastic character of a flow is the Weissenberg number W e , which is the product of the relaxation time \lambda and a typical shear rate \dot { \gamma } ;
 
@@ -23069,7 +23069,7 @@ where $\dot { \gamma }$ is the local shear rate. Therefore, $F ( { \dot { \gamma
 
 To specify a newtonian model, you need to first select Generalized Newtonian model.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p762_569.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p762_569.jpg)
 
 Rheometry → Fluid Model → Model Type
 
@@ -23091,7 +23091,7 @@ Shear Rate Dependence
 
 Temperature Dependence
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p763_570.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p763_570.jpg)
 
 Power
 
@@ -23117,7 +23117,7 @@ See Shear Rate Dependence of Viscosity (p. 735) and Temperature Dependence of Vi
 
 There are currently 10 laws available for $F ( { \dot { \gamma } } )$
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p763_571.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p763_571.jpg)
 
 **Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence**
 
@@ -23125,7 +23125,7 @@ Shear Rate Dependence
 
 Constant
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p763_572.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p763_572.jpg)
 
 Constant
 
@@ -23149,13 +23149,13 @@ modified Cross
 
 4.11.1.2.2.1. Constant
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p763_573.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p763_573.jpg)
 
 Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Constant
 
 <!-- page: 764 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p764_574.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_574.jpg)
 
 For Newtonian fluids, a constant viscosity
 
@@ -23169,19 +23169,19 @@ Figure 4.125: Constant (Shear-Rate-Independent) Viscosity (p. 736) shows a plot 
 |---|---|---|---|---|
 |  | Viscosity [Pa s] | 1 | -1 | -1 |
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.125 Constant ·Shear-Rate-Independent· Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.125%20Constant%20·Shear-Rate-Independent·%20Viscosity.jpg)
 
 Figure 4.125: Constant (Shear-Rate-Independent) Viscosity
 
 #### 4.11.1.2.2.2. Bird-Carreau Law
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p764_576.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_576.jpg)
 
 Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Bird-Carreau
 
 <!-- page: 765 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p765_577.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p765_577.jpg)
 
 The Bird-Carreau law for viscosity is
 
@@ -23202,7 +23202,7 @@ By default, $\eta _ { 0 }$ and are equal to 1, and $\eta _ { \infty }$ and are e
 
 <!-- page: 766 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.126 Bird-Carreau Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.126%20Bird-Carreau%20Law%20for%20Viscosity.jpg)
 
 Figure 4.126: Bird-Carreau Law for Viscosity
 
@@ -23212,7 +23212,7 @@ The Bird-Carreau law is commonly used when it is necessary to describe the low-s
 
 **Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Power**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p766_579.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p766_579.jpg)
 
 The power law for viscosity is
 
@@ -23232,7 +23232,7 @@ The units for the parameters and their names in the Fluent Materials Processing 
 
 By default, $\eta _ { \mathrm { { 0 ^ { \prime } } } }$ , and are equal to 1. Figure 4.127: Power Law for Viscosity (p. 739) shows a plot of $F ( { \dot { \gamma } } )$ for the power law.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.127 Power Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.127%20Power%20Law%20for%20Viscosity.jpg)
 
 Figure 4.127: Power Law for Viscosity
 
@@ -23240,13 +23240,13 @@ The power law is commonly used for the algebraic simplicity of its formulation. 
 
 #### 4.11.1.2.2.4. Bingham Law
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p767_581.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p767_581.jpg)
 
 Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Bingham
 
 <!-- page: 768 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p768_582.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p768_582.jpg)
 
 The Bingham law for viscosity is
 
@@ -23268,11 +23268,11 @@ The Bingham law is commonly used to describe materials such as concrete, mud, do
 
 <!-- page: 769 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p769_583.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_583.jpg)
 
 4.11.1.2.2.5. Modified Bingham Law
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p769_584.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_584.jpg)
 
 A modified Bingham law for viscosity is also available:
 
@@ -23292,7 +23292,7 @@ The units for the parameters and their names in the Fluent Materials Processing 
 
 By default, $\eta _ { 0 ^ { \prime } } \tau _ { 0 ^ { \prime } }$ and $\dot { \gamma } _ { c }$ are equal to 1. Figure 4.129: Modified Bingham Law for Viscosity (p. 742) shows a plot of $F ( { \dot { \gamma } } )$ for the modified Bingham law.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.129 Modified Bingham Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.129%20Modified%20Bingham%20Law%20for%20Viscosity.jpg)
 
 Figure 4.129: Modified Bingham Law for Viscosity
 
@@ -23304,7 +23304,7 @@ Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Hersch
 
 <!-- page: 771 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p771_586.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_586.jpg)
 
 The Herschel-Bulkley law for viscosity is
 
@@ -23327,11 +23327,11 @@ Like the Bingham law, the Herschel-Bulkley law is commonly used to describe mate
 
 <!-- page: 772 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.130 Herschel-Bulkley Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.130%20Herschel-Bulkley%20Law%20for%20Viscosity.jpg)
 
 Figure 4.130: Herschel-Bulkley Law for Viscosity
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p772_588.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p772_588.jpg)
 
 **Note:**
 
@@ -23343,7 +23343,7 @@ Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → modifi
 
 <!-- page: 773 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p773_589.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p773_589.jpg)
 
 A modified Herschel-Bulkley law is also available:
 
@@ -23362,13 +23362,13 @@ By default, $\tau _ { 0 } , K , \dot { \gamma } _ { _ { c } }$ , and are equal t
 
 <!-- page: 774 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p774_590.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p774_590.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.131 Modified Herschel-Bulkley Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.131%20Modified%20Herschel-Bulkley%20Law%20for%20Viscosity.jpg)
 
 Figure 4.131: Modified Herschel-Bulkley Law for Viscosity
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p774_592.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p774_592.jpg)
 
 Compared to the standard Herschel-Bulkley law, Figure 4.130: Herschel-Bulkley Law for Viscosity (p. 744), the modified Herschel-Bulkley law is an analytic expression, which means that it may be easier for Fluent Materials Processing to calculate, leading to a more stable solution. The integer value 3 that appears in the argument of the exponential term has been selected so that the standard and modified Herschel-Bulkley laws exhibit the same behavior above the critical shear rate, $\dot { \gamma } _ { c }$
 
@@ -23378,7 +23378,7 @@ Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Cross
 
 <!-- page: 775 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p775_593.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p775_593.jpg)
 
 The Cross law for viscosity is
 
@@ -23398,7 +23398,7 @@ By default, $\eta _ { 0 }$ is equal to 1, and and are equal to 0. Figure 4.132: 
 
 <!-- page: 776 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.132 Cross Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.132%20Cross%20Law%20for%20Viscosity.jpg)
 
 Figure 4.132: Cross Law for Viscosity
 
@@ -23437,7 +23437,7 @@ The units for the parameters and their names in the Fluent Materials Processing 
 
 By default, \eta _ { 0 } is equal to 1, and and are equal to 0. Figure 4.133: Modified Cross Law for Viscosity (p. 749) shows a plot of F ( { \dot { \gamma } } ) for the Cross law.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.133 Modified Cross Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.133%20Modified%20Cross%20Law%20for%20Viscosity.jpg)
 
 Figure 4.133: Modified Cross Law for Viscosity
 
@@ -23447,7 +23447,7 @@ Rheometry → Fluid Model → Viscosity Law → Shear Rate Dependence → Carrea
 
 <!-- page: 778 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p778_596.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p778_596.jpg)
 
 The Carreau-Yasuda law for viscosity is:
 
@@ -23467,7 +23467,7 @@ By default, \eta _ { \mathrm { { 0 ^ { \prime } } } } , and are equal to 1, and 
 
 <!-- page: 779 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.134 Carreau-Yasuda Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.134%20Carreau-Yasuda%20Law%20for%20Viscosity.jpg)
 
 Figure 4.134: Carreau-Yasuda Law for Viscosity
 
@@ -23493,7 +23493,7 @@ where $F ( { \dot { \gamma } } )$ and $H { \bigl ( } T { \bigr ) }$ represent th
 
 <!-- page: 780 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p780_598.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p780_598.jpg)
 
 In Equation 4.40 (p. 751), the temperature scales the viscosity so there is only a vertical shift on the model curves $\eta ( \dot { \gamma } , T )$ vs. temperature. Four of the temperature-dependent laws follow this format:
 
@@ -23521,7 +23521,7 @@ Rheometry → Fluid Model → Viscosity Law → Temperature Dependence → Arrhe
 
 <!-- page: 781 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p781_599.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p781_599.jpg)
 
 The Arrhenius law is given as
 
@@ -23540,7 +23540,7 @@ By default, Ea/R is set to 0 and the Reference Temperature to 300 [K]. Figure 4.
 
 <!-- page: 782 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.135 Arrhenius Law for the Temperature Dependence of the V.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.135%20Arrhenius%20Law%20for%20the%20Temperature%20Dependence%20of%20the%20V.jpg)
 
 Figure 4.135: Arrhenius Law for the Temperature Dependence of the Viscosity With Vertical Shift Only
 
@@ -23552,7 +23552,7 @@ Rheometry → Fluid Model → Viscosity Law → Temperature Dependence → Arrhe
 
 <!-- page: 783 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p783_601.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p783_601.jpg)
 
 The approximate Arrhenius law is obtained as the first-order Taylor expansion of the Arrhenius law (Equation 4.42 (p. 753)):
 
@@ -23571,7 +23571,7 @@ By default, Ea/R is set to 0 and the Reference Temperature is set to 300 [K]. Fi
 
 <!-- page: 784 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.136 Approximate Arrhenius Law for the Temperature Depende.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.136%20Approximate%20Arrhenius%20Law%20for%20the%20Temperature%20Depende.jpg)
 
 Figure 4.136: Approximate Arrhenius Law for the Temperature Dependence of the Viscosity With Both Vertical and Horizontal Shifts
 
@@ -23583,7 +23583,7 @@ Rheometry → Fluid Model → Viscosity Law → Temperature Dependence → Fulch
 
 <!-- page: 785 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p785_603.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p785_603.jpg)
 
 Another definition for $H { \bigl ( } T { \bigr ) }$ comes from the Fulcher law 5 (p. 1005):
 
@@ -23609,7 +23609,7 @@ As illustrated in Figure 4.137: Typical Viscosity Curve vs. Temperature (p. 758)
 
 If $f _ { 1 }$ increases, the overall viscosity curve decreases. Eventually, an increase of $f _ { 2 }$ leads to a more visible dependence of the viscosity curve with respect to the temperature.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.137 Typical Viscosity Curve vs. Temperature.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.137%20Typical%20Viscosity%20Curve%20vs.%20Temperature.jpg)
 
 Figure 4.137: Typical Viscosity Curve vs. Temperature
 
@@ -23621,7 +23621,7 @@ Rheometry → Fluid Model → Viscosity Law → Temperature Dependence → WLF
 
 <!-- page: 787 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p787_605.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p787_605.jpg)
 
 The Williams-Landel-Ferry (WLF) equation is a temperature-dependent viscosity law that fits experimental data better than the Arrhenius law for a wide range of temperatures, especially close to the glass transition temperature:
 
@@ -23647,11 +23647,11 @@ to temperature, while a larger value of $c _ { 2 }$ will spread out the viscosit
 
 It is important to note that the quantity $c _ { 2 } + T - T _ { a }$ must remain positive in a flow simulation.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.138 Effect of Increasing c2 on the WLF Law for Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.138%20Effect%20of%20Increasing%20c2%20on%20the%20WLF%20Law%20for%20Viscosity.jpg)
 
 Figure 4.138: Effect of Increasing c2 on the WLF Law for Viscosity
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.139 Effect of Increasing c1 or Ta on the WLF Law for Visc.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.139%20Effect%20of%20Increasing%20c1%20or%20Ta%20on%20the%20WLF%20Law%20for%20Visc.jpg)
 
 Figure 4.139: Effect of Increasing c1 or Ta on the WLF Law for Viscosity
 
@@ -23699,7 +23699,7 @@ To specify a viscoelastic model, you need to first select Differential Viscoelas
 
 <!-- page: 790 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p790_608.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p790_608.jpg)
 
 Rheometry → Fluid Model → Model Type
 
@@ -23721,7 +23721,7 @@ Rheometry → Fluid Model → Differential Viscoelastic Properties → Model
 
 <!-- page: 791 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p791_609.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_609.jpg)
 
 There are currently eight differential models:
 
@@ -23767,7 +23767,7 @@ Rheometry → Fluid Model → Differential Viscoelastic Properties → Model →
 
 <!-- page: 793 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p793_610.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p793_610.jpg)
 
 The Maxwell model is one of the simplest viscoelastic constitutive equations. It exhibits a constant viscosity and a quadratic first normal-stress difference. Due to its simplicity, it is recommended only when little information about the fluid is available, or when a qualitative prediction is sufficient. Even in this case, the Oldroyd-B model, which can include a purely viscous component, is preferable for numerical reasons.
 
@@ -23798,7 +23798,7 @@ Additionally, by default, Number of Relaxation Modes is set to 1. You can select
 
 Figure 4.140: Maxwell Model for a Shear Flow (p. 766) shows the viscometric functions of the Maxwell model in a simple shear flow. In this example (where =1 s and $\eta_{1}=1000\ Pa-s ),\eta_{ th }$ is constant, is linear, $N _ { 1 }$ is quadratic, $N _ { 2 }$ is zero, $\Psi _ { 1 }$ is constant, $\Psi _ { 2 }$ is zero, and $S r$ is linear, showing non-asymptotic behavior.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.141 Maxwell Model for an Extensional Flow ·p. 767· shows.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.141%20Maxwell%20Model%20for%20an%20Extensional%20Flow%20·p.%20767·%20shows.jpg)
 
 Figure 4.141: Maxwell Model for an Extensional Flow (p. 767) shows the behavior of the Maxwell model in a simple extensional flow.
 
@@ -23806,7 +23806,7 @@ Figure 4.141: Maxwell Model for an Extensional Flow (p. 767) shows the behavior 
 
 **Figure 4.141: Maxwell Model for an Extensional Flow**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p795_612.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p795_612.jpg)
 
 In this example (where $\lambda { = } 1$ s and $\eta_{1}=1000\ Pa-s$ $\eta _ { \mathrm { { _ E ^ { \prime } } } } \eta _ { \mathrm { { _ { E B ^ { \prime } } } } }$ and $\eta _ { \mathrm { E P } }$ are unbounded for $\dot { \varepsilon } _ { l i m } = 1 / 2 \lambda$ and
 
@@ -23822,7 +23822,7 @@ Figure 4.142: Maxwell Model for a Transient Shear Flow (p. 768) shows the behavi
 
 <!-- page: 796 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.142 Maxwell Model for a Transient Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.142%20Maxwell%20Model%20for%20a%20Transient%20Shear%20Flow.jpg)
 
 Figure 4.142: Maxwell Model for a Transient Shear Flow
 
@@ -23832,7 +23832,7 @@ Rheometry → Fluid Model → Differential Viscoelastic Properties → Model →
 
 <!-- page: 797 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p797_614.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p797_614.jpg)
 
 The Oldroyd-B model, like the Maxwell model, is one of the simplest viscoelastic constitutive equations. It is slightly better than the Maxwell model, because it allows for the inclusion of the purely viscous component of the extra stress, which leads to better behavior of the numerical scheme. Oldroyd-B is a good choice for fluids that exhibit a very high extensional viscosity.
 
@@ -23860,19 +23860,19 @@ Additionally, by default, Number of Relaxation Modes is set to 1. You can select
 
 Figure 4.143: Oldroyd-B Model for a Shear Flow (p. 770) shows the viscometric functions of the Oldroyd-B model in a simple shear flow. In this example, =1 s and (with the viscosity ratio equal to 0.15) $\eta_{1}=850\ Pa-s$ and $\eta_{n}=150\ Pa-s$ . In the resulting curves, $\eta _ { \mathrm { t h } }$ is constant, is linear, $N _ { 1 }$ is quadratic, $N _ { 2 }$ is zero, $\Psi _ { 1 }$ is constant, $\Psi _ { 2 }$ is zero, and is linear, showing non-asymptotic behavior. Notice that the curves are moved down in comparison to the Maxwell model; this is due to the Newtonian part of the model (nonzero value for $\eta _ { 2 } ) ,$ , which reduces the viscoelastic effects $( N _ { 1 } , \boldsymbol { \psi } _ { 1 } , S r$ , and $\lambda _ { \mathrm { e s t } } )$
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.144 Oldroyd-B Model for a Transient Shear Flow ·p. 771· s.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.144%20Oldroyd-B%20Model%20for%20a%20Transient%20Shear%20Flow%20·p.%20771·%20s.jpg)
 
 Figure 4.144: Oldroyd-B Model for a Transient Shear Flow (p. 771) shows the behavior of the Oldroyd-B model in a transient shear flow. In this example, \lambda = 1  s , \eta_{1} = 1000  Pa-s , and \dot { \gamma } _ {   _ { 0 } }   =   1 \; s ^ { - 1 } Notice that there is an instantaneous response of the shear stress to the applied shear rate; this is due to the Newtonian part of the model originating from the additional viscosity whose value was set to 150 Pa.s. Otherwise, the Oldroyd-B model exhibits the same behavior as the Maxwell model.
 
 <!-- page: 799 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p799_616.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p799_616.jpg)
 
 Rheometry → Fluid Model → Differential Viscoelastic Properties → Model → Phan-Thien-Tanner
 
 <!-- page: 800 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p800_617.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p800_617.jpg)
 
 The Phan-Thien-Tanner model is one of the most realistic differential viscoelastic models. It exhibits shear thinning and a non-quadratic first normal-stress difference at high shear rates.
 
@@ -23913,17 +23913,17 @@ In a simple shear flow (Figure 4.145: PTT Model for a Shear Flow (p. 774)), for 
 
 <!-- page: 802 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.145 PTT Model for a Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.145%20PTT%20Model%20for%20a%20Shear%20Flow.jpg)
 
 Figure 4.145: PTT Model for a Shear Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p802_619.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p802_619.jpg)
 
 The parameter also affects the extensional viscosities, as shown in Figure 4.146: PTT Model for a Steady Extensional Flow (p. 775). The steady extensional viscosities are finite, and tend toward the Newtonian component of the extensional viscosity (that is, they are uniaxial) for large extension rates. For small values of , there is extension thickening and thinning; for large values, there is only extension thinning.
 
 <!-- page: 803 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.146 PTT Model for a Steady Extensional Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.146%20PTT%20Model%20for%20a%20Steady%20Extensional%20Flow.jpg)
 
 Figure 4.146: PTT Model for a Steady Extensional Flow
 
@@ -23933,21 +23933,21 @@ For a single-mode PTT model, if the parameter $\xi$ is not zero, then the additi
 
 <!-- page: 804 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.147 Effect of ξ on the PTT Model for a Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.147%20Effect%20of%20ξ%20on%20the%20PTT%20Model%20for%20a%20Shear%20Flow.jpg)
 
 Figure 4.147: Effect of ξ on the PTT Model for a Shear Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p804_622.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p804_622.jpg)
 
 <!-- page: 805 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.148 Effect of ξ on the PTT Model for a Steady Extensional.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.148%20Effect%20of%20ξ%20on%20the%20PTT%20Model%20for%20a%20Steady%20Extensional.jpg)
 
 Figure 4.148: Effect of ξ on the PTT Model for a Steady Extensional Flow
 
 <!-- page: 806 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p806_624.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p806_624.jpg)
 
 4.11.1.3.2.4. Giesekus Model
 
@@ -24005,17 +24005,17 @@ In a simple shear flow (Figure 4.150: Giesekus Model for a Shear Flow (p. 780)),
 
 <!-- page: 808 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.150 Giesekus Model for a Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.150%20Giesekus%20Model%20for%20a%20Shear%20Flow.jpg)
 
 Figure 4.150: Giesekus Model for a Shear Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.151 Effect of α on the Giesekus Model for an Extensional.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.151%20Effect%20of%20α%20on%20the%20Giesekus%20Model%20for%20an%20Extensional.jpg)
 
 Figure 4.151: Effect of α on the Giesekus Model for an Extensional Flow (p. 781) shows the behavior of the Giesekus fluid in an extensional flow.
 
 <!-- page: 809 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p809_627.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p809_627.jpg)
 
 In this case, the steady extensional viscosities are finite. For small values of extension thickening occurs, and for large values extension thinning occurs.
 
@@ -24023,7 +24023,7 @@ In a transient shear flow (Figure 4.152: Giesekus Model for a Transient Shear Fl
 
 <!-- page: 810 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.152 Giesekus Model for a Transient Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.152%20Giesekus%20Model%20for%20a%20Transient%20Shear%20Flow.jpg)
 
 Figure 4.152: Giesekus Model for a Transient Shear Flow
 
@@ -24031,13 +24031,13 @@ The duration of the transient phase depends on the imposed shear rate (the same 
 
 #### 4.11.1.3.2.5. FENE-P Model
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p810_629.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p810_629.jpg)
 
 Rheometry → Fluid Model → Differential Viscoelastic Properties → Model → Fene-P
 
 <!-- page: 811 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p811_630.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p811_630.jpg)
 
 The FENE-P model is derived from molecular theories and assumes that the polymer macromolecules are idealized as dumbbells linked with an elastic connector or spring and suspended in a Newtonian solvent of viscosity $n _ { \eta } .$ Unlike in the Maxwell model, however, the springs are allowed only a finite extension, so that the energy of deformation of the dumbbell becomes infinite for a finite value of the spring elongation. This model predicts a realistic shear thinning of the fluid and a first normal-stress difference that is quadratic for low shear rates and has a lower slope for high shear rates.
 
@@ -24059,7 +24059,7 @@ $R _ { e }$ is an equilibrium length that corresponds to rigid motion (in this c
 
 <!-- page: 812 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.153 Dumbbell Definitions for the FENE-P Model.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.153%20Dumbbell%20Definitions%20for%20the%20FENE-P%20Model.jpg)
 
 Figure 4.153: Dumbbell Definitions for the FENE-P Model
 
@@ -24092,17 +24092,17 @@ The behavior of the FENE-P model with small values of $L ^ { 2 }$ for a simple s
 
 <!-- page: 814 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.154 Effect of Small Values of L^2 on the FENE-P Model for.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.154%20Effect%20of%20Small%20Values%20of%20L^2%20on%20the%20FENE-P%20Model%20for.jpg)
 
 Figure 4.154: Effect of Small Values of L^2 on the FENE-P Model for Shear Flow
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p814_633.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p814_633.jpg)
 
 The behavior of the FENE-P model with large values of L ^ { 2 } for a simple shear flow is illustrated in Figure 4.155: Effect of Large Values of L^2 on the FENE-P Model for Shear Flow (p. 787).
 
 <!-- page: 815 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.155 Effect of Large Values of L^2 on the FENE-P Model for.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.155%20Effect%20of%20Large%20Values%20of%20L^2%20on%20the%20FENE-P%20Model%20for.jpg)
 
 Figure 4.155: Effect of Large Values of L^2 on the FENE-P Model for Shear Flow
 
@@ -24114,19 +24114,19 @@ For extensional flows, $L ^ { 2 }$ controls the extensional viscosity. As shown 
 
 <!-- page: 816 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p816_635.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p816_635.jpg)
 
 The behavior of the FENE-P model for a transient shear flow is shown in Figure 4.157: Effect of Large Values of L^2 on the FENE-P Model for Transient Shear Flow (p. 789) and Figure 4.158: Effect of Mid-Range Values of L^2 on the FENE-P Model for Transient Shear Flow (p. 790). For high shear rates, the stress overshoots in the transient phase. When the shear rate increases, the final value and the transient phase decrease while the overshoot increases. For large values of L ^ { 2 } , the FENE-P model is observed to exhibit Maxwellian behavior: no stress overshoots. For midrange values of L ^ { 2 } , , the stress overshoots increase and the transient phase decreases as L ^ { 2 } decreases. For L ^ { 2 } close to 1, Newtonian behavior is observed: no stress overshoots and a short transient phase even for high values of shear rate.
 
 <!-- page: 817 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.157 Effect of Large Values of L^2 on the FENE-P Model for.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.157%20Effect%20of%20Large%20Values%20of%20L^2%20on%20the%20FENE-P%20Model%20for.jpg)
 
 Figure 4.157: Effect of Large Values of L^2 on the FENE-P Model for Transient Shear Flow
 
 <!-- page: 818 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.158 Effect of Mid-Range Values of L^2 on the FENE-P Model.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.158%20Effect%20of%20Mid-Range%20Values%20of%20L^2%20on%20the%20FENE-P%20Model.jpg)
 
 Figure 4.158: Effect of Mid-Range Values of L^2 on the FENE-P Model for Transient Shear Flow
 
@@ -24134,7 +24134,7 @@ Rheometry → Fluid Model → Differential Viscoelastic Properties → Model →
 
 <!-- page: 819 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p819_638.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p819_638.jpg)
 
 In the POMPOM model, the pom-pom molecule consists of a backbone to which arms are connected at both extremities. In a flow, the backbone may orient in a Doi-Edwards reptation tube consisting of the neighboring molecules, while the arms may retract into that tube. The concept of the pom-pom macromolecule makes the model suitable for describing the behavior of branched polymers. The approximate differential form of the model is based on equations of macromolecular orientation, and macromolecular stretching in relation to changes in orientation.
 
@@ -24200,7 +24200,7 @@ Figure 4.159: Effect of Parameter ξ for Steady Shear Flow (p. 794) shows the st
 
 <!-- page: 822 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.159 Effect of Parameter ξ for Steady Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.159%20Effect%20of%20Parameter%20ξ%20for%20Steady%20Shear%20Flow.jpg)
 
 Figure 4.159: Effect of Parameter ξ for Steady Shear Flow
 
@@ -24208,19 +24208,19 @@ In Figure 4.160: Effect of Parameter $\mathbf { q }$ on Steady Elongation Viscos
 
 <!-- page: 823 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.160 Effect of Parameter q on Steady Elongation Viscosity.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.160%20Effect%20of%20Parameter%20q%20on%20Steady%20Elongation%20Viscosity.jpg)
 
 Figure 4.160: Effect of Parameter q on Steady Elongation Viscosity
 
 <!-- page: 824 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p824_641.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p824_641.jpg)
 
 Rheometry → Fluid Model → Differential Viscoelastic Properties → Model → Leonov
 
 <!-- page: 825 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p825_642.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p825_642.jpg)
 
 Elastomers are usually filled with carbon black and/or silicate. From the point of view of morphology, macromolecules at rest are trapped by particles of carbon black, via electrostatic van der Waals forces. Under a deformation field, electrostatic bonds can break, and macromolecules become free, while a reverse mechanism may develop when the deformation ceases. You can therefore be facing a macromolecular system consisting of trapped and free macromolecules, with a reversible transition from one state to the other one.
 
@@ -24337,7 +24337,7 @@ In simple shear flow, the Leonov model exhibits shear thinning, which is slightl
 
 of the fluid model, which is controlled by the value of the mobility function under no-debonding (parameter ). If increases, the viscosity curves exhibit a plateau at low shear rates. However, as can be seen in the insert, this does not affect the behavior at high shear rates, while it may improve the stability of the solver.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p829_643.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p829_643.jpg)
 
 Dashed and dashed-dotted lines show the viscosity for the value of the parameters as indicated. The insert shows the viscosity curves obtained for various values of the mobility function under no-debonding (parameter k).
 
@@ -24345,7 +24345,7 @@ Figure 4.163: First Normal Stress Difference of the Leonov Model with Parameters
 
 <!-- page: 830 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p830_644.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p830_644.jpg)
 
 Dashed, dashed-dotted and dotted lines show the first normal stress difference for the value of the parameters as indicated. The insert shows the curves of first normal stress difference obtained for various values of the mobility function under no-debonding (parameter ).
 
@@ -24353,7 +24353,7 @@ In simple elongation flow, the Leonov model exhibits marked strain thinning at l
 
 <!-- page: 831 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.164 Elongation Viscosity of the Leonov Model with Paramet.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.164%20Elongation%20Viscosity%20of%20the%20Leonov%20Model%20with%20Paramet.jpg)
 
 Figure 4.164: Elongation Viscosity of the Leonov Model with Parameters G{=}1000,\lambda{=}1 \scriptstyle \mathbf { q } = 1 ,   \mathsf { n } = 1 ,   \nu = 2 ,   \gamma ^ { * } = 2 , and \alpha { = } 1 , \beta { = } \mathbf { k } { = } \mathbf { m } { = } \mathbf { 0 } (continuous lines).
 
@@ -24365,7 +24365,7 @@ Figure 4.165: Transient Shear Viscosity of the Leonov Model Versus Time, at Shea
 
 <!-- page: 832 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p832_646.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p832_646.jpg)
 
 Dashed and dotted lines show the viscosity for the value of the parameters as indicated.
 
@@ -24391,19 +24391,19 @@ Consider, for example, a fluid being modeled with two relaxation modes as follow
 
 Figure 4.166: Simple Shear Flow with Multiple Relaxation Times (p. 805) shows the viscometric behavior for this fluid in a simple shear flow. Here, the cut-off is controlled by the larger relaxation time, and the slopes of the curves (for shear rates between $1 / \lambda _ { 2 }$ and $1 / \lambda _ { 1 } )$ are affected.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.167 Extensional Flow with Multiple Relaxation Times ·p. 8.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.167%20Extensional%20Flow%20with%20Multiple%20Relaxation%20Times%20·p.%208.jpg)
 
 Figure 4.167: Extensional Flow with Multiple Relaxation Times (p. 806) shows the viscometric behavior for this fluid in an extensional flow. The slopes of the curves (for extension rates between 1 / \lambda _ { 2 } and \lambda _ { 1 } ) are affected.
 
 <!-- page: 834 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.168 Transient Shear Flow with Multiple Relaxation Times.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.168%20Transient%20Shear%20Flow%20with%20Multiple%20Relaxation%20Times.jpg)
 
 Figure 4.168: Transient Shear Flow with Multiple Relaxation Times (p. 807) shows the viscometric behavior for this fluid in a transient shear flow. The multiple relaxation modes have an effect on the transient phase. In this case, the length of the transient phase depends upon the larger relaxation time. The multiple relaxation modes also affect the overshoot magnitude.
 
 <!-- page: 835 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.168 Transient Shear Flow with Multiple Relaxation Times_2.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.168%20Transient%20Shear%20Flow%20with%20Multiple%20Relaxation%20Times_2.jpg)
 
 Figure 4.168: Transient Shear Flow with Multiple Relaxation Times
 
@@ -24451,7 +24451,7 @@ where $\phi$ is the shift function, which can be obtained from steady-state shea
 
 Relaxation Time [s]
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p836_650.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p836_650.jpg)
 
 Partial Viscosity [Pa s]
 
@@ -24562,7 +24562,7 @@ swelling should enable the selection of an appropriate numerical value for the w
 
 #### 4.11.1.5.3. Inputs
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p840_651.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p840_651.jpg)
 
 To specify an simplified viscoelastic model, select Simplified viscoelastic model.
 
@@ -24589,7 +24589,7 @@ As is known, shear thinning decreases the extrudate swelling. However, the other
 
 <!-- page: 842 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p842_652.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p842_652.jpg)
 
 Swelling of an extrudate versus the flow rate, for various values of \psi (continuous lines) at \lambda _ { 0 } { = } 0 . 5 and for various values of \lambda _ { 0 } (dashed lines) at \psi { = } 1 . 2 . Note that these curves are not obtained from Fluent Materials Processing's Rheometry tool but rather from Fluent Materials Processing calculations.
 
@@ -24597,7 +24597,7 @@ Swelling of an extrudate versus the flow rate, for various values of \psi (conti
 
 Figure 4.170: Example of axisymmetric extrusion simulation for the simplified viscoelastic fluid model through a cylindrical tube with a unit radius.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p843_653.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p843_653.jpg)
 
 #### 4.11.2. Rheological Properties
 
@@ -24645,7 +24645,7 @@ $$ \begin{array} { l } { v _ { x } { = } \dot { \gamma } y } \\ { v _ { y } { = 
 
 where $\nu _ { x } , \nu _ { y } ,$ and $\nu _ { z }$ are the velocity components in the $x , y ,$ and directions, respectively, and is the constant shear rate, which is equal to $U / h$
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.171 Steady Simple Shear Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.171%20Steady%20Simple%20Shear%20Flow.jpg)
 
 Figure 4.171: Steady Simple Shear Flow
 
@@ -24695,7 +24695,7 @@ Rheometry → Rheometric Curves → Steady and Oscillatory Curves Click Second N
 
 $$ S r ( \dot { \gamma } )   =   \frac { N _ { \mathrm { i } } ( \dot { \gamma } ) } { 2 \sigma _ { x y } ( \dot { \gamma } ) }\tag{4.93} $$
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p845_655.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p845_655.jpg)
 
 Rheometry → Rheometric Curves → Steady and Oscillatory Curves
 
@@ -24739,7 +24739,7 @@ where $\eta _ { E }$ is the uniaxial extensional viscosity.
 
 <!-- page: 847 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.172 Uniaxial Extensional Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.172%20Uniaxial%20Extensional%20Flow.jpg)
 
 Figure 4.172: Uniaxial Extensional Flow
 
@@ -24749,7 +24749,7 @@ $$ \begin{array} { l } { { v _ { x }   =   \dot { \varepsilon } x } } \\ { { v _
 
 where is a constant elongational strain rate.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.173 Biaxial Extensional Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.173%20Biaxial%20Extensional%20Flow.jpg)
 
 Figure 4.173: Biaxial Extensional Flow
 
@@ -24769,7 +24769,7 @@ $$ \begin{array} { l } { { v _ { x }   =   \dot { \varepsilon } x } } \\ { { v _
 
 where is a constant elongational strain rate.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.174 Planar Extensional Flow.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.174%20Planar%20Extensional%20Flow.jpg)
 
 Figure 4.174: Planar Extensional Flow
 
@@ -24837,15 +24837,15 @@ $$ \begin{aligned}t_{min} \text{< } t \text{< } t_{\text{:}} & \quad \dot{\bolds
 
 The double-step flow is used to assess the irreversible character of the viscoelastic material.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.175 Transient Shear Flows.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.175%20Transient%20Shear%20Flows.jpg)
 
 Figure 4.175: Transient Shear Flows
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p850_660.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p850_660.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p850_661.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p850_661.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p850_662.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p850_662.jpg)
 
 The second type of transient shear flow allows you to define one or multiple transient shear experiments, each being performed with constant shear rate.
 
@@ -24951,13 +24951,13 @@ If you use the non-automatic fitting approach in Fluent Materials Processing, yo
 
 In this case, the number of accessible experimental curves is greater than for the automatic fitting approach. The approach is identical to that of the automatic fitting method.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p853_663.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p853_663.jpg)
 
 Rheometry → Fitting → Experimental Curves New...
 
 <!-- page: 854 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p854_664.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p854_664.jpg)
 
 In the Properties - Experimental Curves panel, specify a Name, Filename, Curve Type which corresponds to the experiment and Temperature [K].
 
@@ -24982,13 +24982,13 @@ Refer to Files Written or Read by Fluent Materials Processing (p. 825) for more 
 
 You will need to read your experimental curve data directly into Fluent Materials Processing when using the automatic fitting procedure. The format of the curve file is provided in Reading Experimental Data Curves for the Non-Automatic Fitting Method (p. 825).
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p855_665.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p855_665.jpg)
 
 Rheometry → Fitting → Experimental Curves New...
 
 <!-- page: 856 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p856_666.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p856_666.jpg)
 
 Rheometry
 
@@ -25059,23 +25059,23 @@ The Rheometry tool primarily communicates outside of Fluent Materials Processing
 
 In input mode, it can import a rheological model from a material data file read or created via Setup → Materials. It can also directly use data entered via $\Vdash$ Rheometry → Fluid Model. In output mode, it can export the created, fitted or modified rheological model into $\Vdash$ Setup → Materials. To accomplish this, select:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p858_667.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p858_667.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p858_668.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p858_668.jpg)
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p858_669.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p858_669.jpg)
 
 When exporting, you can specify the Target Material and Exported Fluid Model.
 
 <!-- page: 859 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p859_670.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_670.jpg)
 
 Once the rheological model is configured, you can save the corresponding material data file on disk. For this, right-click the material source in:
 
 **Setup → Materials Export**
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p859_671.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_671.jpg)
 
 A Select File dialog will open allowing you to specify the Material File name and location where it will be written.
 
@@ -25135,7 +25135,7 @@ In the Properties - Curves Parameters panel, you can specify the number of point
 
 <!-- page: 861 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p861_672.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p861_672.jpg)
 
 **• Number of Points**
 
@@ -25341,7 +25341,7 @@ want to keep constant during the fitting calculation. For example, the value of 
 
 In the Properties - Fluid Model panel, locate the parameter you want to fix, enter the required value, and click the Fitting button next to the parameter. A dialog box opens where you can modify the attribute of the parameter, as shown in the figure below.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p867_673.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p867_673.jpg)
 
 1. Once done, click Apply. A similar procedure can be used to initialize a parameter to a specific value.
 
@@ -25349,11 +25349,11 @@ In the Properties - Fluid Model panel, locate the parameter you want to fix, ent
 
 3. For verification purposes, a summary of the parameters being fixed or (user-) initialized will be displayed in the Properties - Fitting panel. A typical example is shown below.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p867_674.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p867_674.jpg)
 
 <!-- page: 868 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p868_675.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p868_675.jpg)
 
 #### 4.11.3.4.4. Reading Experimental Curves
 
@@ -25575,7 +25575,7 @@ Rheometry → Rheometric Curves
 
 <!-- page: 874 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p874_676.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p874_676.jpg)
 
 The curves that were selected will be updated and added to the chart. This allows you to compare several models or fine tune a fitting. See Non-Automatic Fitting (p. 831) for details.
 
@@ -25695,11 +25695,11 @@ You can modify how a curve is displayed in the chart by selecting it in the curv
 
 To change the color of a curve, right-click the Plots window and select Set curve color...:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p877_677.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p877_677.jpg)
 
 A dialog box opens where you can select the targeted curve:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p877_678.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p877_678.jpg)
 
 Curves are identified by a title selected by Fluent Materials Processing, on the basis of your entered data for experimental curves, and on the basis of the selected rheometric curves for calculated properties. These types of curves are easily identified from each other via the letter 'x' or 'r' appearing at the beginning of the title, a letter respectively standing for experimental and rheometry.
 
@@ -25707,7 +25707,7 @@ When selecting a curve, a new dialog box opens where you can specify the color b
 
 <!-- page: 878 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p878_679.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p878_679.jpg)
 
 Click OK. The chart is automatically updated.
 
@@ -25727,11 +25727,11 @@ A dialog box opens where you can select the targeted curve:
 
 <!-- page: 879 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p879_680.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p879_680.jpg)
 
 Upon curve selection, a new dialog box opens where you can select the type of line:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p879_681.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p879_681.jpg)
 
 Click OK. The chart is automatically updated.
 
@@ -25785,7 +25785,7 @@ To modify the range of values along the x-axis, right-click the Plots window, an
 
 A dialog box will open allowing you to specify the lower and upper bound of the X-axis, along with the syntax min, max:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p880_682.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p880_682.jpg)
 
 The chart is automatically updated.
 
@@ -25795,11 +25795,11 @@ For changing the number of gridlines along the x-axis, right-click the Plots win
 
 <!-- page: 881 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p881_683.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_683.jpg)
 
 A dialog box opens where you can specify the number of gridlines:
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p881_684.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_684.jpg)
 
 The chart is automatically updated.
 
@@ -25809,13 +25809,13 @@ The usual number of gridlines is 9 for a log scale.
 
 To modify the precision of the numbers along the x-axis, right-click the Plots window and select X Axis → Label format....
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p881_685.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_685.jpg)
 
 A dialog box opens where you can specify the precision along with the syntax %.ne, where n indicates the number of digits. For example %.1e if one digit is required:
 
 <!-- page: 882 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p882_686.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p882_686.jpg)
 
 You can repeat the same operations for the y-axis by right-clicking the Plots window and selecting the Y-axis. Two additional options will appear allowing you to select a linear or a log scale:
 
@@ -26343,11 +26343,11 @@ To illustrate how time-temperature equivalence can be used, consider the followi
 
 <!-- page: 900 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.176 G' and ·mathbf · G · ^ · ·mathbf · n · · vs. Angular.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.176%20G'%20and%20·mathbf%20·%20G%20·%20^%20·%20·mathbf%20·%20n%20·%20·%20vs.%20Angular.jpg)
 
 Figure 4.176: G' and \mathbf { G } ^ { \mathbf { n } } vs. Angular Frequency [rad/s]
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.177 ·mathbf · G · ^ · ·mathfrak · n · · · ·mathbf · G · ^.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.177%20·mathbf%20·%20G%20·%20^%20·%20·mathfrak%20·%20n%20·%20·%20·%20·mathbf%20·%20G%20·%20^.jpg)
 
 Figure 4.177: \mathbf { G } ^ { \mathfrak { n } } / \mathbf { G } ^ { \mathfrak { r } } vs. Angular Frequency [rad/s]
 
@@ -26355,13 +26355,13 @@ Figure 4.177: \mathbf { G } ^ { \mathfrak { n } } / \mathbf { G } ^ { \mathfrak 
 
 The curves from the previous figure can be combined into a single curve, as shown in the following figure. The black curve is shifted to the right, while the magenta and red curves are shifted to the left; the shift factors are kept for further evaluation of the temperature dependence of the properties. Combining these four curves into the dashed line enables you to expand the interval of angular frequencies.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.178 Combining ·mathbf · G · ^ · ·mathfrak · n · · · ·math.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.178%20Combining%20·mathbf%20·%20G%20·%20^%20·%20·mathfrak%20·%20n%20·%20·%20·%20·math.jpg)
 
 Figure 4.178: Combining \mathbf { G } ^ { \mathfrak { n } } / \mathbf { G } ^ { \mathfrak { r } } Curves
 
 <!-- page: 902 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/图4.179 Master Curves for ·mathbf · G · and ·mathbf · G · ^.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/图4.179%20Master%20Curves%20for%20·mathbf%20·%20G%20·%20and%20·mathbf%20·%20G%20·%20^.jpg)
 
 Figure 4.179: Master Curves for \mathbf { G } and \mathbf { G } ^ { \pmb { n } } vs. Angular Frequency [rad/s]
 
@@ -29499,7 +29499,7 @@ Specify the type of dependency function to use: either Ramp or Smoothed ramp. St
 
 <!-- page: 967 -->
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p967_691.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p967_691.jpg)
 
 **Field**
 
@@ -31655,7 +31655,7 @@ Select to include individual surfaces or volumes.
 
 When the Type is set to Surface, you can obtain a report for selected surfaces of various quantities of a specified field variable
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p1014_692.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1014_692.jpg)
 
 Surface reports can be created for a specific Quantity, including:
 
@@ -32590,7 +32590,7 @@ Choose a size to apply to the curve marker.
 
 Transient report data can be exported using the Export dialog, accessible from the relevant transient report property page.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p1032_693.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1032_693.jpg)
 
 For the Filename, use the Browse... button or enter the name and location of the relevant report file(s) that you want to export.
 
@@ -32598,7 +32598,7 @@ For the Filename, use the Browse... button or enter the name and location of the
 
 Data from any number of report files can be added to and removed from a transient plot using the Report Files dialog, accessible from the relevant transient report property page.
 
-![](Fluent Workspaces User's Guide_Ansys_2024 R2_2024---图片/整页图-p1032_694.jpg)
+![](Fluent%20Workspaces%20User's%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1032_694.jpg)
 
 Use the Import... button to load report files (indicated in the Filenames field) into the Files column. Relevant data therein is listed in the Columns, with its default Label that can be changed accordingly. Use the Remove button to remove a selected file(s) from the report.
 

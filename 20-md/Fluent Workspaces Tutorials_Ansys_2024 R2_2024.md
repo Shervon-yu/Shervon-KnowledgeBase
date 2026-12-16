@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 \nsys 2024/R2
 
@@ -908,7 +908,7 @@ This tutorial demonstrates how to do the following:
 
 The problem considers the rough flow of air around a NACA0012 airfoil. Since the flow is viscous and turbulent, grid points have been clustered around the airfoil to better capture the boundary layer and wake.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.1 NACA0012 Structured C-Mesh Overview and Close-Up.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.1%20NACA0012%20Structured%20C-Mesh%20Overview%20and%20Close-Up.jpg)
 
 Figure 1.1: NACA0012 Structured C-Mesh Overview and Close-Up
 
@@ -980,11 +980,11 @@ A New Simulation window will appear. Enter the Name of the New Simulation as nac
 
 Name of the New Simulation
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p24_3.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p24_3.jpg)
 
 A dialog will open asking you to set the operating pressure to 0 Pa. Press Yes to accept this change.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p24_4.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p24_4.jpg)
 
 ? Thm m e i sre dio ferent
 
@@ -996,19 +996,19 @@ A new simulation folder will be created in the Project View, and the naca0012.ca
 
 <!-- page: 25 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p25_5.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p25_5.jpg)
 
 4. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under naca0012_icing (loaded).
 
 <!-- page: 26 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p26_6.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p26_6.jpg)
 
 5. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 27 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.3 NACA0012 Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.3%20NACA0012%20Mesh%20Display.jpg)
 
 Figure 1.3: NACA0012 Mesh Display
 
@@ -1016,13 +1016,13 @@ Figure 1.3: NACA0012 Mesh Display
 
 **Setup**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p27_8.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p27_8.jpg)
 
 Enable Airflow and disable Particles, Ice and CHT under Simulation Type within the Setup panel.
 
 <!-- page: 28 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p28_9.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p28_9.jpg)
 
 **7. Set the Airflow properties for the simulation.**
 
@@ -1086,7 +1086,7 @@ A dialog will open. Click OK to accept the air properties computed from the curr
 
 Question
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p29_10.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p29_10.jpg)
 
 This operation will compute air properties from the current airflow temperature (268 K)
 
@@ -1106,7 +1106,7 @@ Airflow properties under the Materials section are now automatically updated wit
 
 <!-- page: 30 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p30_11.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p30_11.jpg)
 
 • In the Solver section:
 
@@ -1146,19 +1146,19 @@ Airflow properties under the Materials section are now automatically updated wit
 
 9. Open the Fluent Workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p31_12.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p31_12.jpg)
 
 **Project → Workspaces → Solution**
 
 A dialog will open advising you that the Fluent Solution Workspace will appear in another window. Press OK to proceed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p31_13.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p31_13.jpg)
 
 Question
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p31_14.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p31_14.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p31_15.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p31_15.jpg)
 
 The Fluent Solution Workspace will now appear in another window. From there, advanced users can apply settings that are not available from the current workspace.
 
@@ -1170,13 +1170,13 @@ Cancel
 
 **10. Define the Viscous Model.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p31_16.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p31_16.jpg)
 
 **Setup → Models → Viscous (SST k-omega)**
 
 <!-- page: 32 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p32_17.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p32_17.jpg)
 
 • In the Model Constants section, retain the following settings:
 
@@ -1188,13 +1188,13 @@ Press OK to close this window.
 
 11. Define the Reference Values.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p32_18.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p32_18.jpg)
 
 Setup → Reference Values
 
 <!-- page: 33 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p33_19.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p33_19.jpg)
 
 • In the Reference Values section:
 
@@ -1206,7 +1206,7 @@ Solution → Report Definitions
 
 <!-- page: 34 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p34_20.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p34_20.jpg)
 
 • In the Report Definitions section:
 
@@ -1228,7 +1228,7 @@ Press Close to close the Report Definitions dialog.
 
 13. Modify the Absolute Criteria for convergence.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p35_21.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p35_21.jpg)
 
 Solution → Monitors → Residual
 
@@ -1244,7 +1244,7 @@ Since this 3D simulation provides a 2D solution, ensure to uncheck z-velocity un
 
 <!-- page: 36 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p36_22.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p36_22.jpg)
 
 – Enable Show Advanced Options.
 
@@ -1256,7 +1256,7 @@ Press OK to close this window.
 
 14. Maximize the Fluent Icing graphical user interface and close the Fluent Workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p36_23.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p36_23.jpg)
 
 Project → Workspaces → Solution
 
@@ -1264,7 +1264,7 @@ Project → Workspaces → Solution
 
 Setup → Boundary Conditions → Inlets → pressure-far-field-4
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p36_24.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p36_24.jpg)
 
 Display
 
@@ -1280,7 +1280,7 @@ Setup → Boundary Conditions → Walls → wall-5
 
 <!-- page: 37 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p37_25.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p37_25.jpg)
 
 • In the Airflow section:
 
@@ -1304,13 +1304,13 @@ Set Roughness Height [m] to 0.
 
 <!-- page: 38 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p38_26.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p38_26.jpg)
 
 **16. Set the Solution properties of your simulation.**
 
 **Solution → Airflow**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p38_27.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p38_27.jpg)
 
 Initialize
 
@@ -1340,7 +1340,7 @@ Calculate
 
 A New run window will appear. Set the Name of the new run to flow_rough.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p39_28.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p39_28.jpg)
 
 18. Once the computation is complete, the Airflow solution file, will be written inside the new run directory, naca0012_icing/flow_rough.
 
@@ -1352,27 +1352,27 @@ The following three figures show the convergence of residuals and lift and drag 
 
 <!-- page: 40 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.4 Scaled Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.4%20Scaled%20Residuals.jpg)
 
 Figure 1.4: Scaled Residuals
 
 <!-- page: 41 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.5 Convergence of Lift and Drag Coefficients of the Clean.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.5%20Convergence%20of%20Lift%20and%20Drag%20Coefficients%20of%20the%20Clean.jpg)
 
 Figure 1.5: Convergence of Lift and Drag Coefficients of the Clean Airfoil
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p41_31.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p41_31.jpg)
 
 <!-- page: 42 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p42_32.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p42_32.jpg)
 
 #### 1.1.1.3.4. Post-processing
 
 Access the Quick-View options to better visualize the results of your simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p42_33.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p42_33.jpg)
 
 Results → Quick-View
 
@@ -1380,7 +1380,7 @@ Results → Quick-View
 
 Results → Quick-View → Contour → Heat Flux (Walls)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.7 Convective Heat Flux Over the Rough NACA0012 Airfoil.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.7%20Convective%20Heat%20Flux%20Over%20the%20Rough%20NACA0012%20Airfoil.jpg)
 
 Figure 1.7: Convective Heat Flux Over the Rough NACA0012 Airfoil
 
@@ -1390,7 +1390,7 @@ Results → Contours → quick-view-1
 
 <!-- page: 43 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p43_35.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p43_35.jpg)
 
 3. Modify your heat flux properties until you are satisfied with your view. Press Display to display the solution in the Graphics window. Press on Save Image... to save your solution to an image file.
 
@@ -1454,17 +1454,17 @@ Inside Initialization, From Airflow conditions uses the airflow direction specif
 
 The calculation stops when the convergence level reaches the convergence limits set on the Residual cut-off and on the Change in total beta. Otherwise, the simulation continues until it reaches 300 iterations. In the Plots window, you can look at Residuals, Droplets – Residual – Average, Droplets – Residual – LWC, Droplets – Residual – Momentum, etc. curves and the Droplets -Total Beta and Droplets - Change in Total Beta convergence curves.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.8 Convergence of Residuals· Momentum, LWC and Average Res.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.8%20Convergence%20of%20Residuals·%20Momentum,%20LWC%20and%20Average%20Res.jpg)
 
 Figure 1.8: Convergence of Residuals: Momentum, LWC and Average Residuals
 
 <!-- page: 46 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.9 Convergence of Total Beta and Change in Total Beta Curv.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.9%20Convergence%20of%20Total%20Beta%20and%20Change%20in%20Total%20Beta%20Curv.jpg)
 
 Figure 1.9: Convergence of Total Beta and Change in Total Beta Curves
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p46_38.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p46_38.jpg)
 
 Often the solution in the wake of the droplet flow is still converging while the impingement at the surfaces is fully converged. If you wish to converge the wake and the shadow zones further, the Residual cut-off of the Particles panel under Solution should be reduced and the Number of Iterations should be increased. The droplet wake is usually not of interest and it is sufficient to achieve convergence of the total beta alone.
 
@@ -1474,7 +1474,7 @@ Often the solution in the wake of the droplet flow is still converging while the
 
 Efficiency (Walls) to output the water catch of the monodispersed droplets over the NACA0012. See Figure 1.10: Collection Efficiency of Monodispersed Droplets over a NACA0012 (p. 27).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.10 Collection Efficiency of Monodispersed Droplets over a.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.10%20Collection%20Efficiency%20of%20Monodispersed%20Droplets%20over%20a.jpg)
 
 Figure 1.10: Collection Efficiency of Monodispersed Droplets over a NACA0012
 
@@ -1482,7 +1482,7 @@ Figure 1.10: Collection Efficiency of Monodispersed Droplets over a NACA0012
 
 <!-- page: 48 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.11 LWC of Monodispersed Droplets Around a NACA0012.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.11%20LWC%20of%20Monodispersed%20Droplets%20Around%20a%20NACA0012.jpg)
 
 Figure 1.11: LWC of Monodispersed Droplets Around a NACA0012
 
@@ -1518,9 +1518,9 @@ The current version of Fluent Icing supports pre-defined droplet size distributi
 
 <!-- page: 50 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p50_41.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p50_41.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p50_42.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p50_42.jpg)
 
 In the figure above, the droplet diameters are on the horizontal axis, and the weights (the percentage of droplets of a given diameter contained in the cloud) are on the vertical axis. The individual weights are shown with the blue curve, and the overall sum, cumulative weight, is shown with the red curve. On the red curve, the data points are plotted at the mid-range of their cumulative weight intervals. For example, the 20 microns droplet, which happens to be the MVD, covers the cumulative weight range of 35% to 65% and it is therefore plotted at 50% cumulative weight on the red curve.
 
@@ -1538,7 +1538,7 @@ appear. Set the Name of the new run to droplets_langd. Individual runs will be e
 
 4. When calculations are completed, you may use Quick-View to view the results. Go to the ribbon bar of your Fluent Icing window and, under Results → Quick-View → Contour, choose Collection Efficiency (Walls) to output the water catch of the Langmuir D droplet distribution over the NACA0012. See Figure 1.12: Collection Efficiency of Droplets with Langmuir-D Distribution over a NACA0012 (p. 31).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.12 Collection Efficiency of Droplets with Langmuir-D Dist.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.12%20Collection%20Efficiency%20of%20Droplets%20with%20Langmuir-D%20Dist.jpg)
 
 Figure 1.12: Collection Efficiency of Droplets with Langmuir-D Distribution over a NACA0012
 
@@ -1546,7 +1546,7 @@ Figure 1.12: Collection Efficiency of Droplets with Langmuir-D Distribution over
 
 <!-- page: 52 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.13 LWC of Droplets with Langmuir-D Distribution Around a.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.13%20LWC%20of%20Droplets%20with%20Langmuir-D%20Distribution%20Around%20a.jpg)
 
 Figure 1.13: LWC of Droplets with Langmuir-D Distribution Around a NACA0012
 
@@ -1576,7 +1576,7 @@ Viewmerical is a light-weight graphical display tool specifically designed for i
 
 2. The program will launch and show an isometric display of the entire grid showing the first solution field, Droplet LWC, of the combined Langmuir D solution.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p53_45.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p53_45.jpg)
 
 3. Rename this dataset by double-clicking the original name, data-naca0012.droplet. A Rename dataset window appears, write LangD in the text box.
 
@@ -1584,13 +1584,13 @@ Viewmerical is a light-weight graphical display tool specifically designed for i
 
 <!-- page: 54 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p54_46.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p54_46.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p54_47.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p54_47.jpg)
 
 5. Align the view angle with the Z-symmetry plane by right-clicking the 3D axes on the lower left, and by choosing Top (Z). Alternatively, you can left-click the Z axis itself.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p54_48.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p54_48.jpg)
 
 6. Zoom in on the airfoil. You can use Ctrl + left-click to draw a zoom box, or scroll the mouse wheel to zoom in and middle-click to pan.
 
@@ -1600,7 +1600,7 @@ Viewmerical is a light-weight graphical display tool specifically designed for i
 
 <!-- page: 55 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.14 LWC of a Langmuir D Droplet Cloud over a NACA0012 at a.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.14%20LWC%20of%20a%20Langmuir%20D%20Droplet%20Cloud%20over%20a%20NACA0012%20at%20a.jpg)
 
 Figure 1.14: LWC of a Langmuir D Droplet Cloud over a NACA0012 at an AoA of 4 Degrees, Showing the Shadow Zone (Blue Region)
 
@@ -1610,7 +1610,7 @@ Examine the LWC distribution in the area close to the airfoil. The blue region i
 
 Use the left mouse button to rotate, the middle mouse button to pan, and the right-mouse button to zoom in the airfoil surface to obtain the following figure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p55_50.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p55_50.jpg)
 
 10. For a more in-depth quantitative view, it would be possible to create 2D data plots using Viewmerical. Click the Query tab and enable 2D Plot.
 
@@ -1626,7 +1626,7 @@ Change the Cutting plane to Z and the horizontal axis to Y.
 
 Cutting planeZ L
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p56_51.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p56_51.jpg)
 
 On the lower right corner of Viewmerical, you can directly modify data sets and solution fields. Leave them as they are now.
 
@@ -1635,13 +1635,13 @@ On the lower right corner of Viewmerical, you can directly modify data sets and 
 
 11. The color and thickness of the data curve displayed in the graph can be changed by left-clicking the cube menu located on the top right and by choosing Curve Settings. Set the curve color to red and the curve widths to 2 and press OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p56_52.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p56_52.jpg)
 
 Finally, the following 2D plot is generated.
 
 <!-- page: 57 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.16 Collection Efficiency of a Langmuir D Droplet Cloud on.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.16%20Collection%20Efficiency%20of%20a%20Langmuir%20D%20Droplet%20Cloud%20on.jpg)
 
 Figure 1.16: Collection Efficiency of a Langmuir D Droplet Cloud on the Surface of the Airfoil at an AoA of 4 Degrees
 
@@ -1649,7 +1649,7 @@ The maximum beta occurs at the stagnation point, just below the leading edge in 
 
 12. To save data points of this collection efficiency distribution, go to the cube menu on the top right and choose Save one file. A new window pops up to browse and name the file that should contain these data points.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p57_54.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p57_54.jpg)
 
 13. You can also open and compare several solution files using Viewmerical. Let’s display simultaneously all 7 droplet size solutions obtained in Langmuir-D Distribution (p. 28).
 
@@ -1673,13 +1673,13 @@ Alternatively, it is possible to bring each droplet solution by going to the run
 
 • Click the button located at the right corner of the Object panel. A window appears to load a pair of files, a grid file and its solution file.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p58_55.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p58_55.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p58_56.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p58_56.jpg)
 
 • Click the folder icon of Grid file and select the naca0012.grid file located inside your project and simulation directory FLU-ENT_ICING_NACA0012/naca0012_icing/.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p58_57.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p58_57.jpg)
 
 • Click the folder icon of Solution file (optional) and select the naca0012.droplet.01 file located inside your project, simulation and run
 
@@ -1693,13 +1693,13 @@ Repeat these steps for the remaining droplet solutions from naca0012.droplet.02 
 
 19. Go to the Data panel and click Shared located under Color range. Switch the Data field to Collection efficiency- Droplet.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p59_58.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p59_58.jpg)
 
 20. Go to the Query tab, enable 2D plot, and switch the Cutting plane to Z. The graph should display 8 individual beta distributions. Click LangD, to disable the LangD curve from the 2D plot. You can change the color and thickness of the data curve displayed in the graph via the cube menu on the top right and by choosing Curve Settings. You can also draw a zoom box by Shift + left-click.
 
 <!-- page: 60 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.17 Collection Efficiency on the Surface of the Airfoil at.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.17%20Collection%20Efficiency%20on%20the%20Surface%20of%20the%20Airfoil%20at.jpg)
 
 Figure 1.17: Collection Efficiency on the Surface of the Airfoil at an AoA of 4 Degrees, Langmuir D Droplet Solutions
 
@@ -1713,7 +1713,7 @@ The difference between beta curves of different droplet sizes become more pronou
 
 <!-- page: 61 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p61_60.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p61_60.jpg)
 
 22. Go to Project View. Under the run droplets_mvd, right-click its Droplets file and select View Results with... → Viewmerical.
 
@@ -1725,7 +1725,7 @@ The difference between beta curves of different droplet sizes become more pronou
 
 <!-- page: 62 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.18 Collection Efficiency on the Surface, Langmuir D vs. M.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.18%20Collection%20Efficiency%20on%20the%20Surface,%20Langmuir%20D%20vs.%20M.jpg)
 
 Figure 1.18: Collection Efficiency on the Surface, Langmuir D vs. Monodisperse
 
@@ -1737,7 +1737,7 @@ The LangD solution is fairly close to that of the MVD. The impingement limits of
 
 28. Select LangD-01-44.4um in the Objects panel and choose Horizontal-Left under Split screen menu.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p62_62.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p62_62.jpg)
 
 29. Go to the Data tab and change the color range to Spectrum 2 –16.
 
@@ -1745,7 +1745,7 @@ The LangD solution is fairly close to that of the MVD. The impingement limits of
 
 30. Align the view angle with the Z-symmetry plane and zoom in to capture the following image:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.19 LWC Distribution and Shadow Zones for 44.4 Micron Drop.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.19%20LWC%20Distribution%20and%20Shadow%20Zones%20for%2044.4%20Micron%20Drop.jpg)
 
 Figure 1.19: LWC Distribution and Shadow Zones for 44.4 Micron Droplets (Left) and 6.2 Micron Droplets (Right)
 
@@ -1817,7 +1817,7 @@ Alternatively, the ice cover solution can be loaded by going to the Project View
 
 You can change the Metallic + Smooth option to other choices in the Object box to see the wireframe profiles and the surface meshes. In the Data panel, you can adjust the Ice thickness threshold based on ice growth to reduce display interlacing due to the overlapping of iced and clean surfaces.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.21 Ice View in Viewmerical Showing Shaded + Wireframe, -2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.21%20Ice%20View%20in%20Viewmerical%20Showing%20Shaded%20+%20Wireframe,%20-2.jpg)
 
 Figure 1.21: Ice View in Viewmerical Showing Shaded + Wireframe, -25 °C
 
@@ -1841,7 +1841,7 @@ Since the icing air temperature is equivalent to the airflow simulation temperat
 
 15. Now that there are three different ice shapes computed, you will analyze them using Quick-View. Go to the Ribbon menu and select Results. In Quick-View, click Ice Cover → Ice Cover – Viewmerical. This opens the ice solution calculated in the previous simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.22 Ice View in Viewmerical Showing Metallic + Smooth, -7.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.22%20Ice%20View%20in%20Viewmerical%20Showing%20Metallic%20+%20Smooth,%20-7.jpg)
 
 Figure 1.22: Ice View in Viewmerical Showing Metallic + Smooth, -7.5 °C
 
@@ -1869,7 +1869,7 @@ color and thickness of the curves by right-clicking the cube menu on the top rig
 
 In this case, since all simulations were executed using a single ice accretion quasi-steady shot, each *-map curve represents the geometry of the NACA0012.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.23 Ice Shapes at -25, -10, and -7.5 C.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.23%20Ice%20Shapes%20at%20-25,%20-10,%20and%20-7.5%20C.jpg)
 
 Figure 1.23: Ice Shapes at -25, -10, and -7.5 C
 
@@ -1891,13 +1891,13 @@ To properly capture the shape of the ice horns, a multishot computation is recom
 
 29. Repeat steps 25 to 28 for the remaining run folders, ice_mvd_m10C and ice_mvd_m25C. However, this time select Yes to append these solutions to the previous solution.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p69_67.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p69_67.jpg)
 
 30. In the Data panel, inside Files, choose Film Thickness as the Data field. Click Shared inside Color range.
 
 31. Go to the Query panel and activate the 2D plot. Set the Mode to Data and Cutting plane to Z. Set the horizontal axis to Y. The three curves showing the film height for the 3 different temperatures should be visible. Change the curve colors and thickness using the Curve Settings in the cube menu located at the top right.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.24 Film Height Variation Over the Ice at -25, -10, and -7.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.24%20Film%20Height%20Variation%20Over%20the%20Ice%20at%20-25,%20-10,%20and%20-7.jpg)
 
 Figure 1.24: Film Height Variation Over the Ice at -25, -10, and -7.5 C
 
@@ -1967,7 +1967,7 @@ Please select 1. Multi-shot #, 2. View Mode, 3. Display Mode, 4. Display Variabl
 
 5. The default settings inside the Macro Calculator panel will allow you to automatically output the ice shape of a one-shot icing simulation by pressing Calculate. Figure 1.25: Ice View with CFD-Post, Ice Cover (p. 52) shows the output of the default settings of the macro.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.25 Ice View with CFD-Post, Ice Cover.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.25%20Ice%20View%20with%20CFD-Post,%20Ice%20Cover.jpg)
 
 Figure 1.25: Ice View with CFD-Post, Ice Cover
 
@@ -1977,7 +1977,7 @@ To change the style of the ice shape display, go to the Display Mode and select 
 
 <!-- page: 73 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.26 Ice View in CFD-Post, Ice Cover with Display Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.26%20Ice%20View%20in%20CFD-Post,%20Ice%20Cover%20with%20Display%20Mesh.jpg)
 
 Figure 1.26: Ice View in CFD-Post, Ice Cover with Display Mesh
 
@@ -1987,7 +1987,7 @@ Figure 1.26: Ice View in CFD-Post, Ice Cover with Display Mesh
 
 <!-- page: 74 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.27 Ice View in CFD-Post, Instantaneous Ice Growth over Ic.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.27%20Ice%20View%20in%20CFD-Post,%20Instantaneous%20Ice%20Growth%20over%20Ic.jpg)
 
 Figure 1.27: Ice View in CFD-Post, Instantaneous Ice Growth over Ice Cover Surface
 
@@ -2021,7 +2021,7 @@ Change the (x)Range of the X-Axis from Global to User Specified. Specify values 
 
 12. Leave the other default settings unchanged and click Calculate to create a 2D-Plot of the ice shape in ChartViewer. Adjust the output window’s size. Figure 1.28: 2D-Plot in CFD-Post, Clean Wall Surface and Ice Cover Surface (p. 55) shows the output of the macro.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.28 2D-Plot in CFD-Post, Clean Wall Surface and Ice Cover.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.28%202D-Plot%20in%20CFD-Post,%20Clean%20Wall%20Surface%20and%20Ice%20Cover.jpg)
 
 Figure 1.28: 2D-Plot in CFD-Post, Clean Wall Surface and Ice Cover Surface
 
@@ -2051,7 +2051,7 @@ Figure 1.28: 2D-Plot in CFD-Post, Clean Wall Surface and Ice Cover Surface
 
 You are invited to modify the input parameter of 2D-Plot (with) → Y-Axis to view different fields of the ICE3D solution.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.29 2D-Plot in CFD-Post, Ice Thickness Distribution.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.29%202D-Plot%20in%20CFD-Post,%20Ice%20Thickness%20Distribution.jpg)
 
 Figure 1.29: 2D-Plot in CFD-Post, Ice Thickness Distribution
 
@@ -2148,9 +2148,9 @@ For more information, consult Ice.
 
 8. Go to the Plots window and monitor the convergence of Airflow, Particles and Ice solvers. In the Plots window, first select a shot and a solver next to Dataset, and then choose the residual or report to output next to Curve. The image below shows the residuals of the 3rd shot of the Airflow and Particles solvers.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p79_74.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p79_74.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p79_75.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p79_75.jpg)
 
 9. Go to the Project View by clicking the Project tab in the top ribbon menu. Under the naca0012_icing (loaded) simulation, a new run named ice_mvd_m7p5C_multi now appears and is specified as (current). Expand the run by clicking the + icon to the left of ice_mvd_m7p5C_multi to show the files associated with the run. A shot.** folder is created for each shot of the icing calculation, and includes a two-digit number that links these folders to their shot number. Once all calculations are complete, view the final ice shape by following these steps:
 
@@ -2162,17 +2162,17 @@ b. Right-clicking shot.03/Ice and select View Results With... → Viewmerical to
 
 c. In Viewmerical, click the loaded clean airfoil surface grid-naca0012.01.map.grid under the Objects panel. In Object, select Metallic + Smooth and double-click Cell to open the Select Color window. In this window, set the HTML color to #474747 and press OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p80_76.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p80_76.jpg)
 
 d. Click the loaded ice shape ice-naca0012.03.swimsol under the Objects panel. Make sure that Metallic + Smooth is selected in Object. Go to the Data panel and select Ice cover (only) under the Display mode of ICE3D. Set the Ice Growth value to 0.1 kg/m^2 under Ice thickness threshold.
 
 <!-- page: 81 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p81_77.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p81_77.jpg)
 
 e. Go to the View panel. Set the Ambient light boost to a value of 20 % under Global display settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.30 3-Shots Ice Shape at -7.5 C.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.30%203-Shots%20Ice%20Shape%20at%20-7.5%20C.jpg)
 
 Figure 1.30: 3-Shots Ice Shape at -7.5 C
 
@@ -2206,7 +2206,7 @@ The multishot simulation produces an upper horn that is more pronounced. This is
 
 <!-- page: 83 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.31 Ice Shapes at -7.5 C, Obtained Using One Shot and Thre.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.31%20Ice%20Shapes%20at%20-7.5%20C,%20Obtained%20Using%20One%20Shot%20and%20Thre.jpg)
 
 Figure 1.31: Ice Shapes at -7.5 C, Obtained Using One Shot and Three Shots Computations
 
@@ -2224,9 +2224,9 @@ For more information regarding these macros, consult CFD-Post Macros within the 
 
 <!-- page: 84 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p84_80.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p84_80.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p84_81.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p84_81.jpg)
 
 **Note:**
 
@@ -2246,7 +2246,7 @@ Please select 1. Multi-shot #, 2. View Mode, 3. Display Mode, 4. Display Variabl
 
 <!-- page: 85 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.32 Ice View in CFD-Post, Final Ice Shape.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.32%20Ice%20View%20in%20CFD-Post,%20Final%20Ice%20Shape.jpg)
 
 Figure 1.32: Ice View in CFD-Post, Final Ice Shape
 
@@ -2260,7 +2260,7 @@ To change the style of the ice shape display, go to Display Mode and select one 
 
 <!-- page: 86 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.33 Ice View in CFD-Post, Instantaneous Ice Growth over Ic.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.33%20Ice%20View%20in%20CFD-Post,%20Instantaneous%20Ice%20Growth%20over%20Ic.jpg)
 
 Figure 1.33: Ice View in CFD-Post, Instantaneous Ice Growth over Ice Cover Surface, Final Ice Shape
 
@@ -2312,7 +2312,7 @@ If CFD-Post was opened using Fluent Icing, the animation will be saved in your r
 
 <!-- page: 88 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.34 2D-Plot in CFD-Post, Ice Shapes of the Multishot Simul.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.34%202D-Plot%20in%20CFD-Post,%20Ice%20Shapes%20of%20the%20Multishot%20Simul.jpg)
 
 Figure 1.34: 2D-Plot in CFD-Post, Ice Shapes of the Multishot Simulation
 
@@ -2344,7 +2344,7 @@ In this tutorial the FENSAP Airflow Solver is used. If you would like to instead
 
 FENSAP-ICE modules in Fluent Icing solve only 3D problems. In order to solve pure 2-D problems, it is recommended to generate 3D grids by extruding these 2D domains along their span or thickness. One single element is sufficient to represent the span or thickness of the 3D domain. In this manner, Fluent Icing is always executed in 3-D mode.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.35 NACA0012 Structured C-Mesh Overview and Close-Up.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.35%20NACA0012%20Structured%20C-Mesh%20Overview%20and%20Close-Up.jpg)
 
 Figure 1.35: NACA0012 Structured C-Mesh Overview and Close-Up
 
@@ -2392,23 +2392,23 @@ The naca0012.cas.h5 input case file has already been setup properly in standalon
 
 In the Console, the residuals and coefficients are provided at each iteration. Examine the convergence of lift and drag coefficients listed as lift and drag. Lift and drag coefficients have converged to 4.617600e-01 and 8.32458-03 respectively.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.36 Scaled Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.36%20Scaled%20Residuals.jpg)
 
 Figure 1.36: Scaled Residuals
 
 <!-- page: 92 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.37 Convergence of Lift and Drag Coefficients of the Rough.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.37%20Convergence%20of%20Lift%20and%20Drag%20Coefficients%20of%20the%20Rough.jpg)
 
 Figure 1.37: Convergence of Lift and Drag Coefficients of the Rough Airfoil
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p92_88.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p92_88.jpg)
 
 <!-- page: 93 -->
 
 16. Go to the ribbon bar of your Fluent Icing window and, under Results → Quick-View → Contour, choose Heat Flux (Walls) to output the convective heat flux over the rough NACA0012. See Figure 1.39: Convective Heat Flux Over the Clean NACA0012 Airfoil (p. 73).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.39 Convective Heat Flux Over the Clean NACA0012 Airfoil.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.39%20Convective%20Heat%20Flux%20Over%20the%20Clean%20NACA0012%20Airfoil.jpg)
 
 Figure 1.39: Convective Heat Flux Over the Clean NACA0012 Airfoil
 
@@ -2452,27 +2452,27 @@ If you closed Fluent Icing after the completion of the last tutorial, a window w
 
 In the Console, the residuals and coefficients are provided at each iteration. As it is not possible to zoom in on the graphs, the printed values in the log can be referred to if needed. Examine the convergence of lift and drag coefficients listed as lift and drag. Lift and drag coefficients have converged to 4.247817e-01 and 1.874172-02 respectively.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.40 Scaled Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.40%20Scaled%20Residuals.jpg)
 
 Figure 1.40: Scaled Residuals
 
 <!-- page: 96 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.41 Convergence of Lift and Drag Coefficients of the Rough.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.41%20Convergence%20of%20Lift%20and%20Drag%20Coefficients%20of%20the%20Rough.jpg)
 
 Figure 1.41: Convergence of Lift and Drag Coefficients of the Rough Airfoil
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p96_92.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p96_92.jpg)
 
 <!-- page: 97 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.42 The Residual Values.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.42%20The%20Residual%20Values.jpg)
 
 Figure 1.42: The Residual Values
 
 7. Go to the ribbon bar of your Fluent Icing window and, under Results → Quick-View → Contour, choose Heat Flux (Walls) to output the convective heat flux over the rough NACA0012. See Figure 1.43: Convective Heat Flux Over the NACA0012 (p. 77).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.43 Convective Heat Flux Over the NACA0012.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.43%20Convective%20Heat%20Flux%20Over%20the%20NACA0012.jpg)
 
 Figure 1.43: Convective Heat Flux Over the NACA0012
 
@@ -2528,7 +2528,7 @@ To prepare for running this tutorial:
 
 <!-- page: 99 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p99_95.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p99_95.jpg)
 
 4. Use the Fluent Launcher to start Ansys Fluent.
 
@@ -2546,7 +2546,7 @@ Project → Workspaces → Options
 
 Workspaces
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p99_96.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p99_96.jpg)
 
 Options
 
@@ -2570,13 +2570,13 @@ A New Simulation window will appear. Enter the Name of the New Simulation as gri
 
 <!-- page: 100 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p100_97.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p100_97.jpg)
 
 A new simulation folder will be created in the Project View, and the grid.cas file will be imported.
 
 <!-- page: 101 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.44 Fluent Icing Workspace.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.44%20Fluent%20Icing%20Workspace.jpg)
 
 Figure 1.44: Fluent Icing Workspace
 
@@ -2586,19 +2586,19 @@ File → Preferences... → Icing → Advanced Settings
 
 <!-- page: 102 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p102_99.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p102_99.jpg)
 
 5. After the .cas file has been successfully loaded, a new Outline View tree appears under grid (loaded).
 
 <!-- page: 103 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p103_100.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p103_100.jpg)
 
 6. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 104 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.45 Grid Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.45%20Grid%20Mesh%20Display.jpg)
 
 Figure 1.45: Grid Mesh Display
 
@@ -2606,7 +2606,7 @@ Figure 1.45: Grid Mesh Display
 
 **Setup**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p104_102.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p104_102.jpg)
 
 Enable Airflow and Particles and Ice under Simulation Type.
 
@@ -2674,7 +2674,7 @@ Enable Airflow and Particles and Ice under Simulation Type.
 
 **Setup → Airflow → Fluent**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p106_103.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p106_103.jpg)
 
 • In the Solver section:
 
@@ -2702,7 +2702,7 @@ Enable Airflow and Particles and Ice under Simulation Type.
 
 **Setup → Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p107_104.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p107_104.jpg)
 
 Enable Droplets under Type.
 
@@ -2710,7 +2710,7 @@ Enable Droplets under Type.
 
 **Setup → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p107_105.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p107_105.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -2738,7 +2738,7 @@ Enable Droplets under Type.
 
 **Setup → Ice**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p108_106.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p108_106.jpg)
 
 • In the Ice Accretion Conditions section, retain the following settings:
 
@@ -2816,7 +2816,7 @@ Note:
 
 Repeat the steps above for pressure-far-field-4.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p110_107.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p110_107.jpg)
 
 Setup → Boundary Conditions → Walls → zone2000
 
@@ -2854,7 +2854,7 @@ Courant Number
 
 Method
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p111_108.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p111_108.jpg)
 
 FMG Courant Number
 
@@ -2892,7 +2892,7 @@ Additional Output in FENSAP Format
 
 <!-- page: 112 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p112_109.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p112_109.jpg)
 
 • In the Run Settings section, retain the following setting:
 
@@ -3107,7 +3107,7 @@ Select the ice_parametric.csv file from the Select File dialog. Press OK.
 
 A dialog will open advising you Fluent Icing will now execute 21 runs in sequence. Press OK to proceed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p117_110.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p117_110.jpg)
 
 22. Once the computation is complete, the solution files will be written inside the Project View:
 
@@ -3123,21 +3123,21 @@ Project → Project View
 
 <!-- page: 118 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p118_111.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p118_111.jpg)
 
 23. Under the grid (loaded) simulation, a list of run folders now appear. Expand each folder by clicking the + icon to show the files associated with the run. Each folder contains either an Airflow run, three Droplets runs, at different microns (20, 30, 40) and three Ice runs, also at different microns (20, 30, 40).
 
 <!-- page: 119 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p119_112.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p119_112.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p119_113.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p119_113.jpg)
 
 24. When reviewing the convergence of each run, you can see that the least ideal conditions are at 258 K and 20 microns.
 
 25. To view the final ice shape, right-click Ice located under ice_20micron_258k within the Project View. Select View Results With... → Viewmerical. Choose Ice cover in the View Ice dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.46 Ice Shape at 258K and 20 Microns.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.46%20Ice%20Shape%20at%20258K%20and%2020%20Microns.jpg)
 
 Figure 1.46: Ice Shape at 258K and 20 Microns
 
@@ -3147,11 +3147,11 @@ Project View → ice_20micron_258K Load Settings
 
 27. Define the multi-shot run settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p119_115.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p119_115.jpg)
 
 Solution → Ice
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p119_116.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p119_116.jpg)
 
 • In the Time section, retain the following settings:
 
@@ -3163,13 +3163,13 @@ Solution → Ice
 
 28. Launch the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p119_117.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p119_117.jpg)
 
 Solution
 
 <!-- page: 120 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p120_118.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p120_118.jpg)
 
 • In the Multi-shot section, retain the following settings:
 
@@ -3193,7 +3193,7 @@ A New run window will appear. Set the Name of the new run to multishot_ice_param
 
 <!-- page: 121 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_119.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_119.jpg)
 
 **Note:**
 
@@ -3201,29 +3201,29 @@ Alternatively, you can launch the multi-shot calculation using Solution Run Mult
 
 29. Once your multi-shot simulation ends, save your case.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_120.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_120.jpg)
 
 H Project → Simulation → Save Case
 
 30. Once your case has been saved, close your simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_121.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_121.jpg)
 
 Project → Simulation → Close Simulation
 
 A Information dialog will open asking if you would like to save the case before closing the solver. Press Yes to proceed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_122.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_122.jpg)
 
 31. Close your project.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_123.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_123.jpg)
 
 Project → Project → Close
 
 32. Proceed with creating a new project file.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p121_124.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p121_124.jpg)
 
 File → New Project...
 
@@ -3255,13 +3255,13 @@ Cancel
 
 An Information dialog opens advising you of different node mapping between the current grid and previous solution files. Press OK to proceed since you will be creating new solution files based on the newly imported grid.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p122_125.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p122_125.jpg)
 
 **Information**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p122_126.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p122_126.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p122_127.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p122_127.jpg)
 
 The current grid has a different node mapping.
 
@@ -3330,7 +3330,7 @@ Repeat the steps above for pressure-far-field-4.
 
 **Setup → Boundary Conditions → Walls → zone2000**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p125_128.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p125_128.jpg)
 
 **• In the Airflow section:**
 
@@ -3352,7 +3352,7 @@ A Information dialog will open asking if you would like to save the case before 
 
 <!-- page: 126 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p126_129.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p126_129.jpg)
 
 40. While in the same project, select and import the grid.cas input grid once again.
 
@@ -3360,7 +3360,7 @@ Project → Simulation → Import Case
 
 A New Simulation window will appear. Enter the Name of the New Simulation as clean_grid, and check to enable Load in Solver. Click OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p126_130.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p126_130.jpg)
 
 A new simulation folder will be created in the Project View and the grid.cas file will be imported.
 
@@ -3464,7 +3464,7 @@ Repeat the steps above for pressure-far-field-4.
 
 **Setup → Boundary Conditions → Walls → zone2000**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p129_131.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p129_131.jpg)
 
 **• In the Airflow section:**
 
@@ -3486,7 +3486,7 @@ A dialog will open asking you to save the clean_grid simulation case, press Yes 
 
 <!-- page: 130 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p130_132.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p130_132.jpg)
 
 Save the case? Simulation: clean_grid
 
@@ -3529,25 +3529,25 @@ Review the various keywords and column titles. When ready, save this spreadsheet
 
 49. Launch the run sequence.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p130_133.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p130_133.jpg)
 
 File → Read Run Sequence...
 
 <!-- page: 131 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p131_134.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p131_134.jpg)
 
 Select the perf_degradation.csv file from the Select File dialog. Press OK.
 
 A dialog will open advising you Fluent Icing will now execute 12 runs in sequence. Press OK to proceed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p131_135.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p131_135.jpg)
 
 50. Once the computation is complete, the solution files will be written inside the Project View.
 
 <!-- page: 132 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p132_136.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p132_136.jpg)
 
 #### 1.1.9.3.3. Post-processing
 
@@ -3555,13 +3555,13 @@ A dialog will open advising you Fluent Icing will now execute 12 runs in sequenc
 
 <!-- page: 133 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p133_137.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p133_137.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p133_138.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p133_138.jpg)
 
 <!-- page: 134 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p134_139.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p134_139.jpg)
 
 You can rerun them using the following new settings:
 
@@ -3581,7 +3581,7 @@ Use the same perf_degradation.csv file to rerun this sequence.
 
 <!-- page: 135 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p135_140.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p135_140.jpg)
 
 Press OK to proceed.
 
@@ -3589,7 +3589,7 @@ Press OK to proceed.
 
 <!-- page: 136 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p136_141.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p136_141.jpg)
 
 **Note:**
 
@@ -3597,7 +3597,7 @@ Repeat the steps above for the other Airflow solutions found under iced_grid and
 
 <!-- page: 137 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p137_142.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p137_142.jpg)
 
 #### 1.1.9.4. Summary
 
@@ -3639,7 +3639,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The aircraft considered is the DLR-F6 which is a wing-body configuration. The flight condition used in this tutorial represents example of an in-flight icing condition. The problem considers the droplet impingement simulation over the aircraft’s wall boundaries. The grid is unstructured, composed of 4.8 million cells approximately. This mesh is very coarse, and therefore should be used for demonstration purposes only. The limits of the computational domain are defined by a hemispherical boundary defined as a pressure-far-field boundary type, and a flat circular boundary defined as a symmetry plane in the Z-direction.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.47 DLR-F6 Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.47%20DLR-F6%20Mesh.jpg)
 
 Figure 1.47: DLR-F6 Mesh
 
@@ -3691,7 +3691,7 @@ File → New...
 
 <!-- page: 140 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p140_144.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p140_144.jpg)
 
 3. Select and import the DLR.cas.h5 input grid.
 
@@ -3719,19 +3719,19 @@ A new simulation folder will be created in the Project View, and the DLR.cas.h5 
 
 <!-- page: 141 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p141_145.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p141_145.jpg)
 
 4. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under DLR (loaded).
 
 <!-- page: 142 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p142_146.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p142_146.jpg)
 
 5. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 143 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.49 DLR Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.49%20DLR%20Mesh%20Display.jpg)
 
 Figure 1.49: DLR Mesh Display
 
@@ -3739,13 +3739,13 @@ Figure 1.49: DLR Mesh Display
 
 **Setup**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p143_148.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p143_148.jpg)
 
 Enable Airflow and Particles and disable Ice under Simulation Type.
 
 7. Set the Airflow properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p143_149.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p143_149.jpg)
 
 Setup → Airflow
 
@@ -3799,7 +3799,7 @@ Solution → Airflow
 
 <!-- page: 145 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p145_150.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p145_150.jpg)
 
 • In the Time Integration section, retain the following setting:
 
@@ -3821,7 +3821,7 @@ Solution → Airflow → Calculate
 
 A New run window will appear. Set the Name of the new run to airflow.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p145_151.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p145_151.jpg)
 
 OK
 
@@ -3831,13 +3831,13 @@ Once the computation is complete, the Airflow solution file will be written insi
 
 10. Set the Particles properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p145_152.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p145_152.jpg)
 
 Setup → Particles
 
 <!-- page: 146 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p146_153.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p146_153.jpg)
 
 Particle Thermal Equation
 
@@ -3849,7 +3849,7 @@ Enable Droplets under Type.
 
 **Setup → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p146_154.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p146_154.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -3879,7 +3879,7 @@ Setup → Boundary Conditions → Inlets → pressure-far-field-4
 
 The inlet boundary condition, pressure-far-field-4, is based on the initial droplet velocity and reference liquid water content which are both defined by enabling From Ref. Conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p147_155.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p147_155.jpg)
 
 13. Set the Solution properties of the simulation.
 
@@ -3887,7 +3887,7 @@ Solution → Particles
 
 <!-- page: 148 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p148_156.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p148_156.jpg)
 
 Solution Type
 
@@ -3933,7 +3933,7 @@ particles
 
 Name of the new run
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p149_157.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p149_157.jpg)
 
 Once the computation is complete, the Particles solution file will be written inside the new run directory, dlr/particles.
 
@@ -3945,9 +3945,9 @@ Results → Quick-View → Contour → Collection Efficiency (Walls)
 
 <!-- page: 150 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p150_158.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p150_158.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.50 DLR-F6 Collection Efficiency Contours.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.50%20DLR-F6%20Collection%20Efficiency%20Contours.jpg)
 
 Figure 1.50: DLR-F6 Collection Efficiency Contours
 
@@ -3957,7 +3957,7 @@ Results → Quick-View → Contour → View With Viewmerical
 
 <!-- page: 151 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.51 Collection Efficiency Plots on the Wing Using Viewmeri.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.51%20Collection%20Efficiency%20Plots%20on%20the%20Wing%20Using%20Viewmeri.jpg)
 
 Figure 1.51: Collection Efficiency Plots on the Wing Using Viewmerical: Root(Z=4m), Middle(Z=15m), Tip( Z=22.5m)
 
@@ -3991,7 +3991,7 @@ When the supercooled droplets are larger than 40 microns, they start to exhibit 
 
 surface if the local impingement angle is too shallow. To properly calculate collection efficiency for SLD, these phenomena should be accounted for.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p152_161.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p152_161.jpg)
 
 #### 1.2.2.3. Setup and Solution
 
@@ -4029,7 +4029,7 @@ Alternatively, Fluent Icing can be opened using the icing (on Linux) or icing.ba
 
 **Project → Workspaces → Options**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p153_162.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p153_162.jpg)
 
 #### 1.2.2.3.2. Setup
 
@@ -4047,7 +4047,7 @@ A New Simulation window will appear. Enter the Name of the New Simulation as nac
 
 New Simulation
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p153_163.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p153_163.jpg)
 
 ✓Load in Solver
 
@@ -4063,7 +4063,7 @@ A new simulation folder will be created in the Project View, and the naca23012.c
 
 <!-- page: 154 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.52 Fluent Icing Workspace.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.52%20Fluent%20Icing%20Workspace.jpg)
 
 Figure 1.52: Fluent Icing Workspace
 
@@ -4071,7 +4071,7 @@ Figure 1.52: Fluent Icing Workspace
 
 <!-- page: 155 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p155_165.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p155_165.jpg)
 
 5. The mesh is now displayed in the Graphics window to the right.
 
@@ -4079,13 +4079,13 @@ Figure 1.52: Fluent Icing Workspace
 
 Setup
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.53 NACA23012 Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.53%20NACA23012%20Mesh%20Display.jpg)
 
 Figure 1.53: NACA23012 Mesh Display
 
 **6. Define the Simulation Type.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p156_167.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p156_167.jpg)
 
 Enable Airflow and Particles and disable Ice under Simulation Type.
 
@@ -4093,7 +4093,7 @@ Enable Airflow and Particles and disable Ice under Simulation Type.
 
 <!-- page: 157 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p157_168.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p157_168.jpg)
 
 **Setup → Airflow**
 
@@ -4121,19 +4121,19 @@ In this tutorial, all airflow properties are automatically imported when loading
 
 8. Set the Particles properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p157_169.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p157_169.jpg)
 
 Setup → Particles
 
 <!-- page: 158 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p158_170.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p158_170.jpg)
 
 Enable Droplets under Type.
 
 9. Set the Droplets properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p158_171.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p158_171.jpg)
 
 Setup → Particles → Droplets
 
@@ -4173,11 +4173,11 @@ Setup → Particles → Droplets
 
 The inlet boundary condition, pressure-far-field-4, is based on the initial droplet velocity and reference liquid water content which are both defined by enabling From Ref. Conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p159_172.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p159_172.jpg)
 
 **11. Set the Solution properties of the simulation.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p159_173.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p159_173.jpg)
 
 **Solution → Particles**
 
@@ -4205,7 +4205,7 @@ Change in Total Beta
 
 **©Initialization**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p160_174.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p160_174.jpg)
 
 Velocity
 
@@ -4283,9 +4283,9 @@ Once the computation is complete, the Particles solution file will be written in
 
 <!-- page: 162 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p162_175.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p162_175.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.54 NACA23012 Collection Efficiency Contours.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.54%20NACA23012%20Collection%20Efficiency%20Contours.jpg)
 
 Figure 1.54: NACA23012 Collection Efficiency Contours
 
@@ -4303,17 +4303,17 @@ Figure 1.54: NACA23012 Collection Efficiency Contours
 
 <!-- page: 163 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_177.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_177.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_178.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_178.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_179.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_179.jpg)
 
 – Set Target to Walls.
 
 – Set Cutting plane to Z.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.55 SLD Clipping Effect of Splashing ·Red· And Bouncing ·B.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.55%20SLD%20Clipping%20Effect%20of%20Splashing%20·Red·%20And%20Bouncing%20·B.jpg)
 
 Figure 1.55: SLD Clipping Effect of Splashing (Red) And Bouncing (Blue) On the Collection Efficiency
 
@@ -4327,13 +4327,13 @@ Setup → Particles → Droplets
 
 Project View
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_181.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_181.jpg)
 
 Name
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_182.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_182.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_183.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_183.jpg)
 
 naca23012 (loaded)
 
@@ -4341,13 +4341,13 @@ naca23012.cas.h5
 
 naca23012.dat.h5
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_184.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_184.jpg)
 
 particles-splashing-and-bouncing-on
 
 Droplets
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p163_185.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p163_185.jpg)
 
 particles-splashing-and-bouncing-off (current)
 
@@ -4379,7 +4379,7 @@ This tutorial illustrates how to compute droplet primary impingement and re-impi
 
 When supercooled droplets reach a size of 40 microns, they begin to display complicated behaviors. As they approach aircraft surfaces, they distort and break up into smaller droplets, splash into smaller droplets upon impact, which can reduce collecting efficiency, and bounce off the surface if the local impingement angle is too shallow. Small ejecta from splashing are reinjected into the airflow and can hit the surface again, enhancing collecting efficiency at this new site. A slat element (on the left), a main wing (in the middle), and a flap element (on the right) make up the three-element airfoil. Large droplets will strike the slat element, while the main and flap components will gather more droplets from the reinjection.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p164_186.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p164_186.jpg)
 
 #### 1.2.3.3. Setup and Solution
 
@@ -4389,7 +4389,7 @@ The following sections describe the setup and solution steps for this tutorial:
 
 <!-- page: 165 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p165_187.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p165_187.jpg)
 
 1.2.3.3.2. Setup
 
@@ -4443,17 +4443,17 @@ File → New Project...
 
 A New Simulation window will appear. Enter the Name of the New Simulation as 3element_airfoil_2,and check to enable Load in Solver and Import Airflow Solution (.dat). Click OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p166_188.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p166_188.jpg)
 
 A dialog will open asking you to set the operating pressure to 0 Pa. Press No to not accept this change.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p166_189.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p166_189.jpg)
 
 A new simulation folder will be created in the Project View, and the 3element_airfoil_2.cas.h5 file will be imported.
 
 <!-- page: 167 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.56 Fluent Icing Workspace.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.56%20Fluent%20Icing%20Workspace.jpg)
 
 Figure 1.56: Fluent Icing Workspace
 
@@ -4461,13 +4461,13 @@ Figure 1.56: Fluent Icing Workspace
 
 <!-- page: 168 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p168_191.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p168_191.jpg)
 
 5. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 169 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.57 Three-Element Airfoil Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.57%20Three-Element%20Airfoil%20Mesh%20Display.jpg)
 
 Figure 1.57: Three-Element Airfoil Mesh Display
 
@@ -4475,7 +4475,7 @@ Figure 1.57: Three-Element Airfoil Mesh Display
 
 Setup
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p169_193.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p169_193.jpg)
 
 Enable Airflow and Particles and disable Ice under Simulation Type.
 
@@ -4483,7 +4483,7 @@ Enable Airflow and Particles and disable Ice under Simulation Type.
 
 <!-- page: 170 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p170_194.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p170_194.jpg)
 
 **Setup → Airflow**
 
@@ -4491,17 +4491,17 @@ Enable Airflow and Particles and disable Ice under Simulation Type.
 
 In this tutorial, all airflow properties are automatically imported when loading the provided Fluent airflow solution input files, 3element_airfoil_2.cas.h5 and 3element_airfoil_2.dat.h5.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p170_195.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p170_195.jpg)
 
 8. Set the Particles properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p170_196.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p170_196.jpg)
 
 Setup → Particles
 
 <!-- page: 171 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p171_197.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p171_197.jpg)
 
 **Particles**
 
@@ -4521,7 +4521,7 @@ Enable Droplets under Type.
 
 **Setup → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p171_198.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p171_198.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -4539,7 +4539,7 @@ Enable Droplets under Type.
 
 <!-- page: 172 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p172_199.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p172_199.jpg)
 
 **– Custom for Particles Distribution.**
 
@@ -4557,13 +4557,13 @@ The inlet boundary condition, pressure-far-field-4, is based on the initial drop
 
 <!-- page: 173 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p173_200.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p173_200.jpg)
 
 **11. Set the Solution properties of the simulation.**
 
 **Solution → Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p173_201.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p173_201.jpg)
 
 <!-- page: 174 -->
 
@@ -4621,17 +4621,17 @@ Cancel
 
 Once the computation is complete, the Particles solution file will be written inside the new run directory droplets-no-sld/Droplets and the Project View will be updated.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p175_202.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p175_202.jpg)
 
 **13. Go back to the Particles panel.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p175_203.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p175_203.jpg)
 
 Setup → Particles
 
 <!-- page: 176 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p176_204.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p176_204.jpg)
 
 | Particles |  |
 |---|---|
@@ -4657,7 +4657,7 @@ Setup → Particles
 
 **Solution → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p176_205.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p176_205.jpg)
 
 <!-- page: 177 -->
 
@@ -4667,11 +4667,11 @@ Setup → Particles
 
 15. Set the Boundary Conditions of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p177_206.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p177_206.jpg)
 
 Setup → Boundary Conditions → Inlets → wall-5
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p177_207.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p177_207.jpg)
 
 • In the Particles section, retain the following setting:
 
@@ -4683,13 +4683,13 @@ Repeat this step for all walls (wall-6 through wall-15).
 
 16. Update the Solution properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p177_208.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p177_208.jpg)
 
 Solution → Particles
 
 <!-- page: 178 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p178_209.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p178_209.jpg)
 
 • In the Run Settings section, retain the following setting:
 
@@ -4705,13 +4705,13 @@ A New run window will appear. Set the Name of the new run to droplets-reinjectio
 
 <!-- page: 179 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p179_210.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p179_210.jpg)
 
 Once the computation is complete, the Particles solution file will be written inside the new run directory droplets-reinjection/Droplets and the Project View will be updated with both Primary-Droplets and Droplets files.
 
 <!-- page: 180 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p180_211.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p180_211.jpg)
 
 #### 1.2.3.3.3. Solution
 
@@ -4719,7 +4719,7 @@ Once the computation is complete, the Particles solution file will be written in
 
 <!-- page: 181 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p181_212.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p181_212.jpg)
 
 droplets-reinjection (current) d-01-241.4 + d-02-196.3 + d-03-157.8 + d-04-126.7 d-05-98.2中 d-06-69.2 d-07-43.8 + d-08-31.8 d-09-21.8 d-10-10.9 Droplets
 
@@ -4729,39 +4729,39 @@ Pick the two imported objects in Viewmerical's Objects panel and choose Horizont
 
 <!-- page: 182 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p182_213.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p182_213.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p182_214.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p182_214.jpg)
 
 In the Data panel, select Droplet LWC (kg/m^3) for Data, Spectrum 2 - 64 for Color range. Click on the Shared icon and change the maximum value to 0.0025 kg/m3.
 
 <!-- page: 183 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p183_215.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p183_215.jpg)
 
 The image above shows the difference in LWC caused by considering (right) or without considering (left) droplet reinjection based on Wright's splashing model. When reinjection is considered, the droplet concentration on the pressure side of the flap element and the main wing increases.
 
 2. In the Objects section, enable only the wall boundary conditions corresponding to the slat element (BC_2009, BC_2014) and keep both solutions selected.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p183_216.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p183_216.jpg)
 
 3. Plot the collection efficiency by by heading to the Data panel and selecting Collection efficiency-Droplet. In the Query panel, set 2D Plot to Enabled, Target to Walls, Cutting plane to Z and Distance in the drop-down list for the abscissa.
 
 <!-- page: 184 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p184_217.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p184_217.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p184_218.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p184_218.jpg)
 
 Adjust the color of the curves under Curve Settings (green for the full primary collection case and black for the reinjection case):
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p184_219.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p184_219.jpg)
 
 Repeat the same for the flap (BC_2006, BC_2007, BC_2008, BC_2013, ).
 
 <!-- page: 185 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p185_220.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p185_220.jpg)
 
 You can examine the outcomes on the slat, main, and flap elements from top to bottom. It emphasizes the differences between collecting all of the SLD at the wall and using a splashing model with reinjection. We can discern a peak displaying the mass collected after reinjection, especially on the major wing.
 
@@ -4799,7 +4799,7 @@ Icing calculations at high air speeds require special treatment when the total t
 
 The problem considers the icing computations around a NACA0012 airfoil at an angle of attack of 7° and a free-stream Mach number of 0.5912 at low icing temperature. The ice shapes encountered in this flow regime, typically referred to as beak ice, are usually characterized by well-defined small horns growing at a short distance from the stagnation point on a mostly uncontaminated surface. This is a type of ice shape that is usually observed on the outboard sections of helicopter main rotor blades.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.58 NACA0012 Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.58%20NACA0012%20Mesh.jpg)
 
 Figure 1.58: NACA0012 Mesh
 
@@ -4833,7 +4833,7 @@ To prepare for running this tutorial:
 
 <!-- page: 187 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p187_222.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p187_222.jpg)
 
 Alternatively, Fluent Icing can be opened using the icing (on Linux) or icing.bat (on Windows) file inside the fluent/bin/ folder.
 
@@ -4881,21 +4881,21 @@ Cancel
 
 A new simulation folder will be created in the Project View, and the naca0012.cas.h5 file will be imported.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p188_223.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p188_223.jpg)
 
 4. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under naca0012 (loaded).
 
 <!-- page: 189 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p189_224.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p189_224.jpg)
 
 5. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 190 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p190_225.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p190_225.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.60 NACA0012 Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.60%20NACA0012%20Mesh%20Display.jpg)
 
 Figure 1.60: NACA0012 Mesh Display
 
@@ -4903,7 +4903,7 @@ Figure 1.60: NACA0012 Mesh Display
 
 Setup
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p190_227.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p190_227.jpg)
 
 Enable Airflow and Particles and Ice under Simulation Type.
 
@@ -5031,19 +5031,19 @@ Setup → Airflow
 
 Setup → Particles
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p193_228.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p193_228.jpg)
 
 Enable Droplets under Type.
 
 10. Set the Droplets properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p193_229.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p193_229.jpg)
 
 Setup → Particles → Droplets
 
 <!-- page: 194 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p194_230.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p194_230.jpg)
 
 • In the Droplet Conditions section, retain the following settings: – 0.0002 for LWC [kg/m3].
 
@@ -5069,7 +5069,7 @@ Setup → Ice
 
 <!-- page: 195 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p195_231.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p195_231.jpg)
 
 **©Ice Accretion Conditions**
 
@@ -5127,7 +5127,7 @@ The inlet boundary condition, pressure-far-field-4, is based on the initial drop
 
 **Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p196_232.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p196_232.jpg)
 
 **©Airflow**
 
@@ -5171,7 +5171,7 @@ Press on Import Ref. Conditions to import the reference conditions of the case f
 
 – 1e-5 for Turbulent Viscosity Ratio.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p197_233.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p197_233.jpg)
 
 Setup → Boundary Conditions → Walls → wall-5
 
@@ -5209,7 +5209,7 @@ Sink boundaries eliminate impingement and runback while also preventing ice form
 
 **Solution → Airflow**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p198_234.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p198_234.jpg)
 
 • In the Time Integration section, retain the following settings:
 
@@ -5233,7 +5233,7 @@ Time Scale Factor is a case specific setting and may need to be reduced for stab
 
 – Disabled for Write Post-processing Files.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p199_235.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p199_235.jpg)
 
 • In the Run Settings section, retain the following setting:
 
@@ -5267,7 +5267,7 @@ Time Scale Factor is a case specific setting and may need to be reduced for stab
 
 Solution → Ice
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p200_236.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p200_236.jpg)
 
 Calculate
 
@@ -5283,7 +5283,7 @@ Set-Up Remeshing
 
 14. Launch the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p200_237.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p200_237.jpg)
 
 Solution → Airflow → Calculate
 
@@ -5291,7 +5291,7 @@ A New run window will appear. Set the Name of the new run to flow.
 
 <!-- page: 201 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p201_238.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p201_238.jpg)
 
 Once flow is complete, follow the steps below.
 
@@ -5299,7 +5299,7 @@ Solution → Particles → Calculate
 
 A New run window will appear. Set the Name of the new run to particles.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p201_239.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p201_239.jpg)
 
 Once particles is complete, follow the steps below.
 
@@ -5307,7 +5307,7 @@ Solution → Ice → Calculate
 
 A New run window will appear. Set the Name of the new run to ice.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p201_240.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p201_240.jpg)
 
 Once the computation is complete, the solution files will be written inside the new run directory:
 
@@ -5325,27 +5325,27 @@ Once the computation is complete, the solution files will be written inside the 
 
 1. In this example, Fluent Icing will calculate the airflow, particles and ice simulation. Once the simulation finishes, you can view the liquid water content on the NACA0012 airfoil.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p202_241.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p202_241.jpg)
 
 H Results → Quick-View → Contour → LWC
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.61 NACA0012 LWC Contours.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.61%20NACA0012%20LWC%20Contours.jpg)
 
 Figure 1.61: NACA0012 LWC Contours
 
 2. You can also use Viewmerical to view the ice cover.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p202_243.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p202_243.jpg)
 
 一 Results → Quick-View → Ice Cover → Ice Cover - Viewmerical
 
 <!-- page: 203 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p203_244.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p203_244.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p203_245.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p203_245.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.62 Beak Ice on the NACA0012 Airfoil.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.62%20Beak%20Ice%20on%20the%20NACA0012%20Airfoil.jpg)
 
 Figure 1.62: Beak Ice on the NACA0012 Airfoil
 
@@ -5391,7 +5391,7 @@ Ice stress analysis is done on single shot ice shapes, with the ice volume mesh 
 
 In this tutorial, the ice shedding feature uses a simple fan blade shown in the figure below. The structured computational mesh is 10-degree rotationally periodic. There is a tip gap between the shroud and the fan blade. The exit is split into two sections, one for the bypass flow and one for the engine core flow. The solution process will begin with airflow, followed with a particle solution for droplets, and finally with an ice solution to compute ice accumulation and shedding.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.63 10-Degree Rotationally Periodic Section for a Simple E.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.63%2010-Degree%20Rotationally%20Periodic%20Section%20for%20a%20Simple%20E.jpg)
 
 Figure 1.63: 10-Degree Rotationally Periodic Section for a Simple Engine Fan Blade
 
@@ -5411,7 +5411,7 @@ To prepare for running this tutorial:
 
 <!-- page: 206 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p206_248.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p206_248.jpg)
 
 1. Download the fluent_icing_ice_accretion.zip file .
 
@@ -5457,11 +5457,11 @@ A New Simulation window will appear. Enter the Name of the New Simulation as fan
 
 <!-- page: 207 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p207_249.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p207_249.jpg)
 
 A new simulation folder will be created in the Project View, and the fan.cas.h5 file will be imported.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.64 Fluent Icing Workspace.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.64%20Fluent%20Icing%20Workspace.jpg)
 
 Figure 1.64: Fluent Icing Workspace
 
@@ -5471,25 +5471,25 @@ File → Preferences... → Icing → Advanced Settings
 
 <!-- page: 208 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p208_251.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p208_251.jpg)
 
 5. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under fan (loaded).
 
 <!-- page: 209 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p209_252.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p209_252.jpg)
 
 6. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 210 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.65 NACA0012 Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.65%20NACA0012%20Mesh%20Display.jpg)
 
 Figure 1.65: NACA0012 Mesh Display
 
 7. Define the Simulation Type.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p210_254.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p210_254.jpg)
 
 <!-- page: 211 -->
 
@@ -5571,11 +5571,11 @@ Setup → Airflow
 
 10. Set the Fluent properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p212_255.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p212_255.jpg)
 
 <!-- page: 213 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p213_256.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p213_256.jpg)
 
 • In the Solver section, retain the following setting:
 
@@ -5615,7 +5615,7 @@ Setup → Airflow
 
 **Setup → Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p214_257.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p214_257.jpg)
 
 Enable Droplets and Vapor under Type.
 
@@ -5623,7 +5623,7 @@ Enable Droplets and Vapor under Type.
 
 **Setup → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p214_258.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p214_258.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -5721,7 +5721,7 @@ Setup → Ice
 
 <!-- page: 217 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p217_259.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p217_259.jpg)
 
 – Principal Stress for Crack Detection Criteria.
 
@@ -5763,7 +5763,7 @@ From Ref. Conditions Droplet Velocity Vector Vapor Condition Mode Relative Humid
 
 **Airflow**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p218_260.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p218_260.jpg)
 
 Conditions Temperature [K] Reference Frame Velocity Mode Speed [m/s] Mach Number Normal to the Boundary Direction Flow Direction X Flow Direction Y Flow Direction Z Turbulence Specification Turbulent Intensity [%] Turbulent Viscosity Ratio
 
@@ -5821,13 +5821,13 @@ The Reference Frame determines if the velocity components are declared in absolu
 
 Turbulent intensity and viscosity ratio are set to 1 instead of quiescent flow since this is a fan domain and incoming flow could already have some turbulence in an actual situation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p219_261.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p219_261.jpg)
 
 Setup → Boundary Conditions → Walls → zone2005
 
 <!-- page: 220 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p220_262.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p220_262.jpg)
 
 **Note:**
 
@@ -5861,7 +5861,7 @@ Setup → Boundary Conditions → Walls → zone2006
 
 <!-- page: 222 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p222_263.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p222_263.jpg)
 
 **Note:**
 
@@ -5893,7 +5893,7 @@ Zone2006 corresponds to the shroud, which is not needed for icing computations a
 
 – -1800 for Speed [rev/min]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p223_264.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p223_264.jpg)
 
 Setup → Boundary Conditions → Walls → zone2007
 
@@ -5927,7 +5927,7 @@ Setup → Boundary Conditions → Walls → zone2008
 
 <!-- page: 225 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p225_265.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p225_265.jpg)
 
 Display
 
@@ -5967,13 +5967,13 @@ The bypass/core splitter is zone2008 and is set as counter rotating since it's a
 
 On counter rotating walls, the icing results will be circumferentially averaged akin to the mixing plane approach. This modeling approach accounts for many instances of blades rotating past this splitter section through the course of icing computed for a much longer period than the passage of a single blade across the periodic section.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p226_266.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p226_266.jpg)
 
 Setup → Boundary Conditions → Walls → zone2009
 
 <!-- page: 227 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p227_267.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p227_267.jpg)
 
 **Note:**
 
@@ -5981,9 +5981,9 @@ Zone2009 is comprised of the trailing edge and the tip sections of the blade. Se
 
 <!-- page: 228 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p228_268.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p228_268.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p228_269.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p228_269.jpg)
 
 **Note:**
 
@@ -6011,7 +6011,7 @@ The tip and the trailing edge have been separated on purpose to apply Sink bound
 
 – Disable Rotating Wall.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p229_270.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p229_270.jpg)
 
 Setup → Boundary Conditions → Outlets → zone3010
 
@@ -6029,17 +6029,17 @@ Setup → Boundary Conditions → Outlets → zone3010
 
 The Reference Frame is not used for outlet boundary conditions, therefore it can remain as Relative to Cell Zone. The only other options currently available are Backflow Total Temperature, in cases of flow reversal, and Pressure [Pa]. In rotating flows, there will be a radial pressure increase in the fluid due to centrifugal forces. The increase in pressure counters the centrifugal force on the fluid (radial equilibrium). In engine aerodynamic simulations, it is important to include this effect in the modeling process. Since this option is not present in Fluent Icing at this time, it will have to be set in the Fluent Solution workspace instead.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p229_271.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p229_271.jpg)
 
 Setup → Boundary Conditions → Outlets zone3010 → Reset to Custom Settings
 
 <!-- page: 230 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p230_272.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p230_272.jpg)
 
 **17. Open the Fluent Workspace.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p230_273.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p230_273.jpg)
 
 **Project → Workspaces → Solution**
 
@@ -6047,7 +6047,7 @@ A dialog will open advising you that the Fluent Solution Workspace will appear i
 
 **Question**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p230_274.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p230_274.jpg)
 
 The Fluent Solution Workspace will now appear in another window. From there, advanced users can apply settings that are not available from the current workspace.
 
@@ -6057,11 +6057,11 @@ Note: some settings available in the Fluent Solution Workspace may not be suppor
 
 **Setup → Boundary Conditions → Outlet → zone3010 (pressure-outlet, id=10)**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p230_275.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p230_275.jpg)
 
 <!-- page: 231 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p231_276.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p231_276.jpg)
 
 • In the Momentum section, retain the following settings:
 
@@ -6087,7 +6087,7 @@ Solution
 
 <!-- page: 232 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p232_277.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p232_277.jpg)
 
 • In the Multi-Shot section, retain the following settings:
 
@@ -6105,7 +6105,7 @@ Solution
 
 – Default for Plotting.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p232_278.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p232_278.jpg)
 
 Solution → Airflow
 
@@ -6131,7 +6131,7 @@ Time Scale Factor is a case specific setting and may need to be reduced for stab
 
 – Retain the default selection of Disabled for Write Post-processing Files.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p233_279.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p233_279.jpg)
 
 Solution → Particles
 
@@ -6175,7 +6175,7 @@ This is a relatively simple case and 40 iterations will suffice to reach converg
 
 <!-- page: 235 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_280.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_280.jpg)
 
 • In the Time section, retain the following setting:
 
@@ -6195,25 +6195,25 @@ The Shedding Interval [s] sets the frequency of ice stress and crack propagation
 
 20. Save the current simulation state.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_281.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_281.jpg)
 
 Project → Simulation → Save Case
 
 Simulation
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_282.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_282.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_283.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_283.jpg)
 
 Close Simulation
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_284.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_284.jpg)
 
 Duplicate Simulation
 
 Import Case
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p235_285.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p235_285.jpg)
 
 Save Case
 
@@ -6225,7 +6225,7 @@ Save Case
 
 A New run window will appear. Set the Name of the new run to flow.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p236_286.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p236_286.jpg)
 
 Once flow is complete, follow the steps below.
 
@@ -6233,7 +6233,7 @@ Solution → Particles → Calculate
 
 A New run window will appear. Set the Name of the new run to particles.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p236_287.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p236_287.jpg)
 
 Once particles is complete, follow the steps below.
 
@@ -6241,7 +6241,7 @@ Solution → Ice → Calculate
 
 A New run window will appear. Set the Name of the new run to ice.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p236_288.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p236_288.jpg)
 
 <!-- page: 237 -->
 
@@ -6255,7 +6255,7 @@ Once the computation is complete, the solution files will be written inside the 
 
 The following three figures show the convergence of residuals of the Airflow, Particles and Ice runs.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.66 Air Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.66%20Air%20Residuals.jpg)
 
 Figure 1.66: Air Residuals
 
@@ -6265,9 +6265,9 @@ You can navigate to Results within the Outline View to display contour plots. St
 
 <!-- page: 238 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p238_290.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p238_290.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.67 Particles Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.67%20Particles%20Residuals.jpg)
 
 Figure 1.67: Particles Residuals
 
@@ -6277,27 +6277,27 @@ You can also open the results in Viewmerical from the Project View. Right-click 
 
 <!-- page: 239 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p239_292.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p239_292.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.68 Collection Efficiency on the Blade and Splitter.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.68%20Collection%20Efficiency%20on%20the%20Blade%20and%20Splitter.jpg)
 
 Figure 1.68: Collection Efficiency on the Blade and Splitter
 
 <!-- page: 240 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.69 Ice Residuals.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.69%20Ice%20Residuals.jpg)
 
 Figure 1.69: Ice Residuals
 
 The image above shows the total ice mass history, and includes the ice accreting on the spinner as well. The drops in value indicate some ice loss due to shedding. The largest shed event occurs at t = 32s. The mass loss can be determined by clicking the curve at the two ends of the discontinuity and comparing the values of ice mass:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p240_295.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p240_295.jpg)
 
 More information is available in a log file, fan.iceshed.log, located in the run directory on disk.
 
 <!-- page: 241 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p241_296.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p241_296.jpg)
 
 The Ice shedding summary log file shows 9 ice fragments were shed, with the total shed mass close to 50% of the total before shedding.
 
@@ -6305,13 +6305,13 @@ You can view the ice accumulation history as a sequence of results by right-clic
 
 <!-- page: 242 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p242_297.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p242_297.jpg)
 
 Using the – and + buttons in the top right corner, first remove this grid by clicking –, then click + to load a new dataset.
 
 Under Grid file, click the browse button , navigate to the ice directory, and select fan.ice.grid.shed.00000001. Enable the File sequence option. For Solution file (optional), click the browse button and select fan.swimsol.shed.00000001. When a numbered solution file similar to this is chosen, enable the additional File Sequence option that appears.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p242_298.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p242_298.jpg)
 
 Press Load. You should now see the ice solution with Mass Caught displayed. Switch to the Data tab on the right panel and select Ice Growth (kg/m^2) from its drop-down. Set the Color range to Grayscale – 128 and set the maximum range to 0.3.
 
@@ -6319,7 +6319,7 @@ Press Load. You should now see the ice solution with Mass Caught displayed. Swit
 
 By moving the slider bar back and forth, you will be able to visualize the ice accumulation and mass loss due to shedding. The numbered files are saved at every 2 seconds of icing, coinciding with the shedding analysis frequency.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p243_299.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p243_299.jpg)
 
 #### 1.3.2.5. Summary
 
@@ -6375,7 +6375,7 @@ The problem considers the multishot ice accretion on the 3D Onera M6 swept wing 
 
 <!-- page: 245 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.70 ONERA M6 Swept Wing Geometry and Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.70%20ONERA%20M6%20Swept%20Wing%20Geometry%20and%20Mesh.jpg)
 
 Figure 1.70: ONERA M6 Swept Wing Geometry and Mesh
 
@@ -6425,7 +6425,7 @@ Project → Workspaces → Options
 
 <!-- page: 247 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p247_301.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p247_301.jpg)
 
 Use Custom Solver Launch Settings
 
@@ -6463,19 +6463,19 @@ A new simulation folder will be created in the Project View, and the oneram6-win
 
 <!-- page: 248 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p248_302.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p248_302.jpg)
 
 4. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under oneram6_icing (loaded).
 
 <!-- page: 249 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p249_303.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p249_303.jpg)
 
 **5. The mesh is now displayed in the Graphics window to the right.**
 
 <!-- page: 250 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.72 NACA0012 Clean Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.72%20NACA0012%20Clean%20Mesh%20Display.jpg)
 
 Figure 1.72: NACA0012 Clean Mesh Display
 
@@ -6483,7 +6483,7 @@ Figure 1.72: NACA0012 Clean Mesh Display
 
 **Setup**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p250_305.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p250_305.jpg)
 
 The Airflow, Particles and Ice Simulation Type should automatically be enabled within the Setup panel.
 
@@ -6537,9 +6537,9 @@ Setup → Airflow
 
 <!-- page: 252 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p252_306.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p252_306.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p252_307.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p252_307.jpg)
 
 – 4 for AoA [deg.].
 
@@ -6569,7 +6569,7 @@ where $T _ { \infty }$ refers to the ambient air static temperature, and $C _ { 
 
 <!-- page: 253 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p253_308.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p253_308.jpg)
 
 • In the Solver section:
 
@@ -6609,17 +6609,17 @@ where $T _ { \infty }$ refers to the ambient air static temperature, and $C _ { 
 
 9. Open the Fluent Workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p254_309.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p254_309.jpg)
 
 A dialog will open advising you that the Fluent Solution Workspace will appear in another window. Press OK to proceed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p254_310.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p254_310.jpg)
 
 Question
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p254_311.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p254_311.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p254_312.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p254_312.jpg)
 
 The Fluent Solution Workspace will now appear in another window. From there, advanced users can apply settings that are not available from the current workspace.
 
@@ -6631,13 +6631,13 @@ Cancel
 
 **10. Define the Viscous Model.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p254_313.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p254_313.jpg)
 
 **Setup → Models → Viscous (SST k-omega)**
 
 <!-- page: 255 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p255_314.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p255_314.jpg)
 
 • In the Model Constants section, retain the following settings:
 
@@ -6651,11 +6651,11 @@ Press OK to close this window.
 
 **11. Define the Reference Values.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p256_315.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p256_315.jpg)
 
 **Setup → Reference Values**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p256_316.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p256_316.jpg)
 
 • In the Reference Values section:
 
@@ -6663,13 +6663,13 @@ Press OK to close this window.
 
 12. Define the Report Definitions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p256_317.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p256_317.jpg)
 
 Solution → Report Definitions
 
 <!-- page: 257 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p257_318.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p257_318.jpg)
 
 • In the Report Definitions section:
 
@@ -6691,7 +6691,7 @@ Press Close to close the Report Definitions dialog.
 
 13. Modify the Absolute Criteria for convergence.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p258_319.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p258_319.jpg)
 
 Solution → Monitors → Residual
 
@@ -6709,7 +6709,7 @@ Solution → Monitors → Residual
 
 <!-- page: 259 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p259_320.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p259_320.jpg)
 
 Press OK to close this window.
 
@@ -6721,7 +6721,7 @@ Project → Workspaces → Solution
 
 **Setup → Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p259_321.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p259_321.jpg)
 
 Enable Droplets under Type in the Particles panel.
 
@@ -6729,7 +6729,7 @@ Enable Droplets under Type in the Particles panel.
 
 **Setup → Particles → Droplets**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p259_322.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p259_322.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -6755,7 +6755,7 @@ The LWC [kg/m3] field automatically updates its value based on the previous sele
 
 17. Set the Ice properties for the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p260_323.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p260_323.jpg)
 
 • In the Ice Accretion Conditions section, retain the following settings:
 
@@ -6779,7 +6779,7 @@ The LWC [kg/m3] field automatically updates its value based on the previous sele
 
 **Setup → Boundary Conditions → Inlets → pressure-far-field-4**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p261_324.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p261_324.jpg)
 
 • In the Airflow section:
 
@@ -6795,7 +6795,7 @@ From Ref. Conditions will apply the droplet conditions at the inlet of the press
 
 **Setup → Boundary Conditions → Walls → wall-5**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p262_325.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p262_325.jpg)
 
 • In the Airflow section, retain the following settings:
 
@@ -6819,7 +6819,7 @@ Beading was enabled under Setup → Ice
 
 **Setup → Boundary Conditions → pressure-outlet-8**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p263_326.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p263_326.jpg)
 
 Display
 
@@ -6839,7 +6839,7 @@ Press on Import Ref. Conditions to import the reference conditions of the case f
 
 **Solution → Airflow**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p263_327.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p263_327.jpg)
 
 • In the Time Integration section, retain the following settings:
 
@@ -6880,7 +6880,7 @@ Time Scale Factor is a case specific setting and may need to be reduced for stab
 
 • Retain all default selections under the Particles panel.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p264_328.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p264_328.jpg)
 
 **Solution → Ice**
 
@@ -6908,7 +6908,7 @@ Additional Options
 
 Global Sizing - Min/Max
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p265_329.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p265_329.jpg)
 
 Global Sizing - Growth Rate
 
@@ -6978,7 +6978,7 @@ A remesh_run.jou file is automatically created in the simulation folder. This fi
 
 **Solution**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p266_330.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p266_330.jpg)
 
 <!-- page: 267 -->
 
@@ -7010,7 +7010,7 @@ Name of the new run
 
 multishot_remeshingl
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p267_331.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p267_331.jpg)
 
 Cancel
 
@@ -7028,11 +7028,11 @@ Alternatively, you can launch the multi-shot calculation using Solution Run Mult
 
 2. You can look at the convergence history of this simulation in the Curve → Residuals window located to the right of your screen. Dataset → ##-Air, ##--Particles, ##--Ice provide a quick overview of the convergence history of all shots.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p268_332.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p268_332.jpg)
 
 If your calculation stopped during the multishot simulation, you can resume it from a specific step within a shot. Go to the Project View, right-click the shot.xx folder, and select Set Restart Shot. Next, go to Solution. Inside its Solution panel, set the Step from where you would like to resume your multi-shot simulation, Airflow, Particles, Ice, and Mesh Update. Then, click Run Multi-Shot to relaunch your calculations. Click Yes to continue the current run.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p268_333.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p268_333.jpg)
 
 Calculations will start at the beginning of the step that was selected.
 
@@ -7048,7 +7048,7 @@ Do not close Fluent Icing if you would like to further post-process the multi-sh
 
 **Project → Project View**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p269_334.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p269_334.jpg)
 
 <!-- page: 270 -->
 
@@ -7056,7 +7056,7 @@ Do not close Fluent Icing if you would like to further post-process the multi-sh
 
 3. Once all calculations are complete, you can view the final ice shape by right-clicking Ice located under shot.06 within the Project View. Select View Results With... → Viewmerical. Choose Ice cover in the View Ice dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.73 Multishot Automatic Remeshing Ice Shape.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.73%20Multishot%20Automatic%20Remeshing%20Ice%20Shape.jpg)
 
 Figure 1.73: Multishot Automatic Remeshing Ice Shape
 
@@ -7076,7 +7076,7 @@ The figure below shows the ice shape obtained with these new conservative settin
 
 <!-- page: 271 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p271_336.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p271_336.jpg)
 
 #### 1.4.2.4. Summary
 
@@ -7146,7 +7146,7 @@ You can also run the script to set up the icing simulation without launching the
 
 <!-- page: 273 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p273_337.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p273_337.jpg)
 
 **Note:**
 
@@ -7154,39 +7154,39 @@ Fluent Icing will not automatically add new projects to its Project Library that
 
 After the project is added, you will see it within the Project View:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p273_338.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p273_338.jpg)
 
 5. Verify that the results below are similar to those obtained in Multishot Glaze Ice with Automatic Remeshing Using Fluent Meshing (p. 223) by following the steps below:
 
 • Right-click multishot_remeshing under Project View and select View Convergence to view the simulation’s convergence. The figures below show the 1st shot Residuals of the airflow simulations.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.74 Residuals of 1st Shot’s Air Flow Simulation ·Left· Scr.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.74%20Residuals%20of%201st%20Shot’s%20Air%20Flow%20Simulation%20·Left·%20Scr.jpg)
 
 Figure 1.74: Residuals of 1st Shot’s Air Flow Simulation (Left: Script Run; Right: Simulation from the Multishot Icing with Automatic Remeshing on the Onera M6 Wing Tutorial)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p273_340.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p273_340.jpg)
 
 <!-- page: 274 -->
 
 • Right-click Ice under the shot.01 folder under Project View. Select View Results With... → Viewmerical, and then click Ice solution from the View Ice dialog. The following shows the ice surface solution of the 1st shot.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.75 Instant. Ice Growth of 1st Shot Surface Icing Solution.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.75%20Instant.%20Ice%20Growth%20of%201st%20Shot%20Surface%20Icing%20Solution.jpg)
 
 Figure 1.75: Instant. Ice Growth of 1st Shot Surface Icing Solution (Red: Script Run; Black: Simulation from the Multishot Icing with Automatic Remeshing on the Onera M6 Wing Tutorial)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.76 Water Film of 1st Shot Surface Icing Solution ·Red· Sc.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.76%20Water%20Film%20of%201st%20Shot%20Surface%20Icing%20Solution%20·Red·%20Sc.jpg)
 
 Figure 1.76: Water Film of 1st Shot Surface Icing Solution (Red: Script Run; Black: Simulation from the Multishot Icing with Automatic Remeshing on the Onera M6 Wing Tutorial)
 
 <!-- page: 275 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.77 Wall Temperature of 1st Shot Surface Icing Solution ·R.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.77%20Wall%20Temperature%20of%201st%20Shot%20Surface%20Icing%20Solution%20·R.jpg)
 
 Figure 1.77: Wall Temperature of 1st Shot Surface Icing Solution (Red: Script Run; Black: Simulation from the Multishot Icing with Automatic Remeshing on the Onera M6 Wing Tutorial)
 
 To view the final ice shape, right-click the Ice icon located under shot.6 in the Project View. Select View Results With... → Viewmerical. Choose New Instance from the Information window to load the ice shape in a new Viewmerical window if you didn’t close the previous one. You will then choose Ice cover in the View Ice dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p275_344.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p275_344.jpg)
 
 You can now post-process these icing results with CFD-Post. Consult the next section for more information.
 
@@ -7236,7 +7236,7 @@ The Macro Calculator can also be accessed by selecting Tools → Macro Calculato
 
 <!-- page: 277 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p277_345.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p277_345.jpg)
 
 6. The default settings inside the Macro Calculator panel will allow you to automatically output the ice shape of a first shot of the Multishot simulation. Output the ice shape at the end of the multi-shot simulation of Multishot Glaze Ice with Automatic Remeshing Using Fluent Meshing (p. 223), this corresponds to the ice shape of shot 6. Set Multi-shot # to 6.
 
@@ -7244,7 +7244,7 @@ The Macro Calculator can also be accessed by selecting Tools → Macro Calculato
 
 8. Leave the other settings unchanged. Click Calculate to execute the macro and view the ice shape in 3D Viewer.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.79 Ice View in CFD-Post, Transparent Ice Cover of the Fin.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.79%20Ice%20View%20in%20CFD-Post,%20Transparent%20Ice%20Cover%20of%20the%20Fin.jpg)
 
 Figure 1.79: Ice View in CFD-Post, Transparent Ice Cover of the Final Ice Shape
 
@@ -7272,7 +7272,7 @@ To change the style of the ice shape display, go to Display Mode and select one 
 
 14. Click Calculate to view the instantaneous ice growth over the final ice shape.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.80 Ice View in CFD-Post, Instantaneous Ice Growth over th.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.80%20Ice%20View%20in%20CFD-Post,%20Instantaneous%20Ice%20Growth%20over%20th.jpg)
 
 Figure 1.80: Ice View in CFD-Post, Instantaneous Ice Growth over the Final Ice
 
@@ -7344,13 +7344,13 @@ If CFD-Post was opened through Fluent Icing, the animation will be saved in the 
 
 24. Leave the other default settings unchanged and click Calculate to create a 2D-Plot of the 3rd shot ice shape at Z=0.5 in ChartViewer. Adjust the output window’s size. The figure below shows the cutting plane location in the 3D Viewer window and the output of the macro in ChartViewer.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.81 2D-Plot in CFD-Post, 3rd Shot Ice Shape at Z=0.5.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.81%202D-Plot%20in%20CFD-Post,%203rd%20Shot%20Ice%20Shape%20at%20Z=0.5.jpg)
 
 Figure 1.81: 2D-Plot in CFD-Post, 3rd Shot Ice Shape at Z=0.5
 
 <!-- page: 281 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p281_349.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p281_349.jpg)
 
 25. You will now create a 2D-Plot of all the ice shapes of the multishot simulation using a user-defined cutting plane and save this image in a file. First, set Multi-shot # to 1.
 
@@ -7388,13 +7388,13 @@ Figure 1.81: 2D-Plot in CFD-Post, 3rd Shot Ice Shape at Z=0.5
 
 31. Leave the other default settings unchanged and click Calculate to create a 2D-Plot of all the ice shapes at a user-defined cutting plane in ChartViewer. A message will appear to notify the user of the location where the figure is saved. Adjust the output window’s size. The figure below shows the cutting plane location in the 3D Viewer window and the output of the macro in ChartViewer.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.82 2D-Plot in CFD-Post, Multishot Ice Shapes at a User-De.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.82%202D-Plot%20in%20CFD-Post,%20Multishot%20Ice%20Shapes%20at%20a%20User-De.jpg)
 
 Figure 1.82: 2D-Plot in CFD-Post, Multishot Ice Shapes at a User-Defined Cutting Plane
 
 <!-- page: 283 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p283_351.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p283_351.jpg)
 
 ### 1.5. Anti-Icing CHT Using Fluent Icing Tutorial
 
@@ -7454,7 +7454,7 @@ As an input to Fluent Icing CHT, an intrinsic Fluent CHT setup in dry air condit
 
 <!-- page: 285 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p285_352.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p285_352.jpg)
 
 #### 1.5.3. Setup and Solution
 
@@ -7488,7 +7488,7 @@ To prepare for running this tutorial:
 
 1. Load the external flow case file.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p285_353.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p285_353.jpg)
 
 File → Read → Case...
 
@@ -7500,13 +7500,13 @@ Select FLUENT-piccolo-ext.cas.h5 as the Case File within the Select File dialog 
 
 Domain → Zones → Append → Append Case File...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p286_354.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p286_354.jpg)
 
 A Warning dialog will appear regarding zone id changes due to the case file being appended. Click OK to close this dialog.
 
 **Warning**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p286_355.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p286_355.jpg)
 
 Some zone ids have changed. Check the case setup to ensure the settings are correct before proceeding with the calculation.
 
@@ -7516,7 +7516,7 @@ Next, append the solid case file FLUENT-piccolo-solid.cas.h5. Fluid, solid cell 
 
 <!-- page: 287 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p287_356.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p287_356.jpg)
 
 **Note:**
 
@@ -7538,11 +7538,11 @@ Select all fluid-solid interface boundaries from the Wall list of Boundary Zones
 
 • intf:03:cht-3-solid::cht-3-int - Second interface between internal fluid and solid.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p288_357.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p288_357.jpg)
 
 <!-- page: 289 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p289_358.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p289_358.jpg)
 
 The Console displays the percentage of matching area from both sides of the mesh interface. A decent mesh interface pair will show an exact or almost 100% area percentage.
 
@@ -7558,7 +7558,7 @@ Physics → Reference Values
 
 <!-- page: 290 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p290_359.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p290_359.jpg)
 
 • In the Reference Values section, retain the following settings:
 
@@ -7594,7 +7594,7 @@ Physics → Reference Values
 
 Solution Methods
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p291_360.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p291_360.jpg)
 
 Pressure-Velocity Coupling
 
@@ -7666,7 +7666,7 @@ Solution → Report Definitions New → Flux Report → Total Heat Transfer Rate
 
 <!-- page: 293 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p293_361.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p293_361.jpg)
 
 • In the Flux Report Definition dialog, retain the following settings:
 
@@ -7684,7 +7684,7 @@ Retain all other default values and settings and press OK.
 
 **7. Initialize the solution.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p294_362.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p294_362.jpg)
 
 **Solution → Initialization → Hybrid Initialization**
 
@@ -7698,7 +7698,7 @@ Standard Initialization
 
 More Settings...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p294_363.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p294_363.jpg)
 
 Initialize
 
@@ -7708,13 +7708,13 @@ Initialize
 
 8. Set your Run Parameters.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p294_364.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p294_364.jpg)
 
 Solution → Run Calculation
 
 <!-- page: 295 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p295_365.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p295_365.jpg)
 
 Options
 
@@ -7744,7 +7744,7 @@ Time Scale Factor can remain at 1 for the fastest rate of convergence but may ne
 
 Launch the run by clicking Calculate.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p296_366.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p296_366.jpg)
 
 **Important:**
 
@@ -7770,7 +7770,7 @@ After validating results calculated in Fluent, the .cas/.dat files can both be i
 
 <!-- page: 297 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p297_367.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p297_367.jpg)
 
 Alternatively, Fluent Icing can be opened using the icing (on Linux) or icing.bat (on Windows) file inside the fluent/bin/ folder.
 
@@ -7818,21 +7818,21 @@ Cancel
 
 A new simulation folder will be created in the Project View, and the piccolo-dryair.cas.h5 file will be imported.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p298_368.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p298_368.jpg)
 
 9. After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under piccolo-wet-air-cht (loaded).
 
 <!-- page: 299 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p299_369.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p299_369.jpg)
 
 10. The mesh is now displayed in the Graphics window to the right.
 
 <!-- page: 300 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p300_370.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p300_370.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.84 Piccolo CHT Mesh Display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.84%20Piccolo%20CHT%20Mesh%20Display.jpg)
 
 Figure 1.84: Piccolo CHT Mesh Display
 
@@ -7900,7 +7900,7 @@ Particle impingement and water film calculations are computed on the external do
 
 • Click Load Domain to load the icing domain into the icing solver. Save your case.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p301_372.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p301_372.jpg)
 
 Project → Simulation → Save Case
 
@@ -7914,7 +7914,7 @@ good idea to save the case after choosing an icing domain so that this informati
 
 12. Set the Airflow properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p302_373.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p302_373.jpg)
 
 **Setup → Airflow**
 
@@ -7966,7 +7966,7 @@ good idea to save the case after choosing an icing domain so that this informati
 
 **Setup → Fluent**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p303_374.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p303_374.jpg)
 
 • In the Solver section, retain the following setting:
 
@@ -7992,7 +7992,7 @@ good idea to save the case after choosing an icing domain so that this informati
 
 <!-- page: 304 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p304_375.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p304_375.jpg)
 
 Setup → Particles
 
@@ -8010,13 +8010,13 @@ It is highly recommended to enable vapor for more accurate computation of local 
 
 **15. Set the Droplets properties of the simulation.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p304_376.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p304_376.jpg)
 
 Setup → Particles → Droplets
 
 <!-- page: 305 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p305_377.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p305_377.jpg)
 
 • In the Droplet Conditions section, retain the following settings:
 
@@ -8040,13 +8040,13 @@ Setup → Particles → Droplets
 
 16. Set the Vapor properties of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p305_378.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p305_378.jpg)
 
 Setup → Particles → Vapor
 
 Relative Humidity [%]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p305_379.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p305_379.jpg)
 
 Relative Humidity
 
@@ -8072,7 +8072,7 @@ Turbulent Schmidt Number
 
 **Setup → Ice**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p306_380.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p306_380.jpg)
 
 • In the Ice Accretion Conditions section, retain the following settings:
 
@@ -8098,7 +8098,7 @@ Turbulent Schmidt Number
 
 **18. Set the Boundary Conditions of the simulation.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p307_381.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p307_381.jpg)
 
 **Setup → Boundary Conditions → Inlets**
 
@@ -8110,7 +8110,7 @@ The inlet boundary conditions are the same as the initial conditions. Therefore,
 
 **Solution → Particles**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p307_382.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p307_382.jpg)
 
 Calculate
 
@@ -8150,7 +8150,7 @@ Reset
 
 Solution → Ice
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p308_383.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p308_383.jpg)
 
 – In the Time section, retain the following setting:
 
@@ -8158,7 +8158,7 @@ Solution → Ice
 
 <!-- page: 309 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p309_384.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p309_384.jpg)
 
 **→ Enable Automatic Time Step.**
 
@@ -8172,7 +8172,7 @@ The icing total time entered here is not the anti-icing CHT simulation total tim
 
 A New run window will appear. Set the Name of the new run to droplets-vapor.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p309_385.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p309_385.jpg)
 
 Once droplets-vapor is complete, follow the steps below.
 
@@ -8180,13 +8180,13 @@ Once droplets-vapor is complete, follow the steps below.
 
 A New run window will appear. Set the Name of the new run to ice.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p309_386.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p309_386.jpg)
 
 Once ice is complete, follow the steps below.
 
 <!-- page: 310 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p310_387.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p310_387.jpg)
 
 **Solution → CHT**
 
@@ -8242,9 +8242,9 @@ Once the computation is complete, the solution files will be written inside the 
 
 <!-- page: 311 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p311_388.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p311_388.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p311_389.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p311_389.jpg)
 
 **• piccolo-wet-air-cht**
 
@@ -8258,7 +8258,7 @@ Once the computation is complete, the solution files will be written inside the 
 
 1. Verify droplet and vapor solutions within Viewmerical
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.85 Liquid Water Content and Vapor Pressure.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.85%20Liquid%20Water%20Content%20and%20Vapor%20Pressure.jpg)
 
 Figure 1.85: Liquid Water Content and Vapor Pressure
 
@@ -8270,7 +8270,7 @@ When prompted, click Ice solution to view the ice solution on the walls.
 
 View Ice
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p311_391.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p311_391.jpg)
 
 Select the view type
 
@@ -8282,7 +8282,7 @@ Cancel
 
 <!-- page: 312 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.86 CH.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.86%20CH.jpg)
 
 Figure 1.86: CH
 
@@ -8290,25 +8290,25 @@ Figure 1.86: CH
 
 <!-- page: 313 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.87 CHT Convergence and Monitor Plots.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.87%20CHT%20Convergence%20and%20Monitor%20Plots.jpg)
 
 Figure 1.87: CHT Convergence and Monitor Plots
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p313_394.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p313_394.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p313_395.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p313_395.jpg)
 
 4. View the final ice solution.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p313_396.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p313_396.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图1.88 Final ice Solution.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图1.88%20Final%20ice%20Solution.jpg)
 
 Figure 1.88: Final ice Solution
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p313_398.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p313_398.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p313_399.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p313_399.jpg)
 
 <!-- page: 314 -->
 
@@ -8354,11 +8354,11 @@ The oneram6-wing.msh.h5 file contains a grid of an ONERA-M6 swept wing that is a
 
 far-field zone, and can optionally include a connected pressure-outlet zone. Refer Freestream or WindTunnel Domain Type Requirements for more information.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.2 Boundary Surface Mesh of the ONERA M6 Domain.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.2%20Boundary%20Surface%20Mesh%20of%20the%20ONERA%20M6%20Domain.jpg)
 
 Figure 2.2: Boundary Surface Mesh of the ONERA M6 Domain
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p316_401.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p316_401.jpg)
 
 #### 2.1.1.2. Launching Fluent Aero and setting up the simulation
 
@@ -8370,13 +8370,13 @@ Alternatively, Fluent Aero can be opened using the aero (on Linux) or aero.bat (
 
 <!-- page: 317 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p317_402.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p317_402.jpg)
 
 3. In the Project ribbon panel, select Project → New… and enter Fluent_Aero_Tutorial_01 to create a new project folder.
 
 4. In the Project ribbon, select Simulation → New Aero Workflow, and browse to and select the oneram6-wing.msh.h5 file. A New Simulation window will appear. Enter the Name of the New Simulation as oneram6-aoa-exploration, and check Load in Solver. Click OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p317_403.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p317_403.jpg)
 
 The case file will open and a background solver session will load. A new simulation folder will be created in your project folder. Fluent Aero will convert the .msh.h5 grid file to a .cas.h5 format case file and the latter will be imported in the simulation folder as oneram6- wing.cas.h5.
 
@@ -8384,7 +8384,7 @@ After the .cas.h5 file has been successfully loaded, a new Outline View tree app
 
 <!-- page: 318 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p318_404.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p318_404.jpg)
 
 While importing, Fluent Aero will search for and find the pressure-far-field zone that defines the external boundary of the domain. If present, this will cause Fluent Aero to determine that this case is using a Freestream domain type, and the following message will be reported in the Console.
 
@@ -8424,11 +8424,11 @@ Alternatively, the reference area can be computed by enabling the Compute Projec
 
 <!-- page: 320 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p320_405.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p320_405.jpg)
 
 6. In the Setup tree, go to Airflow Physics. A Properties – Airflow Physics window appears below the Outline View window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p320_406.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p320_406.jpg)
 
 • In the Solver section:
 
@@ -8452,7 +8452,7 @@ Alternatively, the reference area can be computed by enabling the Compute Projec
 
 7. In the Setup tree, go to Simulation Conditions. In the Properties – Simulation Conditions window, go to Flight Conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p321_407.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p321_407.jpg)
 
 • In the Flow Speed section,
 
@@ -8542,11 +8542,11 @@ Figure 2.3: Initial Input:Design Points Table
 
 <!-- page: 324 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p324_408.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p324_408.jpg)
 
 10. Under Solve, keep the default number of Iterations of 1000. Keep both Convergence Settings and Convergence Criteria as Default.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p324_409.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p324_409.jpg)
 
 11. Click the Update button at the bottom of the Properties - Solve panel.
 
@@ -8562,7 +8562,7 @@ Moreover, in the Project View, a Results folder will be created after the calcul
 
 the continuity, x-, y-, z-velocity, energy, and turbulence residuals for the first design point. You can left-click a residual curve to show the iteration number and the corresponding residual value. Here, the residual y-velocity at iteration 1000 is shown and equals to 5.90306e-8. The calculation has ended after reaching the maximum number of iterations.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.4 Convergence of Residuals for Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.4%20Convergence%20of%20Residuals%20for%20Design%20Point%201.jpg)
 
 Figure 2.4: Convergence of Residuals for Design Point 1
 
@@ -8574,7 +8574,7 @@ In the Convergence window, set Curve to drag-coefficient. The evolution of the d
 
 <!-- page: 326 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.5 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.5%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.5: Convergence History of the Drag Coefficient for Design Point 1
 
@@ -8601,7 +8601,7 @@ Figure 2.6: Input:Design Points Table after Calculation
 
 1. A Results node will be displayed in the Outline View tree after the simulation starts. The Results node contains a Simulation and a Design Point sub-components.This allows you to quickly post-process design point solutions, by obtaining aerodynamic coefficient plots, creating contour plots of solution fields, comparing solution fields to experimental data, and more.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p327_412.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p327_412.jpg)
 
 2. Go to the Simulation node. This node provides a comprehensive view of aerodynamic coefficients across all design points. The first element in the Simulation node is Tables. In the current tutorial, 4 different Tables will be created automatically in the Graphics window area when the calculation is complete.
 
@@ -8679,11 +8679,11 @@ Figure 2.10: Results Table of Final Residuals
 
 <!-- page: 330 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.11 Convergence History of the Lift Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.11%20Convergence%20History%20of%20the%20Lift%20Coefficient%20for%20Design.jpg)
 
 Figure 2.11: Convergence History of the Lift Coefficient for Design Point 7
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.12 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.12%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.12: Convergence History of the Drag Coefficient for Design Point 7
 
@@ -8693,7 +8693,7 @@ Figure 2.12: Convergence History of the Drag Coefficient for Design Point 7
 
 An X- Y plot of lift coefficient (Cl) vs. design point (DP) will appear in the Graphics window. The drag and moment coefficients can be shown by selecting Cd and Cm-r/y/p from the Curve selection drop-down list.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.13 Lift Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.13%20Lift%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.13: Lift Coefficient vs. Design Point
 
@@ -8703,11 +8703,11 @@ Figure 2.13: Lift Coefficient vs. Design Point
 
 <!-- page: 332 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.14 Drag Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.14%20Drag%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.14: Drag Coefficient vs. Design Point
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.15 Pitching Moment Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.15%20Pitching%20Moment%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.15: Pitching Moment Coefficient vs. Design Point
 
@@ -8715,7 +8715,7 @@ Figure 2.15: Pitching Moment Coefficient vs. Design Point
 
 Click the Plot Drag Polar button. An X-Y plot of Lift Coefficient (Cl) vs. Drag Coefficient (Cd) will appear in the Graphics window. Alternatively, you can simply change Dataset to Drag Polar from the Graphics window to show the drag polar plot.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.16 Lift Coefficient vs. Drag Coefficient.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.16%20Lift%20Coefficient%20vs.%20Drag%20Coefficient.jpg)
 
 Figure 2.16: Lift Coefficient vs. Drag Coefficient
 
@@ -8737,7 +8737,7 @@ Figure 2.17: Option to Modify Plot Settings
 
 <!-- page: 334 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.18 Lift Coefficient vs Angle of Attack.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.18%20Lift%20Coefficient%20vs%20Angle%20of%20Attack.jpg)
 
 Figure 2.18: Lift Coefficient vs Angle of Attack
 
@@ -8749,13 +8749,13 @@ The reference file should contain row data separated by commas. The first line c
 
 <!-- page: 335 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.19 Comparing a Reference Dataset to the Lift Coefficient.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.19%20Comparing%20a%20Reference%20Dataset%20to%20the%20Lift%20Coefficient.jpg)
 
 Figure 2.19: Comparing a Reference Dataset to the Lift Coefficient Curve
 
 7. You will now go to the Design Point (DP-# Loaded) section. This section is used to visualize graphics results such as contours, vectors, pathlines, XY plots and scenes for a specific design point in the graphics window. After creating these graphics objects, you can easily replicate them for the remaining design points with a single click. From the Properties – Design Point (DP-# Loaded) panel,
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p335_421.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p335_421.jpg)
 
 • Set Design Point to Load to 4
 
@@ -8771,7 +8771,7 @@ Results → Design Point → Surfaces → New → Line
 
 A line type object line-1 appears under Surfaces.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p336_422.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p336_422.jpg)
 
 Set the following settings for line-1 in the Properties – line-1 panel.
 
@@ -8829,9 +8829,9 @@ Results → Design Point → Surfaces → Create Multiple Planes
 
 <!-- page: 338 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p338_423.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p338_423.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p338_424.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p338_424.jpg)
 
 In the Create Multiple Planes dialog box:
 
@@ -8857,11 +8857,11 @@ When you're finished, click Create. Two planes now appear under Surfaces. The fi
 
 <!-- page: 339 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p339_425.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p339_425.jpg)
 
 10. Select Contours under Graphics. There are two methods to create a contour. One way is to right-click on Contours, select New… and then specify the contour properties. Alternatively, you can predefine the properties from the Properties - Contours panel before creating the contour:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p339_426.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p339_426.jpg)
 
 Results → Design Point → Graphics → Contours
 
@@ -8889,7 +8889,7 @@ Results → Design Point → Graphics → Contours
 
 • Click Plot to create and display the contour in the Graphics window. A contour-1 node now appears under Contours.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p340_427.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p340_427.jpg)
 
 Contours
 
@@ -8899,7 +8899,7 @@ contour-1
 
 <!-- page: 341 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p341_428.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p341_428.jpg)
 
 **– Change Name to mach-z005.**
 
@@ -8909,13 +8909,13 @@ Go to the Graphics window and adjust the perspective view and position of the co
 
 <!-- page: 342 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p342_429.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p342_429.jpg)
 
 You can further adjust the remaining contour settings for mach-z005 in the properties panel. In the current example, we will keep the remaining settings on the properties panel.
 
 • Click Display to update the contour in the Graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p342_430.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p342_430.jpg)
 
 **Note:**
 
@@ -9108,11 +9108,11 @@ Enable Save Image option to save the current contour image when executing the Sa
 
 <!-- page: 346 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p346_431.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p346_431.jpg)
 
 13. Create a vector plot.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p346_432.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p346_432.jpg)
 
 Results → Design Point → Graphics → Vectors New... $\bigcup ^ { \frac { 1 } { 2 } }$
 
@@ -9238,7 +9238,7 @@ Delete
 
 • Click Display.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p348_433.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p348_433.jpg)
 
 14. Create a pathline object to show the flow near the wing tip.
 
@@ -9392,7 +9392,7 @@ Delete
 
 <!-- page: 351 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p351_434.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p351_434.jpg)
 
 15. Create a pathline object to show the wall shear stress lines.
 
@@ -9400,7 +9400,7 @@ Results → Design Point → Graphics → Pathlines New...
 
 <!-- page: 352 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p352_435.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p352_435.jpg)
 
 Save Image...
 
@@ -9444,11 +9444,11 @@ Right click on pathlines-wall-shear from the Outline View and select the Save Vi
 
 <!-- page: 354 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p354_436.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p354_436.jpg)
 
 16. Click Design Point (DP-4 Loaded) → Plots in the Outline View. The Plots options can be used to quickly display simple 2D plots of selected design points and solution variables. The Properties - Plots window will be displayed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p354_437.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p354_437.jpg)
 
 Plot Ref. Data
 
@@ -9468,25 +9468,25 @@ The pressure coefficient on the walls of DP-4 at Z=0.25m will be plotted in the 
 
 A Plot Options panel will appear after clicking the Plot button. You can use this panel to customize plot settings for both axes. Press Plot to apply these settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p355_438.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p355_438.jpg)
 
 A .csv file will be saved in the Results folder after clicking the Plot button, which is visible within the DP-4/Data folder in the Project View.
 
 <!-- page: 356 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.20 Distribution of the Wall Pressure Coefficient at Z=0.2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.20%20Distribution%20of%20the%20Wall%20Pressure%20Coefficient%20at%20Z=0.2.jpg)
 
 Figure 2.20: Distribution of the Wall Pressure Coefficient at Z=0.25m for DP-4
 
 Click the Plot Ref. Data button to load and plot a reference dataset in the current plot. In the dialog window that appears, browse to the reference file ref-onera-wing-Cp-7.5degsection-0.25m.csv in the reference_data folder, and click OK. You can use the Save Plot button to export the current plot to a .png file on disk. The reference data will be imported in the DP-4/Data folder in the Project View.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.21 Load a Reference Data to the Pressure Coefficient Plot.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.21%20Load%20a%20Reference%20Data%20to%20the%20Pressure%20Coefficient%20Plot.jpg)
 
 Figure 2.21: Load a Reference Data to the Pressure Coefficient Plot of DP-4 at Z=0.25m
 
 <!-- page: 357 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.22 Data Folder in the Project View After Creating a Cut P.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.22%20Data%20Folder%20in%20the%20Project%20View%20After%20Creating%20a%20Cut%20P.jpg)
 
 Figure 2.22: Data Folder in the Project View After Creating a Cut Plot and Plotting Reference Results
 
@@ -9494,13 +9494,13 @@ Figure 2.22: Data Folder in the Project View After Creating a Cut Plot and Plott
 
 Results → Design Point → Scene New...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p357_442.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p357_442.jpg)
 
 **• Open the Scene dialog box by pressing inside the Graphics Objects field. From the dialog box,**
 
 <!-- page: 358 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p358_443.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p358_443.jpg)
 
 – Enable Contour:mach-z005, Contour:mach-z055, Contour:wall-shear-stress and Pathlines:pathlines-wing-tip
 
@@ -9510,7 +9510,7 @@ Results → Design Point → Scene New...
 
 • Click Display and adjust the colormap positions and the view of your result figure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p358_444.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p358_444.jpg)
 
 • Right click on scene-1 from the Outline View and select the Save View command. The view will be saved as aero-view-scene-1 under View.
 
@@ -9520,17 +9520,17 @@ Results → Design Point → Scene New...
 
 • Navigate to the properties panel of the graphics objects that you want to save the image and activate the Save Image flag. You will check the Save Image option for pathlines-wallshear among other results that you want to save.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p359_445.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p359_445.jpg)
 
 • You can also click on the Save Image... button from the properties panel of a graphics object and customize the settings for saving your image. Click Apply to save these settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p359_446.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p359_446.jpg)
 
 To save all graphics objects with the Save Image flag enabled for DP-4, click Save Current DP Images from the Properties – Design Point (DP-4 Loaded) panel. Fluent Aero will iterate over all the graphics objects with the Save Image flag activated and save the images in the Results folder.
 
 <!-- page: 360 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p360_447.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p360_447.jpg)
 
 • To display the graphics objects for a different design point, change Design Point To Load to that design point and click Load Design Point. You can also load the results from the Project View by right-clicking on the solution file of the design point of interest and then selecting Load.
 
@@ -9548,7 +9548,7 @@ New Animation from Files...
 
 <!-- page: 361 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p361_448.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p361_448.jpg)
 
 Navigate to the Results folder of the current simulation and select all the pathlineswall-shear*.png files. The order in which you select the images determines the order in which they appear in the animation.
 
@@ -9576,7 +9576,7 @@ Navigate to the Results folder of the current simulation and select all the path
 
 – Click Apply to create and save the animation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p362_449.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p362_449.jpg)
 
 20. It is also possible to post-process Fluent Aero simulation results using an external post processing tool such as CFD-Post and EnSight. By right-clicking a .dat.h5 file in the Project View, a View Results With... menu appears with several post-processing options such as CFD-Post – Fluent Solution and EnSight – Fluent Solution.
 
@@ -9600,7 +9600,7 @@ cut.0004.Z_0.2500_X_PressureCoe...
 
 ref-onera-wing-Cp-7.5deg-sectio...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p362_450.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p362_450.jpg)
 
 Solution
 
@@ -9638,13 +9638,13 @@ Properties
 
 <!-- page: 363 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.23 Solution of Design Point 4 in CFD-Post.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.23%20Solution%20of%20Design%20Point%204%20in%20CFD-Post.jpg)
 
 Figure 2.23: Solution of Design Point 4 in CFD-Post
 
 21. After completing the post-processing of the current simulation, right-click oneram6_aoa_exploration from the Outline View and then select Close Solver. An information panel will appear to ask you if you want to save the case file or not. Click Yes to save the case file.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p363_452.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p363_452.jpg)
 
 If you would like to create a new simulation, select Simulation → New Aero Workflow from the Project ribbon. Browse and select a file to create a new simulation.
 
@@ -9678,7 +9678,7 @@ For this tutorial, we will again use the oneram6-wing.msh.h5 file from the fluen
 
 1. Extract the oneram6-wing.msh.h5 file for this tutorial.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p364_453.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p364_453.jpg)
 
 2. Launch Fluent 2024 R2 on your computer. On the Fluent Launcher panel, set the Capacity Level to Enterprise. Then select Aero. Set the number of Solver Processes to 4-8. Click Start.
 
@@ -9718,7 +9718,7 @@ Define the orientation of the geometry within the computational domain, which wi
 
 <!-- page: 366 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p366_454.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p366_454.jpg)
 
 • In the Models section:
 
@@ -9800,7 +9800,7 @@ In the following steps, we will use a tex editor to manually edit the python jou
 
 1. Open the wing-simulation-journal.py that was recorded in a text editor, and view it’s contents. Take note that all of the operations performed in the above steps have been recorded to this journal.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p368_455.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p368_455.jpg)
 
 2. Our next objective will be to modify this journal with additional settings. Modify this file in the following ways.
 
@@ -9840,7 +9840,7 @@ csim().AeroWorkflow.Solution.Solve.Iterations.set_state(1000)
 
 **4. After the above modifications, our script looks like this:**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p369_456.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p369_456.jpg)
 
 <!-- page: 370 -->
 
@@ -9930,7 +9930,7 @@ This tutorial also includes a demonstration case (Part III – Modeling the Flow
 
 <!-- page: 373 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.24 Re-entry Capsule Problem Specification.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.24%20Re-entry%20Capsule%20Problem%20Specification.jpg)
 
 Figure 2.24: Re-entry Capsule Problem Specification
 
@@ -9948,7 +9948,7 @@ Unzip fluent_aero_tutorial.zip to your working directory.
 
 <!-- page: 374 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.25 View of the Mesh around the Capsule.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.25%20View%20of%20the%20Mesh%20around%20the%20Capsule.jpg)
 
 Figure 2.25: View of the Mesh around the Capsule
 
@@ -9958,7 +9958,7 @@ In the Fluent Aero workspace, go to the Project ribbon. Click Workspaces → Opt
 
 Workspaces
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p374_459.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p374_459.jpg)
 
 Options
 
@@ -9976,7 +9976,7 @@ Show Solution Workspace on Launch Enable Solution Workspace Graphics
 
 After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under Capsule_Custom_Exploration (loaded).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p375_460.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p375_460.jpg)
 
 While importing, Fluent Aero will search for and find the pressure-far-field zone that defines the external boundary of the domain. Its presence will cause Fluent Aero to determine that this case is using a Freestream Domain Type, and the following message will be reported in the Console.
 
@@ -10073,7 +10073,7 @@ The Two-Temperature model is used to improve the accuracy of hypersonic flow sim
 
 Set the Mass Fractions by clicking the Edit… button located on the right-hand side of the mass fractions display box to the species fractions shown below.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p378_461.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p378_461.jpg)
 
 8. In the Setup tree, select Simulation Conditions. In the Properties – Simulation Conditions window.
 
@@ -10163,7 +10163,7 @@ Fill the remainder of the table by importing the data from a .csv file. Right-cl
 
 <!-- page: 381 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p381_462.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p381_462.jpg)
 
 Navigate to and load the Capsule_Input_3_Design_Points.csv from the FLUENT_AERO_TU-TORIALS folder and the remainder of the Input:Design Points Table will be filled.
 
@@ -10194,7 +10194,7 @@ Use Custom Output Parameters
 
 A selection panel will appear which contains a list of pre-defined custom-output variables. Select dragPress (pressure induced drag force), and dragVisc (wall shear stress induced drag force) and click Update. Fluent Aero will create the selected variables in the solver and the results of these output parameters will be shown in a table at the end of the calculation. Refer to Fluent Aero for more details about the functionality of the custom input/output parameters.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.27 Select Custom Outputs.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.27%20Select%20Custom%20Outputs.jpg)
 
 Figure 2.27: Select Custom Outputs
 
@@ -10202,11 +10202,11 @@ Figure 2.27: Select Custom Outputs
 
 <!-- page: 383 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p383_464.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p383_464.jpg)
 
 11. In the Outline View, go to Solution → Files. This step allows you to control the output files written per design point. Keep the default options.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p383_465.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p383_465.jpg)
 
 12. Under Solve, set the number of Iterations to 1500. Keep both Convergence Settings and Convergence Criteria as Default.
 
@@ -10214,13 +10214,13 @@ Figure 2.27: Select Custom Outputs
 
 <!-- page: 384 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.28 Convergence of the Residuals for Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.28%20Convergence%20of%20the%20Residuals%20for%20Design%20Point%201.jpg)
 
 Figure 2.28: Convergence of the Residuals for Design Point 1
 
 In the Convergence window, set Dataset to DP-1 and Curve to drag-coefficient. The evolution of the drag coefficient for DP-1 will be displayed. You can query the value of the drag coefficient by left-clicking the curve.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.29 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.29%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.29: Convergence History of the Drag Coefficient for Design Point 1
 
@@ -10228,7 +10228,7 @@ Figure 2.29: Convergence History of the Drag Coefficient for Design Point 1
 
 In the Convergence window, set Dataset to DP-1 and Curve to Mixture Species. The residuals of species mass fractions for DP-1 will be displayed. You can query the value of a specific species by left-clicking the curve.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.30 Convergence of Species Mass Fractions for Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.30%20Convergence%20of%20Species%20Mass%20Fractions%20for%20Design%20Point.jpg)
 
 Figure 2.30: Convergence of Species Mass Fractions for Design Point 1
 
@@ -10249,7 +10249,7 @@ Figure 2.31: Input:Design Points Table after Calculation
 
 <!-- page: 386 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p386_469.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p386_469.jpg)
 
 16. Go to the Simulation node which provides a comprehensive view of aerodynamic coefficients across all design points. The first element in the Simulation node is Tables. In the current tutorial, five different Tables will be automatically created in the Graphics window area once the calculation is completed.
 
@@ -10278,7 +10278,7 @@ Figure 2.32: Summary Table of the Flight Conditions and Convergence Information
 
 When the Default option is selected from the Display Aero Forces dropdown list in the Properties - Tables panel, Table:Coefficients contains the lift, drag, and moment coefficients. Moments are typically calculated in the Body-Fixed Axes, therefore, body-fixed axes moments, in addition to the lift and drag coefficients, which are Wind-Fixed Axes coefficients, have been added to the default table. The body-fixed coefficients have been distinguished from the wind-fixed axes coefficients by the use of gray color. The final three columns show convergence data for the lift and drag coefficients, as well as the maximum convergence of the three moment coefficients.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p387_470.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p387_470.jpg)
 
 Figure 2.33: Results Table of the Aerodynamic Coefficients When Default Is Selected
 
@@ -10358,7 +10358,7 @@ Figure 2.39: Results Table of Custom Outputs
 
 17. Click Graphs in the Outline View to show the plots of the aerodynamic coefficients defined in Fluent Aero. At the bottom of the Properties - Graphs window, click Plot Coefficients. An X-Y plot of lift coefficient (Cl) vs. design point (DP) will appear in the Graphics window. The drag and moment coefficients can be shown by selecting Cd and Cm-y/p/r from the Curve selection drop-down list.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.40 Lift Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.40%20Lift%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.40: Lift Coefficient vs. Design Point
 
@@ -10366,13 +10366,13 @@ Figure 2.40: Lift Coefficient vs. Design Point
 
 18. You will now go to the Design Point (DP-# Loaded) section and visualize graphics results such as contours for a specific design point in the graphics window. After creating these graphics objects, you can easily re-use them for remaining design points. You will first analyze the graphics results for design point 3. From the Properties – Design Point (DP-# Loaded) panel,
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p390_472.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p390_472.jpg)
 
 • Click Load Design Point command to load the solution file of design point 3.
 
 19. Select Contours under Graphics. There are two methods to create a contour. One way is to rightclick on Contours, select New… and then specify the contour properties. Alternatively, you can predefine the properties from the Properties - Contours panel before creating the contour:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p390_473.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p390_473.jpg)
 
 • Set Surfaces to Walls.
 
@@ -10394,7 +10394,7 @@ Figure 2.40: Lift Coefficient vs. Design Point
 
 • Click Plot to create and display the contour in the Graphics window. A contour-1 node now appears under Contours.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p391_474.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p391_474.jpg)
 
 contour-1
 
@@ -10421,7 +10421,7 @@ To change graphics display settings, you can go to File → Preferences → Grap
 
 <!-- page: 392 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.41 Wall Heat Flux Contour of DP-03.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.41%20Wall%20Heat%20Flux%20Contour%20of%20DP-03.jpg)
 
 Figure 2.41: Wall Heat Flux Contour of DP-03
 
@@ -10555,7 +10555,7 @@ Delete
 
 • Click Display.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.42 Wall Static Pressure Contour of DP-03.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.42%20Wall%20Static%20Pressure%20Contour%20of%20DP-03.jpg)
 
 Figure 2.42: Wall Static Pressure Contour of DP-03
 
@@ -10565,7 +10565,7 @@ In this solution, notice the high pressure region around the stagnation point lo
 
 <!-- page: 395 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.43 Mach Number Cutting Plane Contour Plot.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.43%20Mach%20Number%20Cutting%20Plane%20Contour%20Plot.jpg)
 
 Figure 2.43: Mach Number Cutting Plane Contour Plot
 
@@ -10587,7 +10587,7 @@ From the Plot Options panel, set the Pattern in Curve Settings to points-square.
 
 <!-- page: 396 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.44 Distribution of the Wall Pressure Coefficient at Z = 0.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.44%20Distribution%20of%20the%20Wall%20Pressure%20Coefficient%20at%20Z%20=%200.jpg)
 
 Figure 2.44: Distribution of the Wall Pressure Coefficient at Z = 0.1m for DP-3
 
@@ -10595,17 +10595,17 @@ Figure 2.44: Distribution of the Wall Pressure Coefficient at Z = 0.1m for DP-3
 
 • Navigate to the properties panel of the graphics objects that you want to save the image and activate the Save Image flag.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p396_479.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p396_479.jpg)
 
 • You can also click on the Save Image... button from the properties panel and customize the settings for saving your image. Click Apply to save these settings.
 
 <!-- page: 397 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p397_480.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p397_480.jpg)
 
 To save all graphics objects with the Save Image flag enabled for DP-3, click Save Current DP Images from the Properties – Design Point (DP-3 Loaded) panel. Fluent Aero will iterate over all the graphics objects with the Save Image flag activated and save the images in the Results folder.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p397_481.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p397_481.jpg)
 
 • To display the graphics objects for a different design point, change Design Point To Load to that design point and click Load Design Point.
 
@@ -10633,7 +10633,7 @@ To save all graphics objects with the Save Image flag enabled for DP-3, click Sa
 
 • The status of all the design points will be set to Continue To Update.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p398_482.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p398_482.jpg)
 
 In the Outline View, under Solution → Solve, set the Iterations to 250 and click Update.
 
@@ -10650,9 +10650,9 @@ Other commands available in the Design Points ribbon can be useful to manage you
 
 <!-- page: 399 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p399_483.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p399_483.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.45 Convergence of Residuals for Design Point 1 Using Cont.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.45%20Convergence%20of%20Residuals%20for%20Design%20Point%201%20Using%20Cont.jpg)
 
 Figure 2.45: Convergence of Residuals for Design Point 1 Using Continue to Update
 
@@ -10774,13 +10774,13 @@ Set the Convergence Criteria to Custom. This will reveal the convergence cutoff 
 
 – Right-click Solve from the Outline View and select the Show Default Settings command.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p402_485.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p402_485.jpg)
 
 – From the Show Default Settings panel, change Flow Range to Hypersonic and press Apply. This will show the Convergence Settings set as Default that have been previously applied in the first part of this tutorial inside the Properties - Solve panel.
 
 <!-- page: 403 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p403_486.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p403_486.jpg)
 
 – Increase the Initial Courant Number from 1 to 4.
 
@@ -10847,13 +10847,13 @@ The Two Temperature model is used to improve accuracy of hypersonic flow simulat
 
 – Set Mass Fractions to [0, 0.233, 0, 0, 0, 0, 0, 0, 0, 0, 0.767] by clicking the Edit… button located on the right-hand side of the mass fractions display box. Set the species fractions within the panel that appears.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p405_487.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p405_487.jpg)
 
 5. In the Setup tree, select Simulation Conditions. A Properties – Simulation Conditions window appears below the Outline View window.
 
 <!-- page: 406 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p406_488.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p406_488.jpg)
 
 Enter the Mach Number and Altitude [m] cells from DP-1 and DP-2 into the table, as shown in Figure 2.46: Input:Design Points Table of a Custom Exploration With 2 Design Points (p. 386). When you enter the conditions for DP-2, a Knudsen Number column appears automatically because its Knudsen number is greater than the default threshold of 0.01 for the rarefied gas transitional flow regime. The orange color indicates that the Knudsen Number Criterion in Airflow Physics will be used for DP-2.
 
@@ -10898,37 +10898,37 @@ Figure 2.46: Input:Design Points Table of a Custom Exploration With 2 Design Poi
 
 <!-- page: 408 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.47 Convergence of the Residuals for Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.47%20Convergence%20of%20the%20Residuals%20for%20Design%20Point%201.jpg)
 
 Figure 2.47: Convergence of the Residuals for Design Point 1
 
 10. The convergence curves of the Residuals and Mixture Species groups will now be combined. In the Convergence window, select [...] → Plot settings → Add to plot. You can now select and add curves to Curve → Residuals.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p408_490.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p408_490.jpg)
 
 In the Add curve dialog, select Mixture Species under Add curve to plot and press OK. This will add all the species residuals under Mixture Species to Residuals.
 
 <!-- page: 409 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p409_491.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p409_491.jpg)
 
 11. In the New curve dialog, under New curve name as Residuals – All and press OK.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p409_492.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p409_492.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p409_493.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p409_493.jpg)
 
 Set Dataset to DP-2 in the Convergence window and repeat the steps to create the combined residuals plot for DP-2.
 
 <!-- page: 410 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p410_494.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p410_494.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p410_495.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p410_495.jpg)
 
 12. In the Convergence window, set Dataset to DP-2 and Curve to drag-coefficient. Select […] → Plot settings → Add File. This allows you to select a file and append its data to the current curves.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p410_496.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p410_496.jpg)
 
 In the Open File dialog, navigate to and select out.0001.fconverg in the Results folder of the current simulation. On the second panel that appears, enter DP-1 as Tag for the new dataset.
 
@@ -10940,7 +10940,7 @@ Tag for the new dataset
 
 13. You can now use the […] → Plot settings → Add to plot to combine the history of the drag coefficient from these two design points in the same plot.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.48 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.48%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.48: Convergence History of the Drag Coefficient for Design Point 1 and 2
 
@@ -10967,13 +10967,13 @@ Figure 2.48: Convergence History of the Drag Coefficient for Design Point 1 and 
 
 16. The Results node in the Outline View allows you to quickly post-process results by obtaining aerodynamic coefficient plots, creating contour plots of solution fields, comparing solution fields to experimental data, and more. For more information, refer to Part I – Earth Re-Entry Simulation (p. 353). In this section, you will only generate contour plots of Mach number and molar concentration of electron. Go to Results -> Design Point (DP-# Loaded). From the properties panel, set Design Point to Load to 2 and click the Load Design Point button.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p412_498.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p412_498.jpg)
 
 17. Left-click Contours from the Outline View to display the Properties – Contours window.
 
 <!-- page: 413 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p413_499.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p413_499.jpg)
 
 • Set Surfaces to Selected Surfaces.
 
@@ -10991,7 +10991,7 @@ Figure 2.48: Convergence History of the Drag Coefficient for Design Point 1 and 
 
 <!-- page: 414 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.49 Contour Plot of Mach Number.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.49%20Contour%20Plot%20of%20Mach%20Number.jpg)
 
 Figure 2.49: Contour Plot of Mach Number
 
@@ -10999,7 +10999,7 @@ In the Properties – Contours panel, change only Field to Species – Molar Con
 
 <!-- page: 415 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.50 Contour Plot of Molar Concentration of Electron.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.50%20Contour%20Plot%20of%20Molar%20Concentration%20of%20Electron.jpg)
 
 Figure 2.50: Contour Plot of Molar Concentration of Electron
 
@@ -11019,7 +11019,7 @@ In this section, you will simulate a Mars entry condition based on the flight pa
 
 <!-- page: 416 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p416_502.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p416_502.jpg)
 
 • In the Solver section:
 
@@ -11047,7 +11047,7 @@ The Two Temperature model is used to improve accuracy of hypersonic flow simulat
 
 – Set Mass Fractions to [0, 0, 0, 0, 0.97, 0, 0, 0.03] by clicking the Edit… button located on the right-hand side of the mass fractions display box. Set the species fractions within the panel that appears.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p417_503.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p417_503.jpg)
 
 5. In the Setup tree, select Simulation Conditions. A Properties – Simulation Conditions window appears below the Outline View window.
 
@@ -11164,7 +11164,7 @@ Use Custom Output Parameters
 | Hide Unused Items |  |
 | Expand All Collapse All |  |
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p420_504.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p420_504.jpg)
 
 7. Keep the default Component Groups settings.
 
@@ -11176,7 +11176,7 @@ Use Custom Output Parameters
 |---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |  |
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p421_505.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p421_505.jpg)
 
 • Keep the default settings.
 
@@ -11188,7 +11188,7 @@ Use Custom Output Parameters
 
 10. Click the Update button located at the bottom of the Properties - Solve panel. The simulation will first initialize using the flight conditions of DP-1 and then DP-1 will begin to iterate. The residuals plot of DP-1 will appear in the Convergence window located on the right of the screen.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.51 Convergence of the Residuals for Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.51%20Convergence%20of%20the%20Residuals%20for%20Design%20Point%201.jpg)
 
 Figure 2.51: Convergence of the Residuals for Design Point 1
 
@@ -11196,7 +11196,7 @@ Figure 2.51: Convergence of the Residuals for Design Point 1
 
 In the Convergence window, set Dataset to DP-1 and Curve to drag-coefficient. The evolution of the drag coefficient for DP-1 will be displayed. You can query the value of the drag coefficient by left-clicking the curve.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.52 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.52%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.52: Convergence History of the Drag Coefficient for Design Point 1
 
@@ -11228,11 +11228,11 @@ You will generate a contour plot of the CO2 mass fraction below. Left-click Cont
 
 • Click the Plot button. From the Graphics window, adjust the view.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p423_508.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p423_508.jpg)
 
 <!-- page: 424 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.53 Contour Plot of CO2 Mass Fraction.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.53%20Contour%20Plot%20of%20CO2%20Mass%20Fraction.jpg)
 
 Figure 2.53: Contour Plot of CO2 Mass Fraction
 
@@ -11254,7 +11254,7 @@ Extract the CRM_WBNP_Aircraft.msh.h5 file for this tutorial. The grid consists o
 
 defined as a symmetry plane in the Z direction. This .msh file therefore meets the General Case File or Mesh File Requirements. However, the mesh is very coarse, and therefore should be used for demonstration purposes only.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.54 View of the Mesh Around the Aircraft.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.54%20View%20of%20the%20Mesh%20Around%20the%20Aircraft.jpg)
 
 Figure 2.54: View of the Mesh Around the Aircraft
 
@@ -11264,7 +11264,7 @@ Figure 2.54: View of the Mesh Around the Aircraft
 
 Workspaces
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p425_511.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p425_511.jpg)
 
 Options
 
@@ -11278,7 +11278,7 @@ Show Solution Workspace on Launch Enable Solution Workspace Graphics
 
 <!-- page: 426 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p426_512.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p426_512.jpg)
 
 | < Project View |
 |---|
@@ -11354,11 +11354,11 @@ While importing, Fluent Aero will search for and find the pressure-far-field zon
 
 <!-- page: 428 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p428_513.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p428_513.jpg)
 
 **8. In the Setup tree, go to Airflow Physics.**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p428_514.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p428_514.jpg)
 
 • In the Solver section:
 
@@ -11382,7 +11382,7 @@ While importing, Fluent Aero will search for and find the pressure-far-field zon
 
 9. You will now set up the Freestream flight conditions. Two design points will be created. The first DP represents an example of a climb condition and the second DP corresponds to a nominal cruise condition and they are for demonstration purposes only. In the Setup tree, go to Simulation Conditions. In the Properties – Simulation Conditions window,
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p429_515.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p429_515.jpg)
 
 • Set the Number of Design Points to 2
 
@@ -11458,13 +11458,13 @@ At least one boundary zone must be added to the Exhaust and Intake Component Par
 
 • Nacelle
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p431_516.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p431_516.jpg)
 
 • From Available Zones, select engine-inlet and use the Add>> button to add it to the Intake component part.
 
 <!-- page: 432 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p432_517.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p432_517.jpg)
 
 • Select and add engine-nozzle to the Exhaust part.
 
@@ -11472,7 +11472,7 @@ At least one boundary zone must be added to the Exhaust and Intake Component Par
 
 <!-- page: 433 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p433_518.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p433_518.jpg)
 
 12. Use the Component Manager to create a Wing type component:
 
@@ -11484,7 +11484,7 @@ At least one boundary zone must be added to the Exhaust and Intake Component Par
 
 <!-- page: 434 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p434_519.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p434_519.jpg)
 
 13. Use the Component Manager to create a General type component:
 
@@ -11498,7 +11498,7 @@ At least one boundary zone must be added to the Exhaust and Intake Component Par
 
 <!-- page: 435 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p435_520.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p435_520.jpg)
 
 14. Click OK to close the Component Manager. The three new Component Groups will appear in the Outline View in addition to the default Freestream and Other groups.
 
@@ -11508,9 +11508,9 @@ At least one boundary zone must be added to the Exhaust and Intake Component Par
 
 **CRM_WBNP_Aircraft (loaded) Setup**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p436_521.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p436_521.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p436_522.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p436_522.jpg)
 
 • In the Properties – engine-inlet window:
 
@@ -11597,7 +11597,7 @@ Figure 2.55: Input:Design Points Table With 2 Design Points
 
 <!-- page: 439 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p439_523.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p439_523.jpg)
 
 Because Active is enabled, the mass flow balance of the Freestream group, the lift and drag forces of the Fuselage and Wing_01 components as well as the thrust and mass flow balance of Engine_01 will be calculated and summarized in Table:Component Outputs when the calculation terminates. Since Monitor? is enabled, the evolution of the Wing_01 Lift and Drag outputs will be plotted in the Convergence plot.
 
@@ -11605,7 +11605,7 @@ Click OK to close this panel.
 
 19. Go to Solution → Files in the Outline View. This step allows you to control the output files that are written per design point. Keep the default options.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p439_524.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p439_524.jpg)
 
 **20. Go to Solution → Solve.**
 
@@ -11645,13 +11645,13 @@ Design point DP-1 will run until the total number of Iterations (500) or the Res
 
 <!-- page: 441 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.56 Convergence of Residuals for Design Point 1 ·DP-1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.56%20Convergence%20of%20Residuals%20for%20Design%20Point%201%20·DP-1.jpg)
 
 Figure 2.56: Convergence of Residuals for Design Point 1 (DP-1)
 
 23. In the Convergence window, set Curve to report_wing_01_lift. The evolution of the lift force on Wing_01 for DP-1 will be displayed. Left-click the last iteration of the lift-force plot, to show the value of the lift at the last iteration.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.57 Convergence History of the Lift Force from the Wing_01.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.57%20Convergence%20History%20of%20the%20Lift%20Force%20from%20the%20Wing_01.jpg)
 
 Figure 2.57: Convergence History of the Lift Force from the Wing_01 for Design Point 1
 
@@ -11663,7 +11663,7 @@ After all the design points have been updated, the status of the Input:Design Po
 
 24. A Results node will be displayed in the Outline View tree after the simulation starts. The Results node contains a Simulation and a Design Point sub-components. This allows you to quickly post-process all design point solutions, by obtaining aerodynamic coefficient plots, creating contour plots of solution fields, comparing solution fields to experimental data, and more.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p442_527.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p442_527.jpg)
 
 25. Go to Simulation node which provides a comprehensive view of aerodynamic coefficients across all design points. The first element in the Simulation node is Tables. In the current tutorial, five different Tables will be automatically created in the Graphics window area when the calculation is complete.
 
@@ -11737,7 +11737,7 @@ Figure 2.61: Results Table of the Aerodynamic Forces
 
 <!-- page: 445 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.62 Lift Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.62%20Lift%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.62: Lift Coefficient vs. Design Point
 
@@ -11745,7 +11745,7 @@ Figure 2.62: Lift Coefficient vs. Design Point
 
 • Select Cl/Cd from the Curve to show the lift to drag ratio as a function of the design point.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.63 Lift to Drag Ratio vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.63%20Lift%20to%20Drag%20Ratio%20vs.%20Design%20Point.jpg)
 
 Figure 2.63: Lift to Drag Ratio vs. Design Point
 
@@ -11753,13 +11753,13 @@ Figure 2.63: Lift to Drag Ratio vs. Design Point
 
 • Click the Plot Drag Polar button. An X-Y plot of Lift Coefficient (Cl) vs. Drag Coefficient (Cd) will appear in the Graphics window. Alternatively, you can simply change Dataset to Drag Polar from the Graphics window to show the drag polar plot.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.64 Lift Coefficient vs. Drag Coefficient.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.64%20Lift%20Coefficient%20vs.%20Drag%20Coefficient.jpg)
 
 Figure 2.64: Lift Coefficient vs. Drag Coefficient
 
 27. You will now go to the Design Point (DP-# Loaded) section and visualize graphics results such as contours for a specific design point in the graphics window. After creating these graphics objects, you can easily re-use them for a different design point. From the Properties – Design Point (DP-# Loaded) panel,
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p446_531.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p446_531.jpg)
 
 • Set Design Point to Load to 2.
 
@@ -11771,7 +11771,7 @@ Figure 2.64: Lift Coefficient vs. Drag Coefficient
 
 • Left-click Contours from Outline View to display the Properties - Contours window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p447_532.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p447_532.jpg)
 
 Plot
 
@@ -11791,7 +11791,7 @@ Views...
 
 – Click the Plot button to create and display the contour in the Graphics window. A contour-1 node now appears under Contours.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p447_533.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p447_533.jpg)
 
 Contours
 
@@ -11801,7 +11801,7 @@ contour-1
 
 <!-- page: 448 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p448_534.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p448_534.jpg)
 
 <!-- page: 449 -->
 
@@ -11809,7 +11809,7 @@ Enable the Save Image option to save the current contour image when executing th
 
 Go to the Graphics window and adjust the contour view to your preference. From the Outline View, right click on contour-1 and select Save View command. This will save the current view as aero-view-contour-1 under the View option in the properties panel.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p449_535.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p449_535.jpg)
 
 – Click Display to update the contour in the Graphics window.
 
@@ -11817,7 +11817,7 @@ The selected contour will be displayed in the Graphics window where you can use 
 
 <!-- page: 450 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.65 Wall Static Pressure Contour of the Wing_01 and Engine.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.65%20Wall%20Static%20Pressure%20Contour%20of%20the%20Wing_01%20and%20Engine.jpg)
 
 Figure 2.65: Wall Static Pressure Contour of the Wing_01 and Engine_01 Components of Design Point 2
 
@@ -11914,7 +11914,7 @@ Go to the Graphics window and adjust the contour view to your preference. From t
 
 – Click Display to update the contour in the Graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.66 Mach Number Cutting Plane Contour of Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.66%20Mach%20Number%20Cutting%20Plane%20Contour%20of%20Design%20Point%201.jpg)
 
 Figure 2.66: Mach Number Cutting Plane Contour of Design Point 1
 
@@ -11922,7 +11922,7 @@ Figure 2.66: Mach Number Cutting Plane Contour of Design Point 1
 
 <!-- page: 453 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p453_538.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p453_538.jpg)
 
 Properties - Plots
 
@@ -11994,9 +11994,9 @@ A Plot Options panel will appear after clicking the Plot button. You can use thi
 
 <!-- page: 454 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p454_539.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p454_539.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.67 Distribution of the Wall Pressure Coefficient at Z=4m.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.67%20Distribution%20of%20the%20Wall%20Pressure%20Coefficient%20at%20Z=4m.jpg)
 
 Figure 2.67: Distribution of the Wall Pressure Coefficient at Z=4m for DP-1
 
@@ -12026,7 +12026,7 @@ cut.0001.Z_28.0000_X_PressureCoefficient.csv
 
 cut.0001.Z_4.0000_X_PressureCoefficient.csv
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p455_541.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p455_541.jpg)
 
 out.0001.cas.h5
 
@@ -12048,7 +12048,7 @@ Properties - Design Point (DP-1 Loaded)
 
 Design Point to Load
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p455_542.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p455_542.jpg)
 
 Load Design Point
 
@@ -12088,11 +12088,11 @@ This mesh follows the WindTunnel domain type requirements of a Fluent Aero simul
 
 <!-- page: 457 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.68 View of the Surface Mesh Around the Horizontal Stabili.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.68%20View%20of%20the%20Surface%20Mesh%20Around%20the%20Horizontal%20Stabili.jpg)
 
 Figure 2.68: View of the Surface Mesh Around the Horizontal Stabilizer
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.69 Setup of the Boundary Surface Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.69%20Setup%20of%20the%20Boundary%20Surface%20Mesh.jpg)
 
 Figure 2.69: Setup of the Boundary Surface Mesh
 
@@ -12104,7 +12104,7 @@ Alternatively, Fluent Aero can be opened using the aero (on Linux) or aero.bat (
 
 <!-- page: 458 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p458_545.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p458_545.jpg)
 
 When this option is enabled, a Fluent Launcher window will open when loading a case file. This allows you to schedule a calculation on a server and/or to specify a different number of solver Processes to use in your simulation. Alternatively, if this setting is disabled, Fluent Aero will load the case file in a solver session on your local machine.
 
@@ -12116,7 +12116,7 @@ When this option is enabled, a Fluent Launcher window will open when loading a c
 
 After the .cas.h5 file has been successfully loaded, a new Outline View tree appears under IRT-Swept-Tails-Wing (loaded).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p458_546.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p458_546.jpg)
 
 ≈ Airflow Physics
 
@@ -12158,11 +12158,11 @@ windtunnel group, Fluent Aero will set the domain type as WindTunnel, and the fo
 
 Alternatively, the reference area can be computed by enabling the Compute Projected Area option. A pop-up panel will appear. Set the Projection Direction to Y and select all the surfaces of the swept wing geometry. Click the Compute button and then click the Use as Ref. Area button to copy the computed area to the Reference Area [m^2] box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p460_547.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p460_547.jpg)
 
 9. In the Setup tree, go to Airflow Physics. In the Properties – Airflow Physics window, apply the following settings:
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p460_548.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p460_548.jpg)
 
 <!-- page: 461 -->
 
@@ -12186,7 +12186,7 @@ Alternatively, the reference area can be computed by enabling the Compute Projec
 
 10. In the Setup tree, go to Simulation Conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p461_549.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p461_549.jpg)
 
 <!-- page: 462 -->
 
@@ -12270,9 +12270,9 @@ Go to Component Groups. Two default Component Groups have been created after the
 
 <!-- page: 464 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p464_550.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p464_550.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p464_551.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p464_551.jpg)
 
 13. Next, enable additional output variables relevant to your components.
 
@@ -12294,7 +12294,7 @@ Because Active is enabled, the mass flow rate of the WindTunnel inlet and the li
 
 • Click OK to close this panel.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p465_552.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p465_552.jpg)
 
 **14. Go to Solution → Files.**
 
@@ -12360,7 +12360,7 @@ In this example, DP-1 will calculate for 1000 iterations. At that point, the con
 
 17. Look at the convergence history of the simulation in the Convergence window located on the right of your screen. Set the Dataset to DP-1 and the Curve to Residuals, to view the continuity, x-, y-, z-velocity, energy, and turbulence residuals for the first design point. You can left-click a residual curve to show the iteration number and the corresponding residual value. Here, the residual of k at iteration 1000 is shown and is roughly 3.0756e-5 which is still higher than the residual convergence cutoff (1e-5). The remaining residuals of DP-1 have met the Residuals Convergence Cutoff criteria after 1000 iterations.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.71 Convergence of Residuals for Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.71%20Convergence%20of%20Residuals%20for%20Design%20Point%201.jpg)
 
 Figure 2.71: Convergence of Residuals for Design Point 1
 
@@ -12372,7 +12372,7 @@ While only the residual of k does not meet the residual convergence cutoff crite
 
 <!-- page: 468 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.72 Convergence History of the Drag Coefficient for Design.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.72%20Convergence%20History%20of%20the%20Drag%20Coefficient%20for%20Design.jpg)
 
 Figure 2.72: Convergence History of the Drag Coefficient for Design Point 1
 
@@ -12394,7 +12394,7 @@ Figure 2.73: Input:Design Points Table After Calculation
 
 <!-- page: 469 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p469_555.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p469_555.jpg)
 
 21. Go to the Simulation node which provides a comprehensive view of aerodynamic coefficients across all design points. The first element in the Results node is Tables. In the current tutorial, five different Tables will automatically be created in the Graphics window area when the calculation is complete.
 
@@ -12474,7 +12474,7 @@ Figure 2.78: Results Table of Final Residuals
 
 <!-- page: 472 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.79 Drag Coefficient vs. Design Point.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.79%20Drag%20Coefficient%20vs.%20Design%20Point.jpg)
 
 Figure 2.79: Drag Coefficient vs. Design Point
 
@@ -12486,7 +12486,7 @@ Figure 2.79: Drag Coefficient vs. Design Point
 
 • Select Plot settings → X Axis → Plot by specified variable and change the x variable to MassFlow [kg/s].
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p472_557.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p472_557.jpg)
 
 • Select Plot settings → X Axis (and Y Axis) → Custom range to adjust the range for the x and y axis, if required.
 
@@ -12494,13 +12494,13 @@ Figure 2.79: Drag Coefficient vs. Design Point
 
 <!-- page: 473 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.80 Wing Drag vs Wind Tunnel Inlet Mass Flow Rate.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.80%20Wing%20Drag%20vs%20Wind%20Tunnel%20Inlet%20Mass%20Flow%20Rate.jpg)
 
 Figure 2.80: Wing Drag vs Wind Tunnel Inlet Mass Flow Rate
 
 24. You will now go to the Design Point (DP-# Loaded) section and visualize graphics results such as contours for a specific design point in the graphics window. After creating these graphics objects, you can easily replicate them for a different design point. From the Properties – Design Point (DP-# Loaded) panel,
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p473_559.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p473_559.jpg)
 
 • Set Design Point to Load to 1.
 
@@ -12532,7 +12532,7 @@ Maximum Value
 
 Draw Mesh
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p474_560.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p474_560.jpg)
 
 101000
 
@@ -12572,7 +12572,7 @@ Save Image...
 
 – Click the Plot button to create and display the contour in the Graphics window. A contour-1 node now appears under Contours.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p474_561.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p474_561.jpg)
 
 Contours
 
@@ -12582,11 +12582,11 @@ In the Graphics window, use the mouse to set the view of the contour. Right-clic
 
 <!-- page: 475 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p475_562.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p475_562.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p475_563.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p475_563.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.81 Wall Static Pressure Contour of Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.81%20Wall%20Static%20Pressure%20Contour%20of%20Design%20Point%201.jpg)
 
 Figure 2.81: Wall Static Pressure Contour of Design Point 1
 
@@ -12622,7 +12622,7 @@ Maximum Value
 
 Draw Mesh
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p476_565.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p476_565.jpg)
 
 0.08
 
@@ -12660,13 +12660,13 @@ Plot
 
 <!-- page: 477 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.82 Mach Number Cutting Plane Contour of Design Point 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.82%20Mach%20Number%20Cutting%20Plane%20Contour%20of%20Design%20Point%201.jpg)
 
 Figure 2.82: Mach Number Cutting Plane Contour of Design Point 1
 
 27. The Plots options can be used to quickly display simple 2D plots of selected design points and solution variables.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p477_567.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p477_567.jpg)
 
 Plot Ref. Data
 
@@ -12688,13 +12688,13 @@ Save Plot
 
 A Plot Options panel will appear after clicking the Plot button. You can use this panel to customize plot settings for both axes. Notice that when the pressure coefficient is selected in Field, the range of the y-axis will be inverted with higher value on the bottom and lower value on the top.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p478_568.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p478_568.jpg)
 
 A .csv file will be saved in the Results folder after clicking the Plot button, which is visible within the DP-1/Data folder in the Project View.
 
 <!-- page: 479 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.83 Distribution of the Wall Pressure Coefficient at Z=-0.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.83%20Distribution%20of%20the%20Wall%20Pressure%20Coefficient%20at%20Z=-0.jpg)
 
 Figure 2.83: Distribution of the Wall Pressure Coefficient at Z=-0.6m for DP-1
 
@@ -12702,7 +12702,7 @@ Figure 2.83: Distribution of the Wall Pressure Coefficient at Z=-0.6m for DP-1
 
 <!-- page: 480 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.84 Load a Reference Data to the Pressure Coefficient Plot.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.84%20Load%20a%20Reference%20Data%20to%20the%20Pressure%20Coefficient%20Plot.jpg)
 
 Figure 2.84: Load a Reference Data to the Pressure Coefficient Plot of DP-1 at Z=-0.6m
 
@@ -12710,7 +12710,7 @@ Figure 2.84: Load a Reference Data to the Pressure Coefficient Plot of DP-1 at Z
 
 <!-- page: 481 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.85 Project View Panel After Calculation and Post-Processi.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.85%20Project%20View%20Panel%20After%20Calculation%20and%20Post-Processi.jpg)
 
 Figure 2.85: Project View Panel After Calculation and Post-Processing
 
@@ -12718,17 +12718,17 @@ Figure 2.85: Project View Panel After Calculation and Post-Processing
 
 <!-- page: 482 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p482_572.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p482_572.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p482_573.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p482_573.jpg)
 
 **Project View**
 
 **Name**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p482_574.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p482_574.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p482_575.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p482_575.jpg)
 
 **IRT-Swept-Tail-Wing-turb (loaded)**
 
@@ -12780,7 +12780,7 @@ Properties
 
 out.0003.fconverg
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p482_576.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p482_576.jpg)
 
 **间 DP-4**
 
@@ -12792,7 +12792,7 @@ out.0004.fconverg
 
 <!-- page: 483 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p483_577.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p483_577.jpg)
 
 **Note:**
 
@@ -12818,7 +12818,7 @@ Absolute Pressure
 
 4 selected [windtunn..]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p484_578.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p484_578.jpg)
 
 Contour Lines
 
@@ -12872,7 +12872,7 @@ Skip
 
 The Contour_Pressure will be displayed in the Post-Analysis tab of the Graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p485_579.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p485_579.jpg)
 
 32. Once you are finished, you can close the dataset under Post-Analysis (Beta) by right-clicking the dataset name, Results – out.0001.dat.h5 in the Outline View and selecting Delete.
 
@@ -12936,7 +12936,7 @@ The Aerodynamic Extraction Tool (AET) is an automated workflow that extracts the
 
 Output and save performance lookup table files containing coefficients of lift and drag computed over a wide range of Mach, Reynolds and AoA. These files will be in a format that can be used to define a rotor directly in Fluent’s Virtual Blade Model in the Fluent User's Guide.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p487_580.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p487_580.jpg)
 
 The steps to extract the airfoil section CADs and generate the airfoil section meshes use highly automated background processes. Additional details on how each of these processes work can be found in AET: Aerodynamic Extraction Tool in the Fluent Workspaces User's Guide.
 
@@ -12998,7 +12998,7 @@ File → AET Workflow → New...
 
 <!-- page: 489 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p489_581.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p489_581.jpg)
 
 Keep all other default settings. This default configuration instructs the AET workflow to automatically proceed to the airflow simulation setup step, where the airflow simulations for each airfoil will be created and ready to launch. Click OK to close the window.
 
@@ -13022,13 +13022,13 @@ d. Unzip and use File → AET Workflow → Continue... to restart from 5: Run Ai
 
 <!-- page: 490 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p490_582.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p490_582.jpg)
 
 7. Define section locations along the 3D blade through the Define Blade Sections dialog box.
 
 <!-- page: 491 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p491_583.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p491_583.jpg)
 
 • In the Options section,
 
@@ -13046,7 +13046,7 @@ When setting up the section positions, it’s important to ensure that the minim
 
 <!-- page: 492 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p492_584.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p492_584.jpg)
 
 • In the Options section,
 
@@ -13082,7 +13082,7 @@ c. Setting up the airflow simulations.
 
 When complete, you’ll see the output files listed in the Project View.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p493_585.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p493_585.jpg)
 
 Despite the fact that you are extracting five airfoil sections from the 3D blade geometry (30%, 50%, 70%, 80%, and 90% span), only two CAD and mesh files have been generated (airfoil-01.cas.h5, airfoil-02.cas.h5, and airfoil-01.msh.h5, airfoil-02.msh.h5). This occurs after Fluent Aero determined that some of the sections share the same underlying airfoil shape (they may simply differ in chord length or twist), and therefore, the performance calculations are only required for one of the shared sections. The 50%, 70%, 80%, and 90% spanwise blade sections all
 
@@ -13156,7 +13156,7 @@ The following files are templates that define the meshing parameters and boundar
 
 c. Before launching airflow calculations, you can load simulations for a specific airfoil to review its list of design points and settings and make any necessary changes.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p495_586.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p495_586.jpg)
 
 For example, with Project View → Airflow.airfloil-02 selected, go to
 
@@ -13192,7 +13192,7 @@ Under Restart from Step, select 5: Run Airflow Simulations from the Continue AET
 
 <!-- page: 497 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p497_587.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p497_587.jpg)
 
 **Note:**
 
@@ -13206,7 +13206,7 @@ DP-1 will run until the default convergence criteria for all residuals (1e-5) an
 
 <!-- page: 498 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p498_588.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p498_588.jpg)
 
 <!-- page: 499 -->
 
@@ -13257,7 +13257,7 @@ The design points will be recalculated the next time you continue the AET workfl
 
 13. The AET workflow will export the aerodynamic coefficients to airfoil-*.dat files in the output directory once all design point calculations for all airfoil simulations are completed. These files are in a format that Fluent's Virtual Blade Model can read.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p500_589.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p500_589.jpg)
 
 However, you should review all calculations at this point to ensure that all design points have properly converged. You can validate these results by using the tables that summarize the convergence of all design points in all airfoil simulations, or by opening individual airfoil simulations to investigate further.
 
@@ -13367,11 +13367,11 @@ ii. If Conv Criteria Met? is yes, the airflow solution reached a steady state an
 
 <!-- page: 504 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.88 Convergence of Airfoil-01's DP-1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.88%20Convergence%20of%20Airfoil-01's%20DP-1.jpg)
 
 Figure 2.88: Convergence of Airfoil-01's DP-1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p504_591.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p504_591.jpg)
 
 iii. If Conv Criteria Met? is no or partially, the airflow solution did not reach a steady state and the converge criteria is not met for all or part of the criteria. The airflow can be diverged
 
@@ -13385,11 +13385,11 @@ v. If Avg. Coeffs? is yes, the airflow solution is oscillating and the average m
 
 <!-- page: 506 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.89 Convergence of Airfoil-01’s DP-2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.89%20Convergence%20of%20Airfoil-01’s%20DP-2.jpg)
 
 Figure 2.89: Convergence of Airfoil-01’s DP-2
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p506_593.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p506_593.jpg)
 
 vi. If Avg. Coeffs? is no, the Aero Coefficient Averaging model was not applied. In this case, you need to investigate this design point further. For example, DP-15 indicates that its has
 
@@ -13397,11 +13397,11 @@ vi. If Avg. Coeffs? is no, the Aero Coefficient Averaging model was not applied.
 
 not met its convergence criteria and the averaging model is not able to average the aero coefficient. Its Residuals and lift-coefficient curves are shown as below.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.90 Convergence of Airfoil-01’s DP-15.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.90%20Convergence%20of%20Airfoil-01’s%20DP-15.jpg)
 
 Figure 2.90: Convergence of Airfoil-01’s DP-15
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p507_595.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p507_595.jpg)
 
 <!-- page: 508 -->
 
@@ -13433,15 +13433,15 @@ Wait for the simulation to be completed. DP-15’s status will automatically be 
 
 <!-- page: 509 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.91 Updated Convergence of Airfoil-01’s DP-15.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.91%20Updated%20Convergence%20of%20Airfoil-01’s%20DP-15.jpg)
 
 Figure 2.91: Updated Convergence of Airfoil-01’s DP-15
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p509_597.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p509_597.jpg)
 
 <!-- page: 510 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p510_598.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p510_598.jpg)
 
 From the lift -coefficient monitor, a stable oscillation has been achieved, the Avg. Coeffs? of DP-15 is now set to yes and the averaged lift-coefficient (Cl) is presented as -2.1489e-03 inside Table:Coefficients.
 
@@ -13507,7 +13507,7 @@ Click Plot. The curves of lift vs. AoA will be plotted as shown.
 
 <!-- page: 512 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.92 Lift Curves of Airfoil-01 Profile.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.92%20Lift%20Curves%20of%20Airfoil-01%20Profile.jpg)
 
 Figure 2.92: Lift Curves of Airfoil-01 Profile
 
@@ -13515,13 +13515,13 @@ Figure 2.92: Lift Curves of Airfoil-01 Profile
 
 <!-- page: 513 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p513_600.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p513_600.jpg)
 
 The AET workflow will update its output files automatically. After that, go to the AET project directory . $. / \tt O u t p u t /$ and open $a i r f o i l - \star$ .dat. The final AET output files for the Airflow.airfoil-01 profile are shown below.
 
 <!-- page: 514 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图2.93 AET Output Data File as VBM Input – Airfoil-01 Profile.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图2.93%20AET%20Output%20Data%20File%20as%20VBM%20Input%20–%20Airfoil-01%20Profile.jpg)
 
 Figure 2.93: AET Output Data File as VBM Input – Airfoil-01 Profile
 
@@ -13625,7 +13625,7 @@ These inputs can be used in the Geometry panel under the VBM Rotor Inputs dialog
 
 <!-- page: 517 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p517_602.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p517_602.jpg)
 
 #### 2.5.5.2. Using the Virtual Blade Model With Fluent Aero
 
@@ -13649,11 +13649,11 @@ This file was produced by following the steps in Fluent’s Virtual Blade Model 
 
 <!-- page: 518 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p518_603.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p518_603.jpg)
 
 windtunnel-wall, respectively, and the Named Expressions are updated to match the new boundary names).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p518_604.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p518_604.jpg)
 
 Project → Simulation → New Aero Workflow
 
@@ -13665,7 +13665,7 @@ Project View
 
 Name
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p518_605.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p518_605.jpg)
 
 VBM_helicopter_tutorial_custominputs * (loaded)
 
@@ -13673,7 +13673,7 @@ VBM_helicopter_tutorial-setup.cas.h5
 
 4. Define the Airflow Physics of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p518_606.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p518_606.jpg)
 
 **Setup → Airflow Physics.**
 
@@ -13703,13 +13703,13 @@ Air default
 
 5. Set your solver settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p518_607.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p518_607.jpg)
 
 Solution → Solve Apply Solver Settings.
 
 <!-- page: 519 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p519_608.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p519_608.jpg)
 
 This will apply the Pressure based solver condition and any other conditions that were set up in the Fluent Aero workspace and the Fluent Solution workspace.
 
@@ -13717,7 +13717,7 @@ This will apply the Pressure based solver condition and any other conditions tha
 
 VBM_helicopter_tutorial_custom_inputs
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p519_609.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p519_609.jpg)
 
 Name
 
@@ -13729,7 +13729,7 @@ Project → Workspaces → Solution
 
 <!-- page: 520 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p520_610.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p520_610.jpg)
 
 8. Enable the Virtual Blade Model from the Fluent Solution workspace window.
 
@@ -13739,7 +13739,7 @@ mesh/
 
 parallel/
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p520_611.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p520_611.jpg)
 
 server/ setup/
 
@@ -13761,7 +13761,7 @@ Setup → Models → Virtual Blade Model
 
 <!-- page: 521 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p521_612.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p521_612.jpg)
 
 **ΘSetup**
 
@@ -13870,7 +13870,7 @@ This problem deals with the flow of a Newtonian fluid through a three-dimensiona
 
 The melt enters the die as shown in Figure 3.1: Problem Description (p. 504) at a flow rate of $Q = 1 0$ $\mathsf { c m } ^ { 3 } / s$ (a quarter of the actual flow rate) and the extrudate is obtained at the exit. At the end of the computational domain, it is assumed that the extrudate is fully deformed and that it will not deform any further. It is assumed that subdomain 2 is long enough to account for all the deformation of the extrudate.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.1 Problem Description.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.1%20Problem%20Description.jpg)
 
 Figure 3.1: Problem Description
 
@@ -13894,7 +13894,7 @@ The boundary sets for the problem are shown in Figure 3.2: Boundary Sets for the
 
 **Figure 3.2: Boundary Sets for the Problem**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p525_614.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p525_614.jpg)
 
 #### 3.1.3. Setup and Solution
 
@@ -13936,7 +13936,7 @@ To prepare for running this tutorial:
 
 1. Use the Fluent Launcher to start Ansys Fluent.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p526_615.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p526_615.jpg)
 
 3. Click Start.
 
@@ -13946,7 +13946,7 @@ Clicking Start in the Fluent Launcher opens the Fluent Materials Processing work
 
 <!-- page: 527 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p527_616.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p527_616.jpg)
 
 The workspace is a version of Ansys Fluent that utilizes the power of the Ansys Polyflow solver to simulate polymer flows such as extrusion, blow molding, pressing, and so forth.
 
@@ -13960,7 +13960,7 @@ b. Locate and select the mesh file from your working folder (ext3d.msh)
 
 c. Set the Mesh Length Unit to cm, and close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p527_617.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p527_617.jpg)
 
 2. Set up an extrusion simulation (using the Simulation category of the Setup Ribbon).
 
@@ -13970,7 +13970,7 @@ This will display the Simulation Template dialog.
 
 <!-- page: 528 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p528_618.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p528_618.jpg)
 
 a. Set the Type to Extrusion.
 
@@ -13986,7 +13986,7 @@ This will instruct the workspace to set up the appropriate objects and settings 
 
 Notice the Outline View's use of status icons. A green check mark indicates the properties of that object are satisfactory. A red 'x' indicates that attention is required for that object.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p528_619.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p528_619.jpg)
 
 <!-- page: 529 -->
 
@@ -13996,7 +13996,7 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Click the General node in the Outline View to display general settings for the problem setup.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p529_620.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p529_620.jpg)
 
 1. Select General in the Outline View to review general properties of the simulation.
 
@@ -14068,7 +14068,7 @@ where:
 
 In this portion of the tutorial, you will assign your fluid cell zones.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p531_621.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p531_621.jpg)
 
 1. Select fluid-zone under Cell Zones in the Outline View to review cell zone properties of the simulation.
 
@@ -14082,7 +14082,7 @@ In the following steps you will set the conditions at each of the boundaries of 
 
 1. Set inlet conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p531_622.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p531_622.jpg)
 
 a. Select inlet under Fluid Boundary Conditions in the Outline View to review inlet boundary conditions for the simulation.
 
@@ -14223,7 +14223,7 @@ Monitors
 
 <!-- page: 535 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p535_623.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p535_623.jpg)
 
 **1. Review your problem setup.**
 
@@ -14269,7 +14269,7 @@ Review results using the various tools in the Results section of the Outline Vie
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.3 Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.3%20Contour%20Properties.jpg)
 
 Figure 3.3: Contour Properties
 
@@ -14281,7 +14281,7 @@ c. For the Surfaces, select the field to open the Surfaces dialog where you can 
 
 <!-- page: 537 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.4 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.4%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.4: Selecting Boundaries in the Surfaces Dialog
 
@@ -14291,7 +14291,7 @@ Use the toolbars in the Graphics window to adjust the display so that it is in a
 
 <!-- page: 538 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.5 Contours of Velocity Magnitude.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.5%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 3.5: Contours of Velocity Magnitude
 
@@ -14318,7 +14318,7 @@ You could also have used the Create Multiple Plane dialog to easily create multi
 
 c. Display contours of velocity in the cross-sectional planes.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p539_627.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p539_627.jpg)
 
 Results → Graphics → Contour → New
 
@@ -14326,7 +14326,7 @@ In the properties of contour-2, select VELOCITIES[] for the Field, and for the S
 
 <!-- page: 540 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.6 Velocity Profiles at Cross-Sections.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.6%20Velocity%20Profiles%20at%20Cross-Sections.jpg)
 
 Figure 3.6: Velocity Profiles at Cross-Sections
 
@@ -14362,7 +14362,7 @@ In this tutorial you will learn how to use the Fluent Materials Processing works
 
 This tutorial considers the flow of two different isothermal polymer materials through a three-dimensional die. The problem consists of two inlets, one for each material, which are coextruded through the die to produce a multi-layered tubing structure at the exit.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.7 Problem Description Inlet.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.7%20Problem%20Description%20Inlet.jpg)
 
 Figure 3.7: Problem Description Inlet
 
@@ -14374,7 +14374,7 @@ The first inlet (inlet1) is positioned at the top of the die where the first mat
 
 **Figure 3.8: Problem Description Exit**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p542_630.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p542_630.jpg)
 
 At the end of the computational domain, it is assumed that the motion of the multi-material extruded tubing is fully developed and that it will not deform any further. It is assumed that the extrusion domain is long enough to account for the entire deformation of the extrudate.
 
@@ -14420,7 +14420,7 @@ To prepare for running this tutorial:
 
 <!-- page: 543 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p543_631.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p543_631.jpg)
 
 **3. Click Start.**
 
@@ -14428,7 +14428,7 @@ To prepare for running this tutorial:
 
 Clicking Start in the Fluent Launcher opens the Fluent Materials Processing workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p543_632.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p543_632.jpg)
 
 1. Open the geometry by reading in a Polyflow mesh file.
 
@@ -14442,7 +14442,7 @@ b. Locate and select the mesh file from your working folder (coextruded_tubing.m
 
 c. Set the Mesh Length Unit to m, and close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p544_633.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p544_633.jpg)
 
 2. Set up an extrusion simulation (using the Simulation category of the Setup Ribbon).
 
@@ -14450,7 +14450,7 @@ Setup → Simulation → Use Template...
 
 This will display the Simulation Template dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p544_634.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p544_634.jpg)
 
 a. Set the Type to Extrusion.
 
@@ -14474,7 +14474,7 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Display and review the general settings for the problem setup.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p545_635.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p545_635.jpg)
 
 1. Select General in the Outline View to review general properties of the simulation.
 
@@ -14484,7 +14484,7 @@ Display and review the general settings for the problem setup.
 
 <!-- page: 546 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p546_636.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p546_636.jpg)
 
 #### 3.2.3.5. Material Properties
 
@@ -14494,13 +14494,13 @@ For this tutorial, you will replace the two fluids that were created for you wit
 
 Click the Import from library button in the Materials property page. Alternatively, you can right-click on the Materials node, and select Import from library from the context menu.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p546_637.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p546_637.jpg)
 
 Materials Import from library
 
 This displays the Library of Materials dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p546_638.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p546_638.jpg)
 
 a. Select Extrusion for the Family.
 
@@ -14512,7 +14512,7 @@ The new material will be added to the list of materials in the Outline View.
 
 2. Import another material from the library by repeating the same procedure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p546_639.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p546_639.jpg)
 
 Cancel
 
@@ -14542,7 +14542,7 @@ a. Select Extrusion_HDPE_isothermal_463K under Materials in the Outline View to 
 
 b. Review the density and the viscosity settings for the first material.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p547_640.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p547_640.jpg)
 
 c. Review the density and the viscosity settings for the Extrusion_LLDPE_isothermal_463K material.
 
@@ -14620,7 +14620,7 @@ In the following steps you will set the conditions at each of the boundaries of 
 
 1. Set outlet conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p549_641.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p549_641.jpg)
 
 a. Select extrudate-exit under Fluid Boundary Conditions in the Outline View to review the exit boundary conditions for the simulation.
 
@@ -14672,7 +14672,7 @@ d. Select outerwall for the Fixed Part.
 
 <!-- page: 551 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p551_642.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p551_642.jpg)
 
 Delete
 
@@ -14688,7 +14688,7 @@ e. Enter 175e-6 m^3/s for the Volume Flow Rate.
 
 5. Set inlet conditions for the Extrusion_LLDPE_isothermal_463K material.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p551_643.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p551_643.jpg)
 
 a. Select inlet-for-fluid-2 under Fluid Boundary Conditions in the Outline View to review inlet boundary conditions for the simulation.
 
@@ -14704,7 +14704,7 @@ e. Enter 25e-6 m^3/s for the Volume Flow Rate.
 
 6. Set wall surface conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p552_644.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p552_644.jpg)
 
 Delete
 
@@ -14722,13 +14722,13 @@ e. Enter 1e6 kg/(m^2 s) for the Friction Coefficient.
 
 Click the New... button in the Fluid Boundary Conditions property page. Alternatively, you can right-click on the Fluid Boundary Conditions node, and select New... from the context menu.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p552_645.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p552_645.jpg)
 
 Fluid Boundary Conditions New...
 
 <!-- page: 553 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p553_646.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p553_646.jpg)
 
 a. Enter outer-wall for the Name.
 
@@ -14746,7 +14746,7 @@ f. Enter 1e6 kg/(m^2 s) for the Friction Coefficient.
 
 This model involves two free surfaces, whose shape is unknown a priori, which will be calculated together with the flow equations. A portion of the mesh is affected by the relocation of these boundaries, so a mesh deformation technique is applied on this part of the mesh. The extrudate is entirely contained between the inner and outer surfaces, therefore this will be the only zone affected by the mesh deformation algorithm.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p553_647.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p553_647.jpg)
 
 <!-- page: 554 -->
 
@@ -14809,7 +14809,7 @@ iii. Enable the Viscosity and Slip option.
 
 a. Select Run Calculation to see available options.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p555_648.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p555_648.jpg)
 
 b. Click Check to review your simulation settings. The Fluent Materials Processing workspace will inform you as to whether or not your setup contains any problems and will provide guidance to solve any issues.
 
@@ -14839,7 +14839,7 @@ Results → Graphics → Contour → New
 
 <!-- page: 557 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.9 Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.9%20Contour%20Properties.jpg)
 
 Figure 3.9: Contour Properties
 
@@ -14853,13 +14853,13 @@ c. For the Surfaces, select the field to open the Surfaces dialog where you can 
 
 <!-- page: 558 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.10 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.10%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.10: Selecting Boundaries in the Surfaces Dialog
 
 d. Keep the remaining defaults and click Display to see the fluid fraction contour plot in the graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.11 Contours of FLUIDFRACTION1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.11%20Contours%20of%20FLUIDFRACTION1.jpg)
 
 Figure 3.11: Contours of FLUIDFRACTION1
 
@@ -14903,7 +14903,7 @@ This tutorial simulates a typical thermoforming situation for a blister. Figure 
 
 <!-- page: 560 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p560_652.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p560_652.jpg)
 
 To reduce the computational run time, and utilizing the symmetric nature of the blister, only one quarter of the blister/mold is modeled, Figure 3.12: Thermoforming of a Blister, Sheet (blue) and Mold (red) (p. 540). From a geometric point of view, the initial (1/4) film has the following dimensions:
 
@@ -14935,7 +14935,7 @@ Second layer: Density = 1100 kg/m3
 
 Second layer: Initial thickness = 0.0003 m
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.13 Finite Element Mesh, Subdomains and Boundary Sets.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.13%20Finite%20Element%20Mesh,%20Subdomains%20and%20Boundary%20Sets.jpg)
 
 Figure 3.13: Finite Element Mesh, Subdomains and Boundary Sets
 
@@ -15015,7 +15015,7 @@ The mesh file blister.msh can be found in the unzipped folder.
 
 <!-- page: 563 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p563_654.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p563_654.jpg)
 
 3. Click Start.
 
@@ -15037,7 +15037,7 @@ b. Locate and select the mesh file from your working folder (blister.msh)
 
 c. In this case, the mesh file does not contain any unit information, so you are prompted to provide the units through the Define Mesh Unit dialog. Set the Mesh Length Unit to mm, and close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p564_655.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p564_655.jpg)
 
 **Note:**
 
@@ -15049,7 +15049,7 @@ Setup → Simulation → Use Template...
 
 This will display the Simulation Template dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p564_656.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p564_656.jpg)
 
 <!-- page: 565 -->
 
@@ -15079,7 +15079,7 @@ Click the General node in the Outline View to display general settings for the p
 
 <!-- page: 566 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p566_657.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p566_657.jpg)
 
 #### 3.3.3.5. Material Properties
 
@@ -15095,7 +15095,7 @@ This displays the Library of Materials dialog box.
 
 BlowMolding_HDPE_isothermal_463K
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p566_658.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p566_658.jpg)
 
 a. Select Blow molding for the Family
 
@@ -15109,7 +15109,7 @@ The new material will be added to the list of materials in the Outline View.
 
 2. Import another material from the library by repeating the same procedure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p567_659.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p567_659.jpg)
 
 a. Select Blow molding for the Family
 
@@ -15123,7 +15123,7 @@ The new material will be added to the list of materials in the Outline View.
 
 a. Select fluid-1 in the Outline View, right-click and select Delete from the context menu.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p567_660.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p567_660.jpg)
 
 You will be prompted to make sure you want to remove the material. Click Yes to remove the material.
 
@@ -15171,7 +15171,7 @@ None
 
 Simplified Viscoelastic Properties
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p568_661.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p568_661.jpg)
 
 5500
 
@@ -15251,7 +15251,7 @@ c. Set the Inflation Pressure to 10000 Pa.
 
 Click Display to visualize arrows on the fluid zone that demonstrate the orientation of the pressure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p570_662.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p570_662.jpg)
 
 d. Select expression from the Time Dependency drop-down list, then enter IF(time <= $\texttt { 0 . l , \quad 0 . 0 , \quad 1 F ( t i m e ~ > = ~ 0 . l 1 , \quad 1 . 0 , \quad ( t i m e { - } 0 . l ) / ( 0 . l 1 { - } 0 . l ) ) ) }$ for the time dependency.
 
@@ -15259,7 +15259,7 @@ d. Select expression from the Time Dependency drop-down list, then enter IF(time
 
 <!-- page: 571 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p571_663.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p571_663.jpg)
 
 a. Select moving-mold under Cell Zones in the Outline View to review cell zone properties of the simulation.
 
@@ -15271,7 +15271,7 @@ Click Display to visualize arrows on the moving mold zone that demonstrate the o
 
 <!-- page: 572 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p572_664.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p572_664.jpg)
 
 d. Under Translation Velocity, select expression from the Vz drop-down list and enter 0.01 * IF(time <= 0.097, 1.0, IF(time >= 0.103, 0.0, 17.167 - time * 166.67)) for Vz.
 
@@ -15384,7 +15384,7 @@ f. Repeat the process and assign a symmetry boundary called symmetry-2 to bounda
 
 Contact between the fluid film and the solid mold can be accounted for using contact conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p575_665.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p575_665.jpg)
 
 1. Under Contact Boundary Conditions, select contact-with-moving-mold to edit the default properties of this contact condition for your simulation.
 
@@ -15404,7 +15404,7 @@ Here, we'll assign the film cell zone to be a deforming fluid.
 
 <!-- page: 576 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p576_666.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p576_666.jpg)
 
 1. Under Mesh Deformations, select fluid-deformation to edit the default properties of the fluid deformation zone for your simulation.
 
@@ -15456,7 +15456,7 @@ Run Calculation
 
 View Listing
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p577_667.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p577_667.jpg)
 
 b. Click Check to review your simulation settings. Fluent will inform you as to whether or not your setup contains any problems and will provide guidance to solve any issues.
 
@@ -15482,7 +15482,7 @@ a. Open the Results tab of the Ribbon and, under Graphics, select Mirror Planes.
 
 <!-- page: 578 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p578_668.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p578_668.jpg)
 
 b. In the Mirror Planes dialog, select X and Y and click Close to close the dialog.
 
@@ -15490,7 +15490,7 @@ b. In the Mirror Planes dialog, select X and Y and click Close to close the dial
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.14 Thickness Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.14%20Thickness%20Contour%20Properties.jpg)
 
 Figure 3.14: Thickness Contour Properties
 
@@ -15502,7 +15502,7 @@ b. For the Field, select THICKNESS_1.
 
 c. For the Surfaces, select the field to open the Surfaces dialog where you can select the relevant boundaries. Select subdomain1 from the list, and click OK to close the dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.15 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.15%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.15: Selecting Boundaries in the Surfaces Dialog
 
@@ -15512,11 +15512,11 @@ Use the toolbars in the Graphics window to adjust the display so that it is in a
 
 <!-- page: 580 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p580_671.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p580_671.jpg)
 
 Time = 0.50000
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.16 Contours of Thickness ·THICKNESS_1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.16%20Contours%20of%20Thickness%20·THICKNESS_1.jpg)
 
 Figure 3.16: Contours of Thickness (THICKNESS_1)
 
@@ -15532,17 +15532,17 @@ iii. To stop the animation., click the Stop button ( ).
 
 <!-- page: 581 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.17 Contours of Thickness ·THICKNESS_1·· Timestep =1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.17%20Contours%20of%20Thickness%20·THICKNESS_1··%20Timestep%20=1.jpg)
 
 Figure 3.17: Contours of Thickness (THICKNESS_1): Timestep =1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.18 Contours of Thickness ·THICKNESS_1·· Timestep =25.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.18%20Contours%20of%20Thickness%20·THICKNESS_1··%20Timestep%20=25.jpg)
 
 Figure 3.18: Contours of Thickness (THICKNESS_1): Timestep =25
 
 <!-- page: 582 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.19 Contours of Thickness ·THICKNESS_1·· Timestep=50.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.19%20Contours%20of%20Thickness%20·THICKNESS_1··%20Timestep=50.jpg)
 
 Figure 3.19: Contours of Thickness (THICKNESS_1): Timestep=50
 
@@ -15552,7 +15552,7 @@ Figure 3.19: Contours of Thickness (THICKNESS_1): Timestep=50
 
 Repeat the previous steps to create a new contour over the subdomain1 surface with the Name of Thickness2 with the Field set to THICKNESS_2.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.20 Contours of Thickness ·THICKNESS_2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.20%20Contours%20of%20Thickness%20·THICKNESS_2.jpg)
 
 Figure 3.20: Contours of Thickness (THICKNESS_2)
 
@@ -15564,7 +15564,7 @@ Figure 3.20: Contours of Thickness (THICKNESS_2)
 
 Repeat the previous steps to create a new contour over the subdomain1 surface with the Name of Thickness with the Field set to THICKNESS_TOT.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.21 Contours of Thickness ·THICKNESS_TOT.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.21%20Contours%20of%20Thickness%20·THICKNESS_TOT.jpg)
 
 Figure 3.21: Contours of Thickness (THICKNESS_TOT)
 
@@ -15576,7 +15576,7 @@ Repeat the previous steps to create a new contour over the subdomain1 surface wi
 
 <!-- page: 584 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.22 Contours of Area Stretch ·AREA_STRETCH.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.22%20Contours%20of%20Area%20Stretch%20·AREA_STRETCH.jpg)
 
 Figure 3.22: Contours of Area Stretch (AREA_STRETCH)
 
@@ -15622,7 +15622,7 @@ This tutorial covers the injection stretch blow molding (ISBM) process for a 3D 
 
 • rod (displayed in light blue)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.23 Problem Description.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.23%20Problem%20Description.jpg)
 
 Figure 3.23: Problem Description
 
@@ -15712,7 +15712,7 @@ To prepare for running this tutorial:
 
 2. Select Materials Processing in the list of Fluent workspaces.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p587_680.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p587_680.jpg)
 
 3. Click Start.
 
@@ -15722,7 +15722,7 @@ Clicking Start in the Fluent Launcher opens the Fluent Materials Processing work
 
 <!-- page: 588 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p588_681.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p588_681.jpg)
 
 The workspace is a version of Ansys Fluent that utilizes the power of the Ansys Polyflow solver to simulate polymer flows such as extrusion, blow molding, pressing, and so forth.
 
@@ -15736,11 +15736,11 @@ b. Locate and select the mesh file from your working folder (ISBM.msh).
 
 c. Set the Mesh Length Unit to m, and click Accept to close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p588_682.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p588_682.jpg)
 
 2. Set up a blow molding simulation (using the Simulation category of the Setup Ribbon).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p588_683.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p588_683.jpg)
 
 HoO4HH Setup → Simulation → Use Template...
 
@@ -15748,7 +15748,7 @@ This will display the Simulation Template dialog.
 
 <!-- page: 589 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p589_684.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p589_684.jpg)
 
 a. Set the Type to Blow Molding / Thermoforming.
 
@@ -15776,11 +15776,11 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Click the General node in the Outline View to display general settings for the problem setup. For this tutorial, you can keep the default settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p590_685.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p590_685.jpg)
 
 <!-- page: 591 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p591_686.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p591_686.jpg)
 
 #### 3.4.3.5. Material Properties
 
@@ -15848,13 +15848,13 @@ In this portion of the tutorial, you will assign your fluid cell zones.
 
 1. Define the cell zone properties for the fluid-zone.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p591_687.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p591_687.jpg)
 
 Setup → Cell Zones → fluid-zone
 
 <!-- page: 592 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p592_688.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p592_688.jpg)
 
 a. For Zones, select the field to open a selection dialog.
 
@@ -15872,19 +15872,19 @@ This expression corresponds to a ramp function which increases from 0 to 1 withi
 
 f. Click Display to visualize arrows on the fluid zone.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p592_689.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p592_689.jpg)
 
 The arrows displayed on the fluid-zone show the orientation of the pressure.
 
 <!-- page: 593 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p593_690.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p593_690.jpg)
 
 2. Define the cell zone properties for the fixed-mold.
 
 Setup → Cell Zones → fixed-mold
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p593_691.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p593_691.jpg)
 
 The darts must point to the mold body side
 
@@ -15896,7 +15896,7 @@ a. For Zones, select mold.
 
 b. Click Display to visualize arrows on the fixed mold.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p593_692.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p593_692.jpg)
 
 The arrows displayed on the fixed-mold show that the direction is pointing to the mold body side.
 
@@ -15906,7 +15906,7 @@ Setup → Cell Zones → moving-mold
 
 <!-- page: 594 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p594_693.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p594_693.jpg)
 
 ©MoldBodySide Information Flip Darts Orientation
 
@@ -15918,7 +15918,7 @@ The darts must point to the mold body side
 
 Translation velocity imposed
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p594_694.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p594_694.jpg)
 
 IF(time <= 0.8, -0.246, IF(time >= 0.85, 0., -0.246+(0.+0.246)/(0.85-0.8)*(time-0.8)))
 
@@ -15936,7 +15936,7 @@ c. In the Graphics window, rotate the rod to view the arrows from the +Y directi
 
 Viewport-1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p595_695.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p595_695.jpg)
 
 The arrows displayed on the moving-mold point away from the rod, they should point to the rod axis.
 
@@ -15946,7 +15946,7 @@ Graphics
 
 Viewport-1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p595_696.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p595_696.jpg)
 
 In the above image, the darts may appear to still be facing away from the rod. However, the darts are pointing towards the rod axis, but are overlapping with the rod geometry due to scaling.
 
@@ -16009,7 +16009,7 @@ Contact between the preform and the solid and moving molds can be accounted for 
 
 1. Define the contact between the preform and the fixed mold.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p597_697.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p597_697.jpg)
 
 ©Contact Condition Allow Contact Release Penetration Accuracy [m] Slipping Coefficient [kg/(m^2 s)] Penalty Coefficient [kg/(m^2 s)]
 
@@ -16085,7 +16085,7 @@ Define the conditions and settings for adaptive meshing that will be used to ref
 
 **Setup → Adaptive Meshing → Conditions → condition-1**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p599_698.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p599_698.jpg)
 
 a. Select preform for Zones.
 
@@ -16107,7 +16107,7 @@ Setup → Adaptive Meshing
 
 <!-- page: 600 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p600_699.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p600_699.jpg)
 
 a. Enter 5 for the Number of Steps.
 
@@ -16199,13 +16199,13 @@ g. Enable Self-Contact and retain the selection of Warning for Action if Self-Co
 
 2. Edit the Calculation Activities.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p601_700.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p601_700.jpg)
 
 Solution → Calculation Activities
 
 <!-- page: 602 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p602_701.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p602_701.jpg)
 
 a. Select Calculation Activities to see available options.
 
@@ -16227,7 +16227,7 @@ Solution → Run Calculation
 
 <!-- page: 603 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p603_702.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p603_702.jpg)
 
 Check your simulation settings to see if a calculation can be performed. If the settings check is successful, click Calculate to begin calculating a solution. Once the solution is complete, click View Listing to see details of the simulation.
 
@@ -16241,7 +16241,7 @@ a. Click Calculate to start the calculation.
 
 b. Click the Plots tab to view the plot of the convergence monitors.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p603_703.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p603_703.jpg)
 
 c. Once the calculations are complete, check the solution's listing in the Transcript tab to confirm it's success. You can confirm that the solution proceeded as expected by looking for the following printed at the bottom of the listing file:
 
@@ -16263,7 +16263,7 @@ Review results using the various tools in the Results section of the Outline Vie
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.24 Thickness Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.24%20Thickness%20Contour%20Properties.jpg)
 
 Figure 3.24: Thickness Contour Properties
 
@@ -16275,13 +16275,13 @@ c. For the Surfaces, select the field to open the Surfaces dialog where you can 
 
 <!-- page: 605 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.25 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.25%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.25: Selecting Boundaries in the Surfaces Dialog
 
 d. For the contour properties, keep the remaining defaults and click Display to see the thickness contour plot in the graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.26 Contours of Thickness ·THICKNESS.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.26%20Contours%20of%20Thickness%20·THICKNESS.jpg)
 
 Figure 3.26: Contours of Thickness (THICKNESS)
 
@@ -16297,23 +16297,23 @@ ii. To start the animation, click the Play button ( ).
 
 iii. To stop the animation, click the Stop button ( ).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.27 Contours of Thickness ·THICKNESS·· Timestep =0.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.27%20Contours%20of%20Thickness%20·THICKNESS··%20Timestep%20=0.jpg)
 
 Figure 3.27: Contours of Thickness (THICKNESS): Timestep =0
 
 <!-- page: 607 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.28 Contours of Thickness ·THICKNESS·· Timestep =208.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.28%20Contours%20of%20Thickness%20·THICKNESS··%20Timestep%20=208.jpg)
 
 Figure 3.28: Contours of Thickness (THICKNESS): Timestep =208
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.29 Contours of Thickness ·THICKNESS·· Timestep=417.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.29%20Contours%20of%20Thickness%20·THICKNESS··%20Timestep=417.jpg)
 
 Figure 3.29: Contours of Thickness (THICKNESS): Timestep=417
 
 <!-- page: 608 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.30 Contours of Thickness ·THICKNESS·· Timestep=625.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.30%20Contours%20of%20Thickness%20·THICKNESS··%20Timestep=625.jpg)
 
 Figure 3.30: Contours of Thickness (THICKNESS): Timestep=625
 
@@ -16325,7 +16325,7 @@ Repeat the previous steps to create a new contour over the preform surface with 
 
 <!-- page: 609 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.31 Contours of Area Stretch ·AREA_STRETCH.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.31%20Contours%20of%20Area%20Stretch%20·AREA_STRETCH.jpg)
 
 Figure 3.31: Contours of Area Stretch (AREA_STRETCH)
 
@@ -16337,7 +16337,7 @@ Results → Graphics → Contour → New...
 
 Repeat the previous steps to create a new contour over the preform surface with the Name of Self-contact with the Field set to SELF_CONTACT.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.32 Contours of Self-contact ·SELF_CONTACT.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.32%20Contours%20of%20Self-contact%20·SELF_CONTACT.jpg)
 
 Figure 3.32: Contours of Self-contact (SELF_CONTACT)
 
@@ -16385,7 +16385,7 @@ Figure 3.33: Problem Description (p. 591) shows a sketch of the geometry in the 
 
 <!-- page: 611 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.33 Problem Description.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.33%20Problem%20Description.jpg)
 
 Figure 3.33: Problem Description
 
@@ -16437,7 +16437,7 @@ To prepare for running this tutorial:
 
 2. Select Materials Processing in the list of Fluent workspaces.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p612_714.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p612_714.jpg)
 
 3. Click Start.
 
@@ -16447,7 +16447,7 @@ Clicking Start in the Fluent Launcher opens the Fluent Materials Processing work
 
 <!-- page: 613 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p613_715.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p613_715.jpg)
 
 The workspace is a version of Ansys Fluent that utilizes the power of the Ansys Polyflow solver to simulate flows of complex rheology fluids and covers processes such as extrusion, blow molding, pressing, and so forth.
 
@@ -16461,11 +16461,11 @@ b. Locate and select the mesh file from your working folder (glass_pressing.msh)
 
 c. Set the Mesh Length Unit to cm, and click Accept to close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p613_716.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p613_716.jpg)
 
 2. Set up a pressing simulation (using the Simulation category of the Setup Ribbon).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p613_717.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p613_717.jpg)
 
 Setup → Simulation → Use Template...
 
@@ -16473,7 +16473,7 @@ This will display the Simulation Template dialog.
 
 <!-- page: 614 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p614_718.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p614_718.jpg)
 
 a. Set the Type to Pressing.
 
@@ -16497,7 +16497,7 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Click the General node in the Outline View to display general settings for the problem setup. For this tutorial, you can keep the default settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p615_719.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p615_719.jpg)
 
 <!-- page: 616 -->
 
@@ -16559,9 +16559,9 @@ Setup → Cell Zones → fluid-zone
 
 <!-- page: 617 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p617_720.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p617_720.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p617_721.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p617_721.jpg)
 
 a. For Zones, select the field to open a selection dialog.
 
@@ -16573,7 +16573,7 @@ c. Retain the default selection of Generalized newtonian for Fluid Model .
 
 Setup → Cell Zones → fixed-mold
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p617_722.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p617_722.jpg)
 
 Display
 
@@ -16591,7 +16591,7 @@ Setup → Cell Zones → moving-mold
 
 ©Mold Motion Motion Type Mass of the Mold [kg] Limit Mold Displacement Maximum Displacement [m]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p618_723.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p618_723.jpg)
 
 Initial Velocity Vx [m/s] Vy [m/s] Vz [m/s]
 
@@ -16677,7 +16677,7 @@ Contact between the glass and the solid and moving molds can be accounted for us
 
 1. Define the contact between the fluid zone and the fixed mold.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p620_724.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p620_724.jpg)
 
 Delete
 
@@ -16779,13 +16779,13 @@ g. Enter 0.002 m for Maximum Distance.
 
 2. Edit the adaptive meshing properties.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p622_725.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p622_725.jpg)
 
 Setup → Adaptive Meshing
 
 <!-- page: 623 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p623_726.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p623_726.jpg)
 
 a. Enter 5 for the Number of Steps.
 
@@ -16793,7 +16793,7 @@ a. Enter 5 for the Number of Steps.
 
 Open the Solution branch of the Outline View (or use the Ribbon). Here, you can review problem setup and other solution properties. Most items indicate that current default values are appropriate.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p623_727.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p623_727.jpg)
 
 **1. Edit the Calculation Activities.**
 
@@ -16803,9 +16803,9 @@ Open the Solution branch of the Outline View (or use the Ribbon). Here, you can 
 
 a. From the Convergence Criterion drop-down list, select User specified. b. Enter 0.0001 for the Convergence Tolerance.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p624_728.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p624_728.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p624_729.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p624_729.jpg)
 
 2. Review your problem setup.
 
@@ -16813,7 +16813,7 @@ Solution → Run Calculation
 
 <!-- page: 625 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p625_730.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p625_730.jpg)
 
 Check your simulation settings to see if a calculation can be performed. If the settings check is successful, click Calculate to begin calculating a solution. Once the solution is complete, click View Listing to see details of the simulation.
 
@@ -16825,7 +16825,7 @@ a. Click Calculate to start the calculation.
 
 b. Click the Plots tab to view the plot of the convergence monitors.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p625_731.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p625_731.jpg)
 
 <!-- page: 626 -->
 
@@ -16847,7 +16847,7 @@ The CONTACT_TIME_2 field corresponds with the length of time that the plunger is
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.34 Contact Time Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.34%20Contact%20Time%20Contour%20Properties.jpg)
 
 Figure 3.34: Contact Time Contour Properties
 
@@ -16859,7 +16859,7 @@ b. For the Field, select CONTACT_TIME_2.
 
 c. For the Surfaces, select the field to open the Surfaces dialog where you can select the relevant boundaries. Select freesurface, symmetry1, and symmetry2 from the list, and click OK to close the dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.35 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.35%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.35: Selecting Boundaries in the Surfaces Dialog
 
@@ -16871,7 +16871,7 @@ Figure 3.36: Contours of Contact Time (CONTACT_TIME_2)
 
 Time = 1.00000
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.36 Contours of Contact Time ·CONTACT_TIME_2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.36%20Contours%20of%20Contact%20Time%20·CONTACT_TIME_2.jpg)
 
 Figure 3.36: Contours of Contact Time (CONTACT_TIME_2)
 
@@ -16891,21 +16891,21 @@ Figure 3.37: Contours of Contact Time (CONTACT_TIME_2): Timestep =1
 
 Time = 0.01000
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.38 Contours of Contact Time ·CONTACT_TIME_2·· Timestep =4.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.38%20Contours%20of%20Contact%20Time%20·CONTACT_TIME_2··%20Timestep%20=4.jpg)
 
 Figure 3.38: Contours of Contact Time (CONTACT_TIME_2): Timestep =42
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.37 Contours of Contact Time ·CONTACT_TIME_2·· Timestep =1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.37%20Contours%20of%20Contact%20Time%20·CONTACT_TIME_2··%20Timestep%20=1.jpg)
 
 Figure 3.37: Contours of Contact Time (CONTACT_TIME_2): Timestep =1
 
 <!-- page: 630 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.39 Contours of Contact Time ·CONTACT_TIME_2·· Timestep=84.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.39%20Contours%20of%20Contact%20Time%20·CONTACT_TIME_2··%20Timestep=84.jpg)
 
 Figure 3.39: Contours of Contact Time (CONTACT_TIME_2): Timestep=84
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.40 Contours of Contact Time ·CONTACT_TIME_2·· Timestep=12.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.40%20Contours%20of%20Contact%20Time%20·CONTACT_TIME_2··%20Timestep=12.jpg)
 
 Figure 3.40: Contours of Contact Time (CONTACT_TIME_2): Timestep=126
 
@@ -16917,7 +16917,7 @@ Repeat the previous steps to create a new contour over the freesurface, symmetry
 
 <!-- page: 631 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.41 Contours of Initial Coordinate Y ·COORDINI·Y.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.41%20Contours%20of%20Initial%20Coordinate%20Y%20·COORDINI·Y.jpg)
 
 Figure 3.41: Contours of Initial Coordinate Y (COORDINI[Y])
 
@@ -16929,7 +16929,7 @@ H0 Results → Graphics → Contour → New
 
 Repeat the previous steps to create a new contour over the freesurface, symmetry1, and symmetry2 surfaces, with Name of initial-coordinate-x, Field set to COORDINI[X], and the Use Global Range option disabled.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.42 Contours of Initial Coordinate X ·COORDINI·X.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.42%20Contours%20of%20Initial%20Coordinate%20X%20·COORDINI·X.jpg)
 
 Figure 3.42: Contours of Initial Coordinate X (COORDINI[X])
 
@@ -16989,7 +16989,7 @@ Cell zone for the adaptive portion of the die.
 
 Cell zone for the fixed portion of the die.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.43 Problem Description.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.43%20Problem%20Description.jpg)
 
 Figure 3.43: Problem Description
 
@@ -17029,23 +17029,23 @@ The fixed cell zone contains the following boundaries:
 
 The figures below show the relevant boundaries for the extrudate, constant, adaptive, and fixed cell zones.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.44 Boundaries ·p. 614· shows the free-surface displayed i.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.44%20Boundaries%20·p.%20614·%20shows%20the%20free-surface%20displayed%20i.jpg)
 
 Figure 3.44: Boundaries (p. 614) shows the free-surface displayed in pink and the extrudate-exit and inlet displayed with red arrows and blue arrows, respectively. Note that walls (displayed in gray) consists of the wall-constant, wall-adaptive, and wall-fixed boundaries.
 
 <!-- page: 635 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.45 Constant, Adaptive, and Fixed Walls ·p. 615· shows bou.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.45%20Constant,%20Adaptive,%20and%20Fixed%20Walls%20·p.%20615·%20shows%20bou.jpg)
 
 Figure 3.45: Constant, Adaptive, and Fixed Walls (p. 615) shows boundaries wall-constant, wall-adaptive, and wall-fixed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.46 Extrudate Guide ·p. 615· shows the guide within the ex.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.46%20Extrudate%20Guide%20·p.%20615·%20shows%20the%20guide%20within%20the%20ex.jpg)
 
 Figure 3.46: Extrudate Guide (p. 615) shows the guide within the extrudate cell zone.
 
 <!-- page: 636 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.47 Symmetries ·p. 616· shows the boundaries that support.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.47%20Symmetries%20·p.%20616·%20shows%20the%20boundaries%20that%20support.jpg)
 
 Figure 3.47: Symmetries (p. 616) shows the boundaries that support a symmetry condition: symmetryextrudate, symmetry-constant, symmetry-adaptive, and symmetry-fixed.
 
@@ -17087,7 +17087,7 @@ To prepare for running this tutorial:
 
 <!-- page: 637 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p637_746.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p637_746.jpg)
 
 **3. Click Start.**
 
@@ -17095,7 +17095,7 @@ To prepare for running this tutorial:
 
 Clicking Start in the Fluent Launcher opens the Fluent Materials Processing workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p637_747.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p637_747.jpg)
 
 The workspace is a version of Ansys Fluent that utilizes the power of the Ansys Polyflow solver to simulate polymer flows such as extrusion, blow molding, pressing, and so forth.
 
@@ -17115,7 +17115,7 @@ Setup → Simulation → Use Wizard...
 
 This will display the Wizard dialog.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p638_748.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p638_748.jpg)
 
 a. Set the Type to Simple inverse extrusion.
 
@@ -17145,7 +17145,7 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Click the General node in the Outline View to display general settings for the problem setup.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p639_749.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p639_749.jpg)
 
 1. Select General in the Outline View to review general properties of the simulation.
 
@@ -17159,7 +17159,7 @@ In the following steps you will set the conditions at each of the boundaries of 
 
 1. Set the free surface conditions.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p640_750.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p640_750.jpg)
 
 a. Select free-surface under Fluid Boundary Conditions in the Outline View to review free surface boundary conditions for the simulation.
 
@@ -17206,9 +17206,9 @@ f. Enter 373 K for the Convection Temperature.
 
 <!-- page: 642 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p642_751.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p642_751.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p642_752.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p642_752.jpg)
 
 a. Select Fluid Boundary Conditions in the Outline View, and click the New... button in the properties window, or right-click in the tree and add a new condition to the tree.
 
@@ -17260,7 +17260,7 @@ Check your simulation settings to see if a calculation can be performed. If the 
 
 Run Calculation
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p643_753.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p643_753.jpg)
 
 b. Click Check to review your simulation settings. The workspace will inform you as to whether or not your setup contains any problems and will provide guidance to solve any issues.
 
@@ -17270,7 +17270,7 @@ a. Click Calculate to start the calculation.
 
 b. Click the Plots tab to view the plot of the convergence monitors.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p643_754.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p643_754.jpg)
 
 c. Once the calculations are complete, check the solution's listing in the Transcript tab to confirm its success. You can confirm that the solution proceeded as expected by looking for the following printed at the bottom of the listing file:
 
@@ -17290,7 +17290,7 @@ Review results using the various tools in the Results section of the Outline Vie
 
 1. Click the Graphics tab to display the graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p644_755.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p644_755.jpg)
 
 2. Display an isometric view of the geometry by clicking the button in the graphics toolbar, then select Isometric from the drop-down.
 
@@ -17298,7 +17298,7 @@ Review results using the various tools in the Results section of the Outline Vie
 
 Results → Quick-View → Velocity → fluid-zone
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.48 Contours of Normal Component of Velocity.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.48%20Contours%20of%20Normal%20Component%20of%20Velocity.jpg)
 
 Figure 3.48: Contours of Normal Component of Velocity
 
@@ -17306,7 +17306,7 @@ Figure 3.48: Contours of Normal Component of Velocity
 
 <!-- page: 645 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.49 Contours of Pressure.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.49%20Contours%20of%20Pressure.jpg)
 
 Figure 3.49: Contours of Pressure
 
@@ -17314,31 +17314,31 @@ Figure 3.49: Contours of Pressure
 
 <!-- page: 646 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.50 Contours of Temperature.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.50%20Contours%20of%20Temperature.jpg)
 
 Figure 3.50: Contours of Temperature
 
 The temperature plot shows that the temperature of the fluid has increased due to viscous dissipation. Additionally, heat exchange with the wall has caused the fluid to cool in the corners of the channel.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p646_759.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p646_759.jpg)
 
 6. Display the geometry from the +Y direction by clicking the button in the graphics toolbar, then select From +Y Direction from the drop-down.
 
 <!-- page: 647 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p647_760.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p647_760.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.51 Contours of Temperature From +Y Direction.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.51%20Contours%20of%20Temperature%20From%20+Y%20Direction.jpg)
 
 Figure 3.51: Contours of Temperature From +Y Direction
 
 From the +Y direction, the deformation of the die and the free jet can be seen.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p647_762.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p647_762.jpg)
 
 7. Display the geometry from the +Z direction by clicking the button in the graphics toolbar, then select From +Z Direction from the drop-down.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.52 Contours of Temperature From +Z Direction.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.52%20Contours%20of%20Temperature%20From%20+Z%20Direction.jpg)
 
 Figure 3.52: Contours of Temperature From +Z Direction
 
@@ -17348,7 +17348,7 @@ H0*4 1000H Results → Graphics → Contour → New
 
 <!-- page: 648 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.53 Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.53%20Contour%20Properties.jpg)
 
 Figure 3.53: Contour Properties
 
@@ -17360,13 +17360,13 @@ c. For Surfaces, select the field to open the Surfaces dialog where you can sele
 
 <!-- page: 649 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.54 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.54%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.54: Selecting Boundaries in the Surfaces Dialog
 
 d. Click the Display button in the properties panel to view the die lip.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.55 Die Lip Contours of Velocity Magnitude.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.55%20Die%20Lip%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 3.55: Die Lip Contours of Velocity Magnitude
 
@@ -17378,7 +17378,7 @@ f. Click Display.
 
 g. Use the Graphics window to adjust the view as shown in the following figure.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.56 Contours of Velocity Magnitude.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.56%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 3.56: Contours of Velocity Magnitude
 
@@ -17386,7 +17386,7 @@ The plot shows that the left part of the die has been enlarged and the right par
 
 9. Create a YZ plane for observing the fluid velocity in the left portion of the die.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p650_768.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p650_768.jpg)
 
 a. Select YZ Plane for Creation Mode.
 
@@ -17404,7 +17404,7 @@ b. Enter 0.075 m for X.
 
 4 14 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.57 Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.57%20Contour%20Properties.jpg)
 
 Figure 3.57: Contour Properties
 
@@ -17424,13 +17424,13 @@ c. For the Surfaces, select plane-1.
 
 d. Click Display.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p651_770.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p651_770.jpg)
 
 e. View the geometry from the +X direction by clicking the button in the graphics toolbar, then select From +X Direction from the drop-down.
 
 <!-- page: 652 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.58 Contours of Velocity-Z From +X Direction.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.58%20Contours%20of%20Velocity-Z%20From%20+X%20Direction.jpg)
 
 Figure 3.58: Contours of Velocity-Z From +X Direction
 
@@ -17438,7 +17438,7 @@ Figure 3.58: Contours of Velocity-Z From +X Direction
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.59 Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.59%20Contour%20Properties.jpg)
 
 Figure 3.59: Contour Properties
 
@@ -17452,7 +17452,7 @@ c. For the Surfaces, select plane-2.
 
 d. Click Display.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.60 Contours of Velocity-Z From +X Direction.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.60%20Contours%20of%20Velocity-Z%20From%20+X%20Direction.jpg)
 
 Figure 3.60: Contours of Velocity-Z From +X Direction
 
@@ -17460,7 +17460,7 @@ Figure 3.60: Contours of Velocity-Z From +X Direction
 
 H Results → Surfaces → Line → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.61 Line Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.61%20Line%20Properties.jpg)
 
 Figure 3.61: Line Properties
 
@@ -17476,7 +17476,7 @@ b. Set Second Points as 0.01, 0.0125, and 0.35 m for X, Y, and Z, respectively.
 
 HOOHH Results → Plots → XY Plot → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.62 XY Plot Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.62%20XY%20Plot%20Properties.jpg)
 
 Figure 3.62: XY Plot Properties
 
@@ -17494,7 +17494,7 @@ f. Click Plot.
 
 <!-- page: 655 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.63 XY Plot.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.63%20XY%20Plot.jpg)
 
 Figure 3.63: XY Plot
 
@@ -17536,13 +17536,13 @@ In this tutorial you will learn how to use the Fluent Materials Processing works
 
 This tutorial demonstrates the use of the mesh superposition technique in the Fluent Materials Processing workspace to analyze the flow of a non-isothermal fluid through a single rotating screw extrusion device.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.64 Problem Description.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.64%20Problem%20Description.jpg)
 
 Figure 3.64: Problem Description
 
 The flow domain consists of an extruder wall, screw, screw shaft, one inlet, and one outlet. These components are shown below in Figure 3.65: Flow Domain Components (p. 636). For the purpose of this description, a clipped surface of the extruder wall is displayed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.65 Flow Domain Components.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.65%20Flow%20Domain%20Components.jpg)
 
 Figure 3.65: Flow Domain Components
 
@@ -17570,7 +17570,7 @@ $$ - n { = } 0 . 7 $$
 
 <!-- page: 658 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.66 Extruder Boundaries.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.66%20Extruder%20Boundaries.jpg)
 
 Figure 3.66: Extruder Boundaries
 
@@ -17578,13 +17578,13 @@ For simplicity, the screw is defined as an overlapping part by use of the mesh s
 
 <!-- page: 659 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.67 Mesh of the Flow Domain.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.67%20Mesh%20of%20the%20Flow%20Domain.jpg)
 
 Figure 3.67: Mesh of the Flow Domain
 
 All nodes of the flow domain inside the screw will be constrained and their velocity will be imposed. The density, thermal conductivity, and heat capacity for solid steel will be applied on nodes of the flow domain that overlap with the screw, which is shown below in Figure 3.68: Screw Mesh (p. 639).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.68 Screw Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.68%20Screw%20Mesh.jpg)
 
 Figure 3.68: Screw Mesh
 
@@ -17630,7 +17630,7 @@ The mesh superposition technique (MST) in the Fluent Materials Processing worksp
 
 3. Select Materials Processing in the list of Fluent workspaces.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p660_782.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p660_782.jpg)
 
 4. Click Start.
 
@@ -17640,7 +17640,7 @@ Clicking Start in the Fluent Launcher opens the Fluent Materials Processing work
 
 <!-- page: 661 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p661_783.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p661_783.jpg)
 
 1. Load the provided mesh file.
 
@@ -17652,7 +17652,7 @@ b. Locate and select the mesh file from your working folder (sse_thermal.msh).
 
 c. Set the Mesh Length Unit to mm, and click Accept to close the dialog box.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p661_784.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p661_784.jpg)
 
 2. Set up an extrusion simulation (using the Simulation category of the Setup Ribbon).
 
@@ -17662,7 +17662,7 @@ This will display the Simulation Template dialog.
 
 <!-- page: 662 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p662_785.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p662_785.jpg)
 
 a. Set the Type to Compounding / Mixing.
 
@@ -17682,7 +17682,7 @@ This will instruct the workspace to set up the appropriate objects and settings 
 
 Notice the Outline View's use of status icons. A green check mark indicates the properties of that object are satisfactory. A red 'x' indicates that attention is required for that object.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p662_786.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p662_786.jpg)
 
 <!-- page: 663 -->
 
@@ -17692,7 +17692,7 @@ You can progress down the Outline View (or across the Ribbon) to complete your s
 
 Click the General node in the Outline View to display general settings for the problem setup. For this tutorial, you can keep the default settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p663_787.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p663_787.jpg)
 
 #### 3.7.3.5. Material Properties
 
@@ -17770,7 +17770,7 @@ Click the Import from library button in the Materials property page. Alternative
 
 <!-- page: 665 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p665_788.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p665_788.jpg)
 
 Cancel
 
@@ -17796,7 +17796,7 @@ In this portion of the tutorial, you will assign the fluid and moving part cell 
 
 1. Define the cell zone properties for the fluid-zone.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p665_789.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p665_789.jpg)
 
 Setup → Cell Zones → fluid-zone
 
@@ -17824,7 +17824,7 @@ Fluid Material(s)
 
 ©Heat Source Heat Source per Unit Volume [W/m^3]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p666_790.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p666_790.jpg)
 
 1 selected [fluid]
 
@@ -17850,7 +17850,7 @@ Setup → Cell Zones → moving-part
 
 <!-- page: 667 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p667_791.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p667_791.jpg)
 
 a. For Zones, select screw.
 
@@ -18095,13 +18095,13 @@ b. Enter 353.15 K for A.
 
 2. Edit the solution Methods.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p671_792.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p671_792.jpg)
 
 Solution → Methods
 
 <!-- page: 672 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p672_793.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p672_793.jpg)
 
 a. Enable the Decouple Computation of Temperature option.
 
@@ -18145,13 +18145,13 @@ b. Under Transient Controls, enter 0.05 s for the Initial Time Step.
 
 **Solution → Outputs**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p673_794.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p673_794.jpg)
 
 a. Enter 0.05 s for the Time Interval.
 
 5. Review your problem setup.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p673_795.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p673_795.jpg)
 
 Solution → Run Calculation
 
@@ -18159,7 +18159,7 @@ Solution → Run Calculation
 
 Check your simulation settings to see if a calculation can be performed. If the settings check is successful, click Calculate to begin calculating a solution. Once the solution is complete, click View Listing to see details of the simulation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p674_796.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p674_796.jpg)
 
 a. Click Check to review your simulation settings. The workspace will inform you as to whether or not your setup contains any problems and will provide guidance to solve any issues.
 
@@ -18169,7 +18169,7 @@ a. Click Calculate to start the calculation.
 
 b. Click the Plots tab to view the plot of the convergence monitors.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p674_797.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p674_797.jpg)
 
 c. Once the calculations are complete, check the solution's listing in the Transcript tab to confirm it's success. You can confirm that the solution proceeded as expected by looking for the following printed at the bottom of the listing file:
 
@@ -18191,7 +18191,7 @@ Review results using the various tools in the Results section of the Outline Vie
 
 Results → Graphics → Contour → New
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.69 Temperature Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.69%20Temperature%20Contour%20Properties.jpg)
 
 Figure 3.69: Temperature Contour Properties
 
@@ -18203,13 +18203,13 @@ c. For the Surfaces, select the field to open the Surfaces dialog where you can 
 
 <!-- page: 676 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.70 Selecting Boundaries in the Surfaces Dialog.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.70%20Selecting%20Boundaries%20in%20the%20Surfaces%20Dialog.jpg)
 
 Figure 3.70: Selecting Boundaries in the Surfaces Dialog
 
 d. For the contour properties, keep the remaining defaults and click Display to see the temperature contour plot in the graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.71 Contours of Temperature.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.71%20Contours%20of%20Temperature.jpg)
 
 Figure 3.71: Contours of Temperature
 
@@ -18221,7 +18221,7 @@ In the following steps, you will create new surfaces for displaying the temperat
 
 Results → Sufaces New → Iso-Surface...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.72 Iso-Surface Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.72%20Iso-Surface%20Properties.jpg)
 
 Figure 3.72: Iso-Surface Properties
 
@@ -18235,7 +18235,7 @@ c. For Iso-Value, enter 0 m.
 
 3. Create a new iso-clip for one half of the extruder wall.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p677_802.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p677_802.jpg)
 
 Results → Sufaces New → Iso-Clip...
 
@@ -18259,7 +18259,7 @@ Minimum [m]
 
 Maximum [m]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.73 Iso-Clip x·0 Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.73%20Iso-Clip%20x·0%20Properties.jpg)
 
 Figure 3.73: Iso-Clip x<0 Properties
 
@@ -18309,7 +18309,7 @@ Minimum [m]
 
 Maximum [m]
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.74 Iso-Clip x·0 Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.74%20Iso-Clip%20x·0%20Properties.jpg)
 
 Figure 3.74: Iso-Clip x>0 Properties
 
@@ -18327,7 +18327,7 @@ Results → Graphics → Contour → New
 
 <!-- page: 680 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.75 Temperature Contour Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.75%20Temperature%20Contour%20Properties.jpg)
 
 Figure 3.75: Temperature Contour Properties
 
@@ -18361,7 +18361,7 @@ Time = 3.000
 
 Contours of TEMPERATURE
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.76 Contours of Temperature for Second Half of Flow Domain.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.76%20Contours%20of%20Temperature%20for%20Second%20Half%20of%20Flow%20Domain.jpg)
 
 Figure 3.76: Contours of Temperature for Second Half of Flow Domain
 
@@ -18373,7 +18373,7 @@ Time = 3.000
 
 Contours of TEMPERATURE
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.77 Contours of Temperature for the First Half of the Extr.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.77%20Contours%20of%20Temperature%20for%20the%20First%20Half%20of%20the%20Extr.jpg)
 
 Figure 3.77: Contours of Temperature for the First Half of the Extruder Wall
 
@@ -18383,7 +18383,7 @@ Figure 3.77: Contours of Temperature for the First Half of the Extruder Wall
 
 Results → Meshes New...
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.78 Screw Mesh Properties.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.78%20Screw%20Mesh%20Properties.jpg)
 
 Figure 3.78: Screw Mesh Properties
 
@@ -18433,13 +18433,13 @@ Figure 3.80: Contours of Temperature: Timestep = 1
 
 Time = 0.050
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.80 Contours of Temperature· Timestep = 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.80%20Contours%20of%20Temperature·%20Timestep%20=%201.jpg)
 
 Figure 3.80: Contours of Temperature: Timestep = 1
 
 <!-- page: 685 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.81 Contours of Temperature· Timestep = 20.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.81%20Contours%20of%20Temperature·%20Timestep%20=%2020.jpg)
 
 Figure 3.81: Contours of Temperature: Timestep = 20
 
@@ -18447,7 +18447,7 @@ Time = 1.000
 
 Figure 3.82: Contours of Temperature: Timestep= 40
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.82 Contours of Temperature· Timestep= 40.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.82%20Contours%20of%20Temperature·%20Timestep=%2040.jpg)
 
 Figure 3.82: Contours of Temperature: Timestep= 40
 
@@ -18457,7 +18457,7 @@ Figure 3.83: Contours of Temperature: Timestep = 60
 
 Time = 3.000
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图3.83 Contours of Temperature· Timestep = 60.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图3.83%20Contours%20of%20Temperature·%20Timestep%20=%2060.jpg)
 
 Figure 3.83: Contours of Temperature: Timestep = 60
 
@@ -18509,7 +18509,7 @@ In the process of synthetic fiber spinning, a filament of polymer is stretched, 
 
 <!-- page: 688 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.1 Non-symmetric Die Cross-section for a Tri-lobal Fiber.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.1%20Non-symmetric%20Die%20Cross-section%20for%20a%20Tri-lobal%20Fiber.jpg)
 
 Figure 4.1: Non-symmetric Die Cross-section for a Tri-lobal Fiber
 
@@ -18523,7 +18523,7 @@ The three-dimensional calculation domain is shown in Figure 4.2: Non-symmetric T
 
 **Figure 4.2: Non-symmetric Tri-lobal Fiber Spinning: Calculation Domain and Boundaries**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p689_814.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p689_814.jpg)
 
 With SI units, the following numerical values are selected for the various data involved. A flow rate of $1 0 ^ { - 8 } \; \mathsf { m } ^ { 3 } / \mathsf { s }$ is imposed at the inlet while a take-up force of - $- 1 0 ^ { - 3 }$ N is applied at the exit of the computational domain. Eventually, slipping obeying Navier's law is assumed along the die wall, where the coefficient is set to $1 0 ^ { 7 }$ Pa.s/m
 
@@ -18689,13 +18689,13 @@ In this example, it is assumed that you are already familiar the graphical analy
 
 contours of the velocity magnitude with a log scale together with the fiber shape. You can see that the velocity on the die wall is very low, resulting from the selected friction coefficient. Under the application of a take-up force $\mathrm{off} - 10^{-3} \mathrm{N},$ a fiber velocity of about 0.48 m/s is obtained at the end of the computational domain. Under the application of the same force, an inelastic material with identical viscosity would exhibit a velocity of about 1.8 m/s at the end of the computational domain. This visible reduction of the take-up velocity results from the fast-growing transient elongational viscosity of the Oldroyd-B model.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.3 Spinning of a Tri-lobal Viscoelastic Fiber - Velocity D.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.3%20Spinning%20of%20a%20Tri-lobal%20Viscoelastic%20Fiber%20-%20Velocity%20D.jpg)
 
 Figure 4.3: Spinning of a Tri-lobal Viscoelastic Fiber - Velocity Distribution
 
 <!-- page: 694 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.4 Spinning of a Tri-lobal Viscoelastic Fiber - Distributi.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.4%20Spinning%20of%20a%20Tri-lobal%20Viscoelastic%20Fiber%20-%20Distributi.jpg)
 
 Figure 4.4: Spinning of a Tri-lobal Viscoelastic Fiber - Distribution of the Axial Extra-stress Component
 
@@ -18717,13 +18717,13 @@ For the present purpose, tread patterns are omitted, and a simple mold geometry 
 
 <!-- page: 695 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.5 Problem Description· The Open Mold ·a· and the Initial.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.5%20Problem%20Description·%20The%20Open%20Mold%20·a·%20and%20the%20Initial.jpg)
 
 Figure 4.5: Problem Description: The Open Mold (a) and the Initial Assembly (b)
 
 (a)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p695_818.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p695_818.jpg)
 
 (b)
 
@@ -18735,7 +18735,7 @@ In the present application, the outer diameter of the tire, the height and the w
 
 For computational reasons, only a quarter of the geometry shown in Figure 4.5: Problem Description: The Open Mold (a) and the Initial Assembly (b) (p. 675) is considered and is displayed in Figure 4.6: Problem Description - One Quarter Geometry (p. 675).
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.6 Problem Description - One Quarter Geometry.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.6%20Problem%20Description%20-%20One%20Quarter%20Geometry.jpg)
 
 Figure 4.6: Problem Description - One Quarter Geometry
 
@@ -19155,7 +19155,7 @@ b. Set the Type to Fluid-Fluid.
 
 <!-- page: 707 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p707_820.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p707_820.jpg)
 
 c. Set the Interface Zone to belts-tread.
 
@@ -19213,7 +19213,7 @@ f. Set the Penetration Accuracy to 0.001 m.
 
 <!-- page: 708 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p708_821.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p708_821.jpg)
 
 4. Create a new contact boundary condition for the outer tread and the mold.
 
@@ -19261,11 +19261,11 @@ c. For the Zones, select belts.
 
 4. Create a new mesh deformation for the tread.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p708_822.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p708_822.jpg)
 
 Setup → Mesh Deformations
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p708_823.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p708_823.jpg)
 
 New...
 
@@ -19361,7 +19361,7 @@ Figure 4.7: Progression of the Assembly Shape (p. 691),displays a sequence of sn
 
 <!-- page: 711 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.7 Progression of the Assembly Shape.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.7%20Progression%20of%20the%20Assembly%20Shape.jpg)
 
 Figure 4.7: Progression of the Assembly Shape
 
@@ -19371,7 +19371,7 @@ Figure 4.8: Cross Section of the Final Tire Assembly (p. 691) displays a cross s
 
 **Figure 4.8: Cross Section of the Final Tire Assembly**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p711_825.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p711_825.jpg)
 
 <!-- page: 712 -->
 
@@ -19383,11 +19383,11 @@ $$ \cos ( a , b ) = { \frac { { \underline { { a } } } \cdot { \underline { { b 
 
 In the initial configuration of the assembly, the reinforcement cords embedded in the belts have a relative angle of $8 0 ^ { \circ } .$ Upon completion of molding, the relative angle exhibits a distribution ranging between $4 6 ^ { \circ }$ and $6 2 ^ { \circ } .$ A non-uniform pantographing has occurred, which originates from the deformation undergone by the belts. In particular, the diameter increase naturally leads to a reduction of the angle between the sets of cords. The slightly rugged aspect of the distribution of relative angle displayed in Figure 4.9: Inspecting the Carcass and Belts (p. 692) (b) is a consequence of the moderate discretization that was selected for the purpose of limiting the calculation time.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.9 Inspecting the Carcass and Belts.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.9%20Inspecting%20the%20Carcass%20and%20Belts.jpg)
 
 Figure 4.9: Inspecting the Carcass and Belts
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p712_827.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p712_827.jpg)
 
 Fabric cords in the carcass and reinforcement cords in the belts (a). Relative angle between both sets of reinforcement cords in the belts (b). For clarity, the carcass (grey) and sidewalls (orange) are shown as well as the tread (transparent green).
 
@@ -19405,7 +19405,7 @@ This example is divided into the following sections:
 
 This example illustrates a non-isothermal flow of a Newtonian liquid using a non-conformal mesh technique. This technique allows you to create a connected simulation domain out of geometrically coincident but disconnected parts. This approach facilitates the meshing of the geometry as different parts can be meshed independently.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.10 Sub-domains for the 3D Non-conformal Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.10%20Sub-domains%20for%20the%203D%20Non-conformal%20Mesh.jpg)
 
 Figure 4.10: Sub-domains for the 3D Non-conformal Mesh
 
@@ -19413,7 +19413,7 @@ The geometry representing the three-dimensional calculation domain is depicted i
 
 <!-- page: 714 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.11 Boundaries for the 3D Non-conformal Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.11%20Boundaries%20for%20the%203D%20Non-conformal%20Mesh.jpg)
 
 Figure 4.11: Boundaries for the 3D Non-conformal Mesh
 
@@ -19421,7 +19421,7 @@ The different named selections and boundaries are shown in Figure 4.11: Boundari
 
 <!-- page: 715 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.12 Non-conformal Mesh on the Exit of the Predie and on th.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.12%20Non-conformal%20Mesh%20on%20the%20Exit%20of%20the%20Predie%20and%20on%20th.jpg)
 
 Figure 4.12: Non-conformal Mesh on the Exit of the Predie and on the Entry of the Die
 
@@ -19615,7 +19615,7 @@ b. Select any other quantities that are of interest.
 
 4. Check the solution methods.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p719_831.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p719_831.jpg)
 
 **Solution → Methods**
 
@@ -19643,7 +19643,7 @@ b. If there are no errors or warnings, click Calculate.
 
 In this example, it is assumed that you are already familiar the graphical analysis tools of the workspace.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.13 Velocity Contours in the X=0 Plane.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.13%20Velocity%20Contours%20in%20the%20X=0%20Plane.jpg)
 
 Figure 4.13: Velocity Contours in the X=0 Plane
 
@@ -19651,11 +19651,11 @@ Figure 4.13: Velocity Contours in the X=0 Plane
 
 Figure 4.13: Velocity Contours in the X=0 Plane (p. 699) displays contours of the velocity magnitude in the center of the die
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.14 Temperature Contours in the X=0 Plane ·p. 700· shows t.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.14%20Temperature%20Contours%20in%20the%20X=0%20Plane%20·p.%20700·%20shows%20t.jpg)
 
 Figure 4.14: Temperature Contours in the X=0 Plane (p. 700) shows temperature contours on the same cutting plane. It can be observed that the velocity and the temperature are continuous through the non-conformal interface.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.15 Velocity Vectors in the X=0 Plane.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.15%20Velocity%20Vectors%20in%20the%20X=0%20Plane.jpg)
 
 Figure 4.15: Velocity Vectors in the X=0 Plane
 
@@ -19663,7 +19663,7 @@ Figure 4.15: Velocity Vectors in the X=0 Plane
 
 Figure 4.15: Velocity Vectors in the X=0 Plane (p. 700) displays velocity vectors. Again, note that the non-conforming mesh has no visible impact on the velocity field.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.16 ROOT_PRESSURE Contours in the X=0 Plane.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.16%20ROOT_PRESSURE%20Contours%20in%20the%20X=0%20Plane.jpg)
 
 Figure 4.16: ROOT_PRESSURE Contours in the X=0 Plane
 
@@ -19671,7 +19671,7 @@ Figure 4.16: ROOT_PRESSURE Contours in the X=0 Plane (p. 701) displays the press
 
 <!-- page: 722 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.17 CONTACT_V Contours on the predieexit Boundary.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.17%20CONTACT_V%20Contours%20on%20the%20predieexit%20Boundary.jpg)
 
 Figure 4.17: CONTACT_V Contours on the predieexit Boundary
 
@@ -19679,7 +19679,7 @@ Eventually, Figure 4.17: CONTACT_V Contours on the predieexit Boundary (p. 702) 
 
 <!-- page: 723 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.18 Velocity Contours on the predieexit Boundary.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.18%20Velocity%20Contours%20on%20the%20predieexit%20Boundary.jpg)
 
 Figure 4.18: Velocity Contours on the predieexit Boundary
 
@@ -19719,7 +19719,7 @@ In this example, this model is to be used for the determination of die lips shap
 
 <!-- page: 725 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.19 Required Extrudate Profile.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.19%20Required%20Extrudate%20Profile.jpg)
 
 Figure 4.19: Required Extrudate Profile
 
@@ -19733,7 +19733,7 @@ where $\eta _ { p 0 } = 1 7 4 5 0$ Pa s, = 1 s and n = 0.45. Also, the density �
 
 <!-- page: 726 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.20 Calculation Domain and Boundaries.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.20%20Calculation%20Domain%20and%20Boundaries.jpg)
 
 Figure 4.20: Calculation Domain and Boundaries
 
@@ -19793,7 +19793,7 @@ Read in the mesh file.
 
 For this example, choose a simulation template for extrusion. When using a template, the Fluent Materials Processing workspace creates a skeleton based on your choice, so that usually you only need to fill in the few fields. Typically, fluid material data need to be provided. Cell zones must be defined, boundary conditions must be assigned, and the calculation of derived quantities must be activated as appropriate. Eventually, solver options have to be selected before running the calculation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p727_840.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p727_840.jpg)
 
 **H Setup → Simulation → Use Template...**
 
@@ -19809,7 +19809,7 @@ This displays the Simulation Template dialog box, where you can specify particul
 
 Define the material properties for the fluid.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p727_841.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p727_841.jpg)
 
 Setup → Materials → fluid
 
@@ -19857,7 +19857,7 @@ Define the conditions for the various boundaries in the simulation.
 
 1. Define conditions at the extrudate-exit.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p728_842.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p728_842.jpg)
 
 **Setup → Fluid Boundary Conditions → extrudate-exit**
 
@@ -19933,7 +19933,7 @@ Define any particular solution-based settings in the simulation.
 
 1. Define any derived quantities.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p730_843.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p730_843.jpg)
 
 **Solution → Derived Quantities**
 
@@ -19969,7 +19969,7 @@ Figure 4.21: Die Lip Shape Determination for the Foamed Material (p. 711) displa
 
 <!-- page: 731 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.21 Die Lip Shape Determination for the Foamed Material.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.21%20Die%20Lip%20Shape%20Determination%20for%20the%20Foamed%20Material.jpg)
 
 Figure 4.21: Die Lip Shape Determination for the Foamed Material
 
@@ -19977,7 +19977,7 @@ In Figure 4.21: Die Lip Shape Determination for the Foamed Material (p. 711), th
 
 Another instructive result may be seen in Figure 4.22: Die Lip Shape Determination for the Foamed Material (Velocity Distribution) (p. 711) that displays the velocity distribution on the boundary of the computational domain as obtained at the end of the continuation scheme. As can be seen, the magnitude of the velocity is significantly larger for the foamed material (exit section of the extrudate) than for the dense material (inlet section of the die); in particular, the maximum value of the velocity is of about 0.14 m/s.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.22 Die Lip Shape Determination for the Foamed Material ·V.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.22%20Die%20Lip%20Shape%20Determination%20for%20the%20Foamed%20Material%20·V.jpg)
 
 Figure 4.22: Die Lip Shape Determination for the Foamed Material (Velocity Distribution)
 
@@ -19989,13 +19989,13 @@ exhibits a non-uniform distribution at the exit of the computational domain, ran
 
 This significant change of bubble radius is obviously accompanied by a visible change in the density of the foamed material. This is visible in Figure 4.24: Die Lip Shape Determination for the Foamed Material (Density Distribution) (p. 713) that displays the distribution of the density on the boundary of the domain. At the entry, you can identify the value of $790\ kg/m ^3)$ , while at the exit there is the density ranging between 10 and $2 5 \mathrm { k g / m } ^ { 3 }$ with an average value of $22.5\ kg/m ^3.$ . The density ratio of the dense material to that of the foamed material is around 35. The calculation suggests that the bubble growth will cease beyond some distance with respect to the die exit. In actual industrial process, the limited amount of available foaming gas as well as thermal effects will obviously play a further role in bound the foaming.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.23 Die Lip Shape Determination for the Foamed Material ·B.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.23%20Die%20Lip%20Shape%20Determination%20for%20the%20Foamed%20Material%20·B.jpg)
 
 Figure 4.23: Die Lip Shape Determination for the Foamed Material (Bubble Radius Distribution)
 
 <!-- page: 733 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.24 Die Lip Shape Determination for the Foamed Material ·D.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.24%20Die%20Lip%20Shape%20Determination%20for%20the%20Foamed%20Material%20·D.jpg)
 
 Figure 4.24: Die Lip Shape Determination for the Foamed Material (Density Distribution)
 
@@ -20025,7 +20025,7 @@ The volume of fluid method tracks a liquid fluid on a domain using material prop
 
 In the current example, consider the following material properties for the polymer, with $\rho = 1 0 0 0$ $\mathrm{kg/m^{3}} ; \eta = 1000$ Pa s. Inertia is taken into account. The geometry (see Figure 4.25: Geometry of the Test Sample (p. 714)) is similar to a test sample generally used in traction tests. The width is 2cm and the total length is 20.5 cm. The cavity is empty at the start of the simulation. The inlet of the computation domain is Boundary1 with a volume flow of $1.5\mathrm{e}-04\mathrm{~m}^{3}/\mathrm{s}$ is imposed. The outlet is Boundary4 where a zero pressure is applied: it corresponds to a vent from where the air escapes from the cavity in the actual process (but not simulated) and from where some polymer will escape in the last stage of filling. The walls are defined by Boundary2 and Boundary3 where one can assume no slippage along the walls. The filling of the sample should last less than 20 seconds. The simulation will stop as soon as the cavity is filled.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.25 Geometry of the Test Sample.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.25%20Geometry%20of%20the%20Test%20Sample.jpg)
 
 Figure 4.25: Geometry of the Test Sample
 
@@ -20037,7 +20037,7 @@ The following sections describe the setup and solution steps for this example:
 
 <!-- page: 735 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p735_849.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p735_849.jpg)
 
 #### 4.5.2.1. Preparation
 
@@ -20081,7 +20081,7 @@ This displays the Simulation Template dialog box, where you can specify particul
 
 Define the material properties for the fluid.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p735_850.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p735_850.jpg)
 
 Setup → Materials → fluid
 
@@ -20165,7 +20165,7 @@ Figure 4.26: Fluid Fraction Contour (for Time = 0.1, 0.5, 1.0, 2.0, 3.0, 4.0, 5.
 
 <!-- page: 738 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.27 Fluid Fraction Contour ·for Time = 8.0, 9.0, 10.0, 11.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.27%20Fluid%20Fraction%20Contour%20·for%20Time%20=%208.0,%209.0,%2010.0,%2011.jpg)
 
 Figure 4.27: Fluid Fraction Contour (for Time = 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, and 15.84 seconds)
 
@@ -20189,7 +20189,7 @@ The geometry is depicted in Figure 4.28: Zones (p. 720) and consists of three zo
 
 <!-- page: 740 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.28 Zones.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.28%20Zones.jpg)
 
 Figure 4.28: Zones
 
@@ -20197,7 +20197,7 @@ The different boundaries are shown in Figure 4.29: Boundaries (p. 721).
 
 <!-- page: 741 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.29 Boundaries.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.29%20Boundaries.jpg)
 
 Figure 4.29: Boundaries
 
@@ -20261,7 +20261,7 @@ When reading the mesh file, the Define Mesh Unit dialog box appears where you ca
 
 For this example, choose a simulation template for extrusion. When using a template, the Fluent Materials Processing workspace creates a skeleton based on your choice, so that usually you only need to fill in the few fields. Typically, fluid material data need to be provided, cell zones must be defined, boundary conditions must be assigned, and the calculation of derived quantities must be activated as appropriate. Eventually, solver options have to be selected before running the calculation.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p742_854.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p742_854.jpg)
 
 Setup → Simulation → Use Template...
 
@@ -20373,7 +20373,7 @@ NOO Setup → Boundary Conditions → Fluid → New → Symmetry
 
 <!-- page: 745 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p745_855.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p745_855.jpg)
 
 Set the properties for the new fluid boundary condition (symmetry-2)
 
@@ -20477,19 +20477,19 @@ In this example, it is assumed that you are already familiar the graphical analy
 
 <!-- page: 747 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.30 Displacement Contours on the Die Surface.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.30%20Displacement%20Contours%20on%20the%20Die%20Surface.jpg)
 
 Figure 4.30: Displacement Contours on the Die Surface
 
 <!-- page: 748 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.33 Pressure Contours on the Fluid Domain ·p. 729· display.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.33%20Pressure%20Contours%20on%20the%20Fluid%20Domain%20·p.%20729·%20display.jpg)
 
 Figure 4.33: Pressure Contours on the Fluid Domain (p. 729) displays the pressure drop in the die and allows you to visualize the shape of the free jet. Its deformation results from the velocity rearrangement after the die exit and the deformation of the die lip itself.
 
 <!-- page: 749 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.33 Pressure Contours on the Fluid Domain.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.33%20Pressure%20Contours%20on%20the%20Fluid%20Domain.jpg)
 
 Figure 4.33: Pressure Contours on the Fluid Domain
 
@@ -20497,7 +20497,7 @@ Lastly, Figure 4.34: Free Surface (p. 730) and Figure 4.35: Extrudate Exit (p. 7
 
 <!-- page: 750 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.35 Extrudate Exit.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.35%20Extrudate%20Exit.jpg)
 
 Figure 4.35: Extrudate Exit
 
@@ -20515,7 +20515,7 @@ This example is divided into the following sections:
 
 Internal flows of high-viscosity materials are often characterized by important pressure drops and temperature rise, the latter originating from viscous heating. The simulation of such internal flows can therefore be useful, for example, in order to evaluate the stresses that will be applied to a given flow device. This example demonstrates the thermal simulation of the internal flow of a high-viscosity fluid into a distributor with one inlet and four outlets. The pressure field is examined and one will note that the four outlet flow rates will not be identical, despite the apparent symmetry of the flow. Indeed, under well-known conditions, it can reasonably be assumed that the distribution of material is well balanced. However, geometric effects may affect the temperature distribution, and consequently, the ideal balance of material distribution is no longer guaranteed.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.36 Example of a Internal Flow.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.36%20Example%20of%20a%20Internal%20Flow.jpg)
 
 Figure 4.36: Example of a Internal Flow
 
@@ -20659,7 +20659,7 @@ Define the conditions for the various boundaries in the simulation.
 
 1. Define conditions at the inlet.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p754_861.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p754_861.jpg)
 
 **Setup → Fluid Boundary Conditions → inlet**
 
@@ -20799,13 +20799,13 @@ In this example, it is assumed that you are already familiar the graphical analy
 
 Figure 4.37: Temperature Field on the Wall of the Flow Channel With One Inlet and Four Outlets (p. 737) displays the temperature distribution on the domain boundary, as obtained at the end of the calculation. The first striking observation is that one does not find a similar temperature development along the four branches of the flow domain. The rational for this is that the flow paths differ. At the first bifurcation, high wall temperature is convected on the upper part of the wall, while lower center temperature is convected on the lower part of the wall. A similar mechanism is found for the subsequent bifurcations. As a result, the highest temperature is found at the outside exits, while the inner exits exhibit a lower average temperature.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.37 Temperature Field on the Wall of the Flow Channel With.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.37%20Temperature%20Field%20on%20the%20Wall%20of%20the%20Flow%20Channel%20With.jpg)
 
 Figure 4.37: Temperature Field on the Wall of the Flow Channel With One Inlet and Four Outlets
 
 Figure 4.38: Temperature Field at all Four Outlets of the Flow Channel (p. 737) displays the temperature distributions at all four outlet sections. One can see that the outlet sections 1 and 4 exhibit the highest average temperature, respectively 457.6 and 457.2 K, while the outlet sections 2 and 3 exhibit the lowest average temperature, respectively 456.6 and 455.5 K. Also, to some extent, the distribution at each outlet is the fingerprint of the flow splitting. For example, a close inspection of the distribution at outlet 1 suggests that the fluid on the left-hand side has undergone the longest path, thus with the longest viscous heating, while the fluid on the right-hand side has undergone one flow splitting, at the last bifurcation. A similar comment can be made for the temperature distribution at outlet 4. For outlets 2 and 3, the average temperatures are lower, because the fluid that flows through them has mainly seen two stream splittings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.38 Temperature Field at all Four Outlets of the Flow Chan.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.38%20Temperature%20Field%20at%20all%20Four%20Outlets%20of%20the%20Flow%20Chan.jpg)
 
 Figure 4.38: Temperature Field at all Four Outlets of the Flow Channel
 
@@ -20836,7 +20836,7 @@ This example describes how to setup and solve a multi-layer film casting simulat
 
 <!-- page: 759 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.39 Example of a Multi-layer Film Casting.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.39%20Example%20of%20a%20Multi-layer%20Film%20Casting.jpg)
 
 Figure 4.39: Example of a Multi-layer Film Casting
 
@@ -20878,7 +20878,7 @@ For performing the numerical simulation, the mesh shown in Figure 4.40: Film Cas
 
 **Figure 4.40: Film Casting: Finite Element Mesh**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p760_865.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p760_865.jpg)
 
 Streamline upwinding is used for integrating the convective terms in the constitutive and energy equations, as well as for integrating the kinematic equation of the free border. As shown in Figure 4.39: Example of a Multi-layer Film Casting (p. 739), evolution schemes are applied on the take-up velocity as well as on the heat transfer coefficient. A linear function is applied to the heat transfer coefficient, while a ramp function is applied on the take-up velocity which increases from 0.1 to 0.8:
 
@@ -20922,7 +20922,7 @@ The following sections describe the setup and solution steps for this example:
 
 <!-- page: 762 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p762_866.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p762_866.jpg)
 
 4.8.2.5. Materials
 
@@ -21310,7 +21310,7 @@ In this example, some graphical analysis tools will be set up to assist in study
 
 1. Define graphics LIC settings.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p769_867.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p769_867.jpg)
 
 Results → Graphics → LIC Settings
 
@@ -21336,17 +21336,17 @@ g. Expand the Color Map settings and set the Size to 20.
 
 h. Click the Display button to see the contour plot in the Graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.41 Contours of Velocities.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.41%20Contours%20of%20Velocities.jpg)
 
 Figure 4.41: Contours of Velocities
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p769_869.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p769_869.jpg)
 
 Contours of VELOCITIES[X]
 
 <!-- page: 770 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p770_870.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p770_870.jpg)
 
 Figure 4.41: Contours of Velocities (p. 749) displays the horizontal velocity distribution at the end of the continuation scheme. As can be seen, it starts from 0.1 and increases until the assigned value of 0.8. Also, this result shows the shape of the film as well with the resulting neck-in. It is important to note that both fluid layers obey a unique velocity field and undergo thus the same shape deformation.
 
@@ -21370,13 +21370,13 @@ ii. Set the Precision to 4.
 
 f. Click the Display button to see the contour plot in the Graphics window.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.42 Contours of Temperature.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.42%20Contours%20of%20Temperature.jpg)
 
 Figure 4.42: Contours of Temperature
 
 Contours of TEMPERATURE
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p770_872.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p770_872.jpg)
 
 Figure 4.42: Contours of Temperature (p. 750) displays the temperature distribution obtained at the end of the continuation scheme. It shows a decrease of about 20.7 °K. The temperature field is also unique for both fluid layers.
 
@@ -21408,11 +21408,11 @@ Figure 4.43: Contours of Thickness (1)
 
 Contours of THICKNESS_1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.43 Contours of Thickness ·1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.43%20Contours%20of%20Thickness%20·1.jpg)
 
 Figure 4.43: Contours of Thickness (1)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p771_874.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p771_874.jpg)
 
 5. Define contour plots of the second layer thickness.
 
@@ -21434,11 +21434,11 @@ d. Click the Display button to see the contour plot in the Graphics window.
 
 **Figure 4.44: Contours of Thickness (2)**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p772_875.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p772_875.jpg)
 
 Contours of THICKNESS_2
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p772_876.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p772_876.jpg)
 
 Each fluid layer carries its own thickness distribution. Figure 4.43: Contours of Thickness (1) (p. 751) and Figure 4.44: Contours of Thickness (2) (p. 752) display the thickness distribution of each layer, obtained at the end of the continuation scheme. As can be seen, the thickness decreases along the horizontal direction. In the present situation, both thickness distributions exhibit a similar development. This originates from the fact that they start with uniform boundary conditions at the inlet to the calculation domain, with different values. As is typical in film casting, the thickness distribution exhibits higher values along the free border; in the literature this is referred to as edge-beading or dog-bone effect. It is interesting to note that the thickness distributions are essentially free of oscillations.
 
@@ -21472,7 +21472,7 @@ Figure 4.45: Contours of Extra Stresses (Layer 1)
 
 Contours of STRESSES_1_XX
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.45 Contours of Extra Stresses ·Layer 1.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.45%20Contours%20of%20Extra%20Stresses%20·Layer%201.jpg)
 
 Figure 4.45: Contours of Extra Stresses (Layer 1)
 
@@ -21494,7 +21494,7 @@ d. Click the Display button to see the contour plot in the Graphics window.
 
 <!-- page: 774 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.46 Contours of Extra Stresses ·Layer 2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.46%20Contours%20of%20Extra%20Stresses%20·Layer%202.jpg)
 
 Figure 4.46: Contours of Extra Stresses (Layer 2)
 
@@ -21518,7 +21518,7 @@ The computational domain for the fluid and the metal insert is shown in Figure 4
 
 Extrudate Wall (Light Blue), Outlet (Light Orange) (p. 755). Geometrically, the computation domain is encompassed by a box with dimensions of $1 3 \times 4 . 3 \times 5 0$ mm.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p775_879.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p775_879.jpg)
 
 The calculation domain involves two subdomains, a rubber flow (inside the die and in the free jet), and a subdomain for the metal insert. Boundaries and boundary conditions are explained as follows: the rubber enters the domain with a flow rate of 1500 \mathsf { m m } ^ { 3 } / s (1.5  E-6   m ^3/ s ) and a temperature of { \sf 1 1 0 } \; ^ { \circ } { \sf C } , while the metal insert enters with a velocity of 4 0 mm/s (0.04 m/s) and a temperature of 5 0 \; ^ { \circ } \mathsf { C } . The rubber slips along the die wall and the metal insert. It is assumed that the slipping obeys the asymptotic law with an upper shear stress value of 0.4 MPa and a critical velocity parameter of 1 mm/s (0.001 m / s ) . The velocity of the metal insert is considered at the interface. It is also assumed that the die temperature is controlled via a heat transfer coefficient of 200 W / m ^ { 2 } / ^ { \circ } C with a distant temperature of 6 0 ~ ^ { \circ } \mathsf { C } . We also assume that the extrudate is rapidly cooled down into water, and that the heat exchange is described via a heat transfer coefficient of 1000 W / m ^ { 2 } / ^ { \circ } C with a distant temperature of 2 0 \; ^ { \circ } \mathsf { C } . Eventually, usual conditions are imposed at the interface between the rubber and the metal insert.
 
@@ -21554,13 +21554,13 @@ The discretization for the rubber domain and the metal insert is shown in Figure
 
 **Figure 4.48: Finite Element Discretization**
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p776_880.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p776_880.jpg)
 
 In this example, you will utilize the Extrusion Type Simulation Template using the Predict extrudate shape Goal to build the majority of the objects required for the simulation.
 
 <!-- page: 777 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p777_881.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p777_881.jpg)
 
 You must provide the density and viscosity law of the polymer matrix under Setup → Materials → fluid.
 
@@ -21762,7 +21762,7 @@ a. Change the Name to inlet.
 
 <!-- page: 781 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p781_882.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p781_882.jpg)
 
 b. Set the Boundary Zone to inlet-insert.
 
@@ -21816,7 +21816,7 @@ Define any particular solution-based settings in the simulation.
 
 1. Define the initial temperature.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p781_883.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p781_883.jpg)
 
 **Solution → Temperature Initializations → temperature-in-fluid-zone**
 
@@ -21870,33 +21870,33 @@ In Figure 4.49: Velocity Magnitude on Outer Boundaries (Left) and on Some Cuttin
 
 <!-- page: 783 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.49 Velocity Magnitude on Outer Boundaries ·Left· and on S.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.49%20Velocity%20Magnitude%20on%20Outer%20Boundaries%20·Left·%20and%20on%20S.jpg)
 
 Figure 4.49: Velocity Magnitude on Outer Boundaries (Left) and on Some Cutting Planes and on the Metal Insert (Right)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.50 Contours of Local Shear-Rate on Outer Boundaries ·Left.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.50%20Contours%20of%20Local%20Shear-Rate%20on%20Outer%20Boundaries%20·Left.jpg)
 
 Figure 4.50: Contours of Local Shear-Rate on Outer Boundaries (Left) and on Some Cutting Planes and on the Metal Insert (Right)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p783_886.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p783_886.jpg)
 
 <!-- page: 784 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.52 Contours of Temperature on Outer Boundaries ·Left· and.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.52%20Contours%20of%20Temperature%20on%20Outer%20Boundaries%20·Left·%20and.jpg)
 
 Figure 4.52: Contours of Temperature on Outer Boundaries (Left) and on Some Cutting Planes and on the Metal Insert (Right) (p. 764) displays the temperature contours.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.52 Contours of Temperature on Outer Boundaries ·Left· and_2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.52%20Contours%20of%20Temperature%20on%20Outer%20Boundaries%20·Left·%20and_2.jpg)
 
 Figure 4.52: Contours of Temperature on Outer Boundaries (Left) and on Some Cutting Planes and on the Metal Insert (Right)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.53 Contours of Temperature in Planes Cutting the Metal In.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.53%20Contours%20of%20Temperature%20in%20Planes%20Cutting%20the%20Metal%20In.jpg)
 
 Figure 4.53: Contours of Temperature in Planes Cutting the Metal Insert (p. 765) shows temperature contours appearing on a series of cross-sections with a spacing of 5 mm.
 
 <!-- page: 785 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.53 Contours of Temperature in Planes Cutting the Metal In_2.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.53%20Contours%20of%20Temperature%20in%20Planes%20Cutting%20the%20Metal%20In_2.jpg)
 
 Figure 4.53: Contours of Temperature in Planes Cutting the Metal Insert
 
@@ -21918,7 +21918,7 @@ The position of the extrudate on the guiding device is determined by the balance
 
 <!-- page: 786 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.54 Simulation of the Extrusion of a Heavy Profile Assiste.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.54%20Simulation%20of%20the%20Extrusion%20of%20a%20Heavy%20Profile%20Assiste.jpg)
 
 Figure 4.54: Simulation of the Extrusion of a Heavy Profile Assisted by Conveyor Rollers. The Fluid Flows From Right to Left. Important Components Are the Die Wall (Green), the Extrudate (Grey) and the Conveyor Rollers (Brown)
 
@@ -21930,17 +21930,17 @@ Figure 4.55: Cross Section of the Die Channel and Location of the Conveyor Rolle
 
 <!-- page: 787 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.55 Cross Section of the Die Channel and Location of the C.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.55%20Cross%20Section%20of%20the%20Die%20Channel%20and%20Location%20of%20the%20C.jpg)
 
 Figure 4.55: Cross Section of the Die Channel and Location of the Conveyor Rollers Ansys
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p787_893.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p787_893.jpg)
 
 The fluid density and viscosity are $1200\ kg/m ^3$ and $1 0 ^ { 5 }$ Pa.s respectively. The inlet mass flow rate is 0.65 kg/s and a take-up velocity of 0.05 m/s is applied at the exit section, while each roller rotates with an angular velocity of 1 rad/s. Therefore, the tangential velocity matches the take-up velocity at the exit of the computational domain. The gravity (along the y-direction) has a value $- 9 . 8 1 ~ \mathrm { m / s ^ { 2 } } .$ Vanishing velocity is assumed along the die wall. However, for the sake of convergence, this condition is replaced by a linear slipping law with a high coefficient and continuation, partial slipping is assumed on the conveyor rollers.
 
 Although a simple rheology is selected for the fluid, the flow involves non-linearities and large element deformations as well. Hence, appropriate convergence strategies and continuation approach will be used. Default convergence strategy for moving boundaries, as well as an expression on the gravity and on the slipping coefficient defined on the die wall are applied.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.56 Finite Element Mesh.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.56%20Finite%20Element%20Mesh.jpg)
 
 Figure 4.56: Finite Element Mesh
 
@@ -21994,7 +21994,7 @@ Setup → Read → Mesh...
 
 Select an extrusion simulation template for this example. When you choose a template, the Fluent Materials Processing workspace generates a skeleton based on your selection, so you typically only need to fill up a few fields. Typically, fluid material data must be supplied. Cell zones must be created, boundary constraints provided, and a mesh deformation method (for extrudate section) specified. Before conducting the calculation, solver options must be selected.
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p788_895.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p788_895.jpg)
 
 Setup → Simulation → Use Template...
 
@@ -22130,7 +22130,7 @@ Click Display in order to see the roller conveyor
 
 Viewport-1
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p792_896.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p792_896.jpg)
 
 #### 4.10.2.7. Mesh Deformations
 
@@ -22186,7 +22186,7 @@ Figure 4.58: Velocity Magnitude on Extrudate and on Some Cutting Planes in the D
 
 <!-- page: 794 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.58 Velocity Magnitude on Extrudate and on Some Cutting Pl.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.58%20Velocity%20Magnitude%20on%20Extrudate%20and%20on%20Some%20Cutting%20Pl.jpg)
 
 Figure 4.58: Velocity Magnitude on Extrudate and on Some Cutting Planes in the Die
 
@@ -22194,21 +22194,21 @@ Figure 4.59: Velocity Distribution on All Cross-Sections (p. 775) shows the dist
 
 <!-- page: 795 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.59 Velocity Distribution on All Cross-Sections.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.59%20Velocity%20Distribution%20on%20All%20Cross-Sections.jpg)
 
 Figure 4.59: Velocity Distribution on All Cross-Sections
 
 <!-- page: 796 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.60 Velocity Vectors on All Cross Sections on All Cross-Se.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.60%20Velocity%20Vectors%20on%20All%20Cross%20Sections%20on%20All%20Cross-Se.jpg)
 
 Figure 4.60: Velocity Vectors on All Cross Sections on All Cross-Sections
 
 <!-- page: 797 -->
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p797_900.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p797_900.jpg)
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/图4.61 Final Shape and Position of the Extrudate With Respect.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/图4.61%20Final%20Shape%20and%20Position%20of%20the%20Extrudate%20With%20Respect.jpg)
 
 Figure 4.61: Final Shape and Position of the Extrudate With Respect to the Rollers
 
@@ -22218,4 +22218,4 @@ It is possible to display the final extrudate and the five rollers. Transparency
 
 Figure 4.62: Final Shape and Position of the Extrudate With Respect to the Rollers Displayed in CFD-Post
 
-![](Fluent Workspaces Tutorials_Ansys_2024 R2_2024---图片/整页图-p798_902.jpg)
+![](Fluent%20Workspaces%20Tutorials_Ansys_2024%20R2_2024---图片/整页图-p798_902.jpg)

@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 Ansys 2024/R2
 
@@ -1990,7 +1990,7 @@ In Rocky, different particle shapes have different capabilities. To help you bet
 
 <!-- page: 44 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图1.1 Particle Shape Representations.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图1.1%20Particle%20Shape%20Representations.jpg)
 
 Figure 1.1: Particle Shape Representations
 
@@ -2022,7 +2022,7 @@ Table 1.1: Particle Shape Type and Capabilities Matrix
 
 <!-- page: 46 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p46_3.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p46_3.jpg)
 
 <!-- page: 47 -->
 
@@ -2106,7 +2106,7 @@ The information listed on the Rocky About screen (Figure 1) includes all of the 
 
 <!-- page: 53 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图1.2 About Rocky screen.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图1.2%20About%20Rocky%20screen.jpg)
 
 Figure 1.2: About Rocky screen
 
@@ -2394,13 +2394,13 @@ As it is a beta, this functionality has some limitations. For instance, it is no
 
 Note that if you have larger elements when compared to the rigid parts, the rigid parts upscaling will be less significative.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图1.3 Example of correct condition for Flexible Particle Asse.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图1.3%20Example%20of%20correct%20condition%20for%20Flexible%20Particle%20Asse.jpg)
 
 Figure 1.3: Example of correct condition for Flexible Particle Assembly
 
 <!-- page: 63 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图1.4 Example of Inappropriate condition for Flexible Particl.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图1.4%20Example%20of%20Inappropriate%20condition%20for%20Flexible%20Particl.jpg)
 
 Figure 1.4: Example of Inappropriate condition for Flexible Particle Assembly
 
@@ -2904,7 +2904,7 @@ This step is unnecessary if Release Particles without Overlap Check is selected 
 
 – Add a vertical lip to the top of your feeder box.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p75_7.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p75_7.jpg)
 
 Figure 1: (1) Angled walls of feeder box prevents particle from fully entering simulation area; (2) Make the inlet smaller; (3) Add a lip to the top of the feeder box.
 
@@ -2974,7 +2974,7 @@ The Rocky Tutorials provide everything you need to walk through setting up, runn
 
 <!-- page: 78 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.1 Example screenshot from Rocky Tutorial 07 - Conical Dry.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.1%20Example%20screenshot%20from%20Rocky%20Tutorial%2007%20-%20Conical%20Dry.jpg)
 
 Figure 2.1: Example screenshot from Rocky Tutorial 07 - Conical Dryer (Thermal Modeling) Part A: Project Setup and Processing
 
@@ -3046,7 +3046,7 @@ Use this section to explore the five major parts of the Rocky user interface, an
 
 <!-- page: 80 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.2 The five main components of the Rocky user interface.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.2%20The%20five%20main%20components%20of%20the%20Rocky%20user%20interface.jpg)
 
 Figure 2.2: The five main components of the Rocky user interface
 
@@ -3246,7 +3246,7 @@ The Data panel is the area you use to select the entity with which you want to i
 
 <!-- page: 85 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.3 Data Panel, default view.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.3%20Data%20Panel,%20default%20view.jpg)
 
 Figure 2.3: Data Panel, default view
 
@@ -3276,7 +3276,7 @@ The Data panel also includes a search box to help you find items in the panel qu
 
 The Data Editors panel shows the settings and parameters available for the item selected in the Data panel (see also About the Data Panel (p. 84)). Figure 1 shows the Data Editors panel view when Particles is chosen in the Data panel.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.4 Data Editors panel for the Particles entity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.4%20Data%20Editors%20panel%20for%20the%20Particles%20entity.jpg)
 
 Figure 2.4: Data Editors panel for the Particles entity
 
@@ -3339,7 +3339,7 @@ Figure 2.5: Info tab showing results for a Feed Conveyor
 
 The Info tab on individual Modules (see also About Modules Parameters (p. 406)) describes the Author and Version details for the Module, and lists what other entities in the Rocky UI are affected by enabling that particular Module. For example, the Info tab for the Liquid Bridge Model Module (Figure 2) describes three places in the Rocky UI affected by that module.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.6 Info tab for the Liquid Bridge Model Module.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.6%20Info%20tab%20for%20the%20Liquid%20Bridge%20Model%20Module.jpg)
 
 Figure 2.6: Info tab for the Liquid Bridge Model Module
 
@@ -3353,7 +3353,7 @@ When an individual Particle set is selected under the main Particles entity, the
 
 <!-- page: 89 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.7 Info tab showing results for an individual Particle set.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.7%20Info%20tab%20showing%20results%20for%20an%20individual%20Particle%20set.jpg)
 
 Figure 2.7: Info tab showing results for an individual Particle set
 
@@ -3523,7 +3523,7 @@ The options displayed on the tab are dependent upon which type of window you sel
 
 <!-- page: 99 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.9 Coloring tab for Particles when a 3D View window is sel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.9%20Coloring%20tab%20for%20Particles%20when%20a%203D%20View%20window%20is%20sel.jpg)
 
 Figure 2.9: Coloring tab for Particles when a 3D View window is selected
 
@@ -3531,7 +3531,7 @@ If a plot or histogram window is selected, the Coloring tab shows the data sets 
 
 <!-- page: 100 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.10 Coloring tab when a plot or histogram window is select.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.10%20Coloring%20tab%20when%20a%20plot%20or%20histogram%20window%20is%20select.jpg)
 
 Figure 2.10: Coloring tab when a plot or histogram window is selected
 
@@ -3539,7 +3539,7 @@ If a Motion Preview window is selected, the Coloring tab shows options related t
 
 <!-- page: 101 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.11 Coloring tab when a Motion Frame is selected in the Da.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.11%20Coloring%20tab%20when%20a%20Motion%20Frame%20is%20selected%20in%20the%20Da.jpg)
 
 Figure 2.11: Coloring tab when a Motion Frame is selected in the Data panel AND a Motion Preview window is selected
 
@@ -3547,7 +3547,7 @@ If a Particles Details window is selected, the Coloring tab shows options that w
 
 <!-- page: 102 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.12 Coloring tab when a Particles Details window is select.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.12%20Coloring%20tab%20when%20a%20Particles%20Details%20window%20is%20select.jpg)
 
 Figure 2.12: Coloring tab when a Particles Details window is selected
 
@@ -3571,7 +3571,7 @@ The Windows panel enables you to easily view, create, or remove the various Rock
 
 <!-- page: 103 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.13 Windows panel showing one open 3D View window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.13%20Windows%20panel%20showing%20one%20open%203D%20View%20window.jpg)
 
 Figure 2.13: Windows panel showing one open 3D View window
 
@@ -3593,7 +3593,7 @@ The Window Editors panel (Figure 1) displays the editable settings and parameter
 
 <!-- page: 104 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.14 The Window Editors panel showing editable options for.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.14%20The%20Window%20Editors%20panel%20showing%20editable%20options%20for.jpg)
 
 Figure 2.14: The Window Editors panel showing editable options for a 3D View window
 
@@ -3621,7 +3621,7 @@ This kind of information can be useful when writing and testing scripts (p. 1334
 
 For example, the actions displayed on the Log panel can be referenced while playing a script (Figure 1), which can be useful for debugging purposes.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p105_20.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p105_20.jpg)
 
 Figure 1: Log panel showing some actions
 
@@ -3710,11 +3710,11 @@ Memory allotment for Rocky is set from the Preferences dialog. (See also About S
 
 <!-- page: 109 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.16 Cache Panel showing currently unused items in red.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.16%20Cache%20Panel%20showing%20currently%20unused%20items%20in%20red.jpg)
 
 Figure 2.16: Cache Panel showing currently unused items in red
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p109_22.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p109_22.jpg)
 
 Use the table below and images above to help you understand more about the Cache panel.
 
@@ -3841,17 +3841,17 @@ You can have multiple Workspaces for different purposes, such as by analysis typ
 
 <!-- page: 114 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.21 Example tabs at the bottom of the Workspace area.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.21%20Example%20tabs%20at%20the%20bottom%20of%20the%20Workspace%20area.jpg)
 
 Figure 2.21: Example tabs at the bottom of the Workspace area
 
 <!-- page: 115 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.22 Renaming a Workspace.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.22%20Renaming%20a%20Workspace.jpg)
 
 Figure 2.22: Renaming a Workspace
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.23 Tiling the windows on a Workspace by 3 columns.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.23%20Tiling%20the%20windows%20on%20a%20Workspace%20by%203%20columns.jpg)
 
 Figure 2.23: Tiling the windows on a Workspace by 3 columns
 
@@ -3971,7 +3971,7 @@ Sorting in Rocky follows the rules for Extended ASCII character codes (For a ful
 
 For example, Rocky would sort the following 12 geometry components in the order shown in Figure 1.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.24 Example sort order in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.24%20Example%20sort%20order%20in%20Rocky.jpg)
 
 Figure 2.24: Example sort order in Rocky
 
@@ -3983,13 +3983,13 @@ Figure 2.24: Example sort order in Rocky
 
 Rocky provides two complementary methods for determining whether a component or family of components will be shown or hidden in the Workspace (p. 1336): The eye icon (Figure 1), which affects the visibility of only that individual component, and the checkbox (Figure 2), which affects the visibility of all sub-components beneath the object.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p118_27.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p118_27.jpg)
 
 Figure 1 : Open and closed eye icons to
 
 <!-- page: 119 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p119_28.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p119_28.jpg)
 
 Figure 2 : Checkboxes to the left of objects
 
@@ -4013,7 +4013,7 @@ Linked objects refer to the ability of a geometry component, Particles, or 1-Way
 
 <!-- page: 120 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p120_29.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p120_29.jpg)
 
 Figure 1 : Example of a geometry component shown
 
@@ -4027,7 +4027,7 @@ To create this kind of input/output relationship, the User Process must be creat
 
 After processing your simulation, you can view various types of data on the Properties and Curves tabs for your simulation settings like particles and geometry components. Each of the items listed on these tabs has a pin icon to the left of it, as illustrated in Figure 1.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p120_30.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p120_30.jpg)
 
 icons on the Properties tab of the Data Editors panel
 
@@ -4151,7 +4151,7 @@ Import your own User Process shape for particle analysis: From the Data panel, r
 
 The search bar is located at the very top right of the Data panel, as shown in Figure 1.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p124_31.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p124_31.jpg)
 
 Figure 1 : Data panel search
 
@@ -4201,13 +4201,13 @@ If you want to see the same curve (for example, Particle Mass) in a plot (for ex
 
 <!-- page: 126 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.26 Location of toggle button.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.26%20Location%20of%20toggle%20button.jpg)
 
 Figure 2.26: Location of toggle button
 
 <!-- page: 127 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.27 Original plot ·top·; second Data panel option selected.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.27%20Original%20plot%20·top·;%20second%20Data%20panel%20option%20selected.jpg)
 
 Figure 2.27: Original plot (top); second Data panel option selected with button toggled (middle); third Data panel option selected with button toggled (bottom)
 
@@ -4235,7 +4235,7 @@ You can also right-click the line, bar, or point and then from the menu, select 
 
 See the image, table, and procedure below for information about the Edit Curves dialog.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p128_34.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p128_34.jpg)
 
 Table 1: Edit Curves dialog options
 
@@ -4284,7 +4284,7 @@ To help you understand when this is happening, Rocky will place an asterisk (*) 
 
 <!-- page: 131 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.29 Liquid Bridge Model Module settings showing a shared p.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.29%20Liquid%20Bridge%20Model%20Module%20settings%20showing%20a%20shared%20p.jpg)
 
 Figure 2.29: Liquid Bridge Model Module settings showing a shared parameter
 
@@ -4308,13 +4308,13 @@ Note: In this version of Rocky, the Liquid Bridge Model Module is provided as an
 
 When viewed in a 3D View window, you can change the shape and location of some User Process, Volume Fill, and Region of Interest shapes by using the colored directional handles, as shown in Figures 1 and 2 below.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.30 Directional handles for a Cube ·left· and a Cylinder.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.30%20Directional%20handles%20for%20a%20Cube%20·left·%20and%20a%20Cylinder.jpg)
 
 Figure 2.30: Directional handles for a Cube (left) and a Cylinder (right) Region of Interest
 
 <!-- page: 133 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.31 Directional handles for a Plane User Process.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.31%20Directional%20handles%20for%20a%20Plane%20User%20Process.jpg)
 
 Figure 2.31: Directional handles for a Plane User Process
 
@@ -4530,7 +4530,7 @@ To access the simulation log file for a specific project, follow the steps below
 
 The simulation log file is located inside the simulation folder and is named rocky_simulation.rocky20.log (as shown in Figure 1). It is a Text Document, so you can open it with any text editor.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.32 Example simulation log file location.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.32%20Example%20simulation%20log%20file%20location.jpg)
 
 Figure 2.32: Example simulation log file location
 
@@ -4554,7 +4554,7 @@ Next, you will see everything that is related to the project setup including the
 
 <!-- page: 145 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.34 Setup information shown in an example simulation log f.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.34%20Setup%20information%20shown%20in%20an%20example%20simulation%20log%20f.jpg)
 
 Figure 2.34: Setup information shown in an example simulation log file
 
@@ -4592,11 +4592,11 @@ After that, the file shows a structure (Figures 4 and 5) that repeats for each o
 
 <!-- page: 146 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.35 Example simulation log file showing project data per o.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.35%20Example%20simulation%20log%20file%20showing%20project%20data%20per%20o.jpg)
 
 Figure 2.35: Example simulation log file showing project data per output time
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.36 Example simulation log file showing contacts data per.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.36%20Example%20simulation%20log%20file%20showing%20contacts%20data%20per.jpg)
 
 Figure 2.36: Example simulation log file showing contacts data per output time
 
@@ -4753,7 +4753,7 @@ Therefore, as of Rocky 2022 R1, you are able to choose:
 
 These tasks are accomplished via an embedded Module (p. 1330) called Contacts Overlap Monitor (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p154_42.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p154_42.jpg)
 
 Figure 2: Options in the Data
 
@@ -4859,7 +4859,7 @@ Because collecting collisions statistics can take more processing time, memory, 
 
 <!-- page: 158 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.44 Options in the Data Editors panel when the Boundary Co.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.44%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Boundary%20Co.jpg)
 
 Figure 2.44: Options in the Data Editors panel when the Boundary Collision Statistics Module is enabled
 
@@ -4887,7 +4887,7 @@ Once the collisions data is collected (post-processing), specific collisions-rel
 
 also About Properties (p. 895) and About Curves (p. 950).) The specific Properties and Curves available depends upon which statistics you enabled prior to processing.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.45 Boundary Collision Properties available for geometries.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.45%20Boundary%20Collision%20Properties%20available%20for%20geometries.jpg)
 
 Figure 2.45: Boundary Collision Properties available for geometries after processing
 
@@ -4895,7 +4895,7 @@ Tip: These properties will be categorized as Statistical in the Evaluation colum
 
 <!-- page: 160 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.46 Boundary Collision Curves available for geometries aft.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.46%20Boundary%20Collision%20Curves%20available%20for%20geometries%20aft.jpg)
 
 Figure 2.46: Boundary Collision Curves available for geometries after processing
 
@@ -4905,7 +4905,7 @@ Or, you can then choose to display the Properties information graphically on the
 
 <!-- page: 161 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.47 Color map of surface intensity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.47%20Color%20map%20of%20surface%20intensity.jpg)
 
 Figure 2.47: Color map of surface intensity
 
@@ -5035,7 +5035,7 @@ Because collecting collisions statistics can take more processing time, memory, 
 
 <!-- page: 165 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.48 Options in the Data Editors panel when the Inter-group.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.48%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Inter-group.jpg)
 
 Figure 2.48: Options in the Data Editors panel when the Inter-group Collision Statistics Module is enabled
 
@@ -5043,13 +5043,13 @@ In addition, only particles and geometries belonging to particle groups and geom
 
 <!-- page: 166 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.49 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.49%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 2.49: Additional module options for Particle groups when the Inter-group Collision Statistics module is enabled
 
 <!-- page: 167 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.50 Additional module options for a geometry component whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.50%20Additional%20module%20options%20for%20a%20geometry%20component%20whe.jpg)
 
 Figure 2.50: Additional module options for a geometry component when the Inter-group Collision Statistics module is enabled
 
@@ -5125,7 +5125,7 @@ Because collecting collisions statistics can take more processing time, memory, 
 
 <!-- page: 171 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.52 Options in the Data Editors panel when the Intra-parti.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.52%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Intra-parti.jpg)
 
 Figure 2.52: Options in the Data Editors panel when the Intra-particle Collision Statistics Module is enabled
 
@@ -5159,7 +5159,7 @@ When used with Multi-Element (meshed (p. 1332)) particles with Meshed Particles 
 
 If you choose to enable Intra-particle Collision Statistics, then you must have at least one Particle set in your simulation that meets the above criteria. Otherwise, Rocky will not process the simulation, and you might see the following error:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.53 Rocky error shown if no particle sets in the simulatio.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.53%20Rocky%20error%20shown%20if%20no%20particle%20sets%20in%20the%20simulatio.jpg)
 
 Figure 2.53: Rocky error shown if no particle sets in the simulation support Intra-particle Collisions Statistics
 
@@ -5175,7 +5175,7 @@ Once the collisions data is collected (post-processing), specific collisions-rel
 
 <!-- page: 173 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.54 Particles Details window showing Stress Normal collisi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.54%20Particles%20Details%20window%20showing%20Stress%20Normal%20collisi.jpg)
 
 Figure 2.54: Particles Details window showing Stress Normal collision statistics for a particle set
 
@@ -5263,7 +5263,7 @@ Because collecting collisions statistics can take more processing time, memory, 
 
 <!-- page: 177 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.55 Options in the Data Editors panel when the Inter-parti.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.55%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Inter-parti.jpg)
 
 Figure 2.55: Options in the Data Editors panel when the Inter-particle Collision Statistics Module is enabled
 
@@ -5351,7 +5351,7 @@ Because collecting statistics can take more processing time, memory, and disk st
 
 <!-- page: 182 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.57 Options in the Data Editors panel when the CFD Couplin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.57%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20CFD%20Couplin.jpg)
 
 Figure 2.57: Options in the Data Editors panel when the CFD Coupling Particle Statistics Module is enabled
 
@@ -5426,7 +5426,7 @@ You choose to collect these kind of particle energies by enabling the Particle I
 
 <!-- page: 185 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.58 There are no options in the Data Editors panel when th.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.58%20There%20are%20no%20options%20in%20the%20Data%20Editors%20panel%20when%20th.jpg)
 
 Figure 2.58: There are no options in the Data Editors panel when the Particle Instantaneous Energies Module is enabled
 
@@ -5438,7 +5438,7 @@ Once the energies data is collected (post-processing), specific energy-related P
 
 <!-- page: 186 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.59 Properties for Particles ·simulation-wide· when Partic.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.59%20Properties%20for%20Particles%20·simulation-wide·%20when%20Partic.jpg)
 
 Figure 2.59: Properties for Particles (simulation-wide) when Particle Instantaneous Energies is enabled
 
@@ -5454,7 +5454,7 @@ Rotational kinetic energy: This is the energy due to the rotation of a particle 
 
 is the acceleration due to gravity, and $\mathbf { r } _ { p }$ is the position vector of the particle's center of mass. Conventionally, a zero potential energy is attributed to a plane orthogonal to the gravity direction, passing through the origin of the coordinate system.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.60 Curves for Particles ·simulation-wide· when Particle I.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.60%20Curves%20for%20Particles%20·simulation-wide·%20when%20Particle%20I.jpg)
 
 Figure 2.60: Curves for Particles (simulation-wide) when Particle Instantaneous Energies is enabled
 
@@ -5466,9 +5466,9 @@ You can choose to visualize the resulting Properties and Curves in a 3D View win
 
 **Figure 2.61: Energy : Potential property for Particles shown in a 3D View window**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p188_58.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p188_58.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p188_59.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p188_59.jpg)
 
 What would you like to do next?
 
@@ -5738,7 +5738,7 @@ This useful tool collects different kinds of energy statistics per contact pair 
 
 <!-- page: 195 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.62 Options in the Data Editors panel when the Contacts En.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.62%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Contacts%20En.jpg)
 
 Figure 2.62: Options in the Data Editors panel when the Contacts Energy Spectra Module is enabled
 
@@ -5752,11 +5752,11 @@ For contact-based analysis, the energy statistics of particle collisions are col
 
 <!-- page: 196 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.63 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.63%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 2.63: Additional module options for Particle groups when the Contacts Energy Spectra module is enabled
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.64 Additional module options for a geometry component whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.64%20Additional%20module%20options%20for%20a%20geometry%20component%20whe.jpg)
 
 Figure 2.64: Additional module options for a geometry component when the Contacts Energy Spectra module is enabled
 
@@ -5776,7 +5776,7 @@ For example, if the Start Time is 5s, and the Time Delay After Release is 3s, a 
 
 One common application of this type of analysis is for comminution devices like SAG mills (Figure 4), which use steel balls or other kinds of grinding media to help break rock or ore material into smaller fragments.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p197_63.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p197_63.jpg)
 
 Although mills have great energy consumption, only a small part of this energy is converted into actual particle fragmentation. This inefficiency is mainly due to the fact that not all impacts lead to breakage. Impacts of low energy will not cause breakage, while excessive intensity impacts apply only part of the total energy to the breakage process. The rest of this energy is lost.
 
@@ -5788,7 +5788,7 @@ In this way, by comparing contacts energy spectra per material pair for differen
 
 Contacts Energy Spectra curves can be displayed by Power, Cumulative Power (Figure 5), and Rate.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.66 Examples of Contacts Impact Energy Spectra curves for.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.66%20Examples%20of%20Contacts%20Impact%20Energy%20Spectra%20curves%20for.jpg)
 
 Figure 2.66: Examples of Contacts Impact Energy Spectra curves for various particle-to-particle and particle-to-geometry contact pairs
 
@@ -5808,7 +5808,7 @@ Figure 2.67: Curves tab for Particles showing three sections for Energy
 
 You can then create a Cross plot of the Curves you are interested in analyzing (Figure 7).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.68 Example cross plot of Contacts Energy Spectra showing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.68%20Example%20cross%20plot%20of%20Contacts%20Energy%20Spectra%20showing.jpg)
 
 Figure 2.68: Example cross plot of Contacts Energy Spectra showing both Cumulative Power and Power, for impact collisions between particles and geometries
 
@@ -5885,7 +5885,7 @@ This useful tool collects different kinds of energy statistics per particle type
 
 <!-- page: 203 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.69 Options in the Data Editors panel when the Particles E.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.69%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Particles%20E.jpg)
 
 Figure 2.69: Options in the Data Editors panel when the Particles Energy Spectra Module is enabled
 
@@ -5899,7 +5899,7 @@ For particle-based analysis, relevant energy values associated to the collisions
 
 <!-- page: 204 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.70 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.70%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 2.70: Additional module options for Particle groups when the Particles Energy Spectra module is enabled
 
@@ -5927,13 +5927,13 @@ For example, if the Start Time is 5s, and the Time Delay After Release is 3s, a 
 
 One common application of this type of analysis is for comminution devices like SAG mills (Figure 3), which use steel balls or other kinds of grinding media to help break rock or ore material into smaller fragments.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p205_68.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p205_68.jpg)
 
 By looking at energy levels applied to particles, for instance, you can predict breakage rates.
 
 <!-- page: 206 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.72 Particles Energy Spectra curves related to Impact Ener.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.72%20Particles%20Energy%20Spectra%20curves%20related%20to%20Impact%20Ener.jpg)
 
 Figure 2.72: Particles Energy Spectra curves related to Impact Energy
 
@@ -5943,7 +5943,7 @@ This kind of energy spectra curve is useful for the reason that all collisions w
 
 <!-- page: 207 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.73 Particles Energy Spectra comparison.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.73%20Particles%20Energy%20Spectra%20comparison.jpg)
 
 Figure 2.73: Particles Energy Spectra comparison
 
@@ -5963,13 +5963,13 @@ If prior to processing your simulation, you enabled Particles Energy Spectra to 
 
 <!-- page: 208 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p208_71.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p208_71.jpg)
 
 Using these curves, you can then create a Cross plot, similar to the example below (Figure 7).
 
 <!-- page: 209 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.75 Example cross plot showing Specific Shear Energy Curve.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.75%20Example%20cross%20plot%20showing%20Specific%20Shear%20Energy%20Curve.jpg)
 
 Figure 2.75: Example cross plot showing Specific Shear Energy Curves
 
@@ -6040,7 +6040,7 @@ Analyzing data for Contacts Energy Spectra involves first turning on the type of
 
 <!-- page: 212 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.76 Example cross plot showing energy spectra values.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.76%20Example%20cross%20plot%20showing%20energy%20spectra%20values.jpg)
 
 Figure 2.76: Example cross plot showing energy spectra values
 
@@ -6112,7 +6112,7 @@ Modify the appearance of the Cross Plot. (See also About Changing the Appearance
 
 Analyzing data for Particles Energy Spectra involves first turning on the type of collection you want prior to processing (see also About Particles Energy Spectra (p. 202)), and then determining which particle groups you want to involve in that collection. After processing your simulation you can then plot the resulting Curves (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.77 Example cross plot showing energy spectra values.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.77%20Example%20cross%20plot%20showing%20energy%20spectra%20values.jpg)
 
 Figure 2.77: Example cross plot showing energy spectra values
 
@@ -6214,7 +6214,7 @@ This is accomplished through Workbench by connecting your Rocky project with Ans
 
 <!-- page: 217 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p217_75.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p217_75.jpg)
 
 Tip: To see walk-through examples of modifying your geometries in SpaceClaim for use in your Workbench-connected Rocky projects, refer to the following Tutorials:
 
@@ -6232,7 +6232,7 @@ An example of such a project is shown in Figure 2 where varied geometrical input
 
 <!-- page: 218 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.79 Example of a parametrized Rocky project using DesignXp.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.79%20Example%20of%20a%20parametrized%20Rocky%20project%20using%20DesignXp.jpg)
 
 Figure 2.79: Example of a parametrized Rocky project using DesignXplorer
 
@@ -6246,11 +6246,11 @@ Workbench does this by first having Rocky calculate the particle forces and pres
 
 <!-- page: 219 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.80 Example of static structural FEA analysis.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.80%20Example%20of%20static%20structural%20FEA%20analysis.jpg)
 
 Figure 2.80: Example of static structural FEA analysis
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.81 Example of a transient structural FEA analysis.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.81%20Example%20of%20a%20transient%20structural%20FEA%20analysis.jpg)
 
 Figure 2.81: Example of a transient structural FEA analysis
 
@@ -6274,7 +6274,7 @@ Tip: To learn more about using Mechanical to conduct Static and Transient FEA an
 
 By using Workbench to couple your Rocky project 1-Way with Ansys Fluent, Rocky can calculate how the CFD fluid flow and heat transfer affects the DEM particle flow and related thermal properties (Figure 5).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.82 Example of a 1-Way Fluent Coupled Simulation with Rock.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.82%20Example%20of%20a%201-Way%20Fluent%20Coupled%20Simulation%20with%20Rock.jpg)
 
 Figure 2.82: Example of a 1-Way Fluent Coupled Simulation with Rocky
 
@@ -6349,11 +6349,11 @@ Figure 2.83: For 1-way coupled simulations, the Initialization Method should be 
 
 <!-- page: 223 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p223_80.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p223_80.jpg)
 
 3. To use the flow field in the 1-way coupled simulation, link the Fluent Solution to the Rocky Setup.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.85 Fluent-Rocky 1-way coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.85%20Fluent-Rocky%201-way%20coupling.jpg)
 
 Figure 2.85: Fluent-Rocky 1-way coupling.
 
@@ -6361,13 +6361,13 @@ Figure 2.85: Fluent-Rocky 1-way coupling.
 
 <!-- page: 224 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.86 Sharing the geometry between projects.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.86%20Sharing%20the%20geometry%20between%20projects.jpg)
 
 Figure 2.86: Sharing the geometry between projects.
 
 5. After the CFD solution is ready, when opening Rocky, the CFD Coupling entry in the Data Tree has the 1-Way Fluent mode selected.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.87 1-Way Fluent mode selected in Data Tree.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.87%201-Way%20Fluent%20mode%20selected%20in%20Data%20Tree.jpg)
 
 Figure 2.87: 1-Way Fluent mode selected in Data Tree.
 
@@ -6377,7 +6377,7 @@ Figure 2.87: 1-Way Fluent mode selected in Data Tree.
 
 Figure 2.88: Data Editor for the 1-way steady-state coupling between Rocky and Fluent.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.88 Data Editor for the 1-way steady-state coupling betwee.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.88%20Data%20Editor%20for%20the%201-way%20steady-state%20coupling%20betwee.jpg)
 
 Figure 2.88: Data Editor for the 1-way steady-state coupling between Rocky and Fluent.
 
@@ -6385,11 +6385,11 @@ Figure 2.88: Data Editor for the 1-way steady-state coupling between Rocky and F
 
 <!-- page: 226 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_85.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_85.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_86.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_86.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_87.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_87.jpg)
 
 **Figure 2.89: The coloring tab of the 1-Way Fluent Data Editor allows the selection of which fluid information should be showed in the 3D view.**
 
@@ -6407,7 +6407,7 @@ Domain Settings
 
 > H Solver
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_88.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_88.jpg)
 
 Particles Calculations
 
@@ -6417,7 +6417,7 @@ Particles Calculations
 
 Coloring
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_89.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_89.jpg)
 
 1-Way Fluent
 
@@ -6427,11 +6427,11 @@ Info
 
 I Properties
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_90.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_90.jpg)
 
 Curves
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p226_91.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p226_91.jpg)
 
 Boundaries
 
@@ -6463,7 +6463,7 @@ Normalized vectors V
 
 <!-- page: 227 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.90 Vectors colored by the magnitude of the fluid velocity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.90%20Vectors%20colored%20by%20the%20magnitude%20of%20the%20fluid%20velocity.jpg)
 
 Figure 2.90: Vectors colored by the magnitude of the fluid velocity give insight to the flow field in 1-way coupled simulations.
 
@@ -6479,17 +6479,17 @@ Important: Do not drop it on top of the Fluent setup. The link must be created m
 
 <!-- page: 228 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p228_93.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p228_93.jpg)
 
 3. Drag the Fluent Setup onto the Rocky Setup.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.92 Fluent-Rocky 2-way coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.92%20Fluent-Rocky%202-way%20coupling.jpg)
 
 Figure 2.92: Fluent-Rocky 2-way coupling.
 
 4. Select Unresolved as the 2-way coupling mode.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.93 Unresolved 2-way coupling mode.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.93%20Unresolved%202-way%20coupling%20mode.jpg)
 
 Figure 2.93: Unresolved 2-way coupling mode.
 
@@ -6497,13 +6497,13 @@ Figure 2.93: Unresolved 2-way coupling mode.
 
 <!-- page: 229 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p229_96.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p229_96.jpg)
 
 6. When opening Rocky, the CFD Coupling entry at the Data Tree has the 2-Way Fluent mode selected.
 
 <!-- page: 230 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.95 CFD Coupling entry in the data tree has 2-way Fluent c.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.95%20CFD%20Coupling%20entry%20in%20the%20data%20tree%20has%202-way%20Fluent%20c.jpg)
 
 Figure 2.95: CFD Coupling entry in the data tree has 2-way Fluent coupling selected.
 
@@ -6511,7 +6511,7 @@ Figure 2.95: CFD Coupling entry in the data tree has 2-way Fluent coupling selec
 
 <!-- page: 231 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.96 The Unresolved 2-way coupling mode is enabled, and the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.96%20The%20Unresolved%202-way%20coupling%20mode%20is%20enabled,%20and%20the.jpg)
 
 Figure 2.96: The Unresolved 2-way coupling mode is enabled, and the coupling setting can usually be edited.
 
@@ -6521,7 +6521,7 @@ Important: As the Fluent run is controlled by Rocky in the 2-way coupling, the e
 
 <!-- page: 232 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.97 The Fluent tab allows the definition of the execution.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.97%20The%20Fluent%20tab%20allows%20the%20definition%20of%20the%20execution.jpg)
 
 Figure 2.97: The Fluent tab allows the definition of the execution mode and the data used as the initial fluid field.
 
@@ -6533,13 +6533,13 @@ Important: The current version does not allow the initial flow field to be impor
 
 <!-- page: 233 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.98 Unresolved 2-way coupled simulation with geometry shar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.98%20Unresolved%202-way%20coupled%20simulation%20with%20geometry%20shar.jpg)
 
 Figure 2.98: Unresolved 2-way coupled simulation with geometry shared between Rocky and Fluent.
 
 11. The CFD and DEM results of the unresolved 2-way coupling can be simultaneously post-processed in Rocky by opening the Setup entry of the Rocky project. Fluid quantities such as pressure and velocities can be analyzed and shown in the 3D view together with the particles.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.99 Integrated fluid and particles post-processing inside.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.99%20Integrated%20fluid%20and%20particles%20post-processing%20inside.jpg)
 
 Figure 2.99: Integrated fluid and particles post-processing inside Rocky.
 
@@ -6547,13 +6547,13 @@ Figure 2.99: Integrated fluid and particles post-processing inside Rocky.
 
 <!-- page: 234 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.100 The Fluent Solution entry should be used to send the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.100%20The%20Fluent%20Solution%20entry%20should%20be%20used%20to%20send%20the.jpg)
 
 Figure 2.100: The Fluent Solution entry should be used to send the fluid data for external post-processing.
 
 13. The Fluent Solution entry in the Rocky project should be used for sending the fluid data to another software, such as a post-processing software or a structural analysis.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.101 Input and output parameters created in Rocky are avai.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.101%20Input%20and%20output%20parameters%20created%20in%20Rocky%20are%20avai.jpg)
 
 Figure 2.101: Input and output parameters created in Rocky are available in Workbench.
 
@@ -6563,11 +6563,11 @@ Figure 2.101: Input and output parameters created in Rocky are available in Work
 
 Important: Any change in the Fluent Setup should be made in the Fluent Project that is linked to the Rocky simulation, not from the 2-way Fluent Data Editor in the Rocky UI. The reason is that the CFD setup from the Fluid Flow project will be copied and used as the base setup for the coupled simulation. Any changes made using Rocky will be overwritten when updating the workbench project.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p235_104.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p235_104.jpg)
 
 15. Inputs and Outputs parameters of the DEM simulation are exposed in the workbench as any other Ansys solver and can be used to evaluate several design points automatically.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.103 The Fluent solution entry should be used for sharing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.103%20The%20Fluent%20solution%20entry%20should%20be%20used%20for%20sharing.jpg)
 
 Figure 2.103: The Fluent solution entry should be used for sharing the fluid data with another software, such as for structural analysis.
 
@@ -6581,7 +6581,7 @@ Figure 2.103: The Fluent solution entry should be used for sharing the fluid dat
 
 3. If the DEM simulation has no walls, you can Remove the Geometry Component.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.104 Remove Geometry component.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.104%20Remove%20Geometry%20component.jpg)
 
 Figure 2.104: Remove Geometry component.
 
@@ -6597,7 +6597,7 @@ Unresolved
 
 Unresolved
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.105 Semi-Resolved mode selected.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.105%20Semi-Resolved%20mode%20selected.jpg)
 
 Figure 2.105: Semi-Resolved mode selected.
 
@@ -6613,13 +6613,13 @@ Figure 2.106: 2-Way Fluent Semi-Resolved mode selected.
 
 <!-- page: 238 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.107 2-Way Fluent Semi-Resolved settings.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.107%202-Way%20Fluent%20Semi-Resolved%20settings.jpg)
 
 Figure 2.107: 2-Way Fluent Semi-Resolved settings.
 
 7. For sharing the geometry between projects, link the geometry between the Fluid project and the Rocky Setup projects. Doing so, the geometry will be automatically imported into Rocky.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.108 Sharing the geometry between projects.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.108%20Sharing%20the%20geometry%20between%20projects.jpg)
 
 Figure 2.108: Sharing the geometry between projects.
 
@@ -6627,7 +6627,7 @@ Figure 2.108: Sharing the geometry between projects.
 
 <!-- page: 239 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.109 Post-processing fluid data in 2-way semi-resolved cou.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.109%20Post-processing%20fluid%20data%20in%202-way%20semi-resolved%20cou.jpg)
 
 Figure 2.109: Post-processing fluid data in 2-way semi-resolved coupled runs.
 
@@ -6635,7 +6635,7 @@ Figure 2.109: Post-processing fluid data in 2-way semi-resolved coupled runs.
 
 Workbench is integrated with Rocky through a special Addin. This is installed as a default component with your Rocky program (Figure 6).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.110 Rocky install screen showing Ansys Workbench Addin se.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.110%20Rocky%20install%20screen%20showing%20Ansys%20Workbench%20Addin%20se.jpg)
 
 Figure 2.110: Rocky install screen showing Ansys Workbench Addin selected
 
@@ -6643,7 +6643,7 @@ In addition, the Rocky installation will by default include all available versio
 
 <!-- page: 240 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.111 Rocky install screen showing the only available Ansys.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.111%20Rocky%20install%20screen%20showing%20the%20only%20available%20Ansys.jpg)
 
 Figure 2.111: Rocky install screen showing the only available Ansys version selected
 
@@ -6663,7 +6663,7 @@ Once you open Workbench and create a new Project, you can from the Toolbox panel
 
 <!-- page: 241 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.112 Particle Dynamics ·Rocky· as an Ansys Workbench compo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.112%20Particle%20Dynamics%20·Rocky·%20as%20an%20Ansys%20Workbench%20compo.jpg)
 
 Figure 2.112: Particle Dynamics (Rocky) as an Ansys Workbench component
 
@@ -6673,7 +6673,7 @@ The link between your Workbench project and your Rocky project means that data w
 
 The new Rocky Analysis System block (A) is made up of the components described in Figure 9.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.113 Rocky Analysis System block in Workbench.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.113%20Rocky%20Analysis%20System%20block%20in%20Workbench.jpg)
 
 Figure 2.113: Rocky Analysis System block in Workbench
 
@@ -6685,7 +6685,7 @@ By interacting with the Rocky Analysis System block, and linking other items fro
 
 If you have linked to Rocky from within Workbench, an External Coupling entry will appear in the Rocky Data panel (Figure 10).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.114 Rocky connected to Mechanical via Workbench, showing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.114%20Rocky%20connected%20to%20Mechanical%20via%20Workbench,%20showing.jpg)
 
 Figure 2.114: Rocky connected to Mechanical via Workbench, showing a new External Coupling entry
 
@@ -6798,23 +6798,23 @@ The coupled walls cannot have:
 
 To do this, right-click on the desired geometry, then click on Convert to and then on System Coupling Wall.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.117 Convert Geometry to System Coupling Wall.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.117%20Convert%20Geometry%20to%20System%20Coupling%20Wall.jpg)
 
 Figure 2.117: Convert Geometry to System Coupling Wall
 
 <!-- page: 247 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.118 System Coupling Wall Data Panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.118%20System%20Coupling%20Wall%20Data%20Panel.jpg)
 
 Figure 2.118: System Coupling Wall Data Panel
 
 2. Click on File and then on Write System Coupling file. This step creates a file with information about where your Rocky file is for System Coupling.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.119 Write System Coupling File Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.119%20Write%20System%20Coupling%20File%20Rocky.jpg)
 
 Figure 2.119: Write System Coupling File Rocky
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.120 System Coupling Participant file.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.120%20System%20Coupling%20Participant%20file.jpg)
 
 Figure 2.120: System Coupling Participant file
 
@@ -6824,7 +6824,7 @@ Figure 2.120: System Coupling Participant file
 
 <!-- page: 248 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.121 Transient Thermal Ansys Mechanical.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.121%20Transient%20Thermal%20Ansys%20Mechanical.jpg)
 
 Figure 2.121: Transient Thermal Ansys Mechanical
 
@@ -6843,7 +6843,7 @@ Figure 2.122: Details of System Coupling Region
 | Export Results | Yes |
 | No Suppressed |  |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.123 System Coupling Region in Mechanical.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.123%20System%20Coupling%20Region%20in%20Mechanical.jpg)
 
 Figure 2.123: System Coupling Region in Mechanical
 
@@ -6851,7 +6851,7 @@ Figure 2.123: System Coupling Region in Mechanical
 
 3. Export the System Coupling File, by right-clicking on Transient Thermal and then on Write System Coupling Files.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.124 Write System Coupling File Mechanical.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.124%20Write%20System%20Coupling%20File%20Mechanical.jpg)
 
 Figure 2.124: Write System Coupling File Mechanical
 
@@ -6859,7 +6859,7 @@ Figure 2.124: Write System Coupling File Mechanical
 
 1. Open your project in the Ansys Workbench and set the 2-way Thermal Coupling using the Transient Thermal option.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p249_123.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p249_123.jpg)
 
 Learn more at About Rocky and Ansys Workbench Integration (p. 216)
 
@@ -6887,7 +6887,7 @@ When add the folder some Warnings will appear in the message tag, but they will 
 
 **2. In the Data Panel, right-click Setup and then click Add Participant.**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.127 Add Participant in System Coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.127%20Add%20Participant%20in%20System%20Coupling.jpg)
 
 Figure 2.127: Add Participant in System Coupling
 
@@ -6895,7 +6895,7 @@ Figure 2.127: Add Participant in System Coupling
 
 3. In the Add Participant window, select Input File and add the System Coupling File (.SCP) you saved from Rocky.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.128 Add Participant· System Coupling File Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.128%20Add%20Participant·%20System%20Coupling%20File%20Rocky.jpg)
 
 Figure 2.128: Add Participant: System Coupling File Rocky
 
@@ -6903,13 +6903,13 @@ Figure 2.128: Add Participant: System Coupling File Rocky
 
 <!-- page: 252 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.129 Add Participant· System Coupling File Mechanical.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.129%20Add%20Participant·%20System%20Coupling%20File%20Mechanical.jpg)
 
 Figure 2.129: Add Participant: System Coupling File Mechanical
 
 Your Data Panel must have both Rocky and Mechanical files:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.130 System Coupling Participants.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.130%20System%20Coupling%20Participants.jpg)
 
 Figure 2.130: System Coupling Participants
 
@@ -6917,13 +6917,13 @@ Figure 2.130: System Coupling Participants
 
 <!-- page: 253 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.131 Coupling Interface.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.131%20Coupling%20Interface.jpg)
 
 Figure 2.131: Coupling Interface
 
 6. Right Click on Coupling Interface and then click on Add Data Transfer.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.132 Coupling Interface Data Panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.132%20Coupling%20Interface%20Data%20Panel.jpg)
 
 Figure 2.132: Coupling Interface Data Panel
 
@@ -6943,7 +6943,7 @@ Figure 2.133: Add Data Transfer
 
 **Figure 2.134: Data Transfer Rocky**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p254_130.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p254_130.jpg)
 
 Figure 2.135: Data Transfer Rocky Setup (Temperature)
 
@@ -7065,7 +7065,7 @@ Figure 2.140: Output Control
 
 **11. Click on Start Solve.**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.141 Start Solve.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.141%20Start%20Solve.jpg)
 
 Figure 2.141: Start Solve
 
@@ -7075,23 +7075,23 @@ Figure 2.141: Start Solve
 
 <!-- page: 259 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.142 System Coupling After Solving.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.142%20System%20Coupling%20After%20Solving.jpg)
 
 Figure 2.142: System Coupling After Solving
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.143 Access EnSight through System Coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.143%20Access%20EnSight%20through%20System%20Coupling.jpg)
 
 Figure 2.143: Access EnSight through System Coupling
 
 2. The geometries will appear in EnSight as shown in the figure below, one on top of the other, if you prefer you can separate them:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.144 Post Processing EnSight.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.144%20Post%20Processing%20EnSight.jpg)
 
 Figure 2.144: Post Processing EnSight
 
 <!-- page: 260 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.145 Changing the Translation.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.145%20Changing%20the%20Translation.jpg)
 
 Figure 2.145: Changing the Translation
 
@@ -7099,17 +7099,17 @@ Figure 2.145: Changing the Translation
 
 <!-- page: 261 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.146 Dragging the desired parameter to the Geometry.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.146%20Dragging%20the%20desired%20parameter%20to%20the%20Geometry.jpg)
 
 Figure 2.146: Dragging the desired parameter to the Geometry
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.147 Geometries Solved.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.147%20Geometries%20Solved.jpg)
 
 Figure 2.147: Geometries Solved
 
 <!-- page: 262 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.148 Parameter Solved added to the geometry.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.148%20Parameter%20Solved%20added%20to%20the%20geometry.jpg)
 
 Figure 2.148: Parameter Solved added to the geometry
 
@@ -7133,7 +7133,7 @@ With this coupling, it is possible to send forces from Rocky and receive back th
 
 <!-- page: 263 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.149 Coupling Types for the System Coupling Wall.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.149%20Coupling%20Types%20for%20the%20System%20Coupling%20Wall.jpg)
 
 Figure 2.149: Coupling Types for the System Coupling Wall
 
@@ -7141,7 +7141,7 @@ Figure 2.149: Coupling Types for the System Coupling Wall
 
 <!-- page: 264 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.150 Write System Coupling File Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.150%20Write%20System%20Coupling%20File%20Rocky.jpg)
 
 Figure 2.150: Write System Coupling File Rocky
 
@@ -7167,7 +7167,7 @@ Transient Structural
 
 <!-- page: 265 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.152 Project data tree for the Transient Strctural.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.152%20Project%20data%20tree%20for%20the%20Transient%20Strctural.jpg)
 
 Figure 2.152: Project data tree for the Transient Strctural
 
@@ -7175,7 +7175,7 @@ Figure 2.152: Project data tree for the Transient Strctural
 
 <!-- page: 266 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.153 Time Step in Analysis Settings for the Transient Stru.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.153%20Time%20Step%20in%20Analysis%20Settings%20for%20the%20Transient%20Stru.jpg)
 
 Figure 2.153: Time Step in Analysis Settings for the Transient Structural
 
@@ -7183,7 +7183,7 @@ Figure 2.153: Time Step in Analysis Settings for the Transient Structural
 
 <!-- page: 267 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.154 Write System Coupling Files.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.154%20Write%20System%20Coupling%20Files.jpg)
 
 Figure 2.154: Write System Coupling Files
 
@@ -7197,13 +7197,13 @@ When you are doing this coupling, it is advisable to create three folders for yo
 
 <!-- page: 268 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.155 Add FSI Data Transfers inside System Coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.155%20Add%20FSI%20Data%20Transfers%20inside%20System%20Coupling.jpg)
 
 Figure 2.155: Add FSI Data Transfers inside System Coupling
 
 2. During the System Coupling solve process, it will be noticed that now, the Data Transfer will be the Force (Rocky to Mechanical) and Incremental Displacement (Mechanical to Rocky).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.156 Force and Incremental Displacement Data Transfers.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.156%20Force%20and%20Incremental%20Displacement%20Data%20Transfers.jpg)
 
 Figure 2.156: Force and Incremental Displacement Data Transfers
 
@@ -7213,11 +7213,11 @@ Figure 2.156: Force and Incremental Displacement Data Transfers
 
 the Displacement results. At Ensight, new Variables are available, such as Force, Incremental Displacement, and Displacement Since Mesh Import, and for the Rocky side, the Displacement property will show up.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.157 Ansys Ensight Post-Processing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.157%20Ansys%20Ensight%20Post-Processing.jpg)
 
 Figure 2.157: Ansys Ensight Post-Processing
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.158 Ansys Rocky Post-Processing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.158%20Ansys%20Rocky%20Post-Processing.jpg)
 
 Figure 2.158: Ansys Rocky Post-Processing
 
@@ -7249,7 +7249,7 @@ Rocky 23R1 allows the computation of the heat transfer between particles and wal
 
 <!-- page: 271 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.159 Thermal coupled simulation schematics.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.159%20Thermal%20coupled%20simulation%20schematics.jpg)
 
 Figure 2.159: Thermal coupled simulation schematics.
 
@@ -7289,7 +7289,7 @@ To set up a Thermal Coupled Simulation, follow the steps below:
 
 Tip: Check the Requirements (p. 271) entry to understand the compatibility criteria.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.160 2-way Fluent Boundaries tab in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.160%202-way%20Fluent%20Boundaries%20tab%20in%20the%20Data%20Editors.jpg)
 
 Figure 2.160: 2-way Fluent Boundaries tab in the Data Editors .
 
@@ -7297,13 +7297,13 @@ Figure 2.160: 2-way Fluent Boundaries tab in the Data Editors .
 
 <!-- page: 273 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.161 Select the walls in the Load Fluent Boundaries.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.161%20Select%20the%20walls%20in%20the%20Load%20Fluent%20Boundaries.jpg)
 
 Figure 2.161: Select the walls in the Load Fluent Boundaries.
 
 4. For each selected wall, a new entry will appear under Geometries in the Data panel. These walls have specific icons as they are thermally coupled.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.162 New entries under Geometries in the Data panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.162%20New%20entries%20under%20Geometries%20in%20the%20Data%20panel.jpg)
 
 Figure 2.162: New entries under Geometries in the Data panel.
 
@@ -7313,11 +7313,11 @@ Figure 2.162: New entries under Geometries in the Data panel.
 
 <!-- page: 274 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.163 Options available for a coupled wall.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.163%20Options%20available%20for%20a%20coupled%20wall.jpg)
 
 Figure 2.163: Options available for a coupled wall.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.164 Options available for a standard wall.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.164%20Options%20available%20for%20a%20standard%20wall.jpg)
 
 Figure 2.164: Options available for a standard wall.
 
@@ -7331,17 +7331,17 @@ Important: The mechanical properties of the assigned material will be used for c
 
 9. Two additional transient properties are available for coupled walls - Temperature and Thermal Conductivity. These triangle properties can be shown in 3D views or used to generate quantitative analyses such as time plots, histograms, or output parameters.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.165 Additional transient properties for coupled walls.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.165%20Additional%20transient%20properties%20for%20coupled%20walls.jpg)
 
 Figure 2.165: Additional transient properties for coupled walls.
 
 <!-- page: 276 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p276_155.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p276_155.jpg)
 
 Figure 2.166: The wall temperature, initially at 300K, increases as hot particles (500K) collide with the wall.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p276_156.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p276_156.jpg)
 
 #### 2.3.4.3.5. 1-WAY COUPLING
 
@@ -7360,11 +7360,11 @@ Figure 2.167: Select Wall Thermal Zones in the Rocky Export plugin.
 
 <!-- page: 277 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p277_157.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p277_157.jpg)
 
 3. Pick the walls that you wish to participate as coupled walls.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.169 Walls selected in the Thermal Wall Selector window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.169%20Walls%20selected%20in%20the%20Thermal%20Wall%20Selector%20window.jpg)
 
 Figure 2.169: Walls selected in the Thermal Wall Selector window.
 
@@ -7372,13 +7372,13 @@ Figure 2.169: Walls selected in the Thermal Wall Selector window.
 
 <!-- page: 278 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.170 Results exported to Rocky using the Rocky Export Plug.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.170%20Results%20exported%20to%20Rocky%20using%20the%20Rocky%20Export%20Plug.jpg)
 
 Figure 2.170: Results exported to Rocky using the Rocky Export Plugin.
 
 5. In Rocky, enable Thermal and select Fluent (Fluid -> Particle) as the coupling mode.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.171 Fluent ·Fluid -· Particle· Selected.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.171%20Fluent%20·Fluid%20-·%20Particle·%20Selected.jpg)
 
 Figure 2.171: Fluent (Fluid -> Particle) Selected.
 
@@ -7386,7 +7386,7 @@ Figure 2.171: Fluent (Fluid -> Particle) Selected.
 
 7. Click the 1-way Fluent entry in the Data Panel and navigate to the Boundaries tab in the Data Editors.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.172 1-way Fluent Boundaries tab in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.172%201-way%20Fluent%20Boundaries%20tab%20in%20the%20Data%20Editors.jpg)
 
 Figure 2.172: 1-way Fluent Boundaries tab in the Data Editors.
 
@@ -7394,13 +7394,13 @@ Figure 2.172: 1-way Fluent Boundaries tab in the Data Editors.
 
 <!-- page: 279 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.173 Load Fluent Boundaries listing all the compatible bou.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.173%20Load%20Fluent%20Boundaries%20listing%20all%20the%20compatible%20bou.jpg)
 
 Figure 2.173: Load Fluent Boundaries listing all the compatible boundaries.
 
 9. Select the walls you want to use for the thermal coupling.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.174 Walls to be selected for the thermal coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.174%20Walls%20to%20be%20selected%20for%20the%20thermal%20coupling.jpg)
 
 Figure 2.174: Walls to be selected for the thermal coupling.
 
@@ -7408,7 +7408,7 @@ Figure 2.174: Walls to be selected for the thermal coupling.
 
 <!-- page: 280 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.175 New entries under Geometries in the Data panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.175%20New%20entries%20under%20Geometries%20in%20the%20Data%20panel.jpg)
 
 Figure 2.175: New entries under Geometries in the Data panel.
 
@@ -7416,7 +7416,7 @@ Figure 2.175: New entries under Geometries in the Data panel.
 
 12. The coupled walls have fewer options compared to the standard walls as some models are not supported, such as wear and replication.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.176 Options available in Coupled Walls.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.176%20Options%20available%20in%20Coupled%20Walls.jpg)
 
 Figure 2.176: Options available in Coupled Walls.
 
@@ -7430,7 +7430,7 @@ Important: The mechanical properties of the assigned material will be used for c
 
 15. Additional properties are created for the coupled walls. These can be used for quantitative analyses, such as time plots and histograms, for creating output parameters or for coloring the wall triangles in a 3D view.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.177 Properties created for the coupled walls.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.177%20Properties%20created%20for%20the%20coupled%20walls.jpg)
 
 Figure 2.177: Properties created for the coupled walls.
 
@@ -7540,7 +7540,7 @@ Contacts Overlap Monitor, which checks each contact (p. 1330) pair (particle-par
 
 <!-- page: 284 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.178 Modules available by default in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.178%20Modules%20available%20by%20default%20in%20Rocky.jpg)
 
 Figure 2.178: Modules available by default in Rocky
 
@@ -7580,7 +7580,7 @@ Joint Statistics
 
 Particle Instantaneous Energies
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p284_168.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p284_168.jpg)
 
 Intra-particle Collision Statistics
 
@@ -7796,7 +7796,7 @@ Also, see additional information on these settings in the following topics:
 
 • About Changing the Appearance of a Graph (Plot or Histogram) (p. 1084)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p290_169.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p290_169.jpg)
 
 Table 2: Preferences options for 3d View Windows
 
@@ -7818,7 +7818,7 @@ Figure 2.180: Preferences, Multi Time Plot (similar for all plots)
 | Color Font | Enables you to change the color of the labels, borders, and axes lines displayed in the 3D View. Note: These color options can be overridden for text overlays by using the Color option on the Overlays tab. (See Table 3 below.) | Options limited by the choices in the Select Color dialog |
 | Font sizes Color scale | Enables you to change the size of the text used on color scales for Properties, which, unlike the other lines or labels displayed on the 3D View, is not affected by the window size or the level of zoom you have applied. | Whole values from 1 to 100 |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p292_170.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p292_170.jpg)
 
 <!-- page: 293 -->
 
@@ -7826,7 +7826,7 @@ Figure 2.181: Preferences, Histogram
 
 Preferences
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.181 Preferences, Histogram.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.181%20Preferences,%20Histogram.jpg)
 
 Figure 2.181: Preferences, Histogram
 
@@ -7920,7 +7920,7 @@ Table 4: Preferences options for Axes on Graph (Plot and Histogram) Windows
 
 <!-- page: 299 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.183 Preferences, Multi Time Plot Layout.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.183%20Preferences,%20Multi%20Time%20Plot%20Layout.jpg)
 
 Figure 2.183: Preferences, Multi Time Plot Layout
 
@@ -8219,21 +8219,21 @@ Input Variables Parameter Definitions
 
 Use the images and tables below to help you understand how to set your Input variables.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.184 Example of entering a variable into a text field.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.184%20Example%20of%20entering%20a%20variable%20into%20a%20text%20field.jpg)
 
 Figure 2.184: Example of entering a variable into a text field
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.185 The variable name and units used for the field appear.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.185%20The%20variable%20name%20and%20units%20used%20for%20the%20field%20appear.jpg)
 
 Figure 2.185: The variable name and units used for the field appears after double-clicking the field
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.186 The current value for the variable entered appears in.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.186%20The%20current%20value%20for%20the%20variable%20entered%20appears%20in.jpg)
 
 Figure 2.186: The current value for the variable entered appears in the field after clicking away from the field
 
 <!-- page: 308 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p308_176.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p308_176.jpg)
 
 panel, Input tab showing one defined variable being used in two separate locations
 
@@ -8389,7 +8389,7 @@ Output variables enable you to distill a set of data points from a Property or C
 
 <!-- page: 313 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p313_177.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p313_177.jpg)
 
 Figure 1 : Example of how Output variables are distilled into one value from a data set you define
 
@@ -8415,11 +8415,11 @@ Tip: To see walk-through examples of using Output Variables within Workbench-con
 
 Use the images and table below to help you understand how to define Output variables.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p314_178.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p314_178.jpg)
 
 Figure 2: Expressions/Variables panel, Output tab showing one defined Property variable
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.187 Edit Properties dialog for Output variables.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.187%20Edit%20Properties%20dialog%20for%20Output%20variables.jpg)
 
 Figure 2.187: Edit Properties dialog for Output variables
 
@@ -8614,7 +8614,7 @@ Rocky enables you to share your recorded and saved scripts across different Rock
 
 <!-- page: 320 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.188 PrePost Script panel showing different scripts on bot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.188%20PrePost%20Script%20panel%20showing%20different%20scripts%20on%20bot.jpg)
 
 Figure 2.188: PrePost Script panel showing different scripts on both tabs
 
@@ -8630,7 +8630,7 @@ Any scripts that you have saved to the Project scripts tab are eligible for runn
 
 <!-- page: 321 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.189 Solver, PrePost Scripts sub-entity in Data Editors pa.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.189%20Solver,%20PrePost%20Scripts%20sub-entity%20in%20Data%20Editors%20pa.jpg)
 
 Figure 2.189: Solver, PrePost Scripts sub-entity in Data Editors panel
 
@@ -8646,11 +8646,11 @@ Use the images and table below to understand how to create and apply scripts.
 
 <!-- page: 322 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.190 PrePost Script panel showing no scripts shared across.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.190%20PrePost%20Script%20panel%20showing%20no%20scripts%20shared%20across.jpg)
 
 Figure 2.190: PrePost Script panel showing no scripts shared across projects
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.191 New PrePost Script dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.191%20New%20PrePost%20Script%20dialog.jpg)
 
 Figure 2.191: New PrePost Script dialog
 
@@ -9291,7 +9291,7 @@ To see a walk-through example of setting and using Equivalent Sphere Diameter, r
 
 To see a walk-through example of setting and using Original Size Scale, refer to the following Tutorial: ????.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.192 Comparison of the three different Size Types in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.192%20Comparison%20of%20the%20three%20different%20Size%20Types%20in%20Rocky.jpg)
 
 Figure 2.192: Comparison of the three different Size Types in Rocky
 
@@ -9358,7 +9358,7 @@ Note: The percentage indicated in the final row also indicates what particle mas
 
 There are two primary ways you can use Rocky to gain an understanding of how your geometries will wear over time. One way is by enabling surface wear modification, which changes the physical appearance of the geometry as the simulation progresses (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.194 Surface wear modification.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.194%20Surface%20wear%20modification.jpg)
 
 Figure 2.194: Surface wear modification
 
@@ -9366,7 +9366,7 @@ A second way is to turn on Boundary Collision Statistics (see also About Collisi
 
 <!-- page: 342 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.195 Color map of surface intensity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.195%20Color%20map%20of%20surface%20intensity.jpg)
 
 Figure 2.195: Color map of surface intensity
 
@@ -9394,7 +9394,7 @@ One way you can use Rocky to gain an understanding of how your geometries will w
 
 <!-- page: 343 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.196 Surface wear modification.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.196%20Surface%20wear%20modification.jpg)
 
 Figure 2.196: Surface wear modification
 
@@ -9458,7 +9458,7 @@ When you choose to turn on Boundary Collision Statistics (see also About Collisi
 
 <!-- page: 345 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.197 Color map of surface intensity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.197%20Color%20map%20of%20surface%20intensity.jpg)
 
 Figure 2.197: Color map of surface intensity
 
@@ -9984,11 +9984,11 @@ Analyzing either Instantaneous (p. 1329) or Discrete (p. 1332) particle breakage
 
 About Particle Breakage (p. 674)), and then viewing the results and/or particle-fragment-related Properties or Curves in a 3D View window or graphing them in a plot or histogram window (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.198 Example of Instantaneous Breakage being simulated in.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.198%20Example%20of%20Instantaneous%20Breakage%20being%20simulated%20in.jpg)
 
 Figure 2.198: Example of Instantaneous Breakage being simulated in an HPGR machine
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p361_190.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p361_190.jpg)
 
 It is important to realize that breakage data is only collected after the Breakage Start value on the Solver | Time tab is reached. This is to allow enough time for the particle flow within your simulation to reach a steady state before breakage calculations begin.
 
@@ -10172,7 +10172,7 @@ When you are ready to analyze your simulation (see also Analyzing a Simulation (
 
 A 3D View of your simulation will always contain the Rocky logo but you can choose to add your own company logo to the view, too. This may be useful in cases where you are showing simulation images or animations to clients and want to brand your work.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.199 3D View window with a Sample Logo added as an Image O.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.199%203D%20View%20window%20with%20a%20Sample%20Logo%20added%20as%20an%20Image%20O.jpg)
 
 Figure 2.199: 3D View window with a Sample Logo added as an Image Overlay
 
@@ -10206,7 +10206,7 @@ Rocky enables you to export this setup criteria to either a rocky_template file 
 
 **Finished exporting context.**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p367_192.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p367_192.jpg)
 
 Exported to: F:/Testing Files/context.rocky_template
 
@@ -10284,7 +10284,7 @@ Application: This procedure is particularly useful when you have a single NVIDIA
 
 Symptom: Your Rocky simulations sporadically stop during the middle of a complex simulation, resulting in an incomplete calculation and an error (Figure 1). This is caused by Windows believing the GPU card is non-responsive because it is taking longer than expected to return an answer on a difficult calculation. Turning off TDR for your GPU allows the card the necessary time to execute the computation.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图2.200 Error seen in Rocky when TDR causes the GPU to stop p.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图2.200%20Error%20seen%20in%20Rocky%20when%20TDR%20causes%20the%20GPU%20to%20stop%20p.jpg)
 
 Figure 2.200: Error seen in Rocky when TDR causes the GPU to stop processing
 
@@ -10296,7 +10296,7 @@ Figure 2.200: Error seen in Rocky when TDR causes the GPU to stop processing
 
 2. Download and install the latest NVIDIA Nsight Visual Studio Edition from Nvidia.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p370_194.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p370_194.jpg)
 
 Figure 2: Installation confirmation screen for Nsight Visual Studio Edition
 
@@ -10304,7 +10304,7 @@ Figure 2: Installation confirmation screen for Nsight Visual Studio Edition
 
 • You may need to Subscribe as a developer (free of charge) on the Nvidia website, if you haven't done it before, in order to download the Nsight Visual Studio Edition (Figure 3).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p370_195.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p370_195.jpg)
 
 Figure 3: Subscribe to Nvidia developer program
 
@@ -10316,11 +10316,11 @@ Start menu A new Nsight Monitor icon appears in your Notification Area.
 
 4. From the Windows Start menu, under NVIDIA Corporation, click Nsight Monitor (Figure 4).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p371_196.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p371_196.jpg)
 
 5. From your Notification Area, right-click the Nsight Monitor icon and then select Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p371_197.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p371_197.jpg)
 
 Figure 5: Nsight Monitor
 
@@ -10328,7 +10328,7 @@ Figure 5: Nsight Monitor
 
 6. From the NVIDIA Nsight Options dialog, on the General tab, set WDDM TDR enabled to
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p372_198.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p372_198.jpg)
 
 Figure 6: NVIDIA Nsight Options dialog
 
@@ -10350,7 +10350,7 @@ Symptom: You are seeing slower than expected results on your Titan family GPU ca
 
 2. Right-click your Windows desktop, and then click NVIDIA Control Panel (Figure 7).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p373_199.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p373_199.jpg)
 
 Figure 7: Windows desktop right-click menu
 
@@ -10362,7 +10362,7 @@ a. From the Select a Task list, select Manage 3D settings.
 
 b. In the Global Settings tab under Feature, select Double precision and then from the drop-down list, ensure all your Titan GPU cards are enabled (checked) (Figure 8).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p374_200.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p374_200.jpg)
 
 8: Manage 3D Settings section in the NVIDIA Control Panel
 
@@ -10772,7 +10772,7 @@ You can see the full path of the saved project file on the "Study" entity. (See 
 
 When adding a custom property or a custom curve, you can select in the Scope option whether you want to save it in the project, so that this curve or property is sent together when sharing the project, or save it only locally.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.2 Custom Properties saved In the Project and Locally.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.2%20Custom%20Properties%20saved%20In%20the%20Project%20and%20Locally.jpg)
 
 Figure 3.2: Custom Properties saved In the Project and Locally
 
@@ -11002,7 +11002,7 @@ Use the figures and table below to help you understand the various Physics param
 
 <!-- page: 393 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.5 Physics, Gravity parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.5%20Physics,%20Gravity%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.5: Physics, Gravity parameters in the Data Editors panel
 
@@ -11023,11 +11023,11 @@ Figure 3.6: Physics, Momentum parameters in the Data Editors panel
 
 <!-- page: 394 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.7 Physics, Thermal parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.7%20Physics,%20Thermal%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.7: Physics, Thermal parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.8 Physics, Coarse-Graining parameters in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.8%20Physics,%20Coarse-Graining%20parameters%20in%20the%20Data%20Editors.jpg)
 
 Figure 3.8: Physics, Coarse-Graining parameters in the Data Editors panel
 
@@ -11192,7 +11192,7 @@ Modules
 
 **Modules**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.9 Modules available by default in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.9%20Modules%20available%20by%20default%20in%20Rocky.jpg)
 
 Figure 3.9: Modules available by default in Rocky
 
@@ -11214,7 +11214,7 @@ Joint Statistics
 
 Particle Instantaneous Energies
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p407_206.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p407_206.jpg)
 
 Intra-particle Collision Statistics
 
@@ -11304,7 +11304,7 @@ For example, the Info tab for the Liquid Bridge Model Module (Figure 2) describe
 
 <!-- page: 410 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.10 Info tab for the Liquid Bridge Model Module.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.10%20Info%20tab%20for%20the%20Liquid%20Bridge%20Model%20Module.jpg)
 
 Figure 3.10: Info tab for the Liquid Bridge Model Module
 
@@ -11388,7 +11388,7 @@ Also, keep in mind that only the accelerations are treated for the syncronizatio
 
 The only one option in the Move CFD Cells (Beta) module is the Enable CFD cells motion, as shown in Figure 3.11:Move CFD Cells (Beta) module options. (p. 412) and explained below.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.11 Move CFD Cells ·Beta· module options.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.11%20Move%20CFD%20Cells%20·Beta·%20module%20options.jpg)
 
 Figure 3.11: Move CFD Cells (Beta) module options.
 
@@ -11404,7 +11404,7 @@ Range: On or Off
 
 <!-- page: 413 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.12 Move CFD Cells ·Beta· module options.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.12%20Move%20CFD%20Cells%20·Beta·%20module%20options.jpg)
 
 Figure 3.12: Move CFD Cells (Beta) module options.
 
@@ -11426,7 +11426,7 @@ The Boundary Collision Statistics module enables the collection of boundary-rela
 
 #### 3.5.1.3.5.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.13 Options in the Data Editors panel when the Boundary Co.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.13%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Boundary%20Co.jpg)
 
 Figure 3.13: Options in the Data Editors panel when the Boundary Collision Statistics Module is enabled
 
@@ -11466,7 +11466,7 @@ The Contacts Energy Spectra module enables the collection of different kinds of 
 
 #### 3.5.1.3.6.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.14 Options in the Data Editors panel when the Contacts En.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.14%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Contacts%20En.jpg)
 
 Figure 3.14: Options in the Data Editors panel when the Contacts Energy Spectra Module is enabled
 
@@ -11476,11 +11476,11 @@ In this version of Rocky, you can also choose which particle group (Figure 2) an
 
 <!-- page: 416 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.15 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.15%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 3.15: Additional module options for Particle groups when the Contacts Energy Spectra module is enabled
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.16 Additional module options for a geometry component whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.16%20Additional%20module%20options%20for%20a%20geometry%20component%20whe.jpg)
 
 Figure 3.16: Additional module options for a geometry component when the Contacts Energy Spectra module is enabled
 
@@ -11500,11 +11500,11 @@ What would you like to do next?
 
 When enabled, the Contacts Overlap Monitor module checks each contact (p. 1330) pair (particleparticle or particle-boundary) for the amount that they overlapped-the percentage of which is determined by the size of the smallest particle in the contact pair-and then raises a warning in the Simulation Log panel (Figure 1) if an overlap exceeds any of the three warning levels you define (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.17 Example Contacts overlap message on the Simulation Log.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.17%20Example%20Contacts%20overlap%20message%20on%20the%20Simulation%20Log.jpg)
 
 Figure 3.17: Example Contacts overlap message on the Simulation Log panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.18 Options in the Data Editors panel when the Contacts Ov.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.18%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Contacts%20Ov.jpg)
 
 Figure 3.18: Options in the Data Editors panel when the Contacts Overlap Monitor Module is enabled
 
@@ -11532,7 +11532,7 @@ The CFD Coupling Particle Statistics Module enables the collection of particle-f
 
 3.5.1.3.8.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.19 Options in the Data Editors panel when the CFD Couplin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.19%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20CFD%20Couplin.jpg)
 
 Figure 3.19: Options in the Data Editors panel when the CFD Coupling Particle Statistics Module is enabled
 
@@ -11570,7 +11570,7 @@ The Inter-group Collision Statistics module enables the collection of collisions
 
 #### 3.5.1.3.9.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.20 Options in the Data Editors panel when the Inter-group.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.20%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Inter-group.jpg)
 
 Figure 3.20: Options in the Data Editors panel when the Inter-group Collision Statistics Module is enabled
 
@@ -11596,13 +11596,13 @@ In this version of Rocky, you can also choose which particle group (Figure 2) an
 
 <!-- page: 421 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.21 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.21%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 3.21: Additional module options for Particle groups when the Inter-group Collision Statistics module is enabled
 
 <!-- page: 422 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.22 Additional module options for a geometry component whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.22%20Additional%20module%20options%20for%20a%20geometry%20component%20whe.jpg)
 
 Figure 3.22: Additional module options for a geometry component when the Inter-group Collision Statistics module is enabled
 
@@ -11624,7 +11624,7 @@ The Inter-particle Collision Statistics module enables the collection of collisi
 
 #### 3.5.1.3.10.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.23 Options in the Data Editors panel when the Inter-parti.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.23%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Inter-parti.jpg)
 
 Figure 3.23: Options in the Data Editors panel when the Inter-particle Collision Statistics Module is enabled
 
@@ -11660,7 +11660,7 @@ The Intra-particle Collision Statistics module enables the particle-related coll
 
 3.5.1.3.11.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.24 Options in the Data Editors panel when the Intra-parti.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.24%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Intra-parti.jpg)
 
 Figure 3.24: Options in the Data Editors panel when the Intra-particle Collision Statistics Module is enabled
 
@@ -11702,7 +11702,7 @@ Forces and Torques: □
 
 Stresses: □
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.25 Options in the Data Editors panel when the Joint Stati.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.25%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Joint%20Stati.jpg)
 
 Figure 3.25: Options in the Data Editors panel when the Joint Statistics Module is enabled
 
@@ -11716,7 +11716,7 @@ This way, in the post-processing phase, it is possible to visualize the results 
 
 <!-- page: 426 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.26 Statistic data in joint properties.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.26%20Statistic%20data%20in%20joint%20properties.jpg)
 
 Figure 3.26: Statistic data in joint properties
 
@@ -11759,7 +11759,7 @@ The Particle Instantaneous Energies module enables the collection of energies da
 
 #### 3.5.1.3.13.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.27 There are no options in the Data Editors panel when th.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.27%20There%20are%20no%20options%20in%20the%20Data%20Editors%20panel%20when%20th.jpg)
 
 Figure 3.27: There are no options in the Data Editors panel when the Particle Instantaneous Energies Module is enabled
 
@@ -11793,7 +11793,7 @@ Forces and Torques: □
 
 Stresses: □
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.28 Options in the Data Editors panel when the Joint Stati.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.28%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Joint%20Stati.jpg)
 
 Figure 3.28: Options in the Data Editors panel when the Joint Statistics Module is enabled
 
@@ -11807,7 +11807,7 @@ This way, in the post-processing phase, it is possible to visualize the results 
 
 <!-- page: 429 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.29 Statistic data in joint properties.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.29%20Statistic%20data%20in%20joint%20properties.jpg)
 
 Figure 3.29: Statistic data in joint properties
 
@@ -11850,7 +11850,7 @@ The Particles Energy Spectra module enables the collection of different kinds of
 
 #### 3.5.1.3.15.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.30 Options in the Data Editors panel when the Particles E.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.30%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20Particles%20E.jpg)
 
 Figure 3.30: Options in the Data Editors panel when the Particles Energy Spectra Module is enabled
 
@@ -11860,7 +11860,7 @@ In this version of Rocky, you can also choose which particle group (Figure 2) yo
 
 <!-- page: 431 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.31 Additional module options for Particle groups when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.31%20Additional%20module%20options%20for%20Particle%20groups%20when%20the.jpg)
 
 Figure 3.31: Additional module options for Particle groups when the Particles Energy Spectra module is enabled
 
@@ -11882,7 +11882,7 @@ The SPH Mass Flow Rate module is a flow meter that acts by calculating the SPH m
 
 #### 3.5.1.3.16.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.32 Options in the Data Editors panel when the SPH Mass Fl.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.32%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20SPH%20Mass%20Fl.jpg)
 
 Figure 3.32: Options in the Data Editors panel when the SPH Mass Flow Rate Module is enabled
 
@@ -11890,7 +11890,7 @@ When the SPH Mass flow Rate Module is enabled (Figure 1), you are able to select
 
 <!-- page: 433 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.33 Geometries options in the Data Editors panel when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.33%20Geometries%20options%20in%20the%20Data%20Editors%20panel%20when%20the.jpg)
 
 Figure 3.33: Geometries options in the Data Editors panel when the SPH Mass Flow Rate Module is enabled
 
@@ -11912,7 +11912,7 @@ The SPH Boundary Interaction Statistics Module enables a collection of SPH bound
 
 #### 3.5.1.3.17.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.34 Options in the Data Editors panel when the SPH Boundar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.34%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20SPH%20Boundar.jpg)
 
 Figure 3.34: Options in the Data Editors panel when the SPH Boundary Interaction Statistics Module is enabled
 
@@ -11952,7 +11952,7 @@ After processing your simulation, specific data based on the options you enabled
 
 <!-- page: 436 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.35 Results in Walls Properties when the SPH Boundary Inte.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.35%20Results%20in%20Walls%20Properties%20when%20the%20SPH%20Boundary%20Inte.jpg)
 
 Figure 3.35: Results in Walls Properties when the SPH Boundary Interaction Statistics Module is enabled
 
@@ -12003,11 +12003,11 @@ The SPH Density Monitor Module enables the monitoring of density values of the S
 
 #### 3.5.1.3.18.1. Module Options
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.37 Options in the Data Editors panel when the SPH Density.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.37%20Options%20in%20the%20Data%20Editors%20panel%20when%20the%20SPH%20Density.jpg)
 
 Figure 3.37: Options in the Data Editors panel when the SPH Density Monitor Module is enabled
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p438_234.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p438_234.jpg)
 
 During the simulation, if the module detects that the density values were clipped due the existence of positive or negative deviations that exceeded the maximum allowed values, it will issue a warning, indicating the percentage of SPH elements that had density values clipped. These Warnings are registered in the log file and can be consulted later.
 
@@ -12027,7 +12027,7 @@ Install an External Module (p. 288)
 
 The SPH HTC Calculator module calculates the heat transfer coefficient (HTC) through forced convection for each wall triangle. It provides an estimation of heat exchange without requiring a thermal solution.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.39 Example application of heat transfer estimation using.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.39%20Example%20application%20of%20heat%20transfer%20estimation%20using.jpg)
 
 Figure 3.39: Example application of heat transfer estimation using the SPH HTC Calculator module.
 
@@ -12051,7 +12051,7 @@ The heat transfer coefficient is computed based on the local Nusselt number, whi
 
 <!-- page: 441 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p441_236.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p441_236.jpg)
 
 **Figure 3.40: SPH HTC Calculator module options.**
 
@@ -12159,7 +12159,7 @@ After simulating, a new Heat Transfer Coefficient property becomes available for
 
 <!-- page: 443 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.41 Particles new property shown in Data Editors panel whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.41%20Particles%20new%20property%20shown%20in%20Data%20Editors%20panel%20whe.jpg)
 
 Figure 3.41: Particles new property shown in Data Editors panel when the SPH HTC Calculator module is enabled.
 
@@ -12287,7 +12287,7 @@ Use the figure and table below to help you understand the various SPH parameters
 
 <!-- page: 447 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.43 SPH Model Parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.43%20SPH%20Model%20Parameters.jpg)
 
 Figure 3.43: SPH Model Parameters
 
@@ -12352,7 +12352,7 @@ Table 2: SPH Model Parameters Tab
 
 Use the figure and table below to help you understand the various SPH parameters you can set for a simulation project in the Advanced tab.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.44 SPH Model Advanced Parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.44%20SPH%20Model%20Advanced%20Parameters.jpg)
 
 Figure 3.44: SPH Model Advanced Parameters
 
@@ -12423,13 +12423,13 @@ The current SPH feature also has a support for Region of Interest (ROI). This me
 
 Use the figure below to help you understand the Joints parameters you can set for a simulation project.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.45 Joints parameters in the Data Editors panel ·Coloring.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.45%20Joints%20parameters%20in%20the%20Data%20Editors%20panel%20·Coloring.jpg)
 
 Figure 3.45: Joints parameters in the Data Editors panel (Coloring - Joints)
 
 <!-- page: 455 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.46 Joints parameters in the Data Editors panel ·Coloring.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.46%20Joints%20parameters%20in%20the%20Data%20Editors%20panel%20·Coloring.jpg)
 
 Figure 3.46: Joints parameters in the Data Editors panel (Coloring - Joints Connectivity)
 
@@ -12469,7 +12469,7 @@ Table 3.1: Joints Parameters - Coloring
 
 <!-- page: 457 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.47 Joints parameters in the Data Editors panel ·default,.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.47%20Joints%20parameters%20in%20the%20Data%20Editors%20panel%20·default,.jpg)
 
 Figure 3.47: Joints parameters in the Data Editors panel (default, unsaved project)
 
@@ -12477,7 +12477,7 @@ Select Collect Joint Data checkbox for joint data to be collected. This way, aft
 
 <!-- page: 458 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.48 Joints properties in the Data Editors after simulation.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.48%20Joints%20properties%20in%20the%20Data%20Editors%20after%20simulation.jpg)
 
 Figure 3.48: Joints properties in the Data Editors after simulation (default, unsaved project)
 
@@ -12511,7 +12511,7 @@ Coordinate Limits determine where in the simulation calculations may occur. This
 
 For particles, falling outside the coordinate limits also means they will not be visualized. For particles that are set to be released outside the coordinate limits, this means they will not appear in the simulation at all. For particles that were within the limits but then exited out of them, this means those particles will disappear immediately upon leaving the limits (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.49 Particle behavior when exiting the coordinate limits.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.49%20Particle%20behavior%20when%20exiting%20the%20coordinate%20limits.jpg)
 
 Figure 3.49: Particle behavior when exiting the coordinate limits
 
@@ -12541,11 +12541,11 @@ Both types of periodic domains do not allow the injection of particles outside t
 
 Cartesian Periodic Domains are the original type of what used to be known as "periodic boundaries" and whose functionality has been included with Rocky since its earliest releases. When choosing to use Cartesian Periodic Domains, two parallel planes are created along the axis (or combination of axes) you specify. Particles that exit the simulation through one plane will reappear in the simulation through the opposite plane (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.50 Particle behavior when exiting only the coordinate lim.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.50%20Particle%20behavior%20when%20exiting%20only%20the%20coordinate%20lim.jpg)
 
 Figure 3.50: Particle behavior when exiting only the coordinate limits (left) and then with a periodic cartesian domain set (right)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p460_246.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p460_246.jpg)
 
 This is especially useful for simulating cross sections or slices of mills; particles flung out of one side of the mill cross section can be recycled back into the simulation from the other side.
 
@@ -12567,13 +12567,13 @@ As shown in Figure 3 below, for simulations where the geometry motion is in the 
 
 <!-- page: 462 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.51 Geometry triangles lying fully on the periodic plane.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.51%20Geometry%20triangles%20lying%20fully%20on%20the%20periodic%20plane.jpg)
 
 Figure 3.51: Geometry triangles lying fully on the periodic plane (in green) should be removed or disabled
 
 It is recommended that you import only the geometry's internal surface (Figure 4) instead of using the automatic triangle disabling from Rocky. When disabled only, the triangles can be deformed due to wear, and it can cause instabilities in the process — particles could enter into the geometry, for example.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.52 Comparison between internal surface and Full 3D geomet.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.52%20Comparison%20between%20internal%20surface%20and%20Full%203D%20geomet.jpg)
 
 Figure 3.52: Comparison between internal surface and Full 3D geometry imports
 
@@ -12607,7 +12607,7 @@ In the mixing drum example shown in Figure 5, the Periodic Direction is Y, the I
 
 <!-- page: 464 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.53 Illustration of how the size and location of a Cylindr.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.53%20Illustration%20of%20how%20the%20size%20and%20location%20of%20a%20Cylindr.jpg)
 
 Figure 3.53: Illustration of how the size and location of a Cylindrical Periodic Domain is determined
 
@@ -12629,17 +12629,17 @@ It is recommended that you design your geometries, define your particle sizes, a
 
 ities and affect the accuracy of the results. It is therefore recommended that you apply Cylindrical Periodic Domains only to particles that are simulated in a ring shape, similar to when you specify a Cylinder User Process with the Hole defined (right side of Figure 7).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p465_250.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p465_250.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p465_251.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p465_251.jpg)
 
 Figure 6: Cylindrical Periodic Domain with full wedge (left) and with center removed (right)
 
 To reduce the chance of simulation errors, ensure that your geometry triangles fall inside the selected domain and that the periodic planes do not cross the triangle surfaces. The ideal situation is to have the periodic planes crossing along the exact edges of the triangles, as shown on the right side of Figure 6.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p465_252.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p465_252.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p465_253.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p465_253.jpg)
 
 Periodic planes intersecting boundary triangles (left) and aligning on the edges (right)
 
@@ -12649,17 +12649,17 @@ Periodic planes intersecting boundary triangles (left) and aligning on the edges
 
 Use the figures and table below to help you understand the various Domain Settings parameters you can set for a simulation project.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.54 Domain Settings, Coordinate Limits parameters in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.54%20Domain%20Settings,%20Coordinate%20Limits%20parameters%20in%20the%20D.jpg)
 
 Figure 3.54: Domain Settings, Coordinate Limits parameters in the Data Editors panel (No periodic domain)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.55 Domain Settings, Cartesian Periodic Domain Type parame.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.55%20Domain%20Settings,%20Cartesian%20Periodic%20Domain%20Type%20parame.jpg)
 
 Figure 3.55: Domain Settings, Cartesian Periodic Domain Type parameters
 
 <!-- page: 467 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.56 Domain Settings, Cylindrical Periodic Domain Type para.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.56%20Domain%20Settings,%20Cylindrical%20Periodic%20Domain%20Type%20para.jpg)
 
 Figure 3.56: Domain Settings, Cylindrical Periodic Domain Type parameters
 
@@ -12723,13 +12723,13 @@ Use the figures and tables below to help you understand the various Solver param
 
 <!-- page: 471 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.57 Solver · Time ·default· parameters in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.57%20Solver%20·%20Time%20·default·%20parameters%20in%20the%20Data%20Editors.jpg)
 
 Figure 3.57: Solver | Time (default) parameters in the Data Editors Panel
 
 <!-- page: 472 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.58 Solver · Time parameters for 2-Way Fluent CFD Coupling.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.58%20Solver%20·%20Time%20parameters%20for%202-Way%20Fluent%20CFD%20Coupling.jpg)
 
 Figure 3.58: Solver | Time parameters for 2-Way Fluent CFD Coupling simulations in the Data Editors panel
 
@@ -12768,7 +12768,7 @@ Table 1: Solver | Time parameter options
 
 <!-- page: 475 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.59 Solver · General parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.59%20Solver%20·%20General%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.59: Solver | General parameters in the Data Editors panel
 
@@ -12858,7 +12858,7 @@ Table 3: Solver | Advanced tab (Advanced Features) settings
 | Setting Geometry Settings Disable Triangles on Periodic Boundaries | Description Setting values below 1 increases the stability of integration for very small particles with large velocities relative to the fluid. However, it also decreases the accuracy of drag force calculations. When enabled for simulations using Cartesian Periodic Domains (see also About Domain Settings Parameters (p. 458)), this option disables from calculations (but keeps in visualizations) any geometry triangles whose all 3 vertices land exactly on the periodic domain. Because of the way periodic domains work, it is best practice to remove these triangles when initially designing your geometry in a CAD tool. This option ensures that if any of these triangles do appear in your simulation, they will not negatively affect your calculations. When cleared, any geometry triangles whose all 3 vertices land exactly on the periodic domain will be allowed to participate in the simulation. This could result in incorrect particle contacts with these triangles which, especially for simulations with surface wear modification (see Enable and View Surface Wear Modification on an Imported Geometry (p. 342)), could result in inaccurate wear patterns. Enabling this setting might therefore be particularly important when simulating liners and lifters within SAG or HPGR mill slices. | Range Turns on or off |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.61 Solver · Output Properties.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.61%20Solver%20·%20Output%20Properties.jpg)
 
 Figure 3.61: Solver | Output Properties
 
@@ -12982,7 +12982,7 @@ IMPORTANT: If you want to use a surface as an Inlet or an Outlet, the surface mu
 
 In Rocky geometries can be created or imported from external CAD/CAE softwares. The following options to create or import geometries are available (through the Geometry option on the Data panel) (see the image below):
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.62 Geometry options available in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.62%20Geometry%20options%20available%20in%20Rocky.jpg)
 
 Figure 3.62: Geometry options available in Rocky.
 
@@ -13004,13 +13004,13 @@ In addition to the possibility to import Walls or Surfaces into your project, yo
 
 To do so, right-click the choose geometry, in the Data Panel, and then go to the option Convert to, as illustrated in the Figures below:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.63 Convert Wall into Surface.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.63%20Convert%20Wall%20into%20Surface.jpg)
 
 Figure 3.63: Convert Wall into Surface.
 
 <!-- page: 490 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.64 Convert Surface into Wall.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.64%20Convert%20Surface%20into%20Wall.jpg)
 
 Figure 3.64: Convert Surface into Wall.
 
@@ -13034,7 +13034,7 @@ To create these surfaces, do all of the following:
 
 <!-- page: 491 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p491_264.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p491_264.jpg)
 
 Table 1: Options available when creating a rectangular or circular surface
 
@@ -13107,7 +13107,7 @@ Use the figure and table below to understand the various import parameters you c
 
 <!-- page: 495 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.66 Import File Info dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.66%20Import%20File%20Info%20dialog.jpg)
 
 Figure 3.66: Import File Info dialog
 
@@ -13139,7 +13139,7 @@ Prior to processing, Geometry components may be replaced with a different geomet
 
 <!-- page: 497 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.67 Options available for geometries imported as surfaces.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.67%20Options%20available%20for%20geometries%20imported%20as%20surfaces.jpg)
 
 Figure 3.67: Options available for geometries imported as surfaces
 
@@ -13209,7 +13209,7 @@ The Principal Moment of Inertia values can be determined in your CAD program.
 
 The wear settings enable you to modify the surface of your geometry based upon interactions with particles. The purpose of this feature is to simulate how materials-such as equipment liners-might physically wear down over time (Figure 3). (See also Enable and View Surface Wear Modification on an Imported Geometry (p. 342).)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.68 Example of a mill liner being modified by wear.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.68%20Example%20of%20a%20mill%20liner%20being%20modified%20by%20wear.jpg)
 
 Figure 3.68: Example of a mill liner being modified by wear
 
@@ -13227,7 +13227,7 @@ Tips:
 
 The replication settings, when coupled with Motion Frames and periodic motions, enable you to reproduce a geometry component at intervals along the path of the assigned motion. This can be useful for turning a single bucket into a full bucket elevator, for example (Figure 4).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.69 Replication example showing how one bucket in a bucket.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.69%20Replication%20example%20showing%20how%20one%20bucket%20in%20a%20bucket.jpg)
 
 Figure 3.69: Replication example showing how one bucket in a bucket elevator can be turned into 20
 
@@ -13251,31 +13251,31 @@ Use the following figures and table to understand the various Geometry, Mass, We
 
 <!-- page: 502 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.70 Imported wall, Geometry parameters in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.70%20Imported%20wall,%20Geometry%20parameters%20in%20the%20Data%20Editors.jpg)
 
 Figure 3.70: Imported wall, Geometry parameters in the Data Editors panel
 
 <!-- page: 503 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.71 Imported wall, Mass parameters in the Data Editors pan.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.71%20Imported%20wall,%20Mass%20parameters%20in%20the%20Data%20Editors%20pan.jpg)
 
 Figure 3.71: Imported wall, Mass parameters in the Data Editors panel
 
 <!-- page: 504 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.72 Imported wall, Wear parameters in the Data Editors pan.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.72%20Imported%20wall,%20Wear%20parameters%20in%20the%20Data%20Editors%20pan.jpg)
 
 Figure 3.72: Imported wall, Wear parameters in the Data Editors panel
 
 <!-- page: 505 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.73 Imported wall, Replication parameters in the Data Edit.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.73%20Imported%20wall,%20Replication%20parameters%20in%20the%20Data%20Edit.jpg)
 
 Figure 3.73: Imported wall, Replication parameters in the Data Editors panel
 
 <!-- page: 506 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.74 Imported wall, Thermal parameters in the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.74%20Imported%20wall,%20Thermal%20parameters%20in%20the%20Data%20Editors.jpg)
 
 Figure 3.74: Imported wall, Thermal parameters in the Data Editors panel
 
@@ -13409,39 +13409,39 @@ Use the figures and table below to understand the various parameters you can set
 
 <!-- page: 515 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.76 Default Feed Conveyor, Geometry parameters in the Data.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.76%20Default%20Feed%20Conveyor,%20Geometry%20parameters%20in%20the%20Data.jpg)
 
 Figure 3.76: Default Feed Conveyor, Geometry parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.77 Default Feed Conveyor, Orientation parameters in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.77%20Default%20Feed%20Conveyor,%20Orientation%20parameters%20in%20the%20D.jpg)
 
 Figure 3.77: Default Feed Conveyor, Orientation parameters in the Data Editors panel
 
 <!-- page: 516 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.78 Default Feed Conveyor, Skirtboard parameters in the Da.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.78%20Default%20Feed%20Conveyor,%20Skirtboard%20parameters%20in%20the%20Da.jpg)
 
 Figure 3.78: Default Feed Conveyor, Skirtboard parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.79 Default Feed Conveyor, Feeder Box parameters in the Da.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.79%20Default%20Feed%20Conveyor,%20Feeder%20Box%20parameters%20in%20the%20Da.jpg)
 
 Figure 3.79: Default Feed Conveyor, Feeder Box parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.80 Default Feed Conveyor, Head Pulley parameters in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.80%20Default%20Feed%20Conveyor,%20Head%20Pulley%20parameters%20in%20the%20D.jpg)
 
 Figure 3.80: Default Feed Conveyor, Head Pulley parameters in the Data Editors panel
 
 <!-- page: 517 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.81 Default Feed Conveyor, Belt Profile parameters in the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.81%20Default%20Feed%20Conveyor,%20Belt%20Profile%20parameters%20in%20the.jpg)
 
 Figure 3.81: Default Feed Conveyor, Belt Profile parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.82 Default Feed Conveyor, Belt Motion parameters in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.82%20Default%20Feed%20Conveyor,%20Belt%20Motion%20parameters%20in%20the%20D.jpg)
 
 Figure 3.82: Default Feed Conveyor, Belt Motion parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p517_281.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p517_281.jpg)
 
 Table 1: Default Feed Conveyor parameter options (all tabs)
 
@@ -13777,7 +13777,7 @@ This export ability applies also to any User Processes created from a geometry c
 
 Exporting a geometry component enables you to select which units you want to use when exporting (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.90 Select Output Unit dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.90%20Select%20Output%20Unit%20dialog.jpg)
 
 Figure 3.90: Select Output Unit dialog
 
@@ -13940,7 +13940,7 @@ See the image and table below to learn more about the Cube Region of Interest.
 
 #### 3.5.3.2.1. Cube Region of Interest Parameter Definitions
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.92 Cube Region of Interest during project setup.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.92%20Cube%20Region%20of%20Interest%20during%20project%20setup.jpg)
 
 Figure 3.92: Cube Region of Interest during project setup
 
@@ -14001,21 +14001,21 @@ You can Use Colored Directional Handles (p. 132) to change the shape and locatio
 
 What you set for your Initial and Final Arc Angle values determine how far around the Y axis the arc for the cylinder will be drawn. Cylinder Arc Angles follow the right-hand rule: when the Y axis points outside the screen (from the Fit menu, select Camera Preset: +Y), no matter whether you enter a positive or negative value for the Final parameter, the arc will be drawn from the Initial value counterclockwise to your Final value. (See Figure 1 below for an illustration.)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.93 Cylinder arc results with different Final angle values.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.93%20Cylinder%20arc%20results%20with%20different%20Final%20angle%20values.jpg)
 
 Figure 3.93: Cylinder arc results with different Final angle values
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p534_285.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p534_285.jpg)
 
 <!-- page: 535 -->
 
 #### 3.5.3.3.2. Cylinder Region of Interest Parameter Definitions
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.94 Cylinder Region of Interest.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.94%20Cylinder%20Region%20of%20Interest.jpg)
 
 Figure 3.94: Cylinder Region of Interest
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.95 Cylinder shape examples· arch ·left·, slice ·center·,.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.95%20Cylinder%20shape%20examples·%20arch%20·left·,%20slice%20·center·,.jpg)
 
 Figure 3.95: Cylinder shape examples: arch (left), slice (center), and tube (right)
 
@@ -14089,7 +14089,7 @@ If you do not plan to enable an external Module that makes use of Regions of Int
 
 <!-- page: 539 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.96 How to create a Region of Interest.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.96%20How%20to%20create%20a%20Region%20of%20Interest.jpg)
 
 Figure 3.96: How to create a Region of Interest
 
@@ -14175,7 +14175,7 @@ Motion Frames work best in conjunction with the Motion Preview window as it allo
 
 Periodic Translation (Vibration) and Periodic Rotation (Pendulum) motions are defined by specifying the amplitude and frequency values along a sine wave. The amplitude defines how far from the center point the movement translates (or rotates) and the frequency defines how many complete wave cycles will occur per second. The point along the sine wave period at which the motion begins along the sine wave is defined by the Initial Phase value. An Initial Phase value of zero degrees (default) causes the sine wave to start at the center point of the motion (Figure 1). For a simple linear vibration moving back and forth along the X axis, the frame would start at the zero position, move to the right most limit (maximum amplitude), reverse direction past the zero position to the left most limit (minimum amplitude), and then complete the cycle by reversing direction again to the zero (or 360 degree) position.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.97 Sine wave for a vibration when the Initial Phase is ze.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.97%20Sine%20wave%20for%20a%20vibration%20when%20the%20Initial%20Phase%20is%20ze.jpg)
 
 Figure 3.97: Sine wave for a vibration when the Initial Phase is zero (default value)
 
@@ -14183,7 +14183,7 @@ By comparison, changing the Initial Phase value to 90 degrees moves the starting
 
 <!-- page: 542 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.98 Sine wave for a vibration when the Initial Phase is 90.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.98%20Sine%20wave%20for%20a%20vibration%20when%20the%20Initial%20Phase%20is%2090.jpg)
 
 Figure 3.98: Sine wave for a vibration when the Initial Phase is 90 degrees
 
@@ -14291,11 +14291,11 @@ In Figure 3 below, Frame <01> <01> and Frame <01> <02> are nested or child Frame
 
 <!-- page: 546 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.99 Frame ·01· with two child Frames before duplication.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.99%20Frame%20·01·%20with%20two%20child%20Frames%20before%20duplication.jpg)
 
 Figure 3.99: Frame <01> with two child Frames before duplication
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.100 After Frame ·01· is duplicated, Frame ·02· appears wi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.100%20After%20Frame%20·01·%20is%20duplicated,%20Frame%20·02·%20appears%20wi.jpg)
 
 Figure 3.100: After Frame <01> is duplicated, Frame <02> appears with two child Frames
 
@@ -14343,7 +14343,7 @@ See also Apply a Motion Frame to a User Process (p. 578).
 
 See the images and tables below to understand how to create and apply Motion Frames to your imported geometries and Particle Custom Inlets.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.101 Motion Frames parameters in the Data Editors panel, a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.101%20Motion%20Frames%20parameters%20in%20the%20Data%20Editors%20panel,%20a.jpg)
 
 Figure 3.101: Motion Frames parameters in the Data Editors panel, and the Motion Preview window
 
@@ -14354,7 +14354,7 @@ Table 1: Motion Frames parameters (Main Entity)
 
 <!-- page: 549 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.102 Parameters for newly added Frame entry - Angle and Ve.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.102%20Parameters%20for%20newly%20added%20Frame%20entry%20-%20Angle%20and%20Ve.jpg)
 
 Figure 3.102: Parameters for newly added Frame entry - Angle and Vector
 
@@ -14444,7 +14444,7 @@ Y direction
 
 Z direction
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.103 Parameters for newly added Frame entry - Basis Vector.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.103%20Parameters%20for%20newly%20added%20Frame%20entry%20-%20Basis%20Vector.jpg)
 
 Figure 3.103: Parameters for newly added Frame entry - Basis Vectors
 
@@ -14498,7 +14498,7 @@ Local Angles
 
 Rotation
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.104 Parameters for newly added Frame entry - Angles.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.104%20Parameters%20for%20newly%20added%20Frame%20entry%20-%20Angles.jpg)
 
 Figure 3.104: Parameters for newly added Frame entry - Angles
 
@@ -14520,67 +14520,67 @@ Free Body Linear Limits
 
 <!-- page: 552 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.105 Motion Frame with Enable Periodic Motion selected.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.105%20Motion%20Frame%20with%20Enable%20Periodic%20Motion%20selected.jpg)
 
 Figure 3.105: Motion Frame with Enable Periodic Motion selected
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.106 New Motion added to Frame entry showing Translation p.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.106%20New%20Motion%20added%20to%20Frame%20entry%20showing%20Translation%20p.jpg)
 
 Figure 3.106: New Motion added to Frame entry showing Translation parameters
 
 <!-- page: 553 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.107 New Motion showing Rotation parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.107%20New%20Motion%20showing%20Rotation%20parameters.jpg)
 
 Figure 3.107: New Motion showing Rotation parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.108 New Motion showing Periodic Rotation ·Pendulum· param.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.108%20New%20Motion%20showing%20Periodic%20Rotation%20·Pendulum·%20param.jpg)
 
 Figure 3.108: New Motion showing Periodic Rotation (Pendulum) parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.109 New Motion showing Periodic Translation ·Vibration· p.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.109%20New%20Motion%20showing%20Periodic%20Translation%20·Vibration·%20p.jpg)
 
 Figure 3.109: New Motion showing Periodic Translation (Vibration) parameters
 
 <!-- page: 554 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.110 New Motion showing Free Body Translation parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.110%20New%20Motion%20showing%20Free%20Body%20Translation%20parameters.jpg)
 
 Figure 3.110: New Motion showing Free Body Translation parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.111 New Motion showing Free Body Rotation parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.111%20New%20Motion%20showing%20Free%20Body%20Rotation%20parameters.jpg)
 
 Figure 3.111: New Motion showing Free Body Rotation parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.112 New Motion showing Additional Force parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.112%20New%20Motion%20showing%20Additional%20Force%20parameters.jpg)
 
 Figure 3.112: New Motion showing Additional Force parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.113 New Motion showing Additional Moment parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.113%20New%20Motion%20showing%20Additional%20Moment%20parameters.jpg)
 
 Figure 3.113: New Motion showing Additional Moment parameters
 
 <!-- page: 555 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.114 New Motion showing Spring-Dashpot Force parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.114%20New%20Motion%20showing%20Spring-Dashpot%20Force%20parameters.jpg)
 
 Figure 3.114: New Motion showing Spring-Dashpot Force parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.115 New Motion showing Spring-Dashpot Moment parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.115%20New%20Motion%20showing%20Spring-Dashpot%20Moment%20parameters.jpg)
 
 Figure 3.115: New Motion showing Spring-Dashpot Moment parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.116 New Motion showing Linear Time Variable Force paramet.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.116%20New%20Motion%20showing%20Linear%20Time%20Variable%20Force%20paramet.jpg)
 
 Figure 3.116: New Motion showing Linear Time Variable Force parameters
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.117 New Motion showing Linear Time Variable Moment parame.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.117%20New%20Motion%20showing%20Linear%20Time%20Variable%20Moment%20parame.jpg)
 
 Figure 3.117: New Motion showing Linear Time Variable Moment parameters
 
 <!-- page: 556 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.118 New Motion showing Time Series Translation parameters.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.118%20New%20Motion%20showing%20Time%20Series%20Translation%20parameters.jpg)
 
 Figure 3.118: New Motion showing Time Series Translation parameters
 
@@ -14822,13 +14822,13 @@ To see a walk-through example of setting up and applying a Cone Crusher Motion F
 
 See the images and table below to understand how to create and apply a Cone Crusher Frame to your imported geometries.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p573_311.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p573_311.jpg)
 
 Figure 1: Motion Frames parameters in the Data Editors panel, and the Motion Preview window * Motion Preview window works for all motions except for free body motions, which includes the ones created by the Cone Crusher Frame
 
 <!-- page: 574 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.120 Parameters for newly added Cone Crusher Frame.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.120%20Parameters%20for%20newly%20added%20Cone%20Crusher%20Frame.jpg)
 
 Figure 3.120: Parameters for newly added Cone Crusher Frame
 
@@ -15043,7 +15043,7 @@ Even though you are able to preview the motion assigned to a Custom Input, only 
 
 After you set up your Motion Frames and apply them to the components you want to move (see also About Creating and Applying Motion Frames (p. 540)), you use the yellow-highlighted Time Toolbar to "play" the preview (Figure 1). (See also the Previewing Motions Using the Time Toolbar section in the About the Time Toolbar (p. 1221) topic.)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.121 Components of a Motion Preview Window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.121%20Components%20of%20a%20Motion%20Preview%20Window.jpg)
 
 Figure 3.121: Components of a Motion Preview Window
 
@@ -15163,7 +15163,7 @@ When you use the Window Editors panel to change the selected Motion Preview wind
 
 <!-- page: 584 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.122 Motion Preview View tab options on the Window Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.122%20Motion%20Preview%20View%20tab%20options%20on%20the%20Window%20Editors.jpg)
 
 Figure 3.122: Motion Preview View tab options on the Window Editors panel
 
@@ -15277,7 +15277,7 @@ In addition, when an individual Motion Frame is selected in the Data panel, the 
 
 See the images and tables below to help you understand how to use the Coloring tab to change a view for selected entity.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p588_315.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p588_315.jpg)
 
 Table 1: Coloring tab parameter options for a Motion Frame when a Motion Preview window is selected
 
@@ -15288,7 +15288,7 @@ Table 1: Coloring tab parameter options for a Motion Frame when a Motion Preview
 | Note: This is the same as using the Data panel eye icon. (See also Show/Hide Components by Using Eye icons and Checkboxes (p. 118).) |  |  |
 | When enabled, allows the selected Frame to use the same axes size as what was set in the main Motion Frames entity (see also About Creating and Applying Motion Frames to Imported Geometries (p. 540)). When cleared, enables you to set a unique axes size for the selected Motion Frame. When the Inherit Axes Size? checkbox is cleared, this defines the custom axes size for the selected Frame. |  |  |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p589_316.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p589_316.jpg)
 
 Table 2: Coloring tab parameter options for a geometry component when a Motion Preview window is selected
 
@@ -15720,11 +15720,11 @@ Use the figures and table below to help you understand the various parameters yo
 
 <!-- page: 601 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.125 Materials parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.125%20Materials%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.125: Materials parameters in the Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p601_318.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p601_318.jpg)
 
 Table 1: Material parameter options (all available)
 
@@ -15770,7 +15770,7 @@ If you have enabled one or more external Modules (p. 1331) that affect your Mate
 
 Use the figures and table below to help you understand the various parameters you can modify for Fluid Materials.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.127 Fluid materials parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.127%20Fluid%20materials%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.127: Fluid materials parameters in the Data Editors panel
 
@@ -15983,7 +15983,7 @@ Shape attributes such as whether your particle is spherical (p. 1335) or shaped 
 
 <!-- page: 612 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.129 Main Particle tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.129%20Main%20Particle%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.129: Main Particle tab on the Data Editors panel
 
@@ -16005,27 +16005,27 @@ an Assembly (p. 1329) particle has the ability to run much faster due to simpler
 
 Different shapes types have different capabilities in Rocky. Refer to Rocky Particle Shapes and Capabilities (p. 43) for specifics.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p613_321.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p613_321.jpg)
 
 Table 1: Default shape types in Rocky
 
 <!-- page: 614 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p614_322.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p614_322.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p614_323.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p614_323.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p614_324.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p614_324.jpg)
 
 Table 2: Example custom (imported) shape types
 
 If any portion of a Custom Polyhedron is concave, no matter how small a portion, Rocky considers the whole shape to be concave.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p614_325.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p614_325.jpg)
 
 of a lollipop Assembly shape made from a default Sphere and a Straight Fiber shape.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p614_326.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p614_326.jpg)
 
 <!-- page: 615 -->
 
@@ -16035,7 +16035,7 @@ of a lollipop Assembly shape made from a default Sphere and a Straight Fiber sha
 
 You can review the shape you select (or import) from the Shape list by choosing to see a View (Figure 2) of the particle shape, which opens in its own window called a Particles Details window. (See also About Particles Details Windows (p. 688)).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.130 Particle, Shape tab on the Data Editors panel showing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.130%20Particle,%20Shape%20tab%20on%20the%20Data%20Editors%20panel%20showing.jpg)
 
 Figure 3.130: Particle, Shape tab on the Data Editors panel showing a Particles Details window
 
@@ -16055,7 +16055,7 @@ You can modify some of the default shapes that come with Rocky by adjusting the 
 
 <!-- page: 616 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.131 Particle, Shape tab on the Data Editors panel for a d.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.131%20Particle,%20Shape%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%20d.jpg)
 
 Figure 3.131: Particle, Shape tab on the Data Editors panel for a default particle shape
 
@@ -16067,7 +16067,7 @@ If you are creating an Assembly shape, you will have different options on the Sh
 
 <!-- page: 617 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.132 Particle, Shape tab on the Data Editors panel for an.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.132%20Particle,%20Shape%20tab%20on%20the%20Data%20Editors%20panel%20for%20an.jpg)
 
 Figure 3.132: Particle, Shape tab on the Data Editors panel for an Assembly particle shape
 
@@ -16077,13 +16077,13 @@ After importing your Custom Polyhedron shape, you will be able to use the option
 
 <!-- page: 618 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.133 Particle, Shape tab after importing a Custom Polyhedr.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.133%20Particle,%20Shape%20tab%20after%20importing%20a%20Custom%20Polyhedr.jpg)
 
 Figure 3.133: Particle, Shape tab after importing a Custom Polyhedron shape
 
 When importing a Custom Shell particle shape, Rocky assigns an initial (and arbitrary) thickness value during import. This value is reflected in the Particles Details window when 100% Original Size Scale is selected on the Size tab. (See Size Tab section below.) The Shape tab will then allow you to enter a new Thickness value so that you may achieve the desired thickness of your imported particle shape (Figure 6).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.134 Particle, Shape tab on the data Editors panel after a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.134%20Particle,%20Shape%20tab%20on%20the%20data%20Editors%20panel%20after%20a.jpg)
 
 Figure 3.134: Particle, Shape tab on the data Editors panel after a Custom Shell is imported
 
@@ -16099,7 +16099,7 @@ Once you have set up your particle shape to your liking, you can then choose to 
 
 The Size tab (Figure 7) is where you define the Particle Size Distribution (PSD) of your Particle set, and the method by which the particle size will be measured.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.135 Particle, Size tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.135%20Particle,%20Size%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.135: Particle, Size tab on the Data Editors panel
 
@@ -16115,7 +16115,7 @@ the original size of the shape. Tip:To see a walk-through example of setting and
 
 The Size Type you choose then determines how you reference your resulting PSD: by (sieve) Size, (sphere) Diameter, or by (original) Scale Factor respectively. Figure 8 illustrates the difference between the three types.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.136 Comparison of the three different Size Types in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.136%20Comparison%20of%20the%20three%20different%20Size%20Types%20in%20Rocky.jpg)
 
 Figure 3.136: Comparison of the three different Size Types in Rocky
 
@@ -16145,7 +16145,7 @@ known as meshed (p. 1332) particles-see the Composition Tab section below), only
 
 For simulations with Coarse Grain Modeling enabled (see also About Physics Parameters (p. 391)), there will be an additional option on the Size tab (Figure 9).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.137 Particle, Size tab on the Data Editors panel when Coa.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.137%20Particle,%20Size%20tab%20on%20the%20Data%20Editors%20panel%20when%20Coa.jpg)
 
 Figure 3.137: Particle, Size tab on the Data Editors panel when Coarse Grain Modeling is enabled
 
@@ -16161,7 +16161,7 @@ When used, the CGM Scale Factor employs a series of corrections to the larger, r
 
 The Orientation tab (Figure 10) is where you define what direction your particles will enter the domain.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.138 Particle, Orientation tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.138%20Particle,%20Orientation%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.138: Particle, Orientation tab on the Data Editors panel
 
@@ -16169,19 +16169,19 @@ By default, particles are injected into the domain perpendicular to the inlet (F
 
 <!-- page: 623 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.139 A default-orientated Particle set being released from.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.139%20A%20default-orientated%20Particle%20set%20being%20released%20from.jpg)
 
 Figure 3.139: A default-orientated Particle set being released from an inlet
 
 <!-- page: 624 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.140 A Particle set with a 45 degree Rotation Angle along.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.140%20A%20Particle%20set%20with%20a%2045%20degree%20Rotation%20Angle%20along.jpg)
 
 Figure 3.140: A Particle set with a 45 degree Rotation Angle along the X axis being released from an inlet
 
 <!-- page: 625 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.141 A Particle set that allows random orientations within.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.141%20A%20Particle%20set%20that%20allows%20random%20orientations%20within.jpg)
 
 Figure 3.141: A Particle set that allows random orientations within 45 degrees of the X axis being released from an inlet
 
@@ -16191,7 +16191,7 @@ Fixed (i.e., not random) particle orientations can be previewed in the Particles
 
 <!-- page: 626 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.142 Particles Details window showing example particle rot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.142%20Particles%20Details%20window%20showing%20example%20particle%20rot.jpg)
 
 Figure 3.142: Particles Details window showing example particle rotated 90 degrees in the Z direction
 
@@ -16201,13 +16201,13 @@ The Movement tab includes the rolling resistance, rotations, and (for non-Assemb
 
 <!-- page: 627 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.143 Particle, Movement tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.143%20Particle,%20Movement%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.143: Particle, Movement tab on the Data Editors panel
 
 <!-- page: 628 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p628_341.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p628_341.jpg)
 
 Particle, Movement tab on the Data Editors panel for an Assembly particle shape
 
@@ -16227,7 +16227,7 @@ The Custom Properties tab (Figure 15b) is for Assembly particle shapes and shoul
 
 • The Rocky-defined Mass, Area, Volume and other properties are not accurate enough for your simulation purposes.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p629_342.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p629_342.jpg)
 
 Figure 15b: Particle, Custom Properties tab on the Data Editors panel for Assembly particle shapes
 
@@ -16239,19 +16239,19 @@ The Composition tab contains the meshing (p. 1332) and flexibility and joint (p.
 
 <!-- page: 630 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.144 Particle, Composition tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.144%20Particle,%20Composition%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.144: Particle, Composition tab on the Data Editors panel
 
 <!-- page: 631 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.145 Particle, Composition tab on the Data Editors panel f.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.145%20Particle,%20Composition%20tab%20on%20the%20Data%20Editors%20panel%20f.jpg)
 
 Figure 3.145: Particle, Composition tab on the Data Editors panel for Shell particles
 
 <!-- page: 632 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.146 Particle, Composition tab for Fibers when both Anisot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.146%20Particle,%20Composition%20tab%20for%20Fibers%20when%20both%20Anisot.jpg)
 
 Figure 3.146: Particle, Composition tab for Fibers when both Anisotropic and Bilinear Elastoplastic Joint Model are enabled
 
@@ -16263,7 +16263,7 @@ Table 4: How meshing is implemented in different particle shapes
 
 <!-- page: 633 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p633_346.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p633_346.jpg)
 
 You can choose (roughly) how fine to mesh your particle by entering the Target Number of Elements you want. Because each particle shape will have different minimum element amounts, and different element ranges outside of which the meshing cannot maintain the integrity of the selected shape, Rocky helps you set an appropriate value in the following two ways:
 
@@ -16273,7 +16273,7 @@ By indicating the minimum number of elements in an error message located at both
 
 By providing how many actual Elements (or tessellations) the particle will be composed of via the Elements value on the Particle | Info sub-tab. (See also the Info Tab section below.)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.147 Example error messages shown when a Target Number of.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.147%20Example%20error%20messages%20shown%20when%20a%20Target%20Number%20of.jpg)
 
 Figure 3.147: Example error messages shown when a Target Number of Elements value is below the minimum calculated by Rocky
 
@@ -16281,17 +16281,17 @@ Besides (roughly) controlling the quantity of the individual Elements, for Solid
 
 <!-- page: 635 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.148 Original shape compared with its meshed version with.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.148%20Original%20shape%20compared%20with%20its%20meshed%20version%20with.jpg)
 
 Figure 3.148: Original shape compared with its meshed version with different Feature Angle settings
 
 Original Shape (Non-Meshed)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p635_349.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p635_349.jpg)
 
 Meshed Shape with Feature Angle = 50
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p635_350.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p635_350.jpg)
 
 Meshed Shape with Feature Angle = 90
 
@@ -16309,7 +16309,7 @@ The Breakage tab settings determine how the particles break and fragment upon co
 
 <!-- page: 636 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.149 Particle, Breakage tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.149%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.149: Particle, Breakage tab on the Data Editors panel
 
@@ -16336,29 +16336,29 @@ For multi-element (flexible) particles, the Discrete Breakage models available i
 
 Depending upon which breakage Model you choose, different settings will be provided (Figures 22-28).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.150 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.150%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.150: Particle, Breakage tab on the Data Editors panel showing Ab-T10 model settings
 
 <!-- page: 638 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.151 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.151%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.151: Particle, Breakage tab on the Data Editors panel showing the Tavares model settings
 
 <!-- page: 639 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.152 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.152%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.152: Particle, Breakage tab on the Data Editors panel showing the Griffith Energy Criterion model settings
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.153 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.153%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.153: Particle, Breakage tab on the Data Editors panel showing the Shear Stress Criterion model settings
 
 <!-- page: 640 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.154 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.154%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.154: Particle, Breakage tab on the Data Editors panel showing the Tensile Stress Criterion model settings
 
@@ -16377,7 +16377,7 @@ Figure 3.155: Particle, Breakage tab on the Data Editors panel showing the Tensi
 
 <!-- page: 641 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.156 Particle, Breakage tab on the Data Editors panel show.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.156%20Particle,%20Breakage%20tab%20on%20the%20Data%20Editors%20panel%20show.jpg)
 
 Figure 3.156: Particle, Breakage tab on the Data Editors panel showing the von Mises Stress Criterion model settings
 
@@ -16389,13 +16389,13 @@ There are no fragment distribution options provided for the Discrete Breakage mo
 
 <!-- page: 642 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.157 Particle, Breakage, Fragments sub-tab on the Data Edi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.157%20Particle,%20Breakage,%20Fragments%20sub-tab%20on%20the%20Data%20Edi.jpg)
 
 Figure 3.157: Particle, Breakage, Fragments sub-tab on the Data Editors panel showing the Gaudin-Schumann distribution model
 
 <!-- page: 643 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.158 Particle, Breakage, Fragments sub-tab on the Data Edi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.158%20Particle,%20Breakage,%20Fragments%20sub-tab%20on%20the%20Data%20Edi.jpg)
 
 Figure 3.158: Particle, Breakage, Fragments sub-tab on the Data Editors panel showing the Incomplete Beta distribution model
 
@@ -16405,7 +16405,7 @@ The Info tab provides more details about the parameter set that you defined, and
 
 <!-- page: 644 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.159 Particles, Info tab on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.159%20Particles,%20Info%20tab%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.159: Particles, Info tab on the Data Editors panel
 
@@ -16602,7 +16602,7 @@ Table 11: Particle, Composition sub-tab options (Figure 16-20 above)
 
 <!-- page: 660 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p660_361.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p660_361.jpg)
 
 | Setting shape. Elasticity | Description the two triangles' normals (Figure 21). Normal ture gle | Range Normal |
 |---|---|---|
@@ -16768,7 +16768,7 @@ An Assembly (p. 1329) is a type of Particle set (p. 1333) made by combining the 
 
 Especially when using multiple convex shapes to represent a traditional concave shape (Figure 1), the computational savings of using an Assembly particle can be significant.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.161 Traditional ·imported· concave bolt shape ·left· comp.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.161%20Traditional%20·imported·%20concave%20bolt%20shape%20·left·%20comp.jpg)
 
 Figure 3.161: Traditional (imported) concave bolt shape (left) compared with the same shape defined as an Assembly particle (right)
 
@@ -16836,11 +16836,11 @@ What would you like to do?
 
 If you want your particles to break into fragments (Instantaneous Breakage (p. 1332); Figure 1) or come apart at their joints (p. 1332) (Discrete Breakage (p. 1330); Figure 2) upon contact with other particles or boundaries, you may set up your simulation to calculate particle breakage.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.163 Example of Discrete Breakage in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.163%20Example%20of%20Discrete%20Breakage%20in%20Rocky.jpg)
 
 Figure 3.163: Example of Discrete Breakage in Rocky
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p674_364.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p674_364.jpg)
 
 #### 3.5.7.3.1. Particle Shape, Composition, and Breakage
 
@@ -16894,7 +16894,7 @@ For walk-through examples of particle breakage using the Ab-T10 model, review th
 
 Tavares Breakage Model Like the Ab-T10 model, the Tavares breakage model is based upon the Voronoi fracture particle subdivision algorithm. In this model, however, the breakage energy probability and resulting fragment size distribution are based upon the Tavares et al. (UFRJ) approach. Modeling fracture by low-energy stressing is relevant for the simulation of a number of unit operations in particulate materials processing and handling, where particles are often subject to a complex series of loading events. Tavares' breakage model has been able to describe the progressive growth of crack-like damage (Figure 2) that ultimately leads to the fracture of a particle under stresses significantly lower than those required for breakage in a first event.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.164 Illustration showing the effect of weakening due to a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.164%20Illustration%20showing%20the%20effect%20of%20weakening%20due%20to%20a.jpg)
 
 Figure 3.164: Illustration showing the effect of weakening due to accrual of damage in repeated loading events
 
@@ -16992,7 +16992,7 @@ How you design your Custom Polyhedron shape determines whether Rocky will catego
 
 Rocky will notify you of this detection via a Convert to Convex? message (Figure 1) that will display after import.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.165 Convert to Convex message you might see after importi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.165%20Convert%20to%20Convex%20message%20you%20might%20see%20after%20importi.jpg)
 
 Figure 3.165: Convert to Convex message you might see after importing a Custom Polyhedron shape
 
@@ -17012,7 +17012,7 @@ Tips:
 
 Besides designing your Custom Polyhedron particle shape in a CAD program, you can also use a 3D scanner to convert your real-life object into an .stl file that you can then import into Rocky, as shown in Table 1.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p680_367.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p680_367.jpg)
 
 Table 1: Typical scenario for scanning a real-world particle shape and importing it into Rocky
 
@@ -17079,7 +17079,7 @@ Notes:
 
 For example, to create the four-segmented fiber in Figure 3, the coordinate location for the node that starts the first Segment is entered on the row beneath the header (yellow), followed immediately by the coordinate location of the node that ends the first Segment (green), followed by its equivalent diameter (blue)-all in meters-followed by the Young's modulus multiplier (orange), and frozen indicator (gray).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.167 Example four-Segmented fiber and the .csv file used t.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.167%20Example%20four-Segmented%20fiber%20and%20the%20.csv%20file%20used%20t.jpg)
 
 Figure 3.167: Example four-Segmented fiber and the .csv file used to define it
 
@@ -17111,7 +17111,7 @@ The complexity of the shape you import has an impact on the overall simulation t
 
 <!-- page: 684 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p684_369.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p684_369.jpg)
 
 The shape on the left has good meshing and will process faster.
 
@@ -17119,7 +17119,7 @@ The shape on the left has good meshing and will process faster.
 
 When you choose to import a custom particle shape, you will first be asked to select the shape file you want to use, and will then be asked to verify the import units and scaling criteria (Figure 4).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.169 Import File Info dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.169%20Import%20File%20Info%20dialog.jpg)
 
 Figure 3.169: Import File Info dialog
 
@@ -17168,7 +17168,7 @@ What would you like to do?
 
 5. If you are importing a Custom Polyhedron shape and happen to see the following Convert to Convex? message, select one of the following options, and then click OK:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p686_371.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p686_371.jpg)
 
 • If you want Rocky to calculate the shape as a concave shape, select the 1 - Keep the shape as is option.
 
@@ -17268,7 +17268,7 @@ A Particles Details window is where you preview the shape you defined in your Pa
 
 <!-- page: 689 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.170 Particles Details window overview when used to previe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.170%20Particles%20Details%20window%20overview%20when%20used%20to%20previe.jpg)
 
 Figure 3.170: Particles Details window overview when used to preview a particle shape
 
@@ -17278,7 +17278,7 @@ The Geometric Center for a particle is represented in the Particles Details wind
 
 In addition, if you have set collision statistics to be collected during processing (see also About Collision Statistics for Particles (p. 170)), it is also where you will view the details of this data on a representative particle (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.171 Particles Details window overview when used to view c.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.171%20Particles%20Details%20window%20overview%20when%20used%20to%20view%20c.jpg)
 
 Figure 3.171: Particles Details window overview when used to view collision statistics after processing
 
@@ -17390,7 +17390,7 @@ What would you like to do?
 
 When you use the Window Editors panel to change the selected Particles Details window, you have the ability to change how items in the window appear on the screen. These items include background color, font color/sizes, and text and/or image overlays (Figure 1). You can also change how multiple windows of the same type respond to changes in Timesteps.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.172 Particles Details window and Window Editors panel set.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.172%20Particles%20Details%20window%20and%20Window%20Editors%20panel%20set.jpg)
 
 Figure 3.172: Particles Details window and Window Editors panel settings
 
@@ -17412,7 +17412,7 @@ You use the Overlays tab on the Window Editors panel to change the default text 
 
 See the images and table below to understand more about how you can use the Window Editors panel to change the selected Particles Details window.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.173 Particles Details View tab options on the Window Edit.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.173%20Particles%20Details%20View%20tab%20options%20on%20the%20Window%20Edit.jpg)
 
 Figure 3.173: Particles Details View tab options on the Window Editors panel
 
@@ -17422,7 +17422,7 @@ Figure 3.174: Initial Overlays tab options on the Window Editors panel showing d
 
 <!-- page: 695 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.175 Image overlay options on the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.175%20Image%20overlay%20options%20on%20the%20Window%20Editors%20panel.jpg)
 
 Figure 3.175: Image overlay options on the Window Editors panel
 
@@ -17656,7 +17656,7 @@ When analyzing the results of Intra-particle Collision Statistics, you may from 
 
 See the image and table below to help you understand how to use the Coloring tab to change a view for selected entity.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.176 Example Coloring tab in the Data Editors panel showin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.176%20Example%20Coloring%20tab%20in%20the%20Data%20Editors%20panel%20showin.jpg)
 
 Figure 3.176: Example Coloring tab in the Data Editors panel showing Particle Set parameters for a Particles Details window
 
@@ -17718,7 +17718,7 @@ What would you like to do?
 
 In cases where you need to make use of your particle shape outside of Rocky, you may choose to export your rendered shape (p. 1334) (any particle shape) or your originally imported shape (Custom Particle Shapes only) to an .stl file. Doing so enables you to select the size and units you want to use when exporting (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.177 Select Output Unit dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.177%20Select%20Output%20Unit%20dialog.jpg)
 
 Figure 3.177: Select Output Unit dialog
 
@@ -17774,7 +17774,7 @@ For example, if you need to set up your conveyor geometries to be reversed on th
 
 <!-- page: 709 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.178 Translational X Velocity on conveyor components align.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.178%20Translational%20X%20Velocity%20on%20conveyor%20components%20align.jpg)
 
 Figure 3.178: Translational X Velocity on conveyor components aligned in the -X direction
 
@@ -17782,13 +17782,13 @@ By creating a new Frame of Reference, you can define a local system of coordinat
 
 <!-- page: 710 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p710_380.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p710_380.jpg)
 
 See the image and table below to help you understand how to create a Frame of Reference for your Particles.
 
 <!-- page: 711 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.180 Particles, Frames of Reference options on the Data Ed.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.180%20Particles,%20Frames%20of%20Reference%20options%20on%20the%20Data%20Ed.jpg)
 
 Figure 3.180: Particles, Frames of Reference options on the Data Editors panel
 
@@ -17985,7 +17985,7 @@ In this version of Rocky, you can visualize in a 3D View window the individual p
 
 <!-- page: 717 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p717_382.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p717_382.jpg)
 
 (See also About Using the Coloring Tab to Change a 3D View (p. 1033).)
 
@@ -17995,7 +17995,7 @@ Use the image and table below to help you understand the settings for a Point Cl
 
 <!-- page: 718 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.185 Point Cloud parameters in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.185%20Point%20Cloud%20parameters%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.185: Point Cloud parameters in the Data Editors panel
 
@@ -18108,7 +18108,7 @@ The Particle Inlet method enables you to release particles in a continuous or pe
 
 <!-- page: 721 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.187 Example of Particle Inlet from a Circular Surface.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.187%20Example%20of%20Particle%20Inlet%20from%20a%20Circular%20Surface.jpg)
 
 Figure 3.187: Example of Particle Inlet from a Circular Surface
 
@@ -18126,7 +18126,7 @@ The Volumetric Inlet method enables you to inject a spheric region of closely pa
 
 <!-- page: 722 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p722_385.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p722_385.jpg)
 
 Rocky does this by building layers of particles around a central Seed Coordinate point you specify. These layers continue to build making the sphere bigger until one of two things happens: it either meets the Mass value that you set or it reaches the limits you define-whichever comes first. The limits you define must include a boundary box-the volume of which Rocky uses to limit the particle fill- but can also include the walls or surfaces of one or more boundaries within your simulation.
 
@@ -18136,25 +18136,25 @@ Choosing to constrain the fill by a geometry (wall or surface) enables you to ha
 
 <!-- page: 723 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p723_386.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p723_386.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.189 Example of a Volumetric Inlet being constrained by a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.189%20Example%20of%20a%20Volumetric%20Inlet%20being%20constrained%20by%20a.jpg)
 
 Figure 3.189: Example of a Volumetric Inlet being constrained by a drum geometry (wall or surface)
 
 Particle Layers are Built Around Seed Coordinate
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p723_388.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p723_388.jpg)
 
 <!-- page: 724 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.190 Example of a Volumetric Inlet following along the wal.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.190%20Example%20of%20a%20Volumetric%20Inlet%20following%20along%20the%20wal.jpg)
 
 Figure 3.190: Example of a Volumetric Inlet following along the walls of the pipe geometry to which the inlet was constrained
 
 How closely the particles are to each other when they build around the Seed Coordinate (the "gap" between them) is determined by the Gap Scale Factor you set. A default factor of 1 places the particles right next to each other; a factor of 2 places the particles as if they were twice the size, and so on (Figure 5).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.191 Comparison of different Gap Scale Factors in a Volume.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.191%20Comparison%20of%20different%20Gap%20Scale%20Factors%20in%20a%20Volume.jpg)
 
 Figure 3.191: Comparison of different Gap Scale Factors in a Volumetric Inlet
 
@@ -18194,11 +18194,11 @@ Volumetric Inlet for non-spherical shapes considers the biggest distance between
 
 <!-- page: 726 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.192 Comparison between spherical and non-spherical partic.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.192%20Comparison%20between%20spherical%20and%20non-spherical%20partic.jpg)
 
 Figure 3.192: Comparison between spherical and non-spherical particles in a Volume-fill
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p726_392.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p726_392.jpg)
 
 High-aspect-ratio fiber particle injects with large gaps
 
@@ -18220,7 +18220,7 @@ If desired, you can combine the usage of the imported geometries and the boundin
 
 <!-- page: 727 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.193 Different methods of limiting the Volumetric Inlet.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.193%20Different%20methods%20of%20limiting%20the%20Volumetric%20Inlet.jpg)
 
 Figure 3.193: Different methods of limiting the Volumetric Inlet
 
@@ -18242,7 +18242,7 @@ The definition file you create for the Particle Custom Inlet determines when and
 
 <!-- page: 728 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p728_394.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p728_394.jpg)
 
 Figure 8: Example of a Particle Custom Inlet definition file showing a .csv file with commas separating the columns
 
@@ -18308,7 +18308,7 @@ When combined with frozen Fibers (p. 1331) (see also About Defining and Importin
 
 <!-- page: 732 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.194 Broom example simulated with Particle Custom Inlets a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.194%20Broom%20example%20simulated%20with%20Particle%20Custom%20Inlets%20a.jpg)
 
 Figure 3.194: Broom example simulated with Particle Custom Inlets and Frozen Fibers
 
@@ -18350,17 +18350,17 @@ Use the figures and tables below to help you understand the various parameters y
 
 <!-- page: 734 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.195 Particle Inlet, Particles sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.195%20Particle%20Inlet,%20Particles%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.195: Particle Inlet, Particles sub-tab, Data Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.196 Particle Inlet, Time sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.196%20Particle%20Inlet,%20Time%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.196: Particle Inlet, Time sub-tab, Data Editors panel
 
 <!-- page: 735 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.197 Particle Inlet, Entry sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.197%20Particle%20Inlet,%20Entry%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.197: Particle Inlet, Entry sub-tab, Data Editors panel
 
@@ -18428,13 +18428,13 @@ Table 2: Particle Inlet parameter options
 | Setting at Stop Time Modules sub-tab Particle (Varies) | Description particles will stop releasing when the originally calculated number of particles have been released. For each row, lists the Particle set (p. 1333) that is defined on the Particles sub-tab. These settings are specific to only certain external Module (p. 1331) and are therefore not documented in the Rocky User Manual. Refer to the Module's documentation (if provided) for more information. (See also Rocky Simulation Entities that can be Affected by Modules (p. 285)). | Range Automatically provided (Varies) |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.198 Fluid Inlet, SPH sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.198%20Fluid%20Inlet,%20SPH%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.198: Fluid Inlet, SPH sub-tab, Data Editors panel
 
 <!-- page: 741 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.199 Fluid Inlet, Time sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.199%20Fluid%20Inlet,%20Time%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.199: Fluid Inlet, Time sub-tab, Data Editors panel
 
@@ -18459,9 +18459,9 @@ Table 3.3: Fluid Inlet parameter options
 
 <!-- page: 743 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p743_401.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p743_401.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p743_402.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p743_402.jpg)
 
 **Figure 3.200: Volumetric Inlet, Particles sub-tab, Data Editors panel**
 
@@ -18504,7 +18504,7 @@ Gap Scale Factor
 
 V
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p743_403.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p743_403.jpg)
 
 Inlets and Outlets
 
@@ -18540,7 +18540,7 @@ Temperature
 
 <!-- page: 744 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.202 Volumetric Inlet, Region sub-tab, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.202%20Volumetric%20Inlet,%20Region%20sub-tab,%20Data%20Editors%20panel.jpg)
 
 Figure 3.202: Volumetric Inlet, Region sub-tab, Data Editors panel
 
@@ -18582,13 +18582,13 @@ Table 4: Volumetric Inlet parameter options
 | Setting Modules sub-tab Particle (Varies) | Description For each row, lists the Particle set (p. 1333) that is defined on the Particles sub-tab. These settings are specific to only certain external Module (p. 1331) and are therefore not documented in the Rocky User Manual. Refer to the Module's documentation (if provided) for more information. (See also Rocky Simulation Entities that can be Affected by Modules (p. 285)). | Range Automatically provided (Varies) |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.203 Particle Custom Inlet, Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.203%20Particle%20Custom%20Inlet,%20Data%20Editors%20panel.jpg)
 
 Figure 3.203: Particle Custom Inlet, Data Editors panel
 
 <!-- page: 748 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p748_406.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p748_406.jpg)
 
 Inlet, Data Editors panel when a multi-element (flexible and/or discrete-breakable) Fiber with frozen elements is defined
 
@@ -18610,13 +18610,13 @@ Table 5: Particle Custom Inlet parameter options
 | Setting Number of Particles Properties Info Default Temperature Other "Modules" Settings (Varies) | Description Lists the total amount of particles that will be released based upon this inlet into the simulation. This number is based upon the rows defined in the imported Particle Custom Inlet file. Displays a table of summarized details based upon the Particle Custom Inlet file that was imported. This data includes the field Name, which corresponds to the column header used within the file; the Min and Max values, which together summarize the range of values being used within the particles defined; and the Unit, which displays the hard-coded unit of measurement always used when defining that particular field type. When the Thermal Model is enabled (see also About Physics Parameters (p. 391)) and no temperature values were defined in the imported Particle Custom Inlet file, this is the temperature that all particles in the Particle set will have at the time of release. These settings are specific to only certain external Module (p. 1331) and are therefore not documented in the Rocky User Manual. Refer to the Module's documentation (if provided) for more information. (See also Rocky Simulation Entities that can be Affected by Modules (p. 285)). | Range Display only Display only Values above but not equal to 0 K (zero Kelvin) (Varies) |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.204 Outlet, Particles tab.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.204%20Outlet,%20Particles%20tab.jpg)
 
 Figure 3.204: Outlet, Particles tab
 
 <!-- page: 750 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.205 Outlets, SPH tab.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.205%20Outlets,%20SPH%20tab.jpg)
 
 Figure 3.205: Outlets, SPH tab
 
@@ -18913,7 +18913,7 @@ Rocky always calculates both frictional and adhesive contacts and makes use of t
 
 <!-- page: 758 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.206 Frictional contacts data being visualized with partic.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.206%20Frictional%20contacts%20data%20being%20visualized%20with%20partic.jpg)
 
 Figure 3.206: Frictional contacts data being visualized with particles (top) and without particles (bottom)
 
@@ -18955,7 +18955,7 @@ A new category of properties are available for the Contacts entity itself, enabl
 
 <!-- page: 760 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.207 Contacts Properties options on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.207%20Contacts%20Properties%20options%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.207: Contacts Properties options on the Data Editors panel
 
@@ -18967,7 +18967,7 @@ This functionality enables you to visualize 1 D line segments connecting the cen
 
 <!-- page: 761 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.208 Particle-to-particle contact data visualized as line.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.208%20Particle-to-particle%20contact%20data%20visualized%20as%20line.jpg)
 
 Figure 3.208: Particle-to-particle contact data visualized as line segments being shown with particles (top) and without particles (bottom)
 
@@ -19011,13 +19011,13 @@ Even though both the Contact to Particle and the Particle to Contact User Proces
 
 #### 3.5.10.1.3. Contacts Parameter Definitions
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.209 Contacts parameters on the Data Editors panel ·Colori.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.209%20Contacts%20parameters%20on%20the%20Data%20Editors%20panel%20·Colori.jpg)
 
 Figure 3.209: Contacts parameters on the Data Editors panel (Coloring - Contacts)
 
 <!-- page: 764 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.210 Contacts parameters on the Data Editors panel ·Colori.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.210%20Contacts%20parameters%20on%20the%20Data%20Editors%20panel%20·Colori.jpg)
 
 Figure 3.210: Contacts parameters on the Data Editors panel (Coloring - Contacts Network)
 
@@ -19057,7 +19057,7 @@ Use the figure and table below to help you understand the various Contacts param
 
 <!-- page: 766 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.211 Contacts parameters on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.211%20Contacts%20parameters%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.211: Contacts parameters on the Data Editors panel
 
@@ -19174,7 +19174,7 @@ For example, with this method you can simulate the relative buoyancy of a dense 
 
 <!-- page: 770 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.212 1-Way Constant method showing shapes of different den.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.212%201-Way%20Constant%20method%20showing%20shapes%20of%20different%20den.jpg)
 
 Figure 3.212: 1-Way Constant method showing shapes of different densities falling through water
 
@@ -19186,7 +19186,7 @@ This method is accomplished by enabling Rocky to calculate how particle flow and
 
 <!-- page: 771 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.213 1-Way LBM method showing how dust-like vectors intera.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.213%201-Way%20LBM%20method%20showing%20how%20dust-like%20vectors%20intera.jpg)
 
 Figure 3.213: 1-Way LBM method showing how dust-like vectors interact with the particles
 
@@ -19208,7 +19208,7 @@ While the fluid data must still come from Fluent, with the 1-Way Fluent method i
 
 <!-- page: 772 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.214 1-Way Fluent with steady state fluid data showing how.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.214%201-Way%20Fluent%20with%20steady%20state%20fluid%20data%20showing%20how.jpg)
 
 Figure 3.214: 1-Way Fluent with steady state fluid data showing how particles interact with the fluid-like vectors
 
@@ -19222,7 +19222,7 @@ Unlike the 1-Way Fluent Method, for the 2-Way Fluent method to work, both Fluent
 
 <!-- page: 773 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.215 2-Way Fluent method showing colored particles reactin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.215%202-Way%20Fluent%20method%20showing%20colored%20particles%20reactin.jpg)
 
 Figure 3.215: 2-Way Fluent method showing colored particles reacting to a fluidized bed
 
@@ -19296,13 +19296,13 @@ For a full list of limitations, refer to the Ansys and CFD Coupling Limitations 
 
 Use the figures and table below to understand the various parameters you can set for 1-Way Constant.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.216 CFD Coupling, 1-Way Constant in the Data Editors pane.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.216%20CFD%20Coupling,%201-Way%20Constant%20in%20the%20Data%20Editors%20pane.jpg)
 
 Figure 3.216: CFD Coupling, 1-Way Constant in the Data Editors panel
 
 <!-- page: 776 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.217 CFD Coupling, 1-Way Constant, Fluid Flow Tab in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.217%20CFD%20Coupling,%201-Way%20Constant,%20Fluid%20Flow%20Tab%20in%20the%20D.jpg)
 
 Figure 3.217: CFD Coupling, 1-Way Constant, Fluid Flow Tab in the Data Editors panel
 
@@ -19440,7 +19440,7 @@ For a full list of limitations, refer to the Ansys and CFD Coupling Limitations 
 
 Use the figure and table below to understand the various parameters you can set for 1-Way LBM.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.218 CFD Coupling, 1-Way LBM tab in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.218%20CFD%20Coupling,%201-Way%20LBM%20tab%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.218: CFD Coupling, 1-Way LBM tab in the Data Editors panel
 
@@ -19580,7 +19580,7 @@ You may also set up and process a 1-Way Fluent simulation within Ansys Workbench
 
 To make it possible to share the Fluent fluid flow data with Rocky, Rocky includes a special Ansys Fluent Coupling Support component. Installing this component enables a new Rocky Export menu option in Fluent (Figure 1) that allows the fluid data to be packaged into a unique "Fluent to Rocky" or F2R file, that later gets imported into Rocky as part of the 1-Way Fluent coupling process.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.219 Rocky Export menu in Fluent.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.219%20Rocky%20Export%20menu%20in%20Fluent.jpg)
 
 Figure 3.219: Rocky Export menu in Fluent
 
@@ -19654,7 +19654,7 @@ To get around this limitation, add a thickness to your shadow boundaries, or avo
 
 You can choose to visualize in a 3D View window the fluid flow data represented by Nodes and/or Vectors. This display, when combined with Particle visualization, can provide you a fuller visual confirmation of your 1-Way coupled simulation (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.220 Example of a ·steady state· 1-Way Fluent simulation s.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.220%20Example%20of%20a%20·steady%20state·%201-Way%20Fluent%20simulation%20s.jpg)
 
 Figure 3.220: Example of a (steady state) 1-Way Fluent simulation showing static fluid flow vectors (in blue), and transient particle nodes + vectors (in red)
 
@@ -19676,11 +19676,11 @@ For a full list of limitations, refer to the Ansys and CFD Coupling Limitations 
 
 Refer to Figure 1 above, as well as Figures 3-4 and the table below to help you understand the Rocky Export options in Fluent.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.221 The Additional Variables Selector dialog in Fluent ·l.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.221%20The%20Additional%20Variables%20Selector%20dialog%20in%20Fluent%20·l.jpg)
 
 Figure 3.221: The Additional Variables Selector dialog in Fluent (left). These become custom Properties in Rocky after F2R import (right).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.222 The Fluent to Rocky ·F2R· time-step multiplier dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.222%20The%20Fluent%20to%20Rocky%20·F2R·%20time-step%20multiplier%20dialog.jpg)
 
 Figure 3.222: The Fluent to Rocky (F2R) time-step multiplier dialog in Fluent
 
@@ -19716,13 +19716,13 @@ Table 1: Rocky Export menu options (in Fluent)
 
 See the images and table below to help you understand the various properties you can set for the 1-Way Fluent method. For more information on this method, you may also refer to the CFD Coupling Technical Manual document included within the program. (From the Help menu, point to Manuals, and then click CFD Coupling Technical Manual.)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p793_426.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p793_426.jpg)
 
 Figure 5 : CFD Coupling, 1-Way Fluent in the Data Editors panel
 
 <!-- page: 794 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p794_427.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p794_427.jpg)
 
 Coupling, 1-Way Fluent, Coupling Tab in the Data Editors panel when Advanced Features are enabled
 
@@ -19929,7 +19929,7 @@ Use this procedure if you want to use the 1-Way Fluent (see also About Using the
 
 <!-- page: 804 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.224 The Ansys Fluent Coupling Support option selected dur.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.224%20The%20Ansys%20Fluent%20Coupling%20Support%20option%20selected%20dur.jpg)
 
 Figure 3.224: The Ansys Fluent Coupling Support option selected during Rocky installation
 
@@ -19943,7 +19943,7 @@ Use this procedure if you want to use the 1-Way Fluent (see also About Using the
 
 <!-- page: 805 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.225 Rocky install screen showing Ansys Workbench Addin se.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.225%20Rocky%20install%20screen%20showing%20Ansys%20Workbench%20Addin%20se.jpg)
 
 Figure 3.225: Rocky install screen showing Ansys Workbench Addin selected
 
@@ -20119,7 +20119,7 @@ During processing, Rocky sends back to Fluent mass source terms for all but the 
 
 Figure 3.226: Illustration showing Fluent species information (left, red box) being shared with Rocky (right, red box) during 2-Way Fluent setup. Later during processing, Rocky sends mass source terms (right, blue box) back to Fluent for all but the last species in the list.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p810_430.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p810_430.jpg)
 
 For more information about these variables, see the About Additional Input and Output Variables section below.
 
@@ -20201,7 +20201,7 @@ If Volumetric Diffusion is selected for Mapping Method, then every iteration the
 
 See Figure 2 below for an illustration.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.227 Volumetric Diffusion Method.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.227%20Volumetric%20Diffusion%20Method.jpg)
 
 Figure 3.227: Volumetric Diffusion Method
 
@@ -20213,7 +20213,7 @@ In this version of Rocky, you are able to select which interfaces you want to pe
 
 <!-- page: 814 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.228 Mapping Across Interfaces.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.228%20Mapping%20Across%20Interfaces.jpg)
 
 Figure 3.228: Mapping Across Interfaces
 
@@ -20239,7 +20239,7 @@ To get around this limitation, add a thickness to your shadow boundaries, or avo
 
 In this version of Rocky, you are able to visualize in a 3D View window the transient fluid flow data represented by Nodes and/or Vectors. This display, when combined with Particle visualization, can provide you a fuller visual confirmation of your dynamic 2-Way coupled simulation (Figure 4).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p815_433.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p815_433.jpg)
 
 (See also About Using the Coloring Tab to Change a 3D View (p. 1033) and About Properties (p. 895).)
 
@@ -20249,7 +20249,7 @@ In this version of Rocky, you are able to set torque and lift laws for Unresolve
 
 <!-- page: 816 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.230 Lift and Torque Laws in the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.230%20Lift%20and%20Torque%20Laws%20in%20the%20Data%20Editors%20panel.jpg)
 
 Figure 3.230: Lift and Torque Laws in the Data Editors panel
 
@@ -20257,7 +20257,7 @@ After processing your simulation, the referred properties will show up inside Pa
 
 <!-- page: 817 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.231 Lift and Torque Laws in the Data Editors panel after.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.231%20Lift%20and%20Torque%20Laws%20in%20the%20Data%20Editors%20panel%20after.jpg)
 
 Figure 3.231: Lift and Torque Laws in the Data Editors panel after processing your simulation
 
@@ -20303,7 +20303,7 @@ Use the images and tables below to help you understand how to set up the Rocky p
 
 • ????
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.232 CFD Coupling, 2-Way Fluent, Interactions tab in the D.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.232%20CFD%20Coupling,%202-Way%20Fluent,%20Interactions%20tab%20in%20the%20D.jpg)
 
 Figure 3.232: CFD Coupling, 2-Way Fluent, Interactions tab in the Data Editors panel
 
@@ -20345,13 +20345,13 @@ Table 1: 2-Way Fluent, Interactions Tab Settings
 | Setting | Description then click CFD Coupling Technical Manual.) | Range |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.233 CFD Coupling, 2-Way Fluent, Coupling tab in the Data.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.233%20CFD%20Coupling,%202-Way%20Fluent,%20Coupling%20tab%20in%20the%20Data.jpg)
 
 Figure 3.233: CFD Coupling, 2-Way Fluent, Coupling tab in the Data Editors panel
 
 <!-- page: 823 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.234 CFD Coupling, 2-Way Fluent, Coupling tab when Uniform.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.234%20CFD%20Coupling,%202-Way%20Fluent,%20Coupling%20tab%20when%20Uniform.jpg)
 
 Figure 3.234: CFD Coupling, 2-Way Fluent, Coupling tab when Uniform Distribution is selected for Mapping Method
 
@@ -20392,7 +20392,7 @@ Table 2: 2-Way Fluent, Coupling Tab Settings
 | Setting CFD Update Distance | Description volume fraction field. As this step may take a considerable amount of time, increasing the associated CFD Update Distance value (and therefore reducing the frequency at which the volume fraction is updated) might help reduce processing time. When the Advanced Features checkbox is enabled on the Options \| Preferences dialog (see also About Setting Global Preferences (p. 289)), and the Overwrite CFD Update Distance checkbox is enabled, this defines the maximum distance the particles are allowed to travel before a volume fraction field update. The smaller the value, the more frequent the update. As this step may take a considerable amount of time, increasing the update distance (and therefore reducing the frequency at which the volume fraction is updated) might help reduce processing time. | Range Positive values |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p827_439.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p827_439.jpg)
 
 Table 3: 2-Way Fluent, Zones and Interfaces Tab Settings
 
@@ -20401,19 +20401,19 @@ Table 3: 2-Way Fluent, Zones and Interfaces Tab Settings
 | Setting Coupling Fluid Cell Zone Mapping Cell Zone Interfaces | Description Enables you to choose which fluid cell zones you want included in the coupled calculations. Note: At least one fluid zone must be selected in order to process the coupled simulation. Enables you to select which interfaces you want to perform the mapping across. If selected, the averaging procedure will take into account CFD cells that are located on the other side of the interface, whereas if not selected, the mapping will take into account only cells that are on the same side of the interface as the cell. (See also Figure 2 above.) | Range Turns on or off Turns on or off |
 |---|---|---|
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.236 CFD Coupling, 2-Way Fluent, Fluent tab in the Data Ed.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.236%20CFD%20Coupling,%202-Way%20Fluent,%20Fluent%20tab%20in%20the%20Data%20Ed.jpg)
 
 Figure 3.236: CFD Coupling, 2-Way Fluent, Fluent tab in the Data Editors panel
 
 <!-- page: 829 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.237 2-Way Fluent, Fluent tab when Local Parallel is selec.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.237%202-Way%20Fluent,%20Fluent%20tab%20when%20Local%20Parallel%20is%20selec.jpg)
 
 Figure 3.237: 2-Way Fluent, Fluent tab when Local Parallel is selected for Execution mode
 
 <!-- page: 830 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.238 2-Way Fluent, Fluent tab when Distributed Parallel is.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.238%202-Way%20Fluent,%20Fluent%20tab%20when%20Distributed%20Parallel%20is.jpg)
 
 Figure 3.238: 2-Way Fluent, Fluent tab when Distributed Parallel is selected for Execution mode
 
@@ -20530,13 +20530,13 @@ You can use this option to facilitate convergence of the coupled simulation by p
 
 The coupled simulation will initialize the fluid field using the values set in the Solution Initialization task page from Fluent if only the Setup entry from the Fluid Flow Field is linked to the Particle Dynamics Setup.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p836_443.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p836_443.jpg)
 
 The Fluent tab of the 2-Way Fluent editor will have the option Use Data Initialization unchecked and blocked.
 
 <!-- page: 837 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.241 Fluent tab in Rocky Data Editors when coupling within.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.241%20Fluent%20tab%20in%20Rocky%20Data%20Editors%20when%20coupling%20within.jpg)
 
 Figure 3.241: Fluent tab in Rocky Data Editors when coupling within workbench without initial fluid data file
 
@@ -20546,7 +20546,7 @@ The coupled simulation will use the existing fluid data if the Setup and Solutio
 
 <!-- page: 838 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.242 2-way Coupled Rocky-Fluent simulation in Workbench in.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.242%202-way%20Coupled%20Rocky-Fluent%20simulation%20in%20Workbench%20in.jpg)
 
 Figure 3.242: 2-way Coupled Rocky-Fluent simulation in Workbench initializing the fluid field using an initial fluid field data
 
@@ -20554,7 +20554,7 @@ The Fluent tab of the 2-Way Fluent editor will contain the Use Data Initializati
 
 <!-- page: 839 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.243 Fluent tab in Rocky Data Editors with existing fluid.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.243%20Fluent%20tab%20in%20Rocky%20Data%20Editors%20with%20existing%20fluid.jpg)
 
 Figure 3.243: Fluent tab in Rocky Data Editors with existing fluid data is used in a 2-way coupled simulation
 
@@ -20780,7 +20780,7 @@ Use the images and tables below to help you understand how to set up the Rocky p
 
 <!-- page: 847 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.244 CFD Coupling, 2-Way Fluent Semi-Resolved in the Data.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.244%20CFD%20Coupling,%202-Way%20Fluent%20Semi-Resolved%20in%20the%20Data.jpg)
 
 Figure 3.244: CFD Coupling, 2-Way Fluent Semi-Resolved in the Data Editors panel
 
@@ -20931,7 +20931,7 @@ As a best practice, it is important to open workbench, insert the Rocky and Mech
 
 <!-- page: 854 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.245 Workbench best practices for Rocky-Mechanical couplin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.245%20Workbench%20best%20practices%20for%20Rocky-Mechanical%20couplin.jpg)
 
 Figure 3.245: Workbench best practices for Rocky-Mechanical coupling.
 
@@ -20943,7 +20943,7 @@ For all other coupled projects, including those with only SpaceClaim or with onl
 
 When you define options for the Geometry Loads component, you choose the geometry component(s) for which you want to share particle load data with the coupled Ansys Mechanical program, and the simulation time frame during which you want data (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.246 External Coupling entity expanded to show the Geometr.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.246%20External%20Coupling%20entity%20expanded%20to%20show%20the%20Geometr.jpg)
 
 Figure 3.246: External Coupling entity expanded to show the Geometry Loads component
 
@@ -21008,11 +21008,11 @@ When you wish to automatically transfer Rocky's HTC calculations to Mechanical, 
 
 <!-- page: 857 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p857_450.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p857_450.jpg)
 
 When this transfer is activated, a module called SPH HTC Calculator is automatically enabled in Rocky:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.248 SPH HTC Calculator module enabled.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.248%20SPH%20HTC%20Calculator%20module%20enabled.jpg)
 
 Figure 3.248: SPH HTC Calculator module enabled.
 
@@ -21020,7 +21020,7 @@ This enables another component in the External Coupling, the Heat Transfer Coeff
 
 <!-- page: 858 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.249 Physics thermal tab when HTC transfer between Rocky a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.249%20Physics%20thermal%20tab%20when%20HTC%20transfer%20between%20Rocky%20a.jpg)
 
 Figure 3.249: Physics thermal tab when HTC transfer between Rocky and Mechanical via Workbench is used.
 
@@ -21120,11 +21120,11 @@ Besides helping you pin-point potential errors, the Summary information can also
 
 **Figure 3.250: Simulation Summary dialog**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p862_453.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p862_453.jpg)
 
 **Simulation Summary**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p862_454.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p862_454.jpg)
 
 | Property | Value |
 |---|---|
@@ -21152,7 +21152,7 @@ Cancel
 
 <!-- page: 863 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图3.251 Solver, Summary tab on the Data Editors panel before.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图3.251%20Solver,%20Summary%20tab%20on%20the%20Data%20Editors%20panel%20before.jpg)
 
 Figure 3.251: Solver, Summary tab on the Data Editors panel before processing
 
@@ -21386,7 +21386,7 @@ When any amount of GPU is selected, you also have the option of viewing details 
 
 <!-- page: 873 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p873_456.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p873_456.jpg)
 
 **GPU Information**
 
@@ -21416,15 +21416,15 @@ As of Rocky v4.3.0, all simulation files will be made smaller during processing 
 
 Use the images and table below to help you understand how to start processing your simulation.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p874_457.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p874_457.jpg)
 
 Figure 3: Solver, General parameters in the Data Editors panel when CPU is selected
 
 <!-- page: 875 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p875_458.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p875_458.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p875_459.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p875_459.jpg)
 
 Figure 5: Solver, General, Execution parameters when Multi GPU is selected
 
@@ -21582,19 +21582,19 @@ Use the figure and table below to understand the various properties you can set 
 
 <!-- page: 880 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.1 Extend Simulation dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.1%20Extend%20Simulation%20dialog.jpg)
 
 Figure 4.1: Extend Simulation dialog
 
 Extend Simulation
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p880_461.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p880_461.jpg)
 
 Current Duration
 
 Extend by
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p880_462.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p880_462.jpg)
 
 Time to Extend At
 
@@ -21701,7 +21701,7 @@ Important When choosing to processes very long or complex cases over a network, 
 
 Use the figures and tables below to understand how to set up and use the Rocky Scheduler.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.2 Rocky Scheduler with one case running and two in the qu.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.2%20Rocky%20Scheduler%20with%20one%20case%20running%20and%20two%20in%20the%20qu.jpg)
 
 Figure 4.2: Rocky Scheduler with one case running and two in the queue (single-instance license)
 
@@ -21711,25 +21711,25 @@ Figure 4.3: Rocky Scheduler with 2 cases running simultaneously and one in the q
 
 Rocky Scheduler 24.1.0-dev
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p884_464.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p884_464.jpg)
 
 <!-- page: 885 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.4 Add Resource dialog for CPU Resource Type.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.4%20Add%20Resource%20dialog%20for%20CPU%20Resource%20Type.jpg)
 
 Figure 4.4: Add Resource dialog for CPU Resource Type
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.5 Add Resource dialog for a single GPU Resource Type.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.5%20Add%20Resource%20dialog%20for%20a%20single%20GPU%20Resource%20Type.jpg)
 
 Figure 4.5: Add Resource dialog for a single GPU Resource Type
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.6 Add Resource dialog for multiple GPUs Resource Type.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.6%20Add%20Resource%20dialog%20for%20multiple%20GPUs%20Resource%20Type.jpg)
 
 Figure 4.6: Add Resource dialog for multiple GPUs Resource Type
 
 <!-- page: 886 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图4.7 Assign Resources dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图4.7%20Assign%20Resources%20dialog.jpg)
 
 Figure 4.7: Assign Resources dialog
 
@@ -22057,7 +22057,7 @@ A list of available properties appears for each applicable component after proce
 
 <!-- page: 897 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.1 Example Properties tab showing all available data colum.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.1%20Example%20Properties%20tab%20showing%20all%20available%20data%20colum.jpg)
 
 Figure 5.1: Example Properties tab showing all available data columns
 
@@ -22073,7 +22073,7 @@ See the images and tables below to learn about the various Properties available 
 
 #### 5.1.1.4.1.Time Scope for Properties
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.2 Time Scope option on the Properties tab for all entitie.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.2%20Time%20Scope%20option%20on%20the%20Properties%20tab%20for%20all%20entitie.jpg)
 
 Figure 5.2: Time Scope option on the Properties tab for all entities
 
@@ -22093,13 +22093,13 @@ Collision statistics properties, which are collected only when the Boundary Coll
 
 <!-- page: 899 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.3 Standard Properties options on the Data Editors panel f.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.3%20Standard%20Properties%20options%20on%20the%20Data%20Editors%20panel%20f.jpg)
 
 Figure 5.3: Standard Properties options on the Data Editors panel for Geometry components
 
 <!-- page: 900 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p900_472.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p900_472.jpg)
 
 Table 3: Properties available by default for Geometries (Feed Conveyors, Receiving Conveyors, and Imported) (see also I cannot find some Geometry Properties or Curves in this version of Rocky (p. 1308)).
 
@@ -22219,7 +22219,7 @@ CFD Coupling Particle Statistics properties, which are collected for all Particl
 
 <!-- page: 908 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.5 Particles, Standard Property options in the Data Editor.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.5%20Particles,%20Standard%20Property%20options%20in%20the%20Data%20Editor.jpg)
 
 Figure 5.5: Particles, Standard Property options in the Data Editors panel
 
@@ -22301,7 +22301,7 @@ Figure 5.7: Particles, Property options in the Data Editors panel when Particle 
 
 <!-- page: 911 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.8 Particles, Property options in the Data Editors panel w.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.8%20Particles,%20Property%20options%20in%20the%20Data%20Editors%20panel%20w.jpg)
 
 Figure 5.8: Particles, Property options in the Data Editors panel when CFD Coupling Particle Statistics are collected
 
@@ -22679,7 +22679,7 @@ Table 6: Properties available by default when Contacts data is collected
 
 #### 5.1.1.4.6. SPH Properties
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.11 SPH Properties options on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.11%20SPH%20Properties%20options%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 5.11: SPH Properties options on the Data Editors panel
 
@@ -22709,7 +22709,7 @@ Table 7: Properties available when running a SPH simulation
 
 #### 5.1.1.4.7. 1-Way LBM Properties
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p937_476.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p937_476.jpg)
 
 Table 8: Properties available by default for 1-Way LBM (CFD Coupling)
 
@@ -22731,7 +22731,7 @@ Table 8: Properties available by default for 1-Way LBM (CFD Coupling)
 
 #### 5.1.1.4.8. 1-Way Fluent Properties
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p939_477.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p939_477.jpg)
 
 #
 
@@ -22765,7 +22765,7 @@ Table 8: Properties available by default for 1-Way LBM (CFD Coupling)
 
 <!-- page: 940 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.14 Fluent 1-Way variables are selected during the export.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.14%20Fluent%201-Way%20variables%20are%20selected%20during%20the%20export.jpg)
 
 Figure 5.14: Fluent 1-Way variables are selected during the export process
 
@@ -22930,7 +22930,7 @@ Table 11: Properties available by default for Eulerian Statistics
 |---|---|
 |  | Stress components are given in a coordinate system based upon the User Process shape from which the Eulerian Statistics User Process is created. Specifically: • For Cubes, these components are given in a Cartesian coordinate system oriented according to the cube. • For Cylinders, the stress tensor is given using a cylindrical coordinate system that is oriented according to the cylinder. For both Cubes and Cylinders, this follows the conventional index notation (as shown below), whereby stress components have two different subscript indices that vary among X, Y, and Z for Cubes, and R, (theta), and Z for Cylinders. Figure 5.17: Conventional index notation for stress tensors within a Cube-shaped selection |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p946_479.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p946_479.jpg)
 
 • The first index i indicates that the stress acts on a plane normal to the xi-axis
 
@@ -23024,7 +23024,7 @@ In cases where the Motion Frame assigned to the geometry has only rotation motio
 
 In cases where the Motion Frame assigned to the geometry has both translation and rotation motions, the boundary will have the same angular velocity and a combination of the frame's translational velocity and the additional translational velocity applied due to the frame's rotation and the distance between the boundary and the frame.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.18 Diagram showing how Motion Frames assigned to a rectan.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.18%20Diagram%20showing%20how%20Motion%20Frames%20assigned%20to%20a%20rectan.jpg)
 
 Figure 5.18: Diagram showing how Motion Frames assigned to a rectangular boundary affect the resulting velocity Curves for the boundary
 
@@ -23040,11 +23040,11 @@ See the images and tables below to learn about the various Curves available in R
 
 <!-- page: 952 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.19 Geometry ·Feed; Receiving; Imported· Curves options on.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.19%20Geometry%20·Feed;%20Receiving;%20Imported·%20Curves%20options%20on.jpg)
 
 Figure 5.19: Geometry (Feed; Receiving; Imported) Curves options on the Data Editors panel when Boundary Collision Statistics are collected
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.20 Imported Geometry, Curves options on the Data Editors.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.20%20Imported%20Geometry,%20Curves%20options%20on%20the%20Data%20Editors.jpg)
 
 Figure 5.20: Imported Geometry, Curves options on the Data Editors panel when Motion Frames are assigned
 
@@ -23090,7 +23090,7 @@ Notes:
 
 (See also About Adding and Editing Particle Sets (p. 611).)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.21 Particles, Curves options on the Data Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.21%20Particles,%20Curves%20options%20on%20the%20Data%20Editors%20panel.jpg)
 
 Figure 5.21: Particles, Curves options on the Data Editors panel
 
@@ -23156,7 +23156,7 @@ Table 3: Standard Curves options for Particles
 
 <!-- page: 957 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.22 Particles, Curves options on the Data Editors panel wh.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.22%20Particles,%20Curves%20options%20on%20the%20Data%20Editors%20panel%20wh.jpg)
 
 Figure 5.22: Particles, Curves options on the Data Editors panel when Inter-group Collision Statistics is enabled
 
@@ -23205,7 +23205,7 @@ Figure 5.22: Particles, Curves options on the Data Editors panel when Inter-grou
 
 <!-- page: 958 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p958_485.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p958_485.jpg)
 
 **Note:**
 
@@ -23265,7 +23265,7 @@ Table 4: Additional Curves options for Particles when Inter-group Collision Stat
 
 <!-- page: 963 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p963_486.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p963_486.jpg)
 
 Table 5: Particle Curves options for Particle Instantaneous Energies
 
@@ -23281,7 +23281,7 @@ Table 5: Particle Curves options for Particle Instantaneous Energies
 
 **Figure 5.24: Particles, Curves options when Energy Spectra is collected**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p964_487.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p964_487.jpg)
 
 Table 6: Particle Curves options for Energy Spectra
 
@@ -23489,11 +23489,11 @@ See the images and tables below to help you understand how to add and edit your 
 
 <!-- page: 973 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.27 Add·Edit custom ·property or curve· button locations.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.27%20Add·Edit%20custom%20·property%20or%20curve·%20button%20locations.jpg)
 
 Figure 5.27: Add/Edit custom (property or curve) button locations
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.28 Add new dialog ·property or curve.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.28%20Add%20new%20dialog%20·property%20or%20curve.jpg)
 
 Figure 5.28: Add new dialog (property or curve)
 
@@ -23592,15 +23592,15 @@ Thus, unlike other User Processes, which offer default Properties shared by the 
 
 See the images and table below to understand how to add Particle Properties to your Eulerian Statistics User Process.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.31 Add and edit properties from particles button location.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.31%20Add%20and%20edit%20properties%20from%20particles%20button%20location.jpg)
 
 Figure 5.31: Add and edit properties from particles button location
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.32 Add or edit eulerian properties dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.32%20Add%20or%20edit%20eulerian%20properties%20dialog.jpg)
 
 Figure 5.32: Add or edit eulerian properties dialog
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.33 Add new property dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.33%20Add%20new%20property%20dialog.jpg)
 
 Figure 5.33: Add new property dialog
 
@@ -23648,7 +23648,7 @@ See the image and table below to understand what Properties are available when u
 
 <!-- page: 981 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.34 Properties available in the SPH Eulerian Solution.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.34%20Properties%20available%20in%20the%20SPH%20Eulerian%20Solution.jpg)
 
 Figure 5.34: Properties available in the SPH Eulerian Solution
 
@@ -23705,25 +23705,25 @@ Once you add a Time Statistics Property for one of the above supported entities,
 
 With regular Properties, the results by default only take into account data calculated for the current timestep (Figure 5.36: The same mill and timestep as above, but showing one Property (standard Property) (p. 984)). By using by Eulerian Statistics User Process, for example, and then customizing the Properties (see also About Customizing Eulerian Statistics Properties (p. 976)), you could also show an operation (average, for example) for that same Property within the individual Eulerian blocks, but still for only one timestep at a time (Figure 5.37: The same mill and timestep as Figure 2 but with Eulerian Statistics applied showing the average values of a Property within each Eulerian block (custom Property) (p. 985)). With Time Statistics Properties, you can now apply an operation over a specific time range (Figure 5.38: The same mill and Eulerian Statistics applied as above, but now those values are averaged over a set range of time (Time Statistics Property) (p. 986)).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.35 A rotating mill at a single timestep.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.35%20A%20rotating%20mill%20at%20a%20single%20timestep.jpg)
 
 Figure 5.35: A rotating mill at a single timestep
 
 <!-- page: 984 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.36 The same mill and timestep as above, but showing one P.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.36%20The%20same%20mill%20and%20timestep%20as%20above,%20but%20showing%20one%20P.jpg)
 
 Figure 5.36: The same mill and timestep as above, but showing one Property (standard Property)
 
 <!-- page: 985 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.37 The same mill and timestep as Figure 2 but with Euleri.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.37%20The%20same%20mill%20and%20timestep%20as%20Figure%202%20but%20with%20Euleri.jpg)
 
 Figure 5.37: The same mill and timestep as Figure 2 but with Eulerian Statistics applied showing the average values of a Property within each Eulerian block (custom Property)
 
 <!-- page: 986 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.38 The same mill and Eulerian Statistics applied as above.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.38%20The%20same%20mill%20and%20Eulerian%20Statistics%20applied%20as%20above.jpg)
 
 Figure 5.38: The same mill and Eulerian Statistics applied as above, but now those values are averaged over a set range of time (Time Statistics Property)
 
@@ -23737,17 +23737,17 @@ Like Customizing a Property (see About Customizing Properties or Curves (p. 972)
 
 <!-- page: 987 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.39 Add and edit time statistics properties button locatio.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.39%20Add%20and%20edit%20time%20statistics%20properties%20button%20locatio.jpg)
 
 Figure 5.39: Add and edit time statistics properties button location
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.40 Edit time statistics properties dialog showing two new.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.40%20Edit%20time%20statistics%20properties%20dialog%20showing%20two%20new.jpg)
 
 Figure 5.40: Edit time statistics properties dialog showing two new Properties
 
 <!-- page: 988 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.41 Add time statistics properties dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.41%20Add%20time%20statistics%20properties%20dialog.jpg)
 
 Figure 5.41: Add time statistics properties dialog
 
@@ -23826,7 +23826,7 @@ The concept of particle upscaling (p. 1336) refers to the way Rocky treats post-
 
 In general, if a meshed particle is upscaled, which is the default setting (as shown below on the left), post-processing results will be provided for the whole particle. If a meshed particle is not upscaled, meaning the setting was disabled (as shown below on theright) post-processing results will be provided for each individual Element making up the particle.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.43 Example results when meshed particle upscaling is enab.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.43%20Example%20results%20when%20meshed%20particle%20upscaling%20is%20enab.jpg)
 
 Figure 5.43: Example results when meshed particle upscaling is enabled (left) and disabled (right)
 
@@ -23834,7 +23834,7 @@ How this is applied in your simulation is determined by the Meshed Particles Ups
 
 <!-- page: 993 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.44 Meshed Particles Upscaling, Study parameter.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.44%20Meshed%20Particles%20Upscaling,%20Study%20parameter.jpg)
 
 Figure 5.44: Meshed Particles Upscaling, Study parameter
 
@@ -24098,7 +24098,7 @@ What would you like to do?
 
 A 3D View window is where in Rocky you will do most of your simulation visualization. Prior to processing, it is where you can preview your geometry, point cloud, and inlet placements. After processing, it is where you will see the particle flow and how it interacts with the geometries and other components in your design (as shown below).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.45 3D View window showing particle flow after processing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.45%203D%20View%20window%20showing%20particle%20flow%20after%20processing.jpg)
 
 Figure 5.45: 3D View window showing particle flow after processing
 
@@ -24202,7 +24202,7 @@ See the images and tables below for details.
 
 Figure 5.46: Mouse with center scroll wheel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.46 Mouse with center scroll wheel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.46%20Mouse%20with%20center%20scroll%20wheel.jpg)
 
 Figure 5.46: Mouse with center scroll wheel
 
@@ -24254,7 +24254,7 @@ The Camera visualization toolbar (shown below) has several buttons that are usef
 
 Use the images and table below to help you understand how to use this toolbar for adjusting what you see in your views.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.47 Camera Visualization toolbar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.47%20Camera%20Visualization%20toolbar.jpg)
 
 Figure 5.47: Camera Visualization toolbar
 
@@ -24360,7 +24360,7 @@ You can also duplicate the 3D window to facilitate the viewing and editing of di
 
 The options on the Properties tab enable you to set the colored legend display options for each of the various Properties that are listed. The image below illustrates the options that can be changed.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.48 Colored Legend options that can be changed.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.48%20Colored%20Legend%20options%20that%20can%20be%20changed.jpg)
 
 Figure 5.48: Colored Legend options that can be changed
 
@@ -24372,7 +24372,7 @@ These include the colors making up the banding, the number of value ticks, and t
 
 The options on the Axes tab enable you to change the display of the set of colored axes on each of your 3D View windows. The settings include changing individual axis arrow colors, and making changes to the axes set as a whole, including font colors and sizes, as well as the size and placement of the axes set itself:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.49 Window Axes options that can be changed.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.49%20Window%20Axes%20options%20that%20can%20be%20changed.jpg)
 
 Figure 5.49: Window Axes options that can be changed
 
@@ -24390,7 +24390,7 @@ This rendering affects only the visualization of the particles and has no effect
 
 Increasing the scale can be used in cases where the particles in the simulation are so small that you want to exaggerate the size to better show the shape. Decreasing the scale can be a useful in cases where particles appear to "bleed" through the boundary, as illustrated in below.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.50 Particle rendering scale options.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.50%20Particle%20rendering%20scale%20options.jpg)
 
 Figure 5.50: Particle rendering scale options
 
@@ -24404,7 +24404,7 @@ See the images and table below to understand more about how you can use the Wind
 
 <!-- page: 1010 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.51 Grid-functions options on the Window Editors panel whe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.51%20Grid-functions%20options%20on%20the%20Window%20Editors%20panel%20whe.jpg)
 
 Figure 5.51: Grid-functions options on the Window Editors panel when the main 3D View entity is selected
 
@@ -24435,7 +24435,7 @@ Table 1: Properties options on the Window Editors panel
 |  | • Automatic displays the Rocky default format for the values. | Exponential 8 digits; Automatic |
 | Color | Defines how font color of the values listed next to the legend is determined. Specifically: • From window uses the same font color as defined for the 3D View window itself. • Custom enables you to select a different color for only the values displayed next to the legend. | From window; Custom |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.52 Color-scale dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.52%20Color-scale%20dialog.jpg)
 
 Figure 5.52: Color-scale dialog
 
@@ -24448,7 +24448,7 @@ Table 2: Color-scale dialog options
 
 <!-- page: 1013 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.53 Calculate limits for time range dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.53%20Calculate%20limits%20for%20time%20range%20dialog.jpg)
 
 Figure 5.53: Calculate limits for time range dialog
 
@@ -24463,7 +24463,7 @@ Table 3: Calculate limits for time range dialog options
 
 <!-- page: 1014 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.54 Axes options on the Window Editors panel when the main.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.54%20Axes%20options%20on%20the%20Window%20Editors%20panel%20when%20the%20main.jpg)
 
 Figure 5.54: Axes options on the Window Editors panel when the main 3D View entity is selected
 
@@ -24490,7 +24490,7 @@ Table 4: Axes options on the Window Editors panel
 | Size | The value entered here determines the size of the axes text in relation to the computer screen. With this option, the text (and its sizing box) stays the same size no matter the height and width of the 3D View window that contains it. | Whole positive values |
 | Color | Defines how the font color of the axes text is determined. Specifically: • From window uses the same font color as defined for the 3D View window itself. • Custom enables you to select a different color for only the text used with the axes. | From window; Custom |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.55 Particles options on the Window Editors panel when the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.55%20Particles%20options%20on%20the%20Window%20Editors%20panel%20when%20the.jpg)
 
 Figure 5.55: Particles options on the Window Editors panel when the main 3D View entity is selected
 
@@ -24542,7 +24542,7 @@ What would you like to do?
 
 When you use the Window Editors panel to change the selected 3D View, you have the ability to change how items in the window appear on the screen. These items include background color, font color/sizes, and text and/or image overlays (as shown below). You can also change how multiple windows of the same type respond to changes in Timesteps.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.56 Examples of text and image overlays in a 3D View windo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.56%20Examples%20of%20text%20and%20image%20overlays%20in%20a%203D%20View%20windo.jpg)
 
 Figure 5.56: Examples of text and image overlays in a 3D View window
 
@@ -24568,23 +24568,23 @@ You use the Overlays tab on the Window Editors panel to add text or image overla
 
 See the images and table below to understand more about how you can use the Window Editors panel to change a 3D View window.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.57 3D View options on the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.57%203D%20View%20options%20on%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.57: 3D View options on the Window Editors panel
 
 <!-- page: 1019 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.58 Initial Overlay options for 3D View windows on the Win.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.58%20Initial%20Overlay%20options%20for%203D%20View%20windows%20on%20the%20Win.jpg)
 
 Figure 5.58: Initial Overlay options for 3D View windows on the Window Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.59 Text Overlay options on the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.59%20Text%20Overlay%20options%20on%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.59: Text Overlay options on the Window Editors panel
 
 <!-- page: 1020 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.60 Image Overlay options on the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.60%20Image%20Overlay%20options%20on%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.60: Image Overlay options on the Window Editors panel
 
@@ -24828,7 +24828,7 @@ The axes settings described here apply only to the set of axes representing the 
 
 The options on the Axes tab enable you to change the display of the colored axes set on each of your Rocky windows. The settings include changing the individual arrow colors, axes fonts, and the size and placement of the axes set itself:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.61 Window Axes options that can be changed.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.61%20Window%20Axes%20options%20that%20can%20be%20changed.jpg)
 
 Figure 5.61: Window Axes options that can be changed
 
@@ -24838,7 +24838,7 @@ Figure 5.61: Window Axes options that can be changed
 
 See the images and table below to understand more about how you can use the Window Editors panel to change all Axes settings for the windows in your project.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.62 Axes options on the Window Editors panel when the main.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.62%20Axes%20options%20on%20the%20Window%20Editors%20panel%20when%20the%20main.jpg)
 
 Figure 5.62: Axes options on the Window Editors panel when the main 3D View entity is selected
 
@@ -24950,29 +24950,29 @@ For Color scales, there is also a Coloring tab but the options presented are qui
 
 Example effects you can achieve with this method include smoothing out the Faces visualization of an Eulerian Statistics property by enabling Show on Nodes:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.63 A Cube User Process with Eulerian Statistics applied d.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.63%20A%20Cube%20User%20Process%20with%20Eulerian%20Statistics%20applied%20d.jpg)
 
 Figure 5.63: A Cube User Process with Eulerian Statistics applied displays Number of Particles with Show on Nodes disabled (left) and enabled (right)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1034_522.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1034_522.jpg)
 
 For default conveyors and imported geometry components, you can also color Edges by a property (Figure 5.64: A custom conveyor showing Solid Color Faces with Edges showing Intensity: Impact (p. 1035)); enlarge the point size of Nodes (Figure 5.65: A custom conveyor showing 70% Transparent Solid Color Faces with increased Point Size Nodes showing Intensity : Impact (p. 1035)); and smooth out the Faces visualization of a property by enabling Show on Nodes (Figure 5.66: A custom conveyor with Faces showing Intensity : Impact with Show on Nodes disabled (left) and enabled (right) (p. 1036)).
 
 <!-- page: 1035 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.64 A custom conveyor showing Solid Color Faces with Edges.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.64%20A%20custom%20conveyor%20showing%20Solid%20Color%20Faces%20with%20Edges.jpg)
 
 Figure 5.64: A custom conveyor showing Solid Color Faces with Edges showing Intensity: Impact
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.65 A custom conveyor showing 70· Transparent Solid Color.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.65%20A%20custom%20conveyor%20showing%2070·%20Transparent%20Solid%20Color.jpg)
 
 Figure 5.65: A custom conveyor showing 70% Transparent Solid Color Faces with increased Point Size Nodes showing Intensity : Impact
 
 <!-- page: 1036 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1036_525.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1036_525.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.67 Example of a 2-Way Fluent simulation showing transient.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.67%20Example%20of%20a%202-Way%20Fluent%20simulation%20showing%20transient.jpg)
 
 Figure 5.67: Example of a 2-Way Fluent simulation showing transient fluid flow vectors (in purple), and transient particle nodes (all colors)
 
@@ -24982,13 +24982,13 @@ Figure 5.67: Example of a 2-Way Fluent simulation showing transient fluid flow v
 
 See the image and table below to help you understand how to use the Coloring tab to change a 3D View for selected entity.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.68 Example Coloring tab in the Data Editors panel showing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.68%20Example%20Coloring%20tab%20in%20the%20Data%20Editors%20panel%20showing.jpg)
 
 Figure 5.68: Example Coloring tab in the Data Editors panel showing 1-Way LBM
 
 <!-- page: 1038 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.69 Coloring tab in the Data Editors panel for a Point Clo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.69%20Coloring%20tab%20in%20the%20Data%20Editors%20panel%20for%20a%20Point%20Clo.jpg)
 
 Figure 5.69: Coloring tab in the Data Editors panel for a Point Cloud
 
@@ -25061,7 +25061,7 @@ Figure 5.70: Coloring Service toolbar
 
 <Solid color>
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.70 Coloring Service toolbar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.70%20Coloring%20Service%20toolbar.jpg)
 
 Figure 5.70: Coloring Service toolbar
 
@@ -25073,7 +25073,7 @@ For geometries, you can also use the Show Annotation option to add a quick text 
 
 <!-- page: 1043 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.71 Show Annotations provides a default text overlay for g.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.71%20Show%20Annotations%20provides%20a%20default%20text%20overlay%20for%20g.jpg)
 
 Figure 5.71: Show Annotations provides a default text overlay for geometries
 
@@ -25115,7 +25115,7 @@ See Also:
 
 Every time you choose to show a *Property* (p. 1334) in a 3D View or Particles Details window, a new colored legend is added to help you understand the data values shown:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.72 Color Scale options that can be changed on the Colorin.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.72%20Color%20Scale%20options%20that%20can%20be%20changed%20on%20the%20Colorin.jpg)
 
 Figure 5.72: Color Scale options that can be changed on the Coloring tab
 
@@ -25129,7 +25129,7 @@ Use the images and tables below to help you understand how to modify your 3D Vie
 
 <!-- page: 1046 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.73 Coloring tab options for Color Scale entry in the Data.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.73%20Coloring%20tab%20options%20for%20Color%20Scale%20entry%20in%20the%20Data.jpg)
 
 Figure 5.73: Coloring tab options for Color Scale entry in the Data Editors panel
 
@@ -25161,7 +25161,7 @@ Table 1: Coloring tab options for Color Scale entries in the Data Editors panel
 |  | • Exponential options display the specified number of digits prior to the exponent. • Automatic displays the Rocky default format for the values. | digits; Exponential 8 digits; Automatic |
 | Color | Defines how font color of the values listed next to the legend is determined. Specifically: • From window uses the same font color as defined for the selected window itself. • Custom enables you to select a different color for only the values displayed next to the legend. | From window; Custom |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.74 Color-scale dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.74%20Color-scale%20dialog.jpg)
 
 Figure 5.74: Color-scale dialog
 
@@ -25179,7 +25179,7 @@ Table 2: Color-scale dialog options
 |---|---|---|
 |  | change the Ticks value instead. (See Table 1 above.) |  |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.75 Calculate limits for time range dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.75%20Calculate%20limits%20for%20time%20range%20dialog.jpg)
 
 Figure 5.75: Calculate limits for time range dialog
 
@@ -25281,7 +25281,7 @@ You can also apply settings to multiple, common items at once by multi-selecting
 
 2. From the Coloring Service toolbar, do one or both of the following:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1051_535.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1051_535.jpg)
 
 • Change the display options for all geometries in the project by making selections from the Coloring setting menu button and corresponding Property
 
@@ -25293,11 +25293,11 @@ list.
 
 • Change the display options for all Particles in the project by making selections from the
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1052_536.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1052_536.jpg)
 
 Coloring setting menu button and corresponding Property
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1052_537.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1052_537.jpg)
 
 <Solid color>
 
@@ -25313,7 +25313,7 @@ list.
 
 The options on the Custom Presets toolbar (shown below) enable you to save the camera visualization settings—which include rotation (tilt), magnification (zoom), and location (pan)—you have made for the selected 3D View, Motion Preview, or Particles Details window. By saving these settings as camera presets, you can always return a view to the preset you prefer or can replicate views for other view windows within your current project.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.76 Custom Presets toolbar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.76%20Custom%20Presets%20toolbar.jpg)
 
 Figure 5.76: Custom Presets toolbar
 
@@ -25367,11 +25367,11 @@ Therefore, when saving and applying custom presets across different kinds of vie
 
 See the images and table below to help you understand how to use the Custom Presets toolbar to save, apply, and modify camera presets for your view windows.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.77 Custom Presets toolbar.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.77%20Custom%20Presets%20toolbar.jpg)
 
 Figure 5.77: Custom Presets toolbar
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1053_540.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1053_540.jpg)
 
 Table 1: Custom Presets toolbar button descriptions
 
@@ -25540,7 +25540,7 @@ Use the image and table below to help you understand how you can view an individ
 
 <!-- page: 1058 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.79 Property column header options in the Data Editors pan.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.79%20Property%20column%20header%20options%20in%20the%20Data%20Editors%20pan.jpg)
 
 Figure 5.79: Property column header options in the Data Editors panel
 
@@ -25672,13 +25672,13 @@ A Time Plot graphs data across a time period (Figure 5.80: Example Time Plot (p.
 
 #### 5.3.2.1.1.1. About the Plot tab
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.80 Example Time Plot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.80%20Example%20Time%20Plot.jpg)
 
 Figure 5.80: Example Time Plot
 
 <!-- page: 1062 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.81 Inspecting a Time Plot Curve with Shift+Click ·top lef.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.81%20Inspecting%20a%20Time%20Plot%20Curve%20with%20Shift+Click%20·top%20lef.jpg)
 
 Figure 5.81: Inspecting a Time Plot Curve with Shift+Click (top left), Ctrl+Click (top right), and Ctrl+Click+Drag (bottom)
 
@@ -25739,7 +25739,7 @@ Table 1: Table tab options for a Time Plot window
 |---|---|---|
 | Interpolate Values | When enabled, this will create the non-existing values so that when there are multiple curves plotted, all curves have values in all exported timesteps. | Turns on or off |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.83 Add Expression dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.83%20Add%20Expression%20dialog.jpg)
 
 Figure 5.83: Add Expression dialog
 
@@ -25752,7 +25752,7 @@ Table 2: Add Expression dialog options
 | CurveExpression | The mathematical expression for the curve you want to add tothe Time Plot. |  |
 | CurveCaption |  | Nolimit |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.84 Edit Expression dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.84%20Edit%20Expression%20dialog.jpg)
 
 Figure 5.84: Edit Expression dialog
 
@@ -25803,13 +25803,13 @@ A Multi Time Plot is a type of graph that like a Time Plot, graphs data across a
 
 <!-- page: 1068 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.85 Inspecting a Multi-Time Plot Curve with Shift+Click ·t.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.85%20Inspecting%20a%20Multi-Time%20Plot%20Curve%20with%20Shift+Click%20·t.jpg)
 
 Figure 5.85: Inspecting a Multi-Time Plot Curve with Shift+Click (top left), Ctrl+Click (top right), and Ctrl+Click+Drag (bottom)
 
 <!-- page: 1069 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.86 Example Multi Time Plot showing three sub-plots.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.86%20Example%20Multi%20Time%20Plot%20showing%20three%20sub-plots.jpg)
 
 Figure 5.86: Example Multi Time Plot showing three sub-plots
 
@@ -25847,7 +25847,7 @@ What would you like to do?
 
 A Histogram is a type of graph that represents in vertical bars the data set previously tabulated and divided into uniform bins. The base of each bar represents a class and the height of each bar represents the amount or frequency with which the value of the class occurred in the data set:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.87 Example Histogram.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.87%20Example%20Histogram.jpg)
 
 Figure 5.87: Example Histogram
 
@@ -25857,19 +25857,19 @@ Figure 5.87: Example Histogram
 
 Histograms work by aggregating data into separate bins for analysis. One of the benefits of this type of graph is that you can weigh and compare different statistics for different results. For example, you can compare the results of one statistic weighted by another statistic at two different times in the simulation:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.88 Example Histogram showing a comparison of weighted sta.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.88%20Example%20Histogram%20showing%20a%20comparison%20of%20weighted%20sta.jpg)
 
 Figure 5.88: Example Histogram showing a comparison of weighted statistics
 
 <!-- page: 1072 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.89 Example Histogram showing a cumulative percentage of w.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.89%20Example%20Histogram%20showing%20a%20cumulative%20percentage%20of%20w.jpg)
 
 Figure 5.89: Example Histogram showing a cumulative percentage of weighted statistics
 
 <!-- page: 1073 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1073_551.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1073_551.jpg)
 
 Tip:
 
@@ -25887,7 +25887,7 @@ See the image and table below to help you understand how to configure a Histogra
 
 <!-- page: 1074 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.91 Configure Histogram dialog showing one statistic weigh.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.91%20Configure%20Histogram%20dialog%20showing%20one%20statistic%20weigh.jpg)
 
 Figure 5.91: Configure Histogram dialog showing one statistic weighted by another
 
@@ -25936,7 +25936,7 @@ Space Plots are graphs that plot one-dimensional information from the Properties
 
 <!-- page: 1077 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.92 Example of a Particle Trajectory property being graphe.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.92%20Example%20of%20a%20Particle%20Trajectory%20property%20being%20graphe.jpg)
 
 Figure 5.92: Example of a Particle Trajectory property being graphed in a Space Plot
 
@@ -25966,29 +25966,29 @@ What would you like to do?
 
 A Cross Plot is a type of graph that displays in a dot-cloud format correlations between two entity (p. 1335) properties (Curves or Properties) that share a common domain (Figure 5.93: Example Cross Plot (p. 1078)). Like other Plots, you can also inspect a particular point or zoom-in on a particular area (Figure 5.94: Inspecting a Cross Plot Dot-Cloud with Shift+Click (top left), Ctrl+Click (top right), and Ctrl+Click+Drag (bottom) (p. 1079)).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.93 Example Cross Plot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.93%20Example%20Cross%20Plot.jpg)
 
 Figure 5.93: Example Cross Plot
 
 <!-- page: 1079 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.94 Inspecting a Cross Plot Dot-Cloud with Shift+Click ·to.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.94%20Inspecting%20a%20Cross%20Plot%20Dot-Cloud%20with%20Shift+Click%20·to.jpg)
 
 Figure 5.94: Inspecting a Cross Plot Dot-Cloud with Shift+Click (top left), Ctrl+Click (top right), and Ctrl+Click+Drag (bottom)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1079_556.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1079_556.jpg)
 
 One example of how you can use a Cross Plot is to measure the angle of repose of your calibrated material to verify that the simulated particles match real-world results. After creating a sample pile of your particles (Figure 5.95: Simulated particle pile to be measured (p. 1080)), you can then create a Cross Plot of the Particle Y-Coordinate position (image) crossed with the Particle X-Co-ordinate position (domain) (Figure 5.96: Cross Plot of the above particle pile showing the Particle X-Coordinate position crossed with the Particle Y-Coordinate position (p. 1081)). Using this Cross Plot, you can then measure the angle of repose.
 
 <!-- page: 1080 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.95 Simulated particle pile to be measured.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.95%20Simulated%20particle%20pile%20to%20be%20measured.jpg)
 
 Figure 5.95: Simulated particle pile to be measured
 
 <!-- page: 1081 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.96 Cross Plot of the above particle pile showing the Part.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.96%20Cross%20Plot%20of%20the%20above%20particle%20pile%20showing%20the%20Part.jpg)
 
 Figure 5.96: Cross Plot of the above particle pile showing the Particle X-Coordinate position crossed with the Particle Y-Coordinate position
 
@@ -26134,7 +26134,7 @@ After you create your initial plot or histogram (see About Graphing (Plot or His
 
 <!-- page: 1085 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.97 Window Editors panel tabs for a Multi Time Plot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.97%20Window%20Editors%20panel%20tabs%20for%20a%20Multi%20Time%20Plot.jpg)
 
 Figure 5.97: Window Editors panel tabs for a Multi Time Plot
 
@@ -26162,7 +26162,7 @@ See the image and table below to help you understand how to modify the appearanc
 
 <!-- page: 1086 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.98 Time Plot settings in the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.98%20Time%20Plot%20settings%20in%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.98: Time Plot settings in the Window Editors panel
 
@@ -26215,7 +26215,7 @@ While you can remove properties from the Curves tab, you must still add them fro
 
 <!-- page: 1090 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.99 Time Plot, Curves display in the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.99%20Time%20Plot,%20Curves%20display%20in%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.99: Time Plot, Curves display in the Window Editors panel
 
@@ -26231,7 +26231,7 @@ You can also access these options by double-clicking an axis on your plot window
 
 <!-- page: 1091 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.100 Time Plot, Axes settings in the Window Editors panel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.100%20Time%20Plot,%20Axes%20settings%20in%20the%20Window%20Editors%20panel.jpg)
 
 Figure 5.100: Time Plot, Axes settings in the Window Editors panel
 
@@ -26274,33 +26274,33 @@ See the image and table below to help you understand how to edit your Annotation
 
 <!-- page: 1094 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.101 Time Plot, Annotations · Label settings in the Window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.101%20Time%20Plot,%20Annotations%20·%20Label%20settings%20in%20the%20Window.jpg)
 
 Figure 5.101: Time Plot, Annotations | Label settings in the Window Editors panel
 
 <!-- page: 1095 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.102 Time Plot, Annotations · Values settings in the Windo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.102%20Time%20Plot,%20Annotations%20·%20Values%20settings%20in%20the%20Windo.jpg)
 
 Figure 5.102: Time Plot, Annotations | Values settings in the Window Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.103 Time Plot, Annotations · Symbol settings in the Windo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.103%20Time%20Plot,%20Annotations%20·%20Symbol%20settings%20in%20the%20Windo.jpg)
 
 Figure 5.103: Time Plot, Annotations | Symbol settings in the Window Editors panel
 
 <!-- page: 1096 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.104 Time Plot, Annotations · Text settings in the Window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.104%20Time%20Plot,%20Annotations%20·%20Text%20settings%20in%20the%20Window.jpg)
 
 Figure 5.104: Time Plot, Annotations | Text settings in the Window Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.105 Time Plot, Annotations · Position settings in the Win.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.105%20Time%20Plot,%20Annotations%20·%20Position%20settings%20in%20the%20Win.jpg)
 
 Figure 5.105: Time Plot, Annotations | Position settings in the Window Editors panel
 
 <!-- page: 1097 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.106 Time Plot, Annotations · Border settings in the Windo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.106%20Time%20Plot,%20Annotations%20·%20Border%20settings%20in%20the%20Windo.jpg)
 
 Figure 5.106: Time Plot, Annotations | Border settings in the Window Editors panel
 
@@ -26354,7 +26354,7 @@ See the image and table below to help you understand how to modify layout of you
 
 <!-- page: 1100 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.107 Multi Time Plot, Layout settings in the Window Editor.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.107%20Multi%20Time%20Plot,%20Layout%20settings%20in%20the%20Window%20Editor.jpg)
 
 Figure 5.107: Multi Time Plot, Layout settings in the Window Editors panel
 
@@ -26384,7 +26384,7 @@ What would you like to do?
 
 An Annotation is a special mark that you can add to a Time Plot or a Multi Time Plot that shows a particular data point and caption that you define (as shown below). This is useful in cases where you want to highlight a particular event on the graph to help provide context. For example, you might add an Annotation at the moment when the particle flow reached steady state, when a hopper valve was opened, or when you have reached the maximum mass of particles inside a particular region.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.108 Example Annotation added to a Time Plot.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.108%20Example%20Annotation%20added%20to%20a%20Time%20Plot.jpg)
 
 Figure 5.108: Example Annotation added to a Time Plot
 
@@ -26394,11 +26394,11 @@ See the images and table below to understand how to create an Annotation for a T
 
 <!-- page: 1102 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.109 Location of the Annotations menu on the graph window.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.109%20Location%20of%20the%20Annotations%20menu%20on%20the%20graph%20window.jpg)
 
 Figure 5.109: Location of the Annotations menu on the graph window
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1102_572.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1102_572.jpg)
 
 Table 1: Create Annotation dialog options
 
@@ -26560,7 +26560,7 @@ Using the options on the Coloring tab is one way you can change what is displaye
 
 When a Plot or Histogram window is selected, the Coloring tab for the simulation entity (p. 1335) you have selected in the Data panel shows the data sets that are already calculated and ready to display in the window (as shown below).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.111 Coloring tab when a plot or histogram window is selec.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.111%20Coloring%20tab%20when%20a%20plot%20or%20histogram%20window%20is%20selec.jpg)
 
 Figure 5.111: Coloring tab when a plot or histogram window is selected for the Particles entity
 
@@ -26662,11 +26662,11 @@ You may also export individual particle shapes and geometry components out of Ro
 
 Taking an snapshot of the 3D View, Motion Preview, Particles Details, or graph (plot or histogram) saves an image of only the display area within the selected window. The other window items surrounding the display area, including buttons and on-screen instructions are not included in the final image (as shown below).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.112 A Time Plot window in Rocky ·left·; the saved snapsho.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.112%20A%20Time%20Plot%20window%20in%20Rocky%20·left·;%20the%20saved%20snapsho.jpg)
 
 Figure 5.112: A Time Plot window in Rocky (left); the saved snapshot image of the same window (right)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1110_575.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1110_575.jpg)
 
 There are several ways to save an image in Rocky, which produce slightly different outcomes as described below:
 
@@ -26678,11 +26678,11 @@ See the images and tables below to understand more about how to use the Window E
 
 <!-- page: 1111 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.113 Export Image settings in the Window Editors panel ·Pl.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.113%20Export%20Image%20settings%20in%20the%20Window%20Editors%20panel%20·Pl.jpg)
 
 Figure 5.113: Export Image settings in the Window Editors panel (Plots and Histograms only)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.114 Export settings in the Window Editors panel ·3D Views.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.114%20Export%20settings%20in%20the%20Window%20Editors%20panel%20·3D%20Views.jpg)
 
 Figure 5.114: Export settings in the Window Editors panel (3D Views, Motion Preview, and Particles Details windows only)
 
@@ -26718,11 +26718,11 @@ You can access this same information by right-clicking within the window area, p
 
 <!-- page: 1113 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.115 Time Plot, Export Curves settings in the Window Edito.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.115%20Time%20Plot,%20Export%20Curves%20settings%20in%20the%20Window%20Edito.jpg)
 
 Figure 5.115: Time Plot, Export Curves settings in the Window Editors panel
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.116 Export Configuration dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.116%20Export%20Configuration%20dialog.jpg)
 
 Figure 5.116: Export Configuration dialog
 
@@ -26801,7 +26801,7 @@ Figure 5.117: Example of force exported CSV file
 
 <!-- page: 1116 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.118 Example of pressure exported CSV file.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.118%20Example%20of%20pressure%20exported%20CSV%20file.jpg)
 
 Figure 5.118: Example of pressure exported CSV file
 
@@ -26815,7 +26815,7 @@ Use the image and table below to understand how to export geometry loads into a 
 
 <!-- page: 1117 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.119 Export Loads dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.119%20Export%20Loads%20dialog.jpg)
 
 Figure 5.119: Export Loads dialog
 
@@ -27007,7 +27007,7 @@ as many different Animation sets as you have open view windows. Because of this 
 
 Use the figure and table below to understand the various parameters you can set for your animation file.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1122_582.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1122_582.jpg)
 
 Table 1: Animation Options
 
@@ -27375,7 +27375,7 @@ You can Use Colored Directional Handles (p. 132) to change the shape and locatio
 
 #### 5.5.4.1.1. Cube User Process Parameter Definitions
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.121 Cube User Process applied to the Particles entity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.121%20Cube%20User%20Process%20applied%20to%20the%20Particles%20entity.jpg)
 
 Figure 5.121: Cube User Process applied to the Particles entity
 
@@ -27422,7 +27422,7 @@ The Cylinder User Process enables you to define within the simulation boundaries
 
 <!-- page: 1135 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1135_584.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1135_584.jpg)
 
 Unlike the Cube User Process but like the Polyhedron (Envelope) User Process, the Cylinder User Process can be applied only to Particles or to other User Processes created from Particles. See the images and table below to learn more about the Cylinder User Process.
 
@@ -27436,7 +27436,7 @@ To see walk-through examples of simulations making use of the Cylinder User Proc
 
 What you set for your Initial and Final Arc Angle values determine how far around the Y axis the arc for the cylinder will be drawn. Cylinder Arc Angles follow the right-hand rule: when the Y axis points outside the screen (from the Fit menu, select Camera Preset: +Y), no matter whether you enter a positive or negative value for the Final parameter, the arc will be drawn from the Initial value counterclockwise to your Final value (see the image below for an illustration):
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.122 Cylinder arc results with different Final angle value.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.122%20Cylinder%20arc%20results%20with%20different%20Final%20angle%20value.jpg)
 
 Figure 5.122: Cylinder arc results with different Final angle values
 
@@ -27446,9 +27446,9 @@ Figure 5.122: Cylinder arc results with different Final angle values
 
 **Figure 5.123: Cylinder User Process applied to the Particles entity**
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1136_586.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1136_586.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.124 Cylinder shape examples· arch ·left·, slice ·center·,.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.124%20Cylinder%20shape%20examples·%20arch%20·left·,%20slice%20·center·,.jpg)
 
 Figure 5.124: Cylinder shape examples: arch (left), slice (center), and tube (right)
 
@@ -27489,7 +27489,7 @@ To see a walk-through example that uses a custom-shaped user process area, revie
 
 See the images and table below to learn more about the Polyhedron (Envelope) User Process.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.125 Import File Info dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.125%20Import%20File%20Info%20dialog.jpg)
 
 Figure 5.125: Import File Info dialog
 
@@ -27570,7 +27570,7 @@ Use the figure below to see some information provided by Surface User Process:
 | 1.62e+05 | <Unknown> |  |  |  |
 |  |  |  |  |  |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.127 Surface User Process Properties.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.127%20Surface%20User%20Process%20Properties.jpg)
 
 Figure 5.127: Surface User Process Properties
 
@@ -27580,7 +27580,7 @@ Use the image and table below to learn more about the Surface User Process.
 
 <!-- page: 1142 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.128 Surface User Process with 3D tool for manipulation.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.128%20Surface%20User%20Process%20with%203D%20tool%20for%20manipulation.jpg)
 
 Figure 5.128: Surface User Process with 3D tool for manipulation
 
@@ -27635,7 +27635,7 @@ Use the image and table below to learn more about the Streamline User Process.
 
 <!-- page: 1145 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.129 Streamline User Process applied.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.129%20Streamline%20User%20Process%20applied.jpg)
 
 Figure 5.129: Streamline User Process applied
 
@@ -27735,7 +27735,7 @@ The Plane User Process enables you to limit the analysis area of your simulation
 
 Figure 5.130: Clip Plane (left) and Cut Plane (right) examples as applied to a Feed Conveyor. Note that because Select Mode was chosen for the Cut Plane (right side of figure above), the two triangles making up the return conveyor are also included in the selection.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1148_592.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1148_592.jpg)
 
 This kind of User Process can be applied to any entity (p. 1335) but will have different options depending upon what kind of entity you choose. Clip Planes apply to all entities while Cut Planes apply only to individual geometry components, 1-Way LBM, Eulerian Statistics, and other User Processes based on those types of entities.
 
@@ -27755,11 +27755,11 @@ See the images and table below to learn more about the Plane User Process.
 
 <!-- page: 1149 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.131 Plane User Process applied to the Particles entity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.131%20Plane%20User%20Process%20applied%20to%20the%20Particles%20entity.jpg)
 
 Figure 5.131: Plane User Process applied to the Particles entity
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1149_594.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1149_594.jpg)
 
 Table 1: Plane User Process parameter options
 
@@ -27862,11 +27862,11 @@ This kind of User Process can be applied to individual geometry components, Part
 
 The Mode setting of the Property User Process affects how much of the component being analyzed (triangle, cell, block) will be displayed. Select displays the whole component containing the selected property (Figure 5.133: Property User Process with Select Mode applied to a Eulerian Statistics User Process (p. 1153)); Cut displays only the portion of the component that contains the selected property (Figure 5.134: Property User Process with Cut Mode applied to a Eulerian Statistics User Process (p. 1153)), which can provide a more realistic display of the particle flow.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.133 Property User Process with Select Mode applied to a E.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.133%20Property%20User%20Process%20with%20Select%20Mode%20applied%20to%20a%20E.jpg)
 
 Figure 5.133: Property User Process with Select Mode applied to a Eulerian Statistics User Process
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.134 Property User Process with Cut Mode applied to a Eule.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.134%20Property%20User%20Process%20with%20Cut%20Mode%20applied%20to%20a%20Eule.jpg)
 
 Figure 5.134: Property User Process with Cut Mode applied to a Eulerian Statistics User Process
 
@@ -27886,7 +27886,7 @@ See the image and table below to learn more about the Property User Process.
 
 <!-- page: 1154 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.135 Property User Process applied to a custom conveyor.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.135%20Property%20User%20Process%20applied%20to%20a%20custom%20conveyor.jpg)
 
 Figure 5.135: Property User Process applied to a custom conveyor
 
@@ -27958,7 +27958,7 @@ Use the image and table below to help you understand how to use the Particles Tr
 
 <!-- page: 1157 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1157_598.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1157_598.jpg)
 
 Table 1: Particles Trajectory User Process parameter options
 
@@ -28039,39 +28039,39 @@ Use the images and table below to understand more about applying and using the C
 
 <!-- page: 1160 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.137 Inspector tab on the Data Editors panel for a Geometr.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.137%20Inspector%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%20Geometr.jpg)
 
 Figure 5.137: Inspector tab on the Data Editors panel for a Geometry Cell Inspector User Process (left); Geometry triangle selected for inspection (right)
 
 <!-- page: 1161 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1161_600.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1161_600.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.139 Inspector tab on the Data Editors panel for a Particl.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.139%20Inspector%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%20Particl.jpg)
 
 Figure 5.139: Inspector tab on the Data Editors panel for a Particles Cell Inspector User Process (left); individual particle fragment selected for inspection (right)
 
 <!-- page: 1162 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.140 Inspector tab on the Data Editors panel for a Euleria.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.140%20Inspector%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%20Euleria.jpg)
 
 Figure 5.140: Inspector tab on the Data Editors panel for a Eulerian Statistics Cell Inspector User Process (left); Eulerian Statistics block selected for inspection (right)
 
 <!-- page: 1163 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.141 Inspector tab on the Data Editors panel for a 1-Way L.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.141%20Inspector%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%201-Way%20L.jpg)
 
 Figure 5.141: Inspector tab on the Data Editors panel for a 1-Way LBM Air Flow Cell Inspector User Process (left); Air Flow cell selected for inspection (right)
 
 <!-- page: 1164 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.142 Inspector tab on the Data Editors panel for a 1-Way F.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.142%20Inspector%20tab%20on%20the%20Data%20Editors%20panel%20for%20a%201-Way%20F.jpg)
 
 Figure 5.142: Inspector tab on the Data Editors panel for a 1-Way Fluent Inspector User Process (left); 1-Way Fluent node selected for inspection (right)
 
 <!-- page: 1165 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.143 Inspector panel showing a Geometry Cell Inspector Use.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.143%20Inspector%20panel%20showing%20a%20Geometry%20Cell%20Inspector%20Use.jpg)
 
 Figure 5.143: Inspector panel showing a Geometry Cell Inspector User Process
 
@@ -28170,7 +28170,7 @@ Because the export works only with whole geometry triangles, any triangles only 
 
 As with its parent geometry component, exporting the shapes of User Process geometry triangles enables you to select which units you want to use when exporting (as shown below).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.144 Select Output Unit dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.144%20Select%20Output%20Unit%20dialog.jpg)
 
 Figure 5.144: Select Output Unit dialog
 
@@ -28232,7 +28232,7 @@ To see walk-through examples using the Particles Time Selection User Process, re
 
 For example, this method could be useful in cases where you want to analyze the sorting efficiency of a screening device designed to separate particles based upon their size (as shown below).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.145 Example screening device designed to sort particles b.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.145%20Example%20screening%20device%20designed%20to%20sort%20particles%20b.jpg)
 
 Figure 5.145: Example screening device designed to sort particles based upon their size
 
@@ -28242,7 +28242,7 @@ For example, you can create a histogram that compares the particle size distribu
 
 <!-- page: 1171 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.146 Example histogram showing the PSD of the particles th.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.146%20Example%20histogram%20showing%20the%20PSD%20of%20the%20particles%20th.jpg)
 
 Figure 5.146: Example histogram showing the PSD of the particles that exited at the bottom (red) compared to the PSD of the particles that entered the domain (orange)
 
@@ -28355,7 +28355,7 @@ Eulerian Statistics apply only to Cube or Cylinder User Processes created from t
 
 <!-- page: 1176 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.148 A Cube User Process applied to Particles with a Euler.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.148%20A%20Cube%20User%20Process%20applied%20to%20Particles%20with%20a%20Euler.jpg)
 
 Figure 5.148: A Cube User Process applied to Particles with a Eulerian Statistics User Process applied to the Cube with a Properties User Process applied to the Eulerian Statistics, which results in only the blocks with particles being displayed in the 3D View
 
@@ -28363,25 +28363,25 @@ Another example can be seen by applying a Cylinder User Process to a mill slice,
 
 <!-- page: 1177 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.149 A rotating mill slice with particles.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.149%20A%20rotating%20mill%20slice%20with%20particles.jpg)
 
 Figure 5.149: A rotating mill slice with particles
 
 <!-- page: 1178 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.150 The same mill slice as above but with Eulerian Statis.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.150%20The%20same%20mill%20slice%20as%20above%20but%20with%20Eulerian%20Statis.jpg)
 
 Figure 5.150: The same mill slice as above but with Eulerian Statistics applied showing Volume Fraction
 
 <!-- page: 1179 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.151 The same mill slice with Eulerian Statistics but with.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.151%20The%20same%20mill%20slice%20with%20Eulerian%20Statistics%20but%20with.jpg)
 
 Figure 5.151: The same mill slice with Eulerian Statistics but with a Property User Process applied limiting the blocks shown to only those with a Volume Fraction higher than 0.25
 
 <!-- page: 1180 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.152 The same mill with Eulerian Statistics blocks limited.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.152%20The%20same%20mill%20with%20Eulerian%20Statistics%20blocks%20limited.jpg)
 
 Figure 5.152: The same mill with Eulerian Statistics blocks limited by Volume Fraction but now with the blocks colored by Absolute Translational Velocity
 
@@ -28409,31 +28409,31 @@ To see walk-through examples of Eulerian Statistics, review the following Tutori
 
 See the images and table below for more information about Eulerian Statistics.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.153 Cube User Process from the Particles entity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.153%20Cube%20User%20Process%20from%20the%20Particles%20entity.jpg)
 
 Figure 5.153: Cube User Process from the Particles entity
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.154 Cube User Process from the Particles entity with Eule.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.154%20Cube%20User%20Process%20from%20the%20Particles%20entity%20with%20Eule.jpg)
 
 Figure 5.154: Cube User Process from the Particles entity with Eulerian Statistics applied
 
 <!-- page: 1182 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.155 Cube User Process showing red ·local X·, green ·local.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.155%20Cube%20User%20Process%20showing%20red%20·local%20X·,%20green%20·local.jpg)
 
 Figure 5.155: Cube User Process showing red (local X), green (local Y) and blue (local Z) directional handles
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.156 Cylinder User Process from the Particles entity.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.156%20Cylinder%20User%20Process%20from%20the%20Particles%20entity.jpg)
 
 Figure 5.156: Cylinder User Process from the Particles entity
 
 <!-- page: 1183 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.157 Cylinder User Process from the Particles entity with.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.157%20Cylinder%20User%20Process%20from%20the%20Particles%20entity%20with.jpg)
 
 Figure 5.157: Cylinder User Process from the Particles entity with Eulerian Statistics applied
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.158 Cylinder User Process with Eulerian Statistics displa.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.158%20Cylinder%20User%20Process%20with%20Eulerian%20Statistics%20displa.jpg)
 
 Figure 5.158: Cylinder User Process with Eulerian Statistics displaying 3 radial, 10 tangential, and 2 axial divisions
 
@@ -28520,19 +28520,19 @@ Particles Calculations enables you to apply certain functions, including Residen
 
 <!-- page: 1186 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.159 Residence Time applied to Particles and a Cube User P.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.159%20Residence%20Time%20applied%20to%20Particles%20and%20a%20Cube%20User%20P.jpg)
 
 Figure 5.159: Residence Time applied to Particles and a Cube User Process shape respectively (top); Particles Calculations for Residence Time shown for Particles and the Cube User Process shape respectively (bottom).
 
 <!-- page: 1187 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1187_621.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1187_621.jpg)
 
 When a particle enters the User Process area defined, the selected calculations begin. When it leaves the area, calculations stop but the value of those calculations is retained. Then, if the particle should enter the area again, calculations resume from where they left off until the particle exits the area again. This process is illustrated in the image below.
 
 <!-- page: 1188 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.161 Mill slice illustration showing how a single particle.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.161%20Mill%20slice%20illustration%20showing%20how%20a%20single%20particle.jpg)
 
 Figure 5.161: Mill slice illustration showing how a single particle moving through a Cube User Process is calculated for Flip Count Particles Calculations.
 
@@ -28550,13 +28550,13 @@ Once you have defined the area, you apply the calculation to that area by select
 
 <!-- page: 1189 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.162 Particles Calculations for Residence Time shown on th.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.162%20Particles%20Calculations%20for%20Residence%20Time%20shown%20on%20th.jpg)
 
 Figure 5.162: Particles Calculations for Residence Time shown on the Properties tab for Particles
 
 <!-- page: 1190 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.163 Particles Calculations for Residence Time shown on th.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.163%20Particles%20Calculations%20for%20Residence%20Time%20shown%20on%20th.jpg)
 
 Figure 5.163: Particles Calculations for Residence Time shown on the Properties tab for the Cube User Process
 
@@ -28592,7 +28592,7 @@ In addition, Rocky offers two ways to mark your particles: Tagging and Divisions
 
 Tagging marks all particles within the User Process selection as a whole and can be used to show attributes such as mixing efficiency. In the example shown below, a mixer with shafts rotating at 30 RPM has a Cube User Process selecting only those particles in the center. To this Cube, Tagging is applied by using Particle Calculations, which then marks as “1” all particles inside the cube at the beginning of the simulation.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.164 Mixing equipment at the beginning of the simulation w.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.164%20Mixing%20equipment%20at%20the%20beginning%20of%20the%20simulation%20w.jpg)
 
 Figure 5.164: Mixing equipment at the beginning of the simulation with tagged particles in the center
 
@@ -28600,7 +28600,7 @@ As the simulation processes, the tagged particles are seen to be mixed with the 
 
 <!-- page: 1192 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.165 Mixing equipment later in the simulation with tagged.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.165%20Mixing%20equipment%20later%20in%20the%20simulation%20with%20tagged.jpg)
 
 Figure 5.165: Mixing equipment later in the simulation with tagged particles mixed
 
@@ -28608,7 +28608,7 @@ Once the simulation has reached the desired level of completion, a property User
 
 <!-- page: 1193 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.166 Histogram showing Absolute Translational Velocity of.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.166%20Histogram%20showing%20Absolute%20Translational%20Velocity%20of.jpg)
 
 Figure 5.166: Histogram showing Absolute Translational Velocity of the tagged particles
 
@@ -28626,7 +28626,7 @@ Using the same mixing example as above, the image below shows the particles spli
 
 <!-- page: 1194 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.167 Mixing equipment with Divisions Tagging applied to cr.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.167%20Mixing%20equipment%20with%20Divisions%20Tagging%20applied%20to%20cr.jpg)
 
 Figure 5.167: Mixing equipment with Divisions Tagging applied to create 5 separately tagged groups
 
@@ -28634,7 +28634,7 @@ As the simulation begins and the particles start to mix, the colors of the group
 
 <!-- page: 1195 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.168 Mixing equipment later in the simulation with tagged.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.168%20Mixing%20equipment%20later%20in%20the%20simulation%20with%20tagged.jpg)
 
 Figure 5.168: Mixing equipment later in the simulation with tagged groups of particles beginning to mix
 
@@ -28642,25 +28642,25 @@ Once the simulation reaches the desired completion, the Divisions Tagging Proper
 
 <!-- page: 1196 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.169 Mixing equipment at the end of the simulation with a.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.169%20Mixing%20equipment%20at%20the%20end%20of%20the%20simulation%20with%20a.jpg)
 
 Figure 5.169: Mixing equipment at the end of the simulation with a Cube User Process selection applied to the center portion
 
 <!-- page: 1197 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.170 Histogram comparing a center sample of mixed particle.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.170%20Histogram%20comparing%20a%20center%20sample%20of%20mixed%20particle.jpg)
 
 Figure 5.170: Histogram comparing a center sample of mixed particles to the initial composition
 
 <!-- page: 1198 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1198_632.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1198_632.jpg)
 
 After 20 seconds, you can see the particles colored by tagging are thoroughly mixed:
 
 <!-- page: 1199 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.172 Particles with Divisions Tagging after being mixed fo.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.172%20Particles%20with%20Divisions%20Tagging%20after%20being%20mixed%20fo.jpg)
 
 Figure 5.172: Particles with Divisions Tagging after being mixed for 20 seconds
 
@@ -28690,13 +28690,13 @@ See the images and tables below for more information on Particle Tagging, includ
 
 To access the Particles tagging option, right-click the Particles option in the Data Panel and then click Particles Calculations, Tagging and Particles, or access the Particles Calculations option in Calculations. As illustrated in the images below:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.173 Particle Tagging option on the Data panel inside Calc.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.173%20Particle%20Tagging%20option%20on%20the%20Data%20panel%20inside%20Calc.jpg)
 
 Figure 5.173: Particle Tagging option on the Data panel inside Calculations
 
 <!-- page: 1201 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.174 Particle Tagging option on the Data panel inside Part.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.174%20Particle%20Tagging%20option%20on%20the%20Data%20panel%20inside%20Part.jpg)
 
 Figure 5.174: Particle Tagging option on the Data panel inside Particles
 
@@ -28779,7 +28779,7 @@ Figure 5.175: Particle Tagging on the Data Editors panel
 
 <!-- page: 1203 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.176 Particle Calculations, Divisions Tagging options ·for.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.176%20Particle%20Calculations,%20Divisions%20Tagging%20options%20·for.jpg)
 
 Figure 5.176: Particle Calculations, Divisions Tagging options (for a Cube) on the Data Editors panel
 
@@ -28831,13 +28831,13 @@ To access the SPH tagging option, right-click the SPH option in the Data Panel a
 
 process such as a cube, the SPH entity itself, or access the SPH Calculations option in Calculations. As illustrated in the images below:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.177 SPH Tagging option on the Data panel inside Calculati.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.177%20SPH%20Tagging%20option%20on%20the%20Data%20panel%20inside%20Calculati.jpg)
 
 Figure 5.177: SPH Tagging option on the Data panel inside Calculations
 
 <!-- page: 1208 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.178 SPH Tagging option on the Data panel inside SPH.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.178%20SPH%20Tagging%20option%20on%20the%20Data%20panel%20inside%20SPH.jpg)
 
 Figure 5.178: SPH Tagging option on the Data panel inside SPH
 
@@ -28983,7 +28983,7 @@ For example, in the image below, Property <01> was created from the main Particl
 
 <!-- page: 1214 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1214_639.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1214_639.jpg)
 
 Contacts is listed in bold on the Data panel because it indicates which Properties and functions the User Process adopts.
 
@@ -29062,7 +29062,7 @@ For example, in the image below, Cube <01> was created from the Contacts entity,
 
 <!-- page: 1217 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1217_640.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1217_640.jpg)
 
 The main Particles entity is listed in bold on the Data panel because it indicates which Properties and functions the User Process adopts.
 
@@ -29137,7 +29137,7 @@ Use the figure below to see some information provided by Surface User Process:
 
 <!-- page: 1220 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.182 Surface User Process Properties.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.182%20Surface%20User%20Process%20Properties.jpg)
 
 Figure 5.182: Surface User Process Properties
 
@@ -29187,7 +29187,7 @@ Unless you have enabled the Auto Refresh option, the ouput values are updated du
 
 If you haven't yet processed your simulation, the slider on the Time toolbar will be highlighted yellow (as shown below) to indicate that it can be used for the Motion Preview window. (See also About Creating and Applying Motion Frames to Imported Geometries (p. 540).)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.184 Time Toolbar with slider highlighted in yellow to ind.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.184%20Time%20Toolbar%20with%20slider%20highlighted%20in%20yellow%20to%20ind.jpg)
 
 Figure 5.184: Time Toolbar with slider highlighted in yellow to indicate its use during Motion Preview
 
@@ -29199,7 +29199,7 @@ Use the images and table below to help you understand how to use the Time toolba
 
 <!-- page: 1222 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图5.185 Time Filter dialog.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图5.185%20Time%20Filter%20dialog.jpg)
 
 Figure 5.185: Time Filter dialog
 
@@ -29510,7 +29510,7 @@ The Help viewer is the tool that organizes and displays all the information with
 
 Once the Rocky Help window is open, click the Contents tab (Figure 1) to explore topics by task. Use the arrows to expand sections to see more detailed child (sub) topics.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图6.2 Offline User Manual showing the Contents tab.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图6.2%20Offline%20User%20Manual%20showing%20the%20Contents%20tab.jpg)
 
 Figure 6.2: Offline User Manual showing the Contents tab
 
@@ -29526,7 +29526,7 @@ Alternately, you can use the Search tab (Figure 2) to find topics by a specific 
 
 • Standard search does not always work well with special characters, such as dashes, hyphens, and colons. Tip:In cases with special characters, for example "intra-particle" or "Impact : Normal", it is best to put the word or phrase you want in quotes.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1233_645.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1233_645.jpg)
 
 Table 1 below describes some common search patterns and results you might expect to get.
 
@@ -29553,7 +29553,7 @@ For example, if you want to understand more about Eulerian Statistics, then from
 
 If you scroll to the very bottom of that topic, you will see suggestions of what you might like to do next. One of those suggestions is "Divide a Cube or Cylinder User Process into Many Analysis Blocks," which provides you step-by-step instructions for accomplishing the task, along with links to supporting information should you require it.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1234_646.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1234_646.jpg)
 
 If you then click the Sync with Table of Contents button, you will be automatically taken to that topic's location in the hierarchy on the Contents tab, where you can see what other topics might be related to it, giving you yet another way to explore the subject matter you are interested in.
 
@@ -29561,7 +29561,7 @@ If you then click the Sync with Table of Contents button, you will be automatica
 
 Within the topic, the Help viewer will highlight in yellow the word or phrase for which you searched (Figure 2). But if you would rather not scroll through the topic looking for highlighted words, you can also just search for that same word within the topic you have open. To do this, just press the Find in Text button (Figure 3) or press Ctrl+F within the topic and enter the word or phrase in the search field that appears at the bottom of the viewer.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1234_647.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1234_647.jpg)
 
 This technique can be especially useful in long topics where scrolling can be cumbersome.
 
@@ -29577,7 +29577,7 @@ If you find that the text in the topic itself is too small to see clearly, you c
 
 Figure 6.5: Zoom in, Zoom out, and Normal size buttons affect the topic view.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图6.5 Zoom in, Zoom out, and Normal size buttons affect the t.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图6.5%20Zoom%20in,%20Zoom%20out,%20and%20Normal%20size%20buttons%20affect%20the%20t.jpg)
 
 Figure 6.5: Zoom in, Zoom out, and Normal size buttons affect the topic view.
 
@@ -29593,7 +29593,7 @@ If you find that the text in the Contents or other panels, menus, or dialogs for
 
 <!-- page: 1236 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图6.6 Preferences · Fonts panel affects the text size in the.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图6.6%20Preferences%20·%20Fonts%20panel%20affects%20the%20text%20size%20in%20the.jpg)
 
 Figure 6.6: Preferences | Fonts panel affects the text size in the panels and menus.
 
@@ -29668,39 +29668,39 @@ Table 1: Default Solid Particle Shape Examples
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1239_650.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1239_650.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1239_651.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1239_651.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1239_652.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1239_652.jpg)
 
 <!-- page: 1240 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_653.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_653.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_654.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_654.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_655.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_655.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_656.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_656.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_657.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_657.jpg)
 
 Start with this Particle Type
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_658.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_658.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_659.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_659.jpg)
 
 Sharp Rock
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_660.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_660.jpg)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_661.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_661.jpg)
 
 Wafer
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1240_662.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1240_662.jpg)
 
 | Vertical Aspect Aspect Ratio Ratio 2.37 0.10 | Horizontal Smoothness | Side Angle | Superqua Number |  |
 |---|---|---|---|---|
@@ -30263,11 +30263,11 @@ If you need additional assistance creating your PrePost Scripts, please Submit a
 
 <!-- page: 1257 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.2 List of application-level API·PrePost functionality ava.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.2%20List%20of%20application-level%20API·PrePost%20functionality%20ava.jpg)
 
 Figure 8.2: List of application-level API:PrePost functionality available for use in your PrePost Scripts
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.3 Secondary list of commands available on the selected AP.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.3%20Secondary%20list%20of%20commands%20available%20on%20the%20selected%20AP.jpg)
 
 Figure 8.3: Secondary list of commands available on the selected API:PrePost item
 
@@ -30371,13 +30371,13 @@ Figure 8.4: Warning provided in Status panel when Troughing Angle value is above
 
 <!-- page: 1261 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.5 Warning provided in Status panel when Troughing Angle i.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.5%20Warning%20provided%20in%20Status%20panel%20when%20Troughing%20Angle%20i.jpg)
 
 Figure 8.5: Warning provided in Status panel when Troughing Angle is below the recommended minimum
 
 In addition, when a 3D View window is open, some errors are also presented at the bottom of the Data Editors panel:
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.6 Error shown on Data Editors panel when zero is entered.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.6%20Error%20shown%20on%20Data%20Editors%20panel%20when%20zero%20is%20entered.jpg)
 
 Figure 8.6: Error shown on Data Editors panel when zero is entered for Troughing Angle
 
@@ -30401,7 +30401,7 @@ This means that if you then paste the copied value into another program, you wil
 
 In the example shown in Figure 1, a very precise value is entered with 13 numbers after the decimal place (1). After clicking away from the text field, that precise value is truncated to only 6 numbers after the decimal place (2). However, if you select and copy that truncated value (3), and then paste it into a program outside of Rocky (4), you get the full internal value with all the decimal places.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.7 Example of a long number ·1· truncated ·2·, copied ·3·,.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.7%20Example%20of%20a%20long%20number%20·1·%20truncated%20·2·,%20copied%20·3·,.jpg)
 
 Figure 8.7: Example of a long number (1) truncated (2), copied (3), and then pasted outside of Rocky (4)
 
@@ -30417,7 +30417,7 @@ When setting periodic Cartesian domains (previously known as "periodic boundarie
 
 If you set the width of the periodic domain smaller than this, you will see the following error message after starting to process your simulation.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.8 Simulation setup failed message.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.8%20Simulation%20setup%20failed%20message.jpg)
 
 Figure 8.8: Simulation setup failed message
 
@@ -30439,7 +30439,7 @@ It can be an issue, however, when previewing very small particle shapes in a Par
 
 <!-- page: 1264 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.9 Example of a small-scale straight fiber ·above· and a s.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.9%20Example%20of%20a%20small-scale%20straight%20fiber%20·above·%20and%20a%20s.jpg)
 
 Figure 8.9: Example of a small-scale straight fiber (above) and a small-scale sphero-polyhedron (below) displaying rendering and lighting issues in the Particles Details window
 
@@ -30503,7 +30503,7 @@ If when you open Ansys Workbench, you do not see the Particle Dynamics (Rocky) c
 
 During the re-installation process, ensure that you keep the Ansys Workbench Addin checkbox selected (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.10 Rocky install screen showing Ansys Workbench Addin sel.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.10%20Rocky%20install%20screen%20showing%20Ansys%20Workbench%20Addin%20sel.jpg)
 
 Figure 8.10: Rocky install screen showing Ansys Workbench Addin selected
 
@@ -30521,7 +30521,7 @@ In versions of Rocky prior to v4.4, there was a Reference setting that allowed o
 
 Because of these changes, if you open a project created prior to Rocky v4.4 that had either different motion-based References set for one Frame, or had either Global or Parent References set for either frames or individual motions, you will receive special errors in the Data panel (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.11 Two different Motion Frame references errors appearing.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.11%20Two%20different%20Motion%20Frame%20references%20errors%20appearing.jpg)
 
 Figure 8.11: Two different Motion Frame references errors appearing in the Data panel
 
@@ -30557,7 +30557,7 @@ The Collect Forces to FEM Analysis checkbox used to be on the Solver | General t
 
 In previous versions of Rocky, you were allowed to mark a particle shape as convex even though Rocky determined it to be concave. Overriding this determination is no longer supported in newer versions of Rocky. Therefore, when you open an older project where the concavity of the particle shape was overridden, you will see an "Unsupported Particle" error associated with the Particle set (p. 1333) (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.12 Example of a particle set with an Unsupported Particle.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.12%20Example%20of%20a%20particle%20set%20with%20an%20Unsupported%20Particle.jpg)
 
 Figure 8.12: Example of a particle set with an Unsupported Particle error
 
@@ -30657,7 +30657,7 @@ In this version of Rocky, you can recreate this "parent" reference behavior by c
 
 For example, in Figure 1 the First Frame (parent) contains a translation motion, and the Second Frame nested beneath it (child) contains a rotation motion. When the child Frame is assigned to a geometry, the rotation (child) motion will move relative to the current position of the translation (parent) motion.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.13 Example showing how nested Frames can recreate a ·pare.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.13%20Example%20showing%20how%20nested%20Frames%20can%20recreate%20a%20·pare.jpg)
 
 Figure 8.13: Example showing how nested Frames can recreate a "parent" reference
 
@@ -30673,7 +30673,7 @@ In versions of Rocky prior to v4.4, you were able to set "Keep in place" or "Dis
 
 Because of these changes, if you open an older project containing a Frame with individual motions that had both "keep in place" and "displace with motion" options set, you will receive a special error in the Data panel (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.14 A Motion Frame displacement error appearing in the Dat.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.14%20A%20Motion%20Frame%20displacement%20error%20appearing%20in%20the%20Dat.jpg)
 
 Figure 8.14: A Motion Frame displacement error appearing in the Data panel
 
@@ -31042,7 +31042,7 @@ Figure 8.15: Example error when Rocky attempts to access a regular project file 
 
 Unable to remove previous simulation files. Please check if any other program is using them.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.15 Example error when Rocky attempts to access a regular.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.15%20Example%20error%20when%20Rocky%20attempts%20to%20access%20a%20regular.jpg)
 
 Figure 8.15: Example error when Rocky attempts to access a regular project file with a long path
 
@@ -31054,11 +31054,11 @@ This is also true for projects restored from a Rocky Archive (Figure 2).
 
 <!-- page: 1283 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.16 Example error when Rocky attempts to access a restored.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.16%20Example%20error%20when%20Rocky%20attempts%20to%20access%20a%20restored.jpg)
 
 Figure 8.16: Example error when Rocky attempts to access a restored archive project file with a long path
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1283_677.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1283_677.jpg)
 
 Rocky adding these additional subfolders and files after processing is why you may not be notified that your file path is too long until Rocky attempts to access the processing files within these subfolders. That can happen during processing or when you try to resume a stopped simulation.
 
@@ -31088,7 +31088,7 @@ There are several reasons why you might get a "Simulation setup failed" message 
 
 The maximum number of characters that Windows allows on a full file path is 260. If Rocky cannot access the simulation files that lie inside the project's directory because the path it wants is over the limit that Windows allows, it will not be able to process your simulation and will display a "Simulation setup failed" error (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.17 Simulation setup failed message for long file paths.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.17%20Simulation%20setup%20failed%20message%20for%20long%20file%20paths.jpg)
 
 Figure 8.17: Simulation setup failed message for long file paths
 
@@ -31100,7 +31100,7 @@ If you set particle size or input parameters in such a way that results in too m
 
 <!-- page: 1285 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.18 Simulation setup failed message for too many particles.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.18%20Simulation%20setup%20failed%20message%20for%20too%20many%20particles.jpg)
 
 Figure 8.18: Simulation setup failed message for too many particles
 
@@ -31168,7 +31168,7 @@ Rocky decides whether or not to show a message or warning-and what it displays i
 
 When you click either the Start or Resume button to process your project, you might encounter a Simulator critical message reporting an "Error copying memory from device to host" (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.21 Simulator critical message reporting ·Error copying me.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.21%20Simulator%20critical%20message%20reporting%20·Error%20copying%20me.jpg)
 
 Figure 8.21: Simulator critical message reporting "Error copying memory"
 
@@ -31190,7 +31190,7 @@ The driver for the single GPU or multi-GPU resources is outdated. In this case, 
 
 When you click the Start button to process your project, you might encounter a Simulation setup failed error reporting that "Particles composed of Multiple Elements can't have size defined." (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.22 Simulation setup failed error.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.22%20Simulation%20setup%20failed%20error.jpg)
 
 Figure 8.22: Simulation setup failed error
 
@@ -31370,13 +31370,13 @@ In Rocky, there are several events that may cause your particles to appear as if
 
 Figure 8.23: Example showing simulated Sphere particles going through a geometry wall
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.23 Example showing simulated Sphere particles going throu.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.23%20Example%20showing%20simulated%20Sphere%20particles%20going%20throu.jpg)
 
 Figure 8.23: Example showing simulated Sphere particles going through a geometry wall
 
 <!-- page: 1293 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1293_683.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1293_683.jpg)
 
 The most common reasons and possible solutions are discussed below.
 
@@ -31510,7 +31510,7 @@ In Rocky, all particle shapes exit the domain as soon as the center of the shape
 
 <!-- page: 1297 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.25 A fiber particle just before the center of one of its.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.25%20A%20fiber%20particle%20just%20before%20the%20center%20of%20one%20of%20its.jpg)
 
 Figure 8.25: A fiber particle just before the center of one of its elements reaches the domain limit and disappears from the simulation
 
@@ -31586,7 +31586,7 @@ To avoid this, ensure that you locate your Seed Coordinate well away from the bo
 
 If your Volumetric Inlet properties result in fewer than 3 particles, the Volumetric Inlet will not work, you will get no particles injected into your simulation, and you might get an error when you try to process your simulation (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.27 Simulation setup failed error.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.27%20Simulation%20setup%20failed%20error.jpg)
 
 Figure 8.27: Simulation setup failed error
 
@@ -31770,7 +31770,7 @@ A green box represents the boundaries of the 1-Way LBM domain. As long as the en
 
 By default, no text overlays are shown on your 3D View windows. If you want to display the current timestep on a 3D View window, you must add a new text overlay, and then insert Simulation time as the keyword you want to display (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.28 Simulation Timestep keyword added to a 3D View as a te.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.28%20Simulation%20Timestep%20keyword%20added%20to%20a%203D%20View%20as%20a%20te.jpg)
 
 Figure 8.28: Simulation Timestep keyword added to a 3D View as a text overlay
 
@@ -31784,7 +31784,7 @@ Figure 8.28: Simulation Timestep keyword added to a 3D View as a text overlay
 
 By default, only the Rocky logo appears on your 3D View windows. If you want to add an additional logo, you may do so by adding an image overlay, and then changing the size and position of the overlay as you wish.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.29 Sample logo added to a 3D View as an image overlay.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.29%20Sample%20logo%20added%20to%20a%203D%20View%20as%20an%20image%20overlay.jpg)
 
 Figure 8.29: Sample logo added to a 3D View as an image overlay
 
@@ -31798,7 +31798,7 @@ When you maximize a 3D View, Plot, or Histogram window, the Minimize, Restore Do
 
 <!-- page: 1306 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.30 Button locations for a maximized window in Rocky.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.30%20Button%20locations%20for%20a%20maximized%20window%20in%20Rocky.jpg)
 
 Figure 8.30: Button locations for a maximized window in Rocky
 
@@ -32132,7 +32132,7 @@ Renamed Particle Set Properties (Per Set Only) The Properties that were renamed 
 
 Occasionally, the objects you want to display in a 3D View window will be larger than the camera's current field of view. In these cases, geometries and/or particles can appear to be omitted from the 3D view when rotating the image (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.31 Feed Conveyor with parts that disappear from the 3D Vi.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.31%20Feed%20Conveyor%20with%20parts%20that%20disappear%20from%20the%203D%20Vi.jpg)
 
 Figure 8.31: Feed Conveyor with parts that disappear from the 3D View when rotated
 
@@ -32214,11 +32214,11 @@ When using a Cylindrical Periodic Domain (see also About Domain Settings Paramet
 
 <!-- page: 1316 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1316_690.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1316_690.jpg)
 
 To avoid these errors, create a Cube or Cylinder User Process on your Particles Trajectory User Process, and make the dimensions a bit smaller than the dimensions of the Cylindrical Periodic Domain. This will serve to filter out the (incorrect) lines that are generated by the particles crossing the domain (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.33 Cube User Processes added over the Particles Trajector.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.33%20Cube%20User%20Processes%20added%20over%20the%20Particles%20Trajector.jpg)
 
 Figure 8.33: Cube User Processes added over the Particles Trajectory serves to filter out the incorrect lines
 
@@ -32240,11 +32240,11 @@ When you have chosen to collect Intra-particle Collisions Statistics (see also A
 
 If the similar particle shapes are meshed in different ways, as shown in Figure 1, you might get slightly different results due to the way that Rocky categorizes and treats the geometries as convex and concave shapes respectively. (See also About Defining and Importing Custom Particle Shapes (p. 678).)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.34 Mesh A is treated by Rocky as a convex shape; Mesh B i.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.34%20Mesh%20A%20is%20treated%20by%20Rocky%20as%20a%20convex%20shape;%20Mesh%20B%20i.jpg)
 
 Figure 8.34: Mesh A is treated by Rocky as a convex shape; Mesh B is treated as a concave shape
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/整页图-p1317_693.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1317_693.jpg)
 
 However, if the similar particles also include large flat portions discretized with a large number of triangles, larger discrepancies in Frequency values might be seen in the following circumstances:
 
@@ -32338,7 +32338,7 @@ If after you start processing your simulation, you get a Rocky message saying yo
 
 To solve this issue, try restarting your computer. This should clear the hidden processes making use of your license.
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.35 Simulator message.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.35%20Simulator%20message.jpg)
 
 Figure 8.35: Simulator message
 
@@ -32382,7 +32382,7 @@ The following Parametric Expressions were unlinked:
 
 - begin [s] -> InletSimulationConfiguration (start_time)
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.36 Example Links removed message.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.36%20Example%20Links%20removed%20message.jpg)
 
 Figure 8.36: Example Links removed message
 
@@ -32430,13 +32430,13 @@ If you attempt to open a Rocky project file and are told by Rocky that it is loc
 
 <!-- page: 1322 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.37 Example message you might see if you try opening a pro.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.37%20Example%20message%20you%20might%20see%20if%20you%20try%20opening%20a%20pro.jpg)
 
 Figure 8.37: Example message you might see if you try opening a project that has been locked
 
 You may still open a locked project if you wish by clicking OK on the message, but know that this is a "read-only" copy: any changes you make to the settings will not be savable as long as the project remains locked. If you do attempt to save the changes to this project while it is still locked, you may get a slightly different message from Rocky reminding you about its current status (Figure 2).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.38 Example message you might see if you try saving a proj.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.38%20Example%20message%20you%20might%20see%20if%20you%20try%20saving%20a%20proj.jpg)
 
 Figure 8.38: Example message you might see if you try saving a project that has been locked
 
@@ -32498,7 +32498,7 @@ Warning: Following this procedure may result in a loss of your previously create
 
 At any point using the program, Rocky might present you with a "License Error" stating that you have lost your connection to the license server (Figure 1).
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.39 License error announcing lost connection.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.39%20License%20error%20announcing%20lost%20connection.jpg)
 
 Figure 8.39: License error announcing lost connection
 
@@ -32516,7 +32516,7 @@ If you already have the Rocky program open and then attempt to use the File dire
 
 <!-- page: 1325 -->
 
-![](Rocky User Manual_Ansys_2024 R2_2024---图片/图8.40 Example - License Management dialog showing a Status o.jpg)
+![](Rocky%20User%20Manual_Ansys_2024%20R2_2024---图片/图8.40%20Example%20-%20License%20Management%20dialog%20showing%20a%20Status%20o.jpg)
 
 Figure 8.40: Example - License Management dialog showing a Status of No license for feature
 

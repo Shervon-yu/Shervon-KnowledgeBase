@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 Ansys 2024/R2
 
@@ -1273,19 +1273,19 @@ Setting Up Domain → Mesh → Transform → Translate...
 
 indicates selecting the Setting Up Domain ribbon tab, clicking Transform (in the Mesh group box) and selecting Translate..., as indicated in the figure below:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p30_2.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p30_2.jpg)
 
 And
 
 <!-- page: 31 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p31_3.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p31_3.jpg)
 
 **Setup → Models → Viscous Model → Realizable k-epsilon**
 
 indicates expanding the Setup and Models branches, right-clicking Viscous, and selecting Realizable k-epsilon from the Model sub-menu, as shown in the following figure:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p31_4.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p31_4.jpg)
 
 And
 
@@ -1297,7 +1297,7 @@ Cell Zone Conditions
 
 Methods
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p31_5.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p31_5.jpg)
 
 XControls
 
@@ -1373,7 +1373,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The manifold modeled here is shown in Figure 1.1: Manifold Geometry for Flow Modeling (p. 2). Hot air flows through the three inlets at 925 K and the same inlet velocity of 10 m/s, and then exits through the outlet. Convective heat transfer takes place between the fluid and the manifold.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.1 Manifold Geometry for Flow Modeling.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.1%20Manifold%20Geometry%20for%20Flow%20Modeling.jpg)
 
 Figure 1.1: Manifold Geometry for Flow Modeling
 
@@ -1419,7 +1419,7 @@ The SpaceClaim CAD file manifold.scdoc can be found in the folder. In addition, 
 
 Fluent Launcher allows you to decide which version of Ansys Fluent you will use, based on your geometry and on your processing capabilities.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p35_7.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p35_7.jpg)
 
 2. Ensure that the proper options are enabled.
 
@@ -1443,7 +1443,7 @@ Alternatively, you can click the browse button ( ) next to the Working Directory
 
 4. Click Start to launch Ansys Fluent.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p36_8.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p36_8.jpg)
 
 #### 1.4.3. Meshing Workflow
 
@@ -1453,11 +1453,11 @@ a. In the Workflow tab, select the Watertight Geometry workflow.
 
 <!-- page: 37 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p37_9.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p37_9.jpg)
 
 **b. Review the tasks of the workflow.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p37_10.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p37_10.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow.
 
@@ -1473,7 +1473,7 @@ d. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 38 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p38_11.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p38_11.jpg)
 
 **Note:**
 
@@ -1499,7 +1499,7 @@ Would you like to add local sizing?
 
 no
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p39_12.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p39_12.jpg)
 
 Update Revert and Edit Clear Preview Draw Bodies
 
@@ -1513,7 +1513,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 40 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p40_13.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p40_13.jpg)
 
 b. For the purposes of this tutorial, you can keep the default settings.
 
@@ -1529,7 +1529,7 @@ When you select the Describe Geometry task, you are prompted with questions rela
 
 <!-- page: 41 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p41_14.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p41_14.jpg)
 
 a. Since a fluid region is extracted from the solid model and capping surfaces are added, the default settings are appropriate.
 
@@ -1543,7 +1543,7 @@ a. Create a cap for the inlets.
 
 <!-- page: 42 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p42_15.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p42_15.jpg)
 
 i. In the Name field, assign a name for the capping surface (for example, inlet) to be assigned to all of the manifold's inlets.
 
@@ -1559,13 +1559,13 @@ The graphics window indicates the selected items.
 
 <!-- page: 43 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p43_16.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p43_16.jpg)
 
 v. Click Create Cap(s) to complete this task and proceed to the next task in the workflow.
 
 b. Create a cap for the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p43_17.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p43_17.jpg)
 
 i. In the Name field, assign a name for the capping surface (for example, outlet) to be assigned to the manifold's outlet.
 
@@ -1581,7 +1581,7 @@ v. Click Create Cap(s) to complete this task.
 
 Now, all of the openings in the geometry are covered.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p44_18.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p44_18.jpg)
 
 7. Create the fluid region.
 
@@ -1589,7 +1589,7 @@ Now, all of the openings in the geometry are covered.
 
 Create Regions
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p45_19.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p45_19.jpg)
 
 a. Select the Create Regions task, where you can determine the number of fluid regions that need to be extracted. Ansys Fluent attempts to determine the number of fluid regions to extract automatically.
 
@@ -1601,7 +1601,7 @@ c. Click Create Regions.
 
 <!-- page: 46 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p46_20.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p46_20.jpg)
 
 a. Select the Update Regions task, where you can review the names and types of the various regions that have been generated from your imported geometry, and change them as needed.
 
@@ -1615,7 +1615,7 @@ Once the regions have been updated, the fluid region is displayed by default in 
 
 <!-- page: 47 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p47_21.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p47_21.jpg)
 
 **Add Boundary Layers**
 
@@ -1673,7 +1673,7 @@ Growth Rate
 
 +Advanced Options
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p48_22.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p48_22.jpg)
 
 Global Boundary Layer Settings
 
@@ -1685,17 +1685,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 49 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p49_23.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p49_23.jpg)
 
 11. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p49_24.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p49_24.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 12. Save the mesh file (manifold.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p49_25.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p49_25.jpg)
 
 File → Write → Mesh...
 
@@ -1705,7 +1705,7 @@ Now that a high-quality mesh has been generated using Ansys Fluent in meshing mo
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p49_26.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p49_26.jpg)
 
 Switch to Solution
 
@@ -1715,17 +1715,17 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 In the Mesh group box of the Domain ribbon tab, set the units for length..
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p49_27.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p49_27.jpg)
 
 \*\*4H00H Domain → Mesh → Units...
 
 <!-- page: 50 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p50_28.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p50_28.jpg)
 
 This opens the Set Units dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p50_29.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p50_29.jpg)
 
 1. Select length under Quantities.
 
@@ -1783,7 +1783,7 @@ Gravity
 
 1. Enable heat transfer by activating the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_30.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_30.jpg)
 
 Setup → Models → Energy On
 
@@ -1791,11 +1791,11 @@ Setup → Models → Energy On
 
 You will use the default settings for the k-ω SST turbulence model, so you can enable it directly from the tree by right-clicking the Viscous node and choosing SST k-omega from the context menu.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_31.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_31.jpg)
 
 Setup → Models → Viscous Model → SST k-omega
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_32.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_32.jpg)
 
 #### 1.4.7. Materials
 
@@ -1803,17 +1803,17 @@ Change the default material of Aluminum to cast iron.
 
 1. Create solid material properties for Cast Iron.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_33.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_33.jpg)
 
 Setup → Materials → Solid → aluminum
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p51_34.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p51_34.jpg)
 
 Edit...
 
 <!-- page: 52 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p52_35.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p52_35.jpg)
 
 a. Change the name of the material to be cast-iron.
 
@@ -1843,7 +1843,7 @@ The properties of air for the fluid zone and cast-iron for the solid zone will b
 
 <!-- page: 53 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p53_36.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p53_36.jpg)
 
 a. Enter 10 m/s for Velocity Magnitude.
 
@@ -1857,7 +1857,7 @@ e. Click the Thermal tab
 
 <!-- page: 54 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p54_37.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p54_37.jpg)
 
 f. Enter 925 [K].
 
@@ -1869,7 +1869,7 @@ a. Select inlet from the Boundary Conditions node of the Outline View, right-cli
 
 This opens the Copy Conditions dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p54_38.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p54_38.jpg)
 
 <!-- page: 55 -->
 
@@ -1881,7 +1881,7 @@ c. Click Copy, click OK in the confirmation prompt, and close the Copy Condition
 
 Setup → Boundary Conditions → Outlet → outlet Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p55_39.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p55_39.jpg)
 
 a. Retain the default setting of 0 for Gauge Pressure.
 
@@ -1899,7 +1899,7 @@ e. Click Apply and close the Pressure Outlet dialog box.
 
 **Setup → Boundary Conditions → Wall → solid_up:1 Edit...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p56_40.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p56_40.jpg)
 
 a. Select Convection under Thermal Conditions.
 
@@ -1917,7 +1917,7 @@ This opens the Copy Conditions dialog box.
 
 <!-- page: 57 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p57_41.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_41.jpg)
 
 b. Select in1, in2, in3, and out1 from the To Boundary Zones list.
 
@@ -1933,11 +1933,11 @@ In the Solution ribbon tab, click Methods... (Solution group box).
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p57_42.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_42.jpg)
 
 Methods...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p57_43.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p57_43.jpg)
 
 **N000 Solution → Solution → Methods...**
 
@@ -1947,7 +1947,7 @@ Task Page
 
 Solution Methods
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p58_44.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p58_44.jpg)
 
 Pressure-Velocity Coupling
 
@@ -2001,13 +2001,13 @@ Retain the default settings.
 
 2. Create a surface report definition of the velocity at the outlet (outlet).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p58_45.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p58_45.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Facet Maximum...
 
 <!-- page: 59 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p59_46.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p59_46.jpg)
 
 **Note:**
 
@@ -2037,7 +2037,7 @@ The new surface report definition point-vel will appear under the Solution/Repor
 
 一 Solution → Reports → Definitions → New → Flux Report → Mass Flow Rate...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p60_47.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p60_47.jpg)
 
 a. Enter mass-in for the Name of the report definition.
 
@@ -2071,7 +2071,7 @@ This opens the Expression Report Definition dialog box.
 
 <!-- page: 62 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p62_48.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p62_48.jpg)
 
 a. Enter mass-bal for the Name of the expression.
 
@@ -2091,9 +2091,9 @@ Solution → Initialization
 
 <!-- page: 63 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p63_49.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p63_49.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p63_50.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p63_50.jpg)
 
 Reset DPM
 
@@ -2103,7 +2103,7 @@ b. Click Initialize.
 
 7. Save the case file (manifold_solution.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p63_51.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p63_51.jpg)
 
 D0*04H File → Write → Case...
 
@@ -2137,13 +2137,13 @@ As the solution progresses, the mass flow rate graph flattens out, as seen in Fi
 
 <!-- page: 64 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.2 Mass Flow Rate History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.2%20Mass%20Flow%20Rate%20History.jpg)
 
 Figure 1.2: Mass Flow Rate History
 
 d. Similarly, the residuals history will be plotted in the Scaled Residuals tab in the graphics window (Figure 1.3: Residuals (p. 32)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.3 Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.3%20Residuals.jpg)
 
 Figure 1.3: Residuals
 
@@ -2159,7 +2159,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Pathlines → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p65_54.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p65_54.jpg)
 
 a. Keep the default of pathlines-1 for the Name.
 
@@ -2177,7 +2177,7 @@ The new pathlines-1 definition appears under the Results/Graphics/Pathlines tree
 
 <!-- page: 66 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.4 Pathlines Through the Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.4%20Pathlines%20Through%20the%20Manifold.jpg)
 
 Figure 1.4: Pathlines Through the Manifold
 
@@ -2185,7 +2185,7 @@ Figure 1.4: Pathlines Through the Manifold
 
 *1000H Results → Surface → Create → Iso-Clip...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p66_56.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p66_56.jpg)
 
 **a. Create Surface 1**
 
@@ -2227,7 +2227,7 @@ Results → Scene New...
 
 <!-- page: 68 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p68_57.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p68_57.jpg)
 
 a. Keep the default scene-1 for the Name.
 
@@ -2239,7 +2239,7 @@ i. Click New Object and select Mesh to open the Mesh Display dialog box.
 
 <!-- page: 69 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p69_58.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p69_58.jpg)
 
 ii. Ensure that Edges is selected under the Options list.
 
@@ -2255,7 +2255,7 @@ e. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 70 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.5 Scene Containing the Mesh and Pathlines Throughout the.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.5%20Scene%20Containing%20the%20Mesh%20and%20Pathlines%20Throughout%20the.jpg)
 
 Figure 1.5: Scene Containing the Mesh and Pathlines Throughout the Manifold
 
@@ -2265,7 +2265,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 71 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p71_60.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p71_60.jpg)
 
 a. Enter contour-velocity for the Name.
 
@@ -2279,7 +2279,7 @@ e. Enable Draw Mesh under Options. This displays the Mesh Display dialog box.
 
 <!-- page: 72 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p72_61.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p72_61.jpg)
 
 In the Mesh Display dialog box, deselect all surfaces, select the out1 surface, click Display and close the dialog.
 
@@ -2287,7 +2287,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 73 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.6 Contours of Velocity Magnitude at the Outlet.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.6%20Contours%20of%20Velocity%20Magnitude%20at%20the%20Outlet.jpg)
 
 Figure 1.6: Contours of Velocity Magnitude at the Outlet
 
@@ -2295,7 +2295,7 @@ Figure 1.6: Contours of Velocity Magnitude at the Outlet
 
 H**HH Results → Surface → Create → Iso-Surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p73_63.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p73_63.jpg)
 
 a. Enter mid-plane-z for Name.
 
@@ -2317,7 +2317,7 @@ f. Click Create and close the Iso-Surface dialog box.
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p74_64.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p74_64.jpg)
 
 a. Enter contour-temperature for the Name.
 
@@ -2329,7 +2329,7 @@ d. Enable Draw Mesh under Options.
 
 <!-- page: 75 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p75_65.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p75_65.jpg)
 
 In the Mesh Display dialog box, deselect all surfaces, select the clip-z-coordinate surface, click Display and close the dialog.
 
@@ -2337,21 +2337,21 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 76 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.7 Contours of Temperature at the mid-plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.7%20Contours%20of%20Temperature%20at%20the%20mid-plane.jpg)
 
 Figure 1.7: Contours of Temperature at the mid-plane
 
 7. Create and define a contour of temperature for the manifold geometry.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p76_67.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p76_67.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 77 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p77_68.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p77_68.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p77_69.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p77_69.jpg)
 
 a. Enter contour-temperature-manifold for the Name.
 
@@ -2365,7 +2365,7 @@ d. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 78 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图1.8 Contours of Temperature on the Exhaust Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图1.8%20Contours%20of%20Temperature%20on%20the%20Exhaust%20Manifold.jpg)
 
 Figure 1.8: Contours of Temperature on the Exhaust Manifold
 
@@ -2443,7 +2443,7 @@ The problem considered is shown schematically in Figure 2.1: Manifold Geometry f
 
 As shown in the figure, air at 10 m/s is pushed through each inlet at a gas temperature of 900 K. The outlet has a static pressure of 0 Pa.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.1 Manifold Geometry for Flow Modeling.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.1%20Manifold%20Geometry%20for%20Flow%20Modeling.jpg)
 
 Figure 2.1: Manifold Geometry for Flow Modeling
 
@@ -2463,7 +2463,7 @@ The following sections describe the setup and solution steps for this tutorial:
 
 <!-- page: 81 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p81_72.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p81_72.jpg)
 
 2.4.6. Generating Contours
 
@@ -2515,9 +2515,9 @@ NO Results → Graphics → Mesh → New...
 
 <!-- page: 82 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p82_73.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_73.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p82_74.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p82_74.jpg)
 
 a. Select the Edges option and retain the default Faces option in the Options group box.
 
@@ -2533,7 +2533,7 @@ Drag the middle mouse button to rotate the view. Drag the middle mouse button wi
 
 <!-- page: 83 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.2 Mesh Display of the Exhaust Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.2%20Mesh%20Display%20of%20the%20Exhaust%20Manifold.jpg)
 
 Figure 2.2: Mesh Display of the Exhaust Manifold
 
@@ -2553,7 +2553,7 @@ H View → Graphics → Lights...
 
 <!-- page: 84 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p84_76.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p84_76.jpg)
 
 a. Make sure that the Light On option is enabled.
 
@@ -2567,7 +2567,7 @@ Shading will be added to the surface mesh display (Figure 2.3: Graphics Window w
 
 <!-- page: 85 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.3 Graphics Window with Default Lighting.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.3%20Graphics%20Window%20with%20Default%20Lighting.jpg)
 
 Figure 2.3: Graphics Window with Default Lighting
 
@@ -2575,7 +2575,7 @@ Figure 2.3: Graphics Window with Default Lighting
 
 View → Graphics → Lights...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p85_78.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p85_78.jpg)
 
 <!-- page: 86 -->
 
@@ -2593,7 +2593,7 @@ d. Retain the selections of Automatic in the Lighting Method and Headlight On dr
 
 The Headlight On option provides constant lighting effect from a light source directly in front of the model, in the direction of the view. You can turn off the headlight by selecting Off in the Headlight On drop-down list (the results of this action are shown in Figure 2.4: Display with Additional Lighting: - Headlight Off (p. 54)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.4 Display with Additional Lighting· - Headlight Off.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.4%20Display%20with%20Additional%20Lighting·%20-%20Headlight%20Off.jpg)
 
 Figure 2.4: Display with Additional Lighting: - Headlight Off
 
@@ -2603,7 +2603,7 @@ The result will be more softly shaded display (Figure 2.5: Display with Addition
 
 <!-- page: 87 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.5 Display with Additional Lighting.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.5%20Display%20with%20Additional%20Lighting.jpg)
 
 Figure 2.5: Display with Additional Lighting
 
@@ -2623,13 +2623,13 @@ You can define additional surfaces for viewing the results, such as a plane in C
 
 1. Create iso-surfaces of constant coordinates.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p87_81.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p87_81.jpg)
 
 *4 H Results → Surface → Create → Iso-Surface...
 
 <!-- page: 88 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p88_82.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p88_82.jpg)
 
 a. Enter outlet-plane for New Surface Name.
 
@@ -2651,7 +2651,7 @@ e. Click Create.
 
 <!-- page: 89 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p89_83.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p89_83.jpg)
 
 a. Enter mid-plane-x for New Surface Name.
 
@@ -2671,7 +2671,7 @@ Results → Surface → Create → Iso-Clip...
 
 <!-- page: 90 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p90_84.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p90_84.jpg)
 
 a. Enter clip-z-inner for Name.
 
@@ -2695,7 +2695,7 @@ Results → Graphics → Contours → contour-temperature Edit...
 
 <!-- page: 91 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p91_85.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p91_85.jpg)
 
 a. Click to deselect all surfaces.
 
@@ -2709,7 +2709,7 @@ This displays the Mesh Display dialog box.
 
 <!-- page: 92 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p92_86.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p92_86.jpg)
 
 In the Mesh Display dialog box, deselect all surfaces and select the clip-x-coordinate surface.
 
@@ -2737,7 +2737,7 @@ the Default button to reset the view. You could also click Camera... in this dia
 
 The inlet streams don't mix in the manifold as shown by the inlet streams not mixing together.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.6 Filled Contours of Temperature on the Mid-Plane-x and t.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.6%20Filled%20Contours%20of%20Temperature%20on%20the%20Mid-Plane-x%20and%20t.jpg)
 
 Figure 2.6: Filled Contours of Temperature on the Mid-Plane-x and the Outlet
 
@@ -2757,7 +2757,7 @@ d. The surface of the manifold heats up to over 700 K from from an initial tempe
 
 <!-- page: 94 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.7 Filled Contours of Temperature for the Surface of the M.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.7%20Filled%20Contours%20of%20Temperature%20for%20the%20Surface%20of%20the%20M.jpg)
 
 Figure 2.7: Filled Contours of Temperature for the Surface of the Manifold
 
@@ -2773,9 +2773,9 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 95 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p95_89.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p95_89.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p95_90.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p95_90.jpg)
 
 a. Enter velocity-vector for Vector Name.
 
@@ -2795,7 +2795,7 @@ g. Orient the view to display the vectors.
 
 <!-- page: 96 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.8 Velocity Vectors in the Mid-Plane of the Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.8%20Velocity%20Vectors%20in%20the%20Mid-Plane%20of%20the%20Manifold.jpg)
 
 Figure 2.8: Velocity Vectors in the Mid-Plane of the Manifold
 
@@ -2809,13 +2809,13 @@ b. Enable Draw Mesh in the Options group box to open the Mesh Display dialog box
 
 <!-- page: 97 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p97_92.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p97_92.jpg)
 
 iii. Click the Colors... button to open the Mesh Colors dialog box.
 
 <!-- page: 98 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p98_93.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p98_93.jpg)
 
 A. Select By Type in the Options group box.
 
@@ -2839,7 +2839,7 @@ h. Rotate the view and increase the magnification to obtain the view as shown in
 
 <!-- page: 99 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.9 Velocity Vectors mid-plane in the z-direction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.9%20Velocity%20Vectors%20mid-plane%20in%20the%20z-direction.jpg)
 
 Figure 2.9: Velocity Vectors mid-plane in the z-direction
 
@@ -2855,7 +2855,7 @@ Results → Graphics → Contours → contour-temperature Edit...
 
 <!-- page: 100 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p100_95.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p100_95.jpg)
 
 a. Select Banded from the Coloring group box.
 
@@ -2873,7 +2873,7 @@ f. Reorient the display as needed to obtain the view shown in Figure 2.10: Fille
 
 Figure 2.10: Filled Temperature Contours on the mid-plane-x, clip-z-inner and outlet-plane Surfaces (p. 69) shows the high temperature exhaust heating the walls of the manifold.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.10 Filled Temperature Contours on the mid-plane-x, clip-z.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.10%20Filled%20Temperature%20Contours%20on%20the%20mid-plane-x,%20clip-z.jpg)
 
 Figure 2.10: Filled Temperature Contours on the mid-plane-x, clip-z-inner and outlet-plane Surfaces
 
@@ -2881,7 +2881,7 @@ Figure 2.10: Filled Temperature Contours on the mid-plane-x, clip-z-inner and ou
 
 Results → Animation → Scene Animation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p101_97.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p101_97.jpg)
 
 <!-- page: 102 -->
 
@@ -2899,7 +2899,7 @@ d. Click Add to create the one-hundredth frame for your animation.
 
 This will store the new display as Key-100.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p102_98.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p102_98.jpg)
 
 The magnified view will be the one-hundredth key frame of the animation, with intermediate displays (2 through 99) to be filled in during the animation.
 
@@ -2907,7 +2907,7 @@ e. Rotate the view and adjust the magnification so that the backside of the mani
 
 <!-- page: 103 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.11 Filled Temperature Contours on the Mid-Plane, Inner-Cl.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.11%20Filled%20Temperature%20Contours%20on%20the%20Mid-Plane,%20Inner-Cl.jpg)
 
 Figure 2.11: Filled Temperature Contours on the Mid-Plane, Inner-Clip, and Outlet-Plane Surfaces
 
@@ -2921,7 +2921,7 @@ This will store the new display as Key-200.
 
 You can check the display view of any of your saved key frames by selecting it in the Keys list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p103_100.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p103_100.jpg)
 
 3. View the scene animation by clicking the play button ( ) in the Playback group box.
 
@@ -2937,7 +2937,7 @@ You can change the Playback Mode if you want to auto repeat or auto reverse the
 
 animation. When you are in either of these modes, you can click the stop button (to stop the continuous animation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p104_101.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p104_101.jpg)
 
 4. Close the Animate dialog box.
 
@@ -2957,7 +2957,7 @@ Results → Scene → scene-1 Edit...
 
 <!-- page: 105 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p105_102.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p105_102.jpg)
 
 d. Deselect any previously selected graphics objects.
 
@@ -2973,7 +2973,7 @@ h. Drag the velocity vector colormap to the left of the graphics window and drag
 
 **i. Figure 2.12: Temperature Contours and Velocity Vectors Scene**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p106_103.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p106_103.jpg)
 
 #### 2.4.10. Creating Exploded Views
 
@@ -2997,13 +2997,13 @@ View → Graphics → Compose...
 
 <!-- page: 107 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p107_104.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p107_104.jpg)
 
 a. Select the temperature contour plots in the Names list.
 
 b. Click Display... in the Geometry Attributes group box and disable the Nodes option.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p107_105.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p107_105.jpg)
 
 c. Click Apply and close the Display Properties dialog box.
 
@@ -3011,7 +3011,7 @@ c. Click Apply and close the Display Properties dialog box.
 
 **d. Click Transform... in the Geometry Attributes options box.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p108_106.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p108_106.jpg)
 
 e. Enter 135 for Y in the Translate group box.
 
@@ -3027,7 +3027,7 @@ j. Click, drag and drop the color maps as shown.
 
 <!-- page: 109 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.13 Exploded Scene Display of Temperature, Velocity, and P.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.13%20Exploded%20Scene%20Display%20of%20Temperature,%20Velocity,%20and%20P.jpg)
 
 Figure 2.13: Exploded Scene Display of Temperature, Velocity, and Pathlines
 
@@ -3041,13 +3041,13 @@ Click the Close Tab button ( ) to clear the graphics window (located on the uppe
 
 2. Generate contours of temperature and sweep them through the domain along the X axis.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p109_108.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p109_108.jpg)
 
 Results → Animation → Sweep Surface...
 
 <!-- page: 110 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p110_109.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p110_109.jpg)
 
 a. Change X to be 0 and Z to be 1.
 
@@ -3067,7 +3067,7 @@ f. Select Contours from the Display Type selection list and click Properties to 
 
 <!-- page: 111 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p111_110.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p111_110.jpg)
 
 i. Enable Filled in the Options group box.
 
@@ -3091,7 +3091,7 @@ XY plotting can be used to display quantitative results of your CFD simulations.
 
 Results → Surface → Create → Line/Rake...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p112_111.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p112_111.jpg)
 
 a. Enter rake-solid for New Surface Name.
 
@@ -3111,7 +3111,7 @@ e. Click Create and close the Line/Rake Surface dialog box.
 
 <!-- page: 113 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p113_112.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p113_112.jpg)
 
 a. Enter xy-plot for XY Plot Name.
 
@@ -3127,7 +3127,7 @@ e. Click the Axes... button to open the Axes - Solution XY Plot dialog box.
 
 <!-- page: 114 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p114_113.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p114_113.jpg)
 
 i. Retain the selection of X in the Axis list.
 
@@ -3147,7 +3147,7 @@ The temperature distribution (Figure 2.14: Temperature Along a Solid Portion of 
 
 <!-- page: 115 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图2.14 Temperature Along a Solid Portion of the Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图2.14%20Temperature%20Along%20a%20Solid%20Portion%20of%20the%20Manifold.jpg)
 
 Figure 2.14: Temperature Along a Solid Portion of the Manifold
 
@@ -3159,13 +3159,13 @@ File → Write → Case...
 
 You can save picture files of the graphics window in many different formats, including PostScript, encapsulated PostScript, TIFF, PNG, PPM, JPEG, VRML and window dumps. Here, the procedure for saving a color PostScript file is shown.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p115_115.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p115_115.jpg)
 
 Click the Save Picture icon- in the toolbar to open the Save Picture dialog box.
 
 <!-- page: 116 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p116_116.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p116_116.jpg)
 
 1. Select JPEG from the Format list.
 
@@ -3187,7 +3187,7 @@ Reports of volume integrals can be used to determine the volume of a particular 
 
 <!-- page: 117 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p117_117.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p117_117.jpg)
 
 1. Select Mass from the Report Type list.
 
@@ -3271,7 +3271,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The catalytic converter modeled here is shown in Figure 3.1: Catalytic Converter Geometry for Flow Modeling (p. 88). The nitrogen flows through the inlet with a uniform velocity of 125 m/s and 800K, passes through a pair of ceramic monolith substrates with square-shaped channels, and then exits through the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.1 Catalytic Converter Geometry for Flow Modeling.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.1%20Catalytic%20Converter%20Geometry%20for%20Flow%20Modeling.jpg)
 
 Figure 3.1: Catalytic Converter Geometry for Flow Modeling
 
@@ -3327,13 +3327,13 @@ The SpaceClaim CAD file catalytic_converter.scdoc can be found in the folder. In
 
 a. In the Workflow tab, select the Watertight Geometry workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p121_119.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p121_119.jpg)
 
 b. Review the tasks of the workflow.
 
 <!-- page: 122 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p122_120.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p122_120.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. For more information, see Understanding Task States in the Fluent User's Guide). All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow. For more information, see Customizing Workflows in the Fluent User's Guide.
 
@@ -3349,7 +3349,7 @@ d. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 123 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p123_121.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p123_121.jpg)
 
 **Note:**
 
@@ -3361,7 +3361,7 @@ This will update the task, display the geometry in the graphics window (Figure 3
 
 <!-- page: 124 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.2 The Imported CAD Geometry for the Catalytic Converter.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Catalytic%20Converter.jpg)
 
 Figure 3.2: The Imported CAD Geometry for the Catalytic Converter
 
@@ -3377,7 +3377,7 @@ a. In the Add Local Sizing task, you are prompted as to whether or not you would
 
 <!-- page: 125 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p125_123.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p125_123.jpg)
 
 In this tutorial, we will add local sizing in and around the sensor, since that is an area where we require a more refined mesh. Later, we will apply settings for a coarser surface mesh elsewhere.
 
@@ -3405,7 +3405,7 @@ h. Click Add Local Sizing to complete this task and proceed to the next task in 
 
 a. In the Generate the Surface Mesh task, you can set various properties of the surface mesh for the faceted geometry.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p126_124.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p126_124.jpg)
 
 **b. Specify 1.5 for the Minimum Size.**
 
@@ -3466,7 +3466,7 @@ Select the Enclose Fluid Regions (Capping) task, where you can cover, or cap, an
 
 a. Create a cap for the inlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p128_125.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p128_125.jpg)
 
 i. Enter inlet for the Name of the capping surface to be assigned to the manifold's inlet.
 
@@ -3478,9 +3478,9 @@ The graphics window indicates the selected items.
 
 <!-- page: 129 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p129_126.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p129_126.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p129_127.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p129_127.jpg)
 
 iv. Click Create Cap(s) to complete this task and proceed to the next task in the workflow.
 
@@ -3490,7 +3490,7 @@ b. Create a cap for the outlet.
 
 <!-- page: 130 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p130_128.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p130_128.jpg)
 
 i. Enter outlet for the Name of the capping surface to be assigned to the manifold's outlet.
 
@@ -3500,11 +3500,11 @@ iii. In the list of labels, select out1 for the outlet that you want to cover (o
 
 <!-- page: 131 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p131_129.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p131_129.jpg)
 
 iv. Click Create Cap(s) to complete this task.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p131_130.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p131_130.jpg)
 
 7. Confirm and update the boundaries.
 
@@ -3514,7 +3514,7 @@ iv. Click Create Cap(s) to complete this task.
 
 Selection Type
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p132_131.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p132_131.jpg)
 
 Update Boundaries Revert and Edit Draw Boundaries
 
@@ -3526,7 +3526,7 @@ b. All the proposed boundaries are correct, so click Update Boundaries. and proc
 
 <!-- page: 133 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p133_132.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p133_132.jpg)
 
 Create Regions Edit Draw Regions
 
@@ -3542,7 +3542,7 @@ The extracted fluid regions are displayed in the graphics window.
 
 <!-- page: 134 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p134_133.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p134_133.jpg)
 
 9. Update your regions.
 
@@ -3575,7 +3575,7 @@ i. Under Region Name, locate the honeycomb-solid1 region, double-click and renam
 
 ii. For that specific region, under Region Type, select fluid from the drop-down menu. Update Regions
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p135_134.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p135_134.jpg)
 
 c. Repeat the procedure for the honeycomb_af0-solid1 region, renaming it to fluid:substrate:2.
 
@@ -3585,7 +3585,7 @@ d. Click Update Regions to update your settings.
 
 <!-- page: 136 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p136_135.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p136_135.jpg)
 
 Revert and Edit
 
@@ -3641,17 +3641,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 138 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p138_136.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_136.jpg)
 
 12. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p138_137.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_137.jpg)
 
 0041000 Mesh → Check → Perform Mesh Check
 
 13. Save the mesh file (catalytic_converter.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p138_138.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_138.jpg)
 
 File → Write → Mesh...
 
@@ -3661,7 +3661,7 @@ Now that a high-quality mesh has been generated using Ansys Fluent in meshing mo
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p138_139.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p138_139.jpg)
 
 Switch to Solution
 
@@ -3675,11 +3675,11 @@ In the Mesh group box of the Domain ribbon tab, set the units for length..
 
 **Domain → Mesh → Units...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p139_140.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p139_140.jpg)
 
 This opens the Set Units dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p139_141.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p139_141.jpg)
 
 1. Select length under Quantities.
 
@@ -3693,7 +3693,7 @@ Rotate the view and zoom in to get the display shown in Figure 3.3: Mesh for the
 
 <!-- page: 140 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.3 Mesh for the Catalytic Converter Geometry in Fluent ·So.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.3%20Mesh%20for%20the%20Catalytic%20Converter%20Geometry%20in%20Fluent%20·So.jpg)
 
 Figure 3.3: Mesh for the Catalytic Converter Geometry in Fluent (Solver Mode)
 
@@ -3705,7 +3705,7 @@ Physics → Solver → General
 
 <!-- page: 141 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p141_143.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p141_143.jpg)
 
 Task Page
 
@@ -3767,13 +3767,13 @@ Setup → Models → Viscous Model → SST k-omega
 
 Add nitrogen to the list of fluid materials by copying it from the Fluent Database of materials.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p142_144.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p142_144.jpg)
 
 a. Click the Fluent Database... button to open the Fluent Database Materials dialog box.
 
 <!-- page: 143 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p143_145.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p143_145.jpg)
 
 i. Select nitrogen (n2) in the Fluent Fluid Materials selection list.
 
@@ -3853,7 +3853,7 @@ A Report Definitions
 
 <!-- page: 145 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p145_146.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p145_146.jpg)
 
 a. Select nitrogen from the Material Name drop-down list.
 
@@ -3865,7 +3865,7 @@ b. Click Apply and close the Fluid dialog box.
 
 <!-- page: 146 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p146_147.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p146_147.jpg)
 
 a. Select nitrogen from the Material Name drop-down list.
 
@@ -3913,7 +3913,7 @@ e. Click Apply and close the Fluid dialog box.
 
 Setup → Boundary Conditions → Inlet → inlet Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p147_148.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p147_148.jpg)
 
 <!-- page: 148 -->
 
@@ -3933,7 +3933,7 @@ f. Click Apply and close the Velocity Inlet dialog box.
 
 Setup → Boundary Conditions → Outlet → outlet Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p148_149.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p148_149.jpg)
 
 a. Retain the default setting of 0 for Gauge Pressure.
 
@@ -3963,7 +3963,7 @@ Task Page
 
 Solution Methods
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p150_150.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p150_150.jpg)
 
 Pressure-Velocity Coupling
 
@@ -4019,13 +4019,13 @@ Retain the default settings.
 
 2. Enable the plotting of the mass flow rate at the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p150_151.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p150_151.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Mass Flow Rate
 
 <!-- page: 151 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p151_152.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p151_152.jpg)
 
 Solution → Initialization
 
@@ -4039,7 +4039,7 @@ d. Click OK to save the surface report definition settings and close the Surface
 
 **3. Initialize the solution.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p151_153.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p151_153.jpg)
 
 <!-- page: 152 -->
 
@@ -4119,7 +4119,7 @@ b. Click Calculate to begin the iterations.
 
 The mass flow rate graph flattens out, as seen in Figure 3.4: Mass Flow Rate History (p. 122). Since the mass flow rate has stabilized after 150 iterations, the solution can be said to have reached convergence.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.4 Mass Flow Rate History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.4%20Mass%20Flow%20Rate%20History.jpg)
 
 Figure 3.4: Mass Flow Rate History
 
@@ -4135,7 +4135,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Mesh... → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p155_155.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p155_155.jpg)
 
 a. Deselect all items in the Surfaces selection list, and make sure that only Wall category of surfaces is selected.
 
@@ -4147,7 +4147,7 @@ View → Display → Options...
 
 <!-- page: 156 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p156_156.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p156_156.jpg)
 
 a. Make sure Lights On is enabled in the Lighting Attributes group box.
 
@@ -4159,7 +4159,7 @@ c. Click Apply and close the Display Options dialog box.
 
 View → Graphics → Compose...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p156_157.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p156_157.jpg)
 
 <!-- page: 157 -->
 
@@ -4167,7 +4167,7 @@ a. Select all surfaces in the Names selection list.
 
 b. Click the Display... button in the Geometry Attributes group box to open the Display Properties dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p157_158.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p157_158.jpg)
 
 i. Disable Edges, Perimeter Edges, and Nodes in the Visibility group box.
 
@@ -4185,7 +4185,7 @@ Results → Surface → Create → Plane...
 
 <!-- page: 158 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p158_159.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p158_159.jpg)
 
 a. Enter y=-425 as the New Surface Name.
 
@@ -4201,7 +4201,7 @@ Results → Surface → Create → Plane...
 
 <!-- page: 159 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p159_160.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p159_160.jpg)
 
 a. Enter z=185 as the New Surface Name.
 
@@ -4219,7 +4219,7 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 160 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p160_161.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p160_161.jpg)
 
 a. Enter vector-vel for Vector Name.
 
@@ -4229,7 +4229,7 @@ c. Enable Draw Mesh in the Options group box to open the Mesh Display dialog box
 
 <!-- page: 161 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p161_162.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p161_162.jpg)
 
 i. Make sure that Wall is selected in the Surfaces selection list.
 
@@ -4249,7 +4249,7 @@ h. Rotate the view and adjust the magnification to get the display shown in Figu
 
 <!-- page: 162 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.5 Velocity Vectors Through the Interior.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.5%20Velocity%20Vectors%20Through%20the%20Interior.jpg)
 
 Figure 3.5: Velocity Vectors Through the Interior
 
@@ -4257,13 +4257,13 @@ The flow pattern shows that the flow enters the catalytic converter as a jet, wi
 
 7. Display filled contours of static pressure on the interior plane (Figure 3.6: Contours of Static Pressure Through the Interior (p. 132)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p162_164.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p162_164.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 163 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p163_165.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p163_165.jpg)
 
 a. Enter contour-pressure for Contour Name.
 
@@ -4285,7 +4285,7 @@ The pressure changes rapidly in the middle section, where the fluid velocity cha
 
 <!-- page: 164 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.6 Contours of Static Pressure Through the Interior.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.6%20Contours%20of%20Static%20Pressure%20Through%20the%20Interior.jpg)
 
 Figure 3.6: Contours of Static Pressure Through the Interior
 
@@ -4295,7 +4295,7 @@ Figure 3.6: Contours of Static Pressure Through the Interior
 
 <!-- page: 165 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p165_167.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p165_167.jpg)
 
 a. Enter contour-vel-mag for Contour Name.
 
@@ -4317,7 +4317,7 @@ f. Select z=185, z=230, z=280, z=330, and z=375 in the Surfaces selection list, 
 
 g. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图3.7 Contours of Velocity Magnitude on the z=185, z=230, z=2.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图3.7%20Contours%20of%20Velocity%20Magnitude%20on%20the%20z=185,%20z=230,%20z=2.jpg)
 
 Figure 3.7: Contours of Velocity Magnitude on the z=185, z=230, z=280, z=330, and z=375 Surfaces
 
@@ -4325,7 +4325,7 @@ The velocity profile becomes more uniform as the fluid passes through the porous
 
 9. Save the case and data file.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p166_169.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p166_169.jpg)
 
 File → Write → Case & Data...
 
@@ -4385,7 +4385,7 @@ The problem considers the flow around a wing at an angle of attack $\alpha {=} 3
 
 <!-- page: 169 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.1 Problem Specification.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.1%20Problem%20Specification.jpg)
 
 Figure 4.1: Problem Specification
 
@@ -4441,13 +4441,13 @@ The SpaceClaim CAD file wing.scdoc can be found in the folder.
 
 a. In the Workflow tab, select the Watertight Geometry workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p170_171.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p170_171.jpg)
 
 b. Review the tasks of the workflow.
 
 <!-- page: 171 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p171_172.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p171_172.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. For more information, see Understanding Task States in the Fluent User's Guide). All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow. For more information, see Customizing Workflows in the Fluent User's Guide.
 
@@ -4461,7 +4461,7 @@ c. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 172 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p172_173.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p172_173.jpg)
 
 **Note:**
 
@@ -4473,7 +4473,7 @@ This will update the task, display the geometry in the graphics window (Figure 3
 
 <!-- page: 173 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.2 The Imported CAD Geometry for the Wing.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Wing.jpg)
 
 Figure 4.2: The Imported CAD Geometry for the Wing
 
@@ -4489,7 +4489,7 @@ a. In the Add Local Sizing task, you are prompted as to whether or not you would
 
 <!-- page: 174 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p174_175.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p174_175.jpg)
 
 In this tutorial, we will add local sizing around the wing and a region past the trailing edge, since they are areas where we require a more refined mesh. Later, we will apply settings for a coarser surface mesh elsewhere.
 
@@ -4507,7 +4507,7 @@ b. Click Add Local Sizing task, you are prompted as to whether or not you would 
 
 <!-- page: 175 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p175_176.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p175_176.jpg)
 
 You can now see the wing task in the workflow, which can be selected to change its settings. The Add Local Sizing task can still be used to add more local sizing controls to the geometry.
 
@@ -4527,7 +4527,7 @@ You can now see the wing task in the workflow, which can be selected to change i
 
 <!-- page: 176 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p176_177.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p176_177.jpg)
 
 i. Select Body Of Influence for the Size Control Type.
 
@@ -4545,7 +4545,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 177 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p177_178.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p177_178.jpg)
 
 b. Specify 2 for the Minimum Size.
 
@@ -4563,7 +4563,7 @@ When you select the Describe Geometry task, you are prompted with questions rela
 
 <!-- page: 178 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p178_179.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p178_179.jpg)
 
 a. Select The geometry consists of only fluid regions with no voids option under Geometry Type, since this model contains only the fluid region.
 
@@ -4577,7 +4577,7 @@ c. Click Describe Geometry to complete this task and proceed to the next task in
 
 **Update Boundaries**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p179_180.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p179_180.jpg)
 
 Update Boundaries Revert and Edit Draw Boundaries
 
@@ -4589,7 +4589,7 @@ b. All the proposed boundaries are correct, so click Update Boundaries. and proc
 
 <!-- page: 180 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p180_181.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p180_181.jpg)
 
 a. Select the Update Regions task, where you can review and change the tabulated names and types of the various regions that have been generated from your imported geometry, and change them as needed.
 
@@ -4601,7 +4601,7 @@ b. The proposed region type is correct, so click Update Regions to update your s
 
 <!-- page: 181 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p181_182.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p181_182.jpg)
 
 a. Select the Add Boundary Layers task, where you can set properties of the boundary layer mesh.
 
@@ -4654,17 +4654,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 183 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p183_183.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_183.jpg)
 
 10. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p183_184.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_184.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 11. Save the mesh file (wing.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p183_185.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_185.jpg)
 
 File → Write → Mesh...
 
@@ -4674,7 +4674,7 @@ Now that a mesh has been generated using Ansys Fluent in meshing mode, you can n
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p183_186.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p183_186.jpg)
 
 Switch to Solution
 
@@ -4686,7 +4686,7 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 <!-- page: 184 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.3 The Entire Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.3%20The%20Entire%20Mesh.jpg)
 
 Figure 4.3: The Entire Mesh
 
@@ -4694,7 +4694,7 @@ D0*0400 Domain → Mesh → Display...
 
 <!-- page: 185 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p185_188.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p185_188.jpg)
 
 a. Enable Edges in the Options group box.
 
@@ -4708,7 +4708,7 @@ e. Zoom in on the region around the wing, as shown in Figure 4.4: Magnified View
 
 <!-- page: 186 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.4 Magnified View of the Mesh Around the Wing.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.4%20Magnified%20View%20of%20the%20Mesh%20Around%20the%20Wing.jpg)
 
 Figure 4.4: Magnified View of the Mesh Around the Wing
 
@@ -4776,7 +4776,7 @@ HH Physics → Models → Viscous...
 
 <!-- page: 188 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p188_190.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p188_190.jpg)
 
 a. Retain the default selection of k-omega (2 eqn) in the Model list.
 
@@ -4794,7 +4794,7 @@ The default Fluid Material is air, which is the working fluid in this problem. T
 
 Setup → Materials → Fluid → air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p189_191.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p189_191.jpg)
 
 a. Select ideal-gas from the Density drop-down list.
 
@@ -4804,7 +4804,7 @@ b. Select sutherland from the Viscosity drop-down list to open the Sutherland La
 
 <!-- page: 190 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p190_192.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p190_192.jpg)
 
 i. Retain the default selection of Three Coefficient Method in the Methods list.
 
@@ -4824,13 +4824,13 @@ Setup → Boundary Conditions
 
 <!-- page: 191 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p191_193.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p191_193.jpg)
 
 1. Set the boundary conditions for pressure_farfield.
 
 <!-- page: 192 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p192_194.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p192_194.jpg)
 
 Setup → Boundary Conditions → pressure_farfield → Edit...
 
@@ -4856,7 +4856,7 @@ The viscosity ratio should be between 1 and 10 for external flows.
 
 f. Click the Thermal tab and enter 255.56 K for Temperature.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p193_195.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p193_195.jpg)
 
 g. Click Apply and close the Pressure Far-Field dialog box.
 
@@ -4868,7 +4868,7 @@ Setup → Boundary Conditions → Operating Conditions...
 
 <!-- page: 194 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p194_196.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p194_196.jpg)
 
 The Operating Conditions dialog box can also be accessed from the Cell Zone Conditions task page.
 
@@ -4890,7 +4890,7 @@ The reference values are used to non-dimensionalize physical quantities used for
 
 <!-- page: 195 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p195_197.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p195_197.jpg)
 
 a. Select pressure_farfield from the Compute from drop-down list.
 
@@ -4906,7 +4906,7 @@ Solution → Solution → Methods...
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p196_198.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p196_198.jpg)
 
 **Pressure-Velocity Coupling**
 
@@ -4962,13 +4962,13 @@ Retain the default settings.
 
 2. Enable residual plotting during the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p196_199.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p196_199.jpg)
 
 Solution → Reports → Residuals...
 
 <!-- page: 197 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p197_200.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p197_200.jpg)
 
 a. Ensure that Plot is enabled in the Options group box and click OK to close the Residual Monitors dialog box.
 
@@ -4978,7 +4978,7 @@ More Settings...
 
 Initialize
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p197_201.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p197_201.jpg)
 
 a. Retain the default selection of Hybrid Initialization from the Initialization Methods group box.
 
@@ -4986,7 +4986,7 @@ b. Click Initialize to initialize the solution.
 
 <!-- page: 198 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p198_202.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p198_202.jpg)
 
 4. Save the case files (wing.cas.h5).
 
@@ -5022,7 +5022,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p199_203.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p199_203.jpg)
 
 a. Enter contour-yplus for Contour Name.
 
@@ -5048,7 +5048,7 @@ where $y$ is the distance from the wall to the cell center, $\mu$ is the molecul
 
 For this tutorial, the relatively coarse mesh was prepared with a target max value of ~100, as indicated in Figure 4.5: Contour Plot of y+ Distribution (p. 168).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.5 Contour Plot of y+ Distribution.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.5%20Contour%20Plot%20of%20y+%20Distribution.jpg)
 
 Figure 4.5: Contour Plot of y+ Distribution
 
@@ -5058,7 +5058,7 @@ Figure 4.5: Contour Plot of y+ Distribution
 
 <!-- page: 201 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p201_205.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p201_205.jpg)
 
 a. Enter contour-pressure for Contour Name.
 
@@ -5072,13 +5072,13 @@ e. Click Save/Display.
 
 <!-- page: 202 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.6 Contour Plot of Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.6%20Contour%20Plot%20of%20Pressure.jpg)
 
 Figure 4.6: Contour Plot of Pressure
 
 3. Create a plane near the shock region.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p202_207.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p202_207.jpg)
 
 a. Enter plane-zx for New Surface Name.
 
@@ -5096,7 +5096,7 @@ d. Click Create and close the Plane Surface dialog box.
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p203_208.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p203_208.jpg)
 
 a. Enter contour-mach for Contour Name.
 
@@ -5112,7 +5112,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 f. Zoom in on the region around the wing, as shown in Figure 4.7: Contour Plot of Mach Number (p. 172).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.7 Contour Plot of Mach Number.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.7%20Contour%20Plot%20of%20Mach%20Number.jpg)
 
 Figure 4.7: Contour Plot of Mach Number
 
@@ -5124,7 +5124,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 205 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p205_210.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p205_210.jpg)
 
 a. Enter contour-x-vel for Contour Name.
 
@@ -5142,7 +5142,7 @@ Note the flow reversal downstream of the shock in Figure 4.8: Contour Plot of x 
 
 <!-- page: 206 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.8 Contour Plot of x Component of Velocity.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.8%20Contour%20Plot%20of%20x%20Component%20of%20Velocity.jpg)
 
 Figure 4.8: Contour Plot of x Component of Velocity
 
@@ -5152,7 +5152,7 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 207 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p207_212.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p207_212.jpg)
 
 a. Enter vector-vel for Vector Name.
 
@@ -5168,13 +5168,13 @@ f. Zoom in on the flow above the upper surface at a point downstream of the shoc
 
 <!-- page: 208 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p208_213.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p208_213.jpg)
 
 Flow reversal is clearly visible in Figure 4.9: Plot of Velocity Vectors Downstream of the Shock (p. 176).
 
 7. Create iso-surfaces near the shock region.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p208_214.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p208_214.jpg)
 
 a. Enter iso-y-bottom for New Surface Name.
 
@@ -5198,7 +5198,7 @@ g. Close the Iso-Surface dialog box.
 
 Results → Plots → XY Plot → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p209_215.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p209_215.jpg)
 
 a. Enter xy-x-shear-stress for XY Plot Name.
 
@@ -5214,7 +5214,7 @@ As shown in Figure 4.10: XY Plot of x Wall Shear Stress (p. 178), the large, adv
 
 shear stress vanishes. Flow reversal is indicated here by negative values of the x component of the wall shear stress.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图4.10 XY Plot of x Wall Shear Stress.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图4.10%20XY%20Plot%20of%20x%20Wall%20Shear%20Stress.jpg)
 
 Figure 4.10: XY Plot of x Wall Shear Stress
 
@@ -5292,7 +5292,7 @@ Since the geometry of the mixing elbow is symmetric, only half of the elbow must
 
 <!-- page: 213 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.1 Problem Specification.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.1%20Problem%20Specification.jpg)
 
 Figure 5.1: Problem Specification
 
@@ -5350,7 +5350,7 @@ a. In the Workflow tab, select the Watertight Geometry workflow.
 
 **b. Review the tasks of the workflow.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p214_218.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p214_218.jpg)
 
 <!-- page: 215 -->
 
@@ -5362,7 +5362,7 @@ a. Select the Import Geometry task.
 
 b. For Units, select in from the drop-down list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p215_219.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p215_219.jpg)
 
 c. For File Name, enter the path and file name for the CAD geometry that you want to import (elbow.scdoc).
 
@@ -5386,7 +5386,7 @@ Throughout the workflow, you are able to return to a task and change its setting
 
 a. In the Add Local Sizing task, you are prompted as to whether or not you would like to add local sizing controls to the faceted geometry.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p216_220.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p216_220.jpg)
 
 b. For the purposes of this tutorial, you can keep the default setting of no.
 
@@ -5398,7 +5398,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 217 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p217_221.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p217_221.jpg)
 
 **b. Specify 0.3 for Maximum Size.**
 
@@ -5414,7 +5414,7 @@ When you select the Describe Geometry task, you are prompted with questions rela
 
 <!-- page: 218 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p218_222.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p218_222.jpg)
 
 a. Since the geometry defined the fluid region. Select The geometry consists of only fluid regions with no voids for Geometry Type.
 
@@ -5426,7 +5426,7 @@ b. Click Describe Geometry to complete this task and proceed to the next task in
 
 **Update Boundaries**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p219_223.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p219_223.jpg)
 
 a. For the Selection Type field, select label.
 
@@ -5440,7 +5440,7 @@ c. Click Update Boundaries to complete this task and proceed to the next task in
 
 **Update Regions**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p220_224.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p220_224.jpg)
 
 Update Regions Revert and Edit Draw Regions
 
@@ -5471,7 +5471,7 @@ b. Keep the default settings, and click Add Boundary Layers.
 
 **9. Generate the volume mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p221_225.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p221_225.jpg)
 
 a. Select the Generate the Volume Mesh task, where you can set properties of the volume mesh.
 
@@ -5483,17 +5483,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 222 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p222_226.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p222_226.jpg)
 
 10. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p222_227.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p222_227.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 11. Save the mesh file (elbow.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p222_228.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p222_228.jpg)
 
 File → Write → Mesh...
 
@@ -5503,7 +5503,7 @@ Now that a high-quality mesh has been generated using Ansys Fluent in meshing mo
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p222_229.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p222_229.jpg)
 
 Switch to Solution
 
@@ -5531,7 +5531,7 @@ Domain → Mesh → Scale...
 
 <!-- page: 224 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p224_230.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p224_230.jpg)
 
 a. Select in from the View Length Unit In drop-down list to set inches as the working unit for length.
 
@@ -5551,7 +5551,7 @@ In the steps that follow, you will select a solver and specify physical models, 
 
 1. In the Solver group box of the Physics ribbon tab, retain the default selection of the steady pressure-based solver.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p224_231.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p224_231.jpg)
 
 Physics → Solver → General
 
@@ -5599,11 +5599,11 @@ Gravity
 
 <!-- page: 226 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p226_232.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p226_232.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p226_233.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p226_233.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p226_234.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p226_234.jpg)
 
 **Models**
 
@@ -5647,7 +5647,7 @@ Physics → Models → Viscous...
 
 <!-- page: 227 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p227_235.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p227_235.jpg)
 
 i. Retain the default selection of k-omega from the Model list.
 
@@ -5669,7 +5669,7 @@ While the ribbon is the primary tool for setting up and solving your problem, th
 
 Materials
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p228_236.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p228_236.jpg)
 
 Create/Edit...
 
@@ -5681,7 +5681,7 @@ Physics → Materials → Create/Edit...
 
 <!-- page: 229 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p229_237.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p229_237.jpg)
 
 b. Click the Fluent Database... button to access pre-defined materials.
 
@@ -5689,7 +5689,7 @@ c. Select water-liquid (h2o < l >) from the Fluent Fluid Materials selection lis
 
 <!-- page: 230 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p230_238.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p230_238.jpg)
 
 d. Ensure that there are now two materials (water-liquid and air) defined locally by examining the Fluent Fluid Materials drop-down list.
 
@@ -5713,13 +5713,13 @@ HOO Physics → Zones → Cell Zones
 
 This opens the Cell Zone Conditions task page.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p231_239.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p231_239.jpg)
 
 b. Double-click fluid in the Zone list to open the Fluid dialog box.
 
 <!-- page: 232 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p232_240.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p232_240.jpg)
 
 **Note:**
 
@@ -5745,7 +5745,7 @@ This opens the Boundary Conditions task page where the boundaries defined in you
 
 <!-- page: 233 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p233_241.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p233_241.jpg)
 
 **Note:**
 
@@ -5753,7 +5753,7 @@ To display boundary zones grouped by zone type (as shown previously), click the
 
 <!-- page: 234 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p234_242.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p234_242.jpg)
 
 Toggle Tree View button ( ) in the upper right corner of the Boundary Conditions task page and select Zone Type under Group By.
 
@@ -5765,13 +5765,13 @@ b. Set the boundary conditions at the cold inlet (cold-inlet).
 
 If you are unsure of which inlet zone corresponds to the cold inlet, you can probe the mesh display using the right mouse button or the probe toolbar
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p234_243.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p234_243.jpg)
 
 button ( ) as described previously in this tutorial. The information will be displayed in the Ansys Fluent console, and the zone you probed will be automatically selected from the Zone selection list in the Boundary Conditions task page.
 
 **i. Double-click cold-inlet to open the Velocity Inlet dialog box.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p234_244.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p234_244.jpg)
 
 **ii. Retain the default selection of Magnitude, Normal to Boundary from the Velocity Specification Method drop-down list.**
 
@@ -5793,7 +5793,7 @@ where is the cross-sectional area and $P _ { w }$ is the wetted perimeter.
 
 vii. Click the Thermal tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p235_245.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p235_245.jpg)
 
 viii.Enter 293.15 [K] for Temperature.
 
@@ -5820,7 +5820,7 @@ d. Double-click outlet in the Boundary Condition selection list and set the boun
 
 <!-- page: 237 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p237_246.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p237_246.jpg)
 
 **Note:**
 
@@ -5832,9 +5832,9 @@ e. For the wall of the elbow (wall-elbow) and the wall of the hot inlet (wall-in
 
 <!-- page: 238 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p238_247.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p238_247.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p238_248.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p238_248.jpg)
 
 #### 5.4.5. Solving
 
@@ -5854,7 +5854,7 @@ Solution
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p239_249.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p239_249.jpg)
 
 Solution → Solution → Methods...
 
@@ -5912,11 +5912,11 @@ Retain the default settings.
 
 a. In the Solution ribbon tab, click Residuals... (Reports group box).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p240_250.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p240_250.jpg)
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p240_251.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p240_251.jpg)
 
 **Note:**
 
@@ -5938,7 +5938,7 @@ By default, the residuals of all of the equations solved for the physical models
 
 一 Solution → Reports → Definitions → New → Surface Report → Mass-Weighted Average...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p241_252.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p241_252.jpg)
 
 **Note:**
 
@@ -5974,7 +5974,7 @@ Solution → Monitors → Report Files → outlet-temp-avg-rfile Edit...
 
 <!-- page: 243 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p243_253.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p243_253.jpg)
 
 The Edit Report File dialog box is automatically populated with data from the outlet-temp-avg report definition.
 
@@ -5992,7 +5992,7 @@ Solution → Reports → Convergence...
 
 <!-- page: 244 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p244_254.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p244_254.jpg)
 
 a. Click the Add button.
 
@@ -6020,15 +6020,15 @@ Solution → Initialization
 
 <!-- page: 245 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_255.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_255.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_256.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_256.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_257.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_257.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_258.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_258.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_259.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_259.jpg)
 
 **Initialization**
 
@@ -6072,7 +6072,7 @@ No. of Iterations
 
 150
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p245_260.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p245_260.jpg)
 
 Calculate
 
@@ -6088,13 +6088,13 @@ As the calculation progresses, the surface report history will be plotted in the
 
 <!-- page: 246 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.2 Convergence History of the Mass-Weighted Average Temper.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.2%20Convergence%20History%20of%20the%20Mass-Weighted%20Average%20Temper.jpg)
 
 Figure 5.2: Convergence History of the Mass-Weighted Average Temperature
 
 <!-- page: 247 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.3 Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.3%20Residuals.jpg)
 
 Figure 5.3: Residuals
 
@@ -6138,15 +6138,15 @@ You can examine the overall mass, momentum, energy and scalar balances in the Fl
 
 10. Examine the mass flux report for convergence using the Results ribbon tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p248_263.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p248_263.jpg)
 
 Results → Reports → Fluxes...
 
 <!-- page: 249 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p249_264.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p249_264.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p249_265.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p249_265.jpg)
 
 a. Ensure that Mass Flow Rate is selected from the Options list.
 
@@ -6176,7 +6176,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 250 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p250_266.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p250_266.jpg)
 
 a. Enter contour-vel for Contour Name.
 
@@ -6194,7 +6194,7 @@ f. Select symmetry-xyplane from the Surfaces selection list.
 
 g. Click Save/Display to display the contours in the active graphics window. Clicking the blue z-axis arrow in the axis triad will orient the view with the z-axis, and clicking the Fit to Window
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p251_267.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p251_267.jpg)
 
 will cause the object to fit exactly and be centered in the window.
 
@@ -6204,7 +6204,7 @@ If you cannot see the velocity contour display, select the appropriate tab in th
 
 h. Close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.4 Predicted Velocity Distribution after the Initial Calcu.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.4%20Predicted%20Velocity%20Distribution%20after%20the%20Initial%20Calcu.jpg)
 
 Figure 5.4: Predicted Velocity Distribution after the Initial Calculation
 
@@ -6214,7 +6214,7 @@ When you probe a point in the displayed domain with the right mouse button or th
 
 2. Create and display a definition for temperature contours on the symmetry plane (Figure 5.5: Pre-dicted Temperature Distribution after the Initial Calculation (p. 221)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p251_269.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p251_269.jpg)
 
 Results → Graphics → Contours → New...
 
@@ -6222,7 +6222,7 @@ You can create contour definitions and save them for later use.
 
 <!-- page: 252 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p252_270.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p252_270.jpg)
 
 a. Enter contour-temp for Contour Name.
 
@@ -6236,7 +6236,7 @@ The new contour-temp definition appears under the Results/Graphics/Contours tree
 
 <!-- page: 253 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.5 Predicted Temperature Distribution after the Initial Ca.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.5%20Predicted%20Temperature%20Distribution%20after%20the%20Initial%20Ca.jpg)
 
 Figure 5.5: Predicted Temperature Distribution after the Initial Calculation
 
@@ -6244,7 +6244,7 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 254 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p254_272.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p254_272.jpg)
 
 a. Enter vector-vel for Vector Name.
 
@@ -6254,7 +6254,7 @@ c. Click Save/Display to plot the velocity vectors.
 
 <!-- page: 255 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.6 Velocity Vectors Colored by Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.6%20Velocity%20Vectors%20Colored%20by%20Velocity%20Magnitude.jpg)
 
 Figure 5.6: Velocity Vectors Colored by Velocity Magnitude
 
@@ -6268,7 +6268,7 @@ f. Click Save/Display again to redisplay the vectors.
 
 <!-- page: 256 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.7 Resized Velocity Vectors.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.7%20Resized%20Velocity%20Vectors.jpg)
 
 Figure 5.7: Resized Velocity Vectors
 
@@ -6276,17 +6276,17 @@ h. Zoom in on the vectors in the display.
 
 <!-- page: 257 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p257_275.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p257_275.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p257_276.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p257_276.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.8 Magnified View of Resized Velocity Vectors.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.8%20Magnified%20View%20of%20Resized%20Velocity%20Vectors.jpg)
 
 Figure 5.8: Magnified View of Resized Velocity Vectors
 
 i. Zoom out to the original view.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p257_278.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p257_278.jpg)
 
 Clicking the Fit to Window icon, , will cause the object to fit exactly and be centered in the window.
 
@@ -6302,7 +6302,7 @@ Results → Surface → Create → Iso-Surface...
 
 <!-- page: 258 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p258_279.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p258_279.jpg)
 
 a. Enter z=0_outlet for New Surface Name.
 
@@ -6332,7 +6332,7 @@ The new line surface representing the intersection of the plane z=0 and the surf
 
 <!-- page: 259 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p259_280.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p259_280.jpg)
 
 Results → Plots → XY Plot → New...
 
@@ -6358,7 +6358,7 @@ g. Close the Solution XY Plot dialog box.
 
 <!-- page: 260 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.9 Outlet Temperature Profile for the Initial Solution.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.9%20Outlet%20Temperature%20Profile%20for%20the%20Initial%20Solution.jpg)
 
 Figure 5.9: Outlet Temperature Profile for the Initial Solution
 
@@ -6366,7 +6366,7 @@ Figure 5.9: Outlet Temperature Profile for the Initial Solution
 
 User Defined → Field Functions → Custom...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p260_282.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p260_282.jpg)
 
 a. Select Density... and Density from the Field Functions drop-down lists, and click the Select button to add density to the Definition field.
 
@@ -6390,7 +6390,7 @@ The dynamic-head tree item will appear under the Parameters & Customization/Cust
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p261_283.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p261_283.jpg)
 
 a. Enter contour-dynamic-head for Contour Name.
 
@@ -6410,7 +6410,7 @@ e. Select symmetry-xyplane from the Surfaces selection list.
 
 f. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.10 Contours of the Dynamic Head Custom Field Function.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.10%20Contours%20of%20the%20Dynamic%20Head%20Custom%20Field%20Function.jpg)
 
 Figure 5.10: Contours of the Dynamic Head Custom Field Function
 
@@ -6420,7 +6420,7 @@ You may need to change the view by zooming out after the last vector display, if
 
 8. Save the settings for the custom field function by writing the case and data files (elbow1.cas.h5 and elbow1.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p262_285.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p262_285.jpg)
 
 File → Write → Case & Data...
 
@@ -6446,9 +6446,9 @@ Solution → Cell Registers New → Field Variable...
 
 <!-- page: 264 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p264_286.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p264_286.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p264_287.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p264_287.jpg)
 
 a. Select Cells More Than from the Type drop-down list.
 
@@ -6470,11 +6470,11 @@ f. Click Save and close the Field Variable Register dialog box.
 
 2. Set up mesh adaption using the Cell Registers. For this task, you will use the Adapt group box in the Domain ribbon tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p265_288.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p265_288.jpg)
 
 Domain → Adapt → Manual...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p265_289.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p265_289.jpg)
 
 a. Select the previously defined curvature_0 cell register from the Refinement Criterion dropdown lists.
 
@@ -6488,7 +6488,7 @@ c. Click Display.
 
 Ansys Fluent will display the cells marked for adaption in the graphics window (Figure 5.11: Cells Marked for Adaption (p. 234)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.11 Cells Marked for Adaption.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.11%20Cells%20Marked%20for%20Adaption.jpg)
 
 Figure 5.11: Cells Marked for Adaption
 
@@ -6498,7 +6498,7 @@ You can change the way Ansys Fluent displays cells marked for adaption (Figure 5
 
 i. Click Display Options... in the Manual Mesh Adaption dialog box to open the Display Options - Adaption dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p266_291.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p266_291.jpg)
 
 **ii. Enable Draw Mesh in the Options group box.**
 
@@ -6506,7 +6506,7 @@ i. Click Display Options... in the Manual Mesh Adaption dialog box to open the D
 
 The Mesh Display dialog box will open.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p267_292.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p267_292.jpg)
 
 iii. Ensure that only the Edges option is enabled in the Options group box.
 
@@ -6524,7 +6524,7 @@ ix. Rotate the view and zoom in to get the display shown in Figure 5.12: Alterna
 
 <!-- page: 268 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.12 Alternative Display of Cells Marked for Adaption.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.12%20Alternative%20Display%20of%20Cells%20Marked%20for%20Adaption.jpg)
 
 Figure 5.12: Alternative Display of Cells Marked for Adaption
 
@@ -6538,7 +6538,7 @@ Domain → Mesh → Display...
 
 <!-- page: 269 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p269_294.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p269_294.jpg)
 
 a. Disable Faces in the Options group box.
 
@@ -6546,13 +6546,13 @@ b. Select All from the Edge Type list.
 
 c. Deselect all of the highlighted items from the Surfaces selection list except for symmetryxyplane.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p269_295.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p269_295.jpg)
 
 **d. Click Display and close the Mesh Display dialog box.**
 
 <!-- page: 270 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.13 The Adapted Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.13%20The%20Adapted%20Mesh.jpg)
 
 Figure 5.13: The Adapted Mesh
 
@@ -6560,17 +6560,17 @@ Figure 5.13: The Adapted Mesh
 
 **Solution → Run Calculation → Calculate**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p270_297.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p270_297.jpg)
 
 The solution will converge as shown in Figure 5.14: The Complete Residual History (p. 239) and Figure 5.15: Convergence History of Mass-Weighted Average Temperature (p. 239).
 
 <!-- page: 271 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.14 The Complete Residual History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.14%20The%20Complete%20Residual%20History.jpg)
 
 Figure 5.14: The Complete Residual History
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.15 Convergence History of Mass-Weighted Average Temperatu.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.15%20Convergence%20History%20of%20Mass-Weighted%20Average%20Temperatu.jpg)
 
 Figure 5.15: Convergence History of Mass-Weighted Average Temperature
 
@@ -6592,7 +6592,7 @@ Right-click the Results/Graphics/Contours/contour-temp tree item and select Disp
 
 Results → Graphics → Contours → contour-temp Display
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.16 Filled Contours of Temperature Using the Adapted Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.16%20Filled%20Contours%20of%20Temperature%20Using%20the%20Adapted%20Mesh.jpg)
 
 Figure 5.16: Filled Contours of Temperature Using the Adapted Mesh
 
@@ -6604,7 +6604,7 @@ a. Click Save/Plot to display the XY plot.
 
 <!-- page: 273 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.17 Outlet Temperature Profile for the Adapted Coupled Sol.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.17%20Outlet%20Temperature%20Profile%20for%20the%20Adapted%20Coupled%20Sol.jpg)
 
 Figure 5.17: Outlet Temperature Profile for the Adapted Coupled Solver Solution
 
@@ -6628,7 +6628,7 @@ Results → Plots → Data Sources...
 
 <!-- page: 274 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p274_302.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p274_302.jpg)
 
 b. Click the Load File... button to open the Select File dialog box.
 
@@ -6660,7 +6660,7 @@ Figure 5.18: Outlet Temperature Profiles for the Two Solutions (p. 243) shows th
 
 Specifically, further mesh adaption should be used in order to obtain a solution that is independent of the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图5.18 Outlet Temperature Profiles for the Two Solutions.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图5.18%20Outlet%20Temperature%20Profiles%20for%20the%20Two%20Solutions.jpg)
 
 Figure 5.18: Outlet Temperature Profiles for the Two Solutions
 
@@ -6728,7 +6728,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The manifold modeled here is shown in Figure 6.1: Exhaust System Geometry for Flow Modeling (p. 246). Air flows through the three inlets with a uniform velocity of 1 m/s, and then exits through the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.1 Exhaust System Geometry for Flow Modeling.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.1%20Exhaust%20System%20Geometry%20for%20Flow%20Modeling.jpg)
 
 Figure 6.1: Exhaust System Geometry for Flow Modeling
 
@@ -6786,7 +6786,7 @@ In this step, we will use Ansys Fluent's guided workflow to import a CAD geometr
 
 a. In the Workflow tab, select the Fault-tolerant Meshing workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p279_305.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p279_305.jpg)
 
 **b. Review the tasks of the workflow.**
 
@@ -6816,13 +6816,13 @@ This will load the CAD file's content into the CAD Model tree below.
 
 <!-- page: 281 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p281_306.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p281_306.jpg)
 
 **Note:**
 
 Items in the model trees that are checked indicate an object that is displayed in the graphics window. Using the check boxes is not the same as selecting a object in the tree to perform a particular operation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.2 Manifold CAD Geometry for Flow Modeling.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.2%20Manifold%20CAD%20Geometry%20for%20Flow%20Modeling.jpg)
 
 Figure 6.2: Manifold CAD Geometry for Flow Modeling
 
@@ -6834,7 +6834,7 @@ You can also select the parts you require in the graphics window.
 
 v. Holding down the left mouse button, drag the collection of parts and drop them onto the Meshing Model tree.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p282_308.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p282_308.jpg)
 
 The parts in the CAD Model tree will become grayed out and will appear in the Meshing Model tree. If you make a mistake, you can right-click the appropriate node in the Meshing Model tree, and select the Restore to Cad Model option from the context menu, and the parts will be restored to the CAD Model tree.
 
@@ -6899,7 +6899,7 @@ a. Create a cap for one of the inlets.
 
 <!-- page: 285 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p285_309.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p285_309.jpg)
 
 i. In the Name field, enter inlet_1 for the name of the capping surface to be applied to one of the manifold's inlets.
 
@@ -6915,7 +6915,7 @@ The graphics window indicates the selected item.
 
 <!-- page: 286 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p286_310.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p286_310.jpg)
 
 v. Click Create Cap(s) to complete this task and proceed to the next task in the workflow.
 
@@ -6923,7 +6923,7 @@ Once completed, this particular task will return you to a fresh task in order to
 
 b. Repeat the previous steps, creating a cap called inlet_2 for the inlet.2 zone, and another cap called inlet_3 for the inlet zone.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p286_311.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p286_311.jpg)
 
 Alternatively, you could also have selected all three inlet zones and created a single cap for all three inlets.
 
@@ -6931,7 +6931,7 @@ Alternatively, you could also have selected all three inlet zones and created a 
 
 c. Create a cap for the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p287_312.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p287_312.jpg)
 
 i. In the Name field, enter outlet_1 for the name of the capping surface to be applied to the manifold's outlet.
 
@@ -6947,7 +6947,7 @@ Now, all of the openings in the geometry are covered.
 
 <!-- page: 288 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p288_313.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p288_313.jpg)
 
 **5. Extract edge features.**
 
@@ -6959,7 +6959,7 @@ Create a feature extraction object based on intersection loops between the small
 
 <!-- page: 289 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p289_314.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p289_314.jpg)
 
 i. Keep the default Name as edge-group-1
 
@@ -6973,7 +6973,7 @@ This will localize the feature extraction to the intersection of the small pipe 
 
 <!-- page: 290 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p290_315.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p290_315.jpg)
 
 v. Click Extract Edge Features to complete this task and proceed to the next task in the workflow.
 
@@ -6987,7 +6987,7 @@ In this tutorial, we will identify the internal fluid region as well as the exte
 
 <!-- page: 291 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p291_316.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p291_316.jpg)
 
 i. For the Identify any fluid or void region(s)? prompt, keep the default setting of yes.
 
@@ -7009,7 +7009,7 @@ b. Identify the region outside the geometry.
 
 <!-- page: 292 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p292_317.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p292_317.jpg)
 
 i. Change the Region Type setting to void.
 
@@ -7031,7 +7031,7 @@ In the Define Leakage Threshold task, you can choose to define a threshold for w
 
 <!-- page: 293 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p293_318.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p293_318.jpg)
 
 a. Specify yes at the prompt to define a leakage threshold.
 
@@ -7057,7 +7057,7 @@ Rotate the display and examine the mesh. Note that there are no leakages present
 
 <!-- page: 294 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p294_319.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p294_319.jpg)
 
 i. Click Define Leakage Threshold to complete this task and proceed to the next task in the workflow.
 
@@ -7117,7 +7117,7 @@ Save Mesh
 
 +Advanced Options
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p296_320.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p296_320.jpg)
 
 Generate the Surface Mesh Revert and Edit Draw Mesh
 
@@ -7127,13 +7127,13 @@ Ansys Fluent will apply your settings (calculate size fields, closing leakages, 
 
 <!-- page: 297 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p297_321.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p297_321.jpg)
 
 11. Confirm and update the boundaries.
 
 Update Boundaries
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p297_322.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p297_322.jpg)
 
 List All Boundaries
 
@@ -7190,7 +7190,7 @@ Save Mesh
 
 Filter [Filter Text
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p299_323.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p299_323.jpg)
 
 | Name |  | Volume Fill | Max Cell Length |
 |---|---|---|---|
@@ -7208,17 +7208,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 300 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_324.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_324.jpg)
 
 14. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_325.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_325.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 15. Save the mesh file (exhaust_system.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_326.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_326.jpg)
 
 File → Write → Mesh...
 
@@ -7228,7 +7228,7 @@ Now that a high-quality mesh has been generated using Ansys Fluent in meshing mo
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_327.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_327.jpg)
 
 Switch to Solution
 
@@ -7238,17 +7238,17 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 In the Mesh group box of the Domain ribbon tab, set the units for length.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p300_328.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p300_328.jpg)
 
 Domain → Mesh → Units...
 
 <!-- page: 301 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p301_329.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p301_329.jpg)
 
 This opens the Set Units dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p301_330.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p301_330.jpg)
 
 1. Select length under Quantities.
 
@@ -7342,7 +7342,7 @@ Setup → Boundary Conditions → Inlet → inlet_1 Edit...
 
 <!-- page: 304 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p304_331.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p304_331.jpg)
 
 a. Enter 1 m/s for Velocity Magnitude.
 
@@ -7358,7 +7358,7 @@ Setup → Boundary Conditions → Outlet → outlet_1 Edit...
 
 <!-- page: 305 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p305_332.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p305_332.jpg)
 
 a. Retain the default setting of 0 for Gauge Pressure.
 
@@ -7378,11 +7378,11 @@ In the Solution ribbon tab, click Methods... (Solution group box).
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p306_333.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p306_333.jpg)
 
 Methods...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p306_334.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p306_334.jpg)
 
 Solution → Solution → Methods...
 
@@ -7390,7 +7390,7 @@ Solution → Solution → Methods...
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p307_335.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p307_335.jpg)
 
 Pressure-Velocity Coupling
 
@@ -7438,13 +7438,13 @@ a. Retain the default settings for Solution Methods.
 
 2. Monitor the mass flow rate at the inlets.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p307_336.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p307_336.jpg)
 
 Solution → Reports → Definitions → New → Flux Report → Mass Flow Rate...
 
 <!-- page: 308 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p308_337.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p308_337.jpg)
 
 a. Enter mass-in for the Name of the report definition.
 
@@ -7466,7 +7466,7 @@ Perform the same procedure as described above, naming the report mass-tot, and s
 
 Solution → Reports → Definitions → New → Expression...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p309_338.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p309_338.jpg)
 
 a. Enter mass-bal for the Name of the expression.
 
@@ -7482,13 +7482,13 @@ f. Click OK to save the expression definition.
 
 <!-- page: 310 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_339.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_339.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_340.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_340.jpg)
 
 5. Initialize the flow field using the Initialization group box of the Solution ribbon tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_341.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_341.jpg)
 
 **Solution → Initialization**
 
@@ -7512,13 +7512,13 @@ b. Click Initialize.
 
 6. Save the case file (exhaust_system.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_342.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_342.jpg)
 
 File → Write → Case...
 
 7. Start the calculation by requesting 100 iterations in the Solution ribbon tab (Run Calculation group box).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_343.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_343.jpg)
 
 **Solution → Run Calculation**
 
@@ -7528,17 +7528,17 @@ Input Summary...
 
 Check Case
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_344.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_344.jpg)
 
 Run Calculation...
 
 Time Scale Factor1
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_345.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_345.jpg)
 
 No. of Iterations 100
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p310_346.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p310_346.jpg)
 
 Calculate
 
@@ -7550,13 +7550,13 @@ As the solution progresses, the residuals history will be plotted in the Scaled 
 
 <!-- page: 311 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p311_347.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p311_347.jpg)
 
 c. Similarly, the monitors will be plotted in their respective tabs in the graphics window.
 
 <!-- page: 312 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.4 Mass Balance History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.4%20Mass%20Balance%20History.jpg)
 
 Figure 6.4: Mass Balance History
 
@@ -7574,7 +7574,7 @@ H Results → Graphics → Pathlines → New...
 
 <!-- page: 313 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p313_349.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p313_349.jpg)
 
 a. Keep the default of pathlines-1 for the Name.
 
@@ -7592,7 +7592,7 @@ The new pathlines-1 definition appears under the Results/Graphics/Pathlines tree
 
 <!-- page: 314 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.5 Pathlines Through the Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.5%20Pathlines%20Through%20the%20Manifold.jpg)
 
 Figure 6.5: Pathlines Through the Manifold
 
@@ -7600,7 +7600,7 @@ Figure 6.5: Pathlines Through the Manifold
 
 Results → Surface → Create → Iso-Surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p314_351.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p314_351.jpg)
 
 a. Select Mesh... and X-Coordinate from the Surface of Constant drop-down lists.
 
@@ -7622,7 +7622,7 @@ The new surf-x-coordinate definition appears under the Results/Surfaces tree bra
 
 H Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p315_352.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p315_352.jpg)
 
 a. Enter contour-velocity for the Name.
 
@@ -7638,7 +7638,7 @@ e. Disable Global Range under Options.
 
 f. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.6 Contours of Velocity Magnitude Through the Manifold.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.6%20Contours%20of%20Velocity%20Magnitude%20Through%20the%20Manifold.jpg)
 
 Figure 6.6: Contours of Velocity Magnitude Through the Manifold
 
@@ -7648,7 +7648,7 @@ Results → Scene New...
 
 <!-- page: 317 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p317_354.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p317_354.jpg)
 
 a. Keep the default scene-1 for the Name and Title.
 
@@ -7660,7 +7660,7 @@ i. Click New Object and select Mesh to open the Mesh Display dialog box.
 
 <!-- page: 318 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p318_355.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p318_355.jpg)
 
 ii. Select all of the surfaces under the Surfaces list, except the newly created surface.
 
@@ -7674,7 +7674,7 @@ e. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 319 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图6.7 Scene Containing the Mesh and Contours Throughout the M.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图6.7%20Scene%20Containing%20the%20Mesh%20and%20Contours%20Throughout%20the%20M.jpg)
 
 Figure 6.7: Scene Containing the Mesh and Contours Throughout the Manifold
 
@@ -7736,7 +7736,7 @@ Additional feature license is required to enable the use of this model. You need
 
 The problem considers the flow around a re-entry capsule at an angle of attack $\alpha = - 2 5 ^ { \circ }$ and a free stream Mach number of 17.0. The geometry of the capsule is shown in Figure 7.1: Problem Specification (p. 290), which also shows the lift and drag directions for the given case. The flow around the capsule can be assumed to be symmetric for this tutorial.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图7.1 Problem Specification.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图7.1%20Problem%20Specification.jpg)
 
 Figure 7.1: Problem Specification
 
@@ -7810,7 +7810,7 @@ b. Review the tasks of the workflow.
 
 <!-- page: 324 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p324_358.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p324_358.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. For more information, see Understanding Task States in the Fluent User's Guide). All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow. For more information, see Customizing Workflows in the Fluent User's Guide.
 
@@ -7824,7 +7824,7 @@ c. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 325 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p325_359.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p325_359.jpg)
 
 **Note:**
 
@@ -7836,7 +7836,7 @@ This will update the task, display the geometry in the graphics window and allow
 
 <!-- page: 326 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图7.2 The Imported CAD Geometry for the Capsule.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图7.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Capsule.jpg)
 
 Figure 7.2: The Imported CAD Geometry for the Capsule
 
@@ -7856,7 +7856,7 @@ a. In the Add Local Sizing task, add local sizing controls to the faceted geomet
 
 <!-- page: 327 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p327_361.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p327_361.jpg)
 
 In this tutorial, we will add local sizing around the surfaces of the capsule, since they are areas where we require a more refined mesh.
 
@@ -7880,7 +7880,7 @@ In the Add Local Sizing task, you can add more local sizing controls to the face
 
 <!-- page: 328 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p328_362.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p328_362.jpg)
 
 i. Select Body Of Influence for the Size Control Type.
 
@@ -7900,7 +7900,7 @@ The Add Local Sizing task can still be used to add more local sizing controls to
 
 <!-- page: 329 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p329_363.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p329_363.jpg)
 
 i. Retain the default boi_2 for the Name of the size control.
 
@@ -7920,7 +7920,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 330 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p330_364.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p330_364.jpg)
 
 b. Specify 0.1 for the Minimum Size.
 
@@ -7940,7 +7940,7 @@ When you select the Describe Geometry task, you are prompted with questions rela
 
 <!-- page: 331 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p331_365.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p331_365.jpg)
 
 a. Select The geometry consists of only fluid regions with no voids option under Geometry Type, since this model contains only the fluid region.
 
@@ -7952,7 +7952,7 @@ c. Click Describe Geometry to complete this task and proceed to the next task in
 
 <!-- page: 332 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p332_366.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p332_366.jpg)
 
 a. Select the Update Boundaries task, where you can inspect the mesh boundaries and confirm and change any designated boundaries accordingly. Ansys Fluent attempts to determine the correct arrangement of boundaries automatically.
 
@@ -7968,7 +7968,7 @@ e. All the proposed boundaries are correct, click Update Boundaries and proceed 
 
 <!-- page: 333 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p333_367.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p333_367.jpg)
 
 a. Select the Update Regions task, where you can review and change the tabulated names and types of the various regions that have been generated from your imported geometry and change them as needed.
 
@@ -7980,7 +7980,7 @@ b. The proposed region type is correct, so click Update Regions to update your s
 
 <!-- page: 334 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p334_368.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p334_368.jpg)
 
 a. Select the Add Boundary Layers task, where you can set properties of the boundary layer mesh.
 
@@ -8006,7 +8006,7 @@ With the local sizing set as described above, including bodies of influence, the
 
 <!-- page: 335 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p335_369.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p335_369.jpg)
 
 **Generate the Volume Mesh**
 
@@ -8048,17 +8048,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 336 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_370.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_370.jpg)
 
 10. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_371.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_371.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 11. Save the mesh file (CapsuleFlow.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_372.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_372.jpg)
 
 File → Write → Mesh...
 
@@ -8068,7 +8068,7 @@ Now that a mesh has been generated using Ansys Fluent in meshing mode, you can n
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_373.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_373.jpg)
 
 Switch to Solution
 
@@ -8078,13 +8078,13 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 1. To examine the cells of the mesh around the capsule display the mesh with edges and faces enabled and the far-field boundary disabled.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p336_374.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p336_374.jpg)
 
 Domain → Mesh → Display...
 
 <!-- page: 337 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p337_375.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p337_375.jpg)
 
 a. Enable Edges in the Options group box.
 
@@ -8098,7 +8098,7 @@ e. Zoom in on the region around the capsule, as shown.
 
 <!-- page: 338 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图7.3 View of the Mesh Around the Capsule.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图7.3%20View%20of%20the%20Mesh%20Around%20the%20Capsule.jpg)
 
 Figure 7.3: View of the Mesh Around the Capsule
 
@@ -8112,7 +8112,7 @@ Setup → General
 
 <!-- page: 339 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p339_377.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p339_377.jpg)
 
 a. Select Density-Based from the Type group box.
 
@@ -8124,7 +8124,7 @@ a. Select Density-Based from the Type group box.
 
 Energy Modes
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p339_378.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p339_378.jpg)
 
 ✓Two-Temperature Model
 
@@ -8142,7 +8142,7 @@ Setup → Models → Viscous Model → SST k-omega
 
 <!-- page: 341 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p341_379.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p341_379.jpg)
 
 a. Ensure that Compressibilty Effects is selected in the Options group box.
 
@@ -8158,7 +8158,7 @@ The default Fluid Material is air, which is the working fluid in this problem. F
 
 Setup → Materials → Fluid → air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p342_380.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p342_380.jpg)
 
 Retain the default properties for air that are set automatically in conjunction with the selection of the Two-temperature Model:
 
@@ -8182,7 +8182,7 @@ f. Close the Create/Edit Materials dialog box.
 
 Setup → Boundary Conditions → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p343_381.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p343_381.jpg)
 
 The Operating Conditions dialog box can also be accessed from the Cell Zone Conditions task page.
 
@@ -8202,7 +8202,7 @@ Setup → Boundary Conditions → Inlet → inflow Edit...
 
 <!-- page: 344 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p344_382.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p344_382.jpg)
 
 a. Enter 25 Pa for Gauge Pressure.
 
@@ -8220,7 +8220,7 @@ f. Click the Thermal tab and enter 250 K for Temperature.
 
 <!-- page: 345 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p345_383.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p345_383.jpg)
 
 g. Click Apply and close the Pressure Far-Field dialog box.
 
@@ -8230,7 +8230,7 @@ Setup → Boundary Conditions → outlet → outflow Edit...
 
 <!-- page: 346 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p346_384.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p346_384.jpg)
 
 a. Enter 25 Pa for Gauge Pressure.
 
@@ -8246,7 +8246,7 @@ f. Click the Thermal tab and enter 250 K for Temperature.
 
 <!-- page: 347 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p347_385.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p347_385.jpg)
 
 g. Click Apply and close the Pressure Outlet dialog box.
 
@@ -8258,9 +8258,9 @@ a. Click the Thermal tab and enter 1500 K for Temperature.
 
 <!-- page: 348 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p348_386.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p348_386.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p348_387.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p348_387.jpg)
 
 b. Click Apply and close the Wall dialog box.
 
@@ -8342,7 +8342,7 @@ h. Select Convergence Acceleration For Stretched Meshes.
 
 H0H Solution → Solution → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p350_388.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p350_388.jpg)
 
 Default
 
@@ -8352,7 +8352,7 @@ a. Click Limits... to open the Solution Limits dialog box.
 
 <!-- page: 351 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p351_389.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p351_389.jpg)
 
 b. Enter 20000 for the Maximum Static Temperature.
 
@@ -8364,7 +8364,7 @@ Solution → Reports → Definitions → New → Force Report → Drag...
 
 <!-- page: 352 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p352_390.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p352_390.jpg)
 
 a. Enter drag-force for Name.
 
@@ -8384,7 +8384,7 @@ f. Click OK to close the Drag Report Definition dialog box.
 
 Solution → Reports → Definitions → New → Force Report → Lift...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p353_391.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p353_391.jpg)
 
 a. Enter lift-force for Name.
 
@@ -8406,7 +8406,7 @@ Solution → Reports → Definitions → New → Flux Report → Total Heat Tran
 
 <!-- page: 355 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p355_392.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p355_392.jpg)
 
 a. Enter heat-flux for Name.
 
@@ -8422,7 +8422,7 @@ d. Click OK to close the Flux Report Definition dialog box.
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p356_393.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p356_393.jpg)
 
 a. Select Show Advanced Options to open the panel.
 
@@ -8468,7 +8468,7 @@ X Velocity [m/s]
 
 4883.506
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p357_394.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p357_394.jpg)
 
 Y Velocity [m/s]
 
@@ -8522,7 +8522,7 @@ Whenever FMG initialization is performed, it is important to inspect the FMG ini
 
 Solution → Run Calculation → Run Calculation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p359_395.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p359_395.jpg)
 
 a. Enter 500 for Number of Iterations.
 
@@ -8538,7 +8538,7 @@ HH File → Write → Case & Data...
 
 a. H View → Display → Views..
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p359_396.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p359_396.jpg)
 
 i. Click Read and select the view file CapsuleFlow.vw.
 
@@ -8546,13 +8546,13 @@ ii. Select CapsuleFlow.vw from the Views selection list.
 
 <!-- page: 360 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_397.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_397.jpg)
 
 iii. Click Apply and close the Views dialog box.
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p360_398.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p360_398.jpg)
 
 a. Enter contour-mach-sym for Contour Name.
 
@@ -8590,7 +8590,7 @@ e. Click Save/Display.
 
 f. Change the light orientation to better visulaize the capsule surface. View → Graphics → Lights...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p361_399.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p361_399.jpg)
 
 g. Enter -1 for X in the Direction. group box
 
@@ -8600,13 +8600,13 @@ i. Close the Contours dialog box.
 
 <!-- page: 362 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_400.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_400.jpg)
 
 3. Plot the total surface heat flux distribution on the capsule surface.centerline.
 
 Results → Surface → Create → Iso-surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p362_401.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p362_401.jpg)
 
 a. Enter capsule-centerline for New Surface Name.
 
@@ -8624,7 +8624,7 @@ f. Click Create and close the Iso-Surface dialog box.
 
 g. Plot the heat flux along the capsule centerline. Results → Plots → XY Plot → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p363_402.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p363_402.jpg)
 
 i. Enter heat-flux-capsule-centerline for Contour Name.
 
@@ -8644,7 +8644,7 @@ vi. Close the Solution XY Plot dialog box.
 
 <!-- page: 364 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p364_403.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p364_403.jpg)
 
 4. Plot the ratio of the Translational-Rotation Temperature to Vibrational-Electronic Temperature on the symmetry plane. This gives an indication of regions of thermal non-equilibrium in the flow, which can are accounted for with the two-temperature model.
 
@@ -8668,13 +8668,13 @@ ii. Click Apply and close the Views dialog box.
 
 <!-- page: 365 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p365_404.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p365_404.jpg)
 
 5. Another way to examine the thermal non-equilibrium is to define a line through the shock to the surface of the capsule, along which to plot the two temperatures. We will define the line to be approximately along a line representing the stagnation line, parallel to the trajectory of the capsule.
 
 Results → Surface → Create → Line/Rake...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p365_405.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p365_405.jpg)
 
 a. Enter stagnation-line for New Surface Name.
 
@@ -8697,7 +8697,7 @@ c. Click Create and close the Line/Rake Surface dialog box.
 
 Results → Plots → XY Plot → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p366_406.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p366_406.jpg)
 
 a. Enter ttr-stag-line for XY Plot Name.
 
@@ -8723,7 +8723,7 @@ g. Close the Solution XY Plot dialog box.
 
 a. Open the Plot Data Sources dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p367_407.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p367_407.jpg)
 
 Results → Plots → Data Sources...
 
@@ -8751,7 +8751,7 @@ h. Click Axes... and set the Precision to 2 and close the Axes - Plot Data Sourc
 
 i. Click Plot and close the Plot Data Sources dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p368_408.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p368_408.jpg)
 
 8. Save the case file (CapsuleFlow.cas.h5).
 
@@ -8771,7 +8771,7 @@ species model, see Modeling Non-Equilibrium Gas Dissociation Using Finite Rate C
 
 Physics → Models → Species...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p369_409.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p369_409.jpg)
 
 a. Select Species Transport in the Model list.
 
@@ -8789,7 +8789,7 @@ Setup → Materials → Mixture → air-5species-park93 Edit...
 
 <!-- page: 370 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p370_410.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p370_410.jpg)
 
 i. Retain the default properties for air-5species-park93 that are set automatically in conjunction with the selection of the Two-temperature Model.
 
@@ -8803,7 +8803,7 @@ Setup → Boundary Conditions → Inlet → inflow Edit...
 
 <!-- page: 371 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p371_411.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p371_411.jpg)
 
 i. Click the Species tab and enter 0.233 for o2.
 
@@ -8815,7 +8815,7 @@ Setup → Boundary Conditions → outlet → outflow Edit...
 
 <!-- page: 372 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p372_412.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p372_412.jpg)
 
 i. Click the Species tab and enter 0.233 for o2.
 
@@ -8823,7 +8823,7 @@ ii. Click Apply and close the Pressure Outlet dialog box.
 
 4. Initialize the solution.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p372_413.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p372_413.jpg)
 
 <!-- page: 373 -->
 
@@ -8853,7 +8853,7 @@ Gauge Pressure [Pa]
 
 X Velocity [m/s]
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p373_414.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p373_414.jpg)
 
 4883.506
 
@@ -8905,7 +8905,7 @@ b. Click Calculate.
 
 <!-- page: 375 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p375_415.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p375_415.jpg)
 
 a. Enter contour-n for Contour Name.
 
@@ -8929,7 +8929,7 @@ Results → Plots → XY Plot → New...
 
 <!-- page: 376 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p376_416.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p376_416.jpg)
 
 a. Enter ttr-stag-line-reacting for XY Plot Name.
 
@@ -8941,7 +8941,7 @@ d. Click Save/Plot.
 
 <!-- page: 377 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p377_417.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p377_417.jpg)
 
 e. Click the Write... button to open the Select File dialog box.
 
@@ -8959,7 +8959,7 @@ Results → Plots → Data Sources...
 
 <!-- page: 378 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p378_418.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p378_418.jpg)
 
 b. Click the Load File... button to open the Select File dialog box.
 
@@ -8983,13 +8983,13 @@ You can see that the reacting condition predicts a shorter shock standoff distan
 
 <!-- page: 379 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p379_419.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p379_419.jpg)
 
 9. Plot the total surface heat flux distribution on the capsule surface.centerline.
 
 Results → Plots → XY Plot → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p379_420.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p379_420.jpg)
 
 <!-- page: 380 -->
 
@@ -9011,7 +9011,7 @@ Be sure to double check the location where the files are being saved to ensure t
 
 g. Close the Solution XY Plot dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p380_421.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p380_421.jpg)
 
 10. 10. Compare the total surface heat flux on the capsule centerline between the non-reacting and reacting conditions. The comparison shows the effects of chemical reactions on the surface heat flux.
 
@@ -9021,7 +9021,7 @@ Results → Plots → Data Sources...
 
 <!-- page: 381 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p381_422.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p381_422.jpg)
 
 b. Click the Load File... button to open the Select File dialog box.
 
@@ -9045,7 +9045,7 @@ You can see that the reacting condition predicts a lower surface heat flux than 
 
 <!-- page: 382 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p382_423.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p382_423.jpg)
 
 ### 7.5. Summary
 
@@ -9093,7 +9093,7 @@ The geometry to be considered in this tutorial is shown in Figure 8.1: Problem S
 
 **Figure 8.1: Problem Specification**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p384_424.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p384_424.jpg)
 
 ### 8.4. Setup and Solution
 
@@ -9149,11 +9149,11 @@ The geometry file nozzle.scdoc can be found in the folder.
 
 a. In the Workflow tab, select the Watertight Geometry workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p385_425.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_425.jpg)
 
 b. Review the tasks of the workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p385_426.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p385_426.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. For more information, see Understanding Task States in the Fluent User's Guide). All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow. For more information, see Customizing Workflows in the Fluent User's Guide.
 
@@ -9167,7 +9167,7 @@ c. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 386 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p386_427.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p386_427.jpg)
 
 **Note:**
 
@@ -9179,7 +9179,7 @@ This will update the task, display the geometry in the graphics window and allow
 
 <!-- page: 387 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图8.2 The Imported CAD Geometry for the Nozzle.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图8.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Nozzle.jpg)
 
 Figure 8.2: The Imported CAD Geometry for the Nozzle
 
@@ -9257,7 +9257,7 @@ When you select the Describe Geometry task, you are prompted with questions rela
 
 <!-- page: 389 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p389_429.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p389_429.jpg)
 
 a. Select The geometry consists of only fluid regions with no voids option under Geometry Type, since this model contains only the fluid region.
 
@@ -9269,7 +9269,7 @@ c. Click Describe Geometry to complete this task and proceed to the next task in
 
 <!-- page: 390 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p390_430.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p390_430.jpg)
 
 a. Select the Update Boundaries task, where you can inspect the mesh boundaries and confirm and change any designated boundaries accordingly. Ansys Fluent attempts to determine the correct arrangement of boundaries automatically.
 
@@ -9281,7 +9281,7 @@ c. Click Update Boundaries and proceed to the next task.
 
 <!-- page: 391 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p391_431.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p391_431.jpg)
 
 a. Select the Update Regions task, where you can review and change the tabulated names and types of the various regions that have been generated from your imported geometry and change them as needed.
 
@@ -9291,7 +9291,7 @@ b. The proposed region type is correct, so click Update Regions to update your s
 
 <!-- page: 392 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p392_432.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p392_432.jpg)
 
 a. Select the Add Boundary Layers task, where you can set properties of the boundary layer mesh.
 
@@ -9353,7 +9353,7 @@ yes
 
 Check Self Proximity
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p393_433.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p393_433.jpg)
 
 Write Prism Control File
 
@@ -9387,17 +9387,17 @@ h. Specify yes for Avoid 1/8 octree transtion?.
 
 Ansys Fluent will apply your settings and proceed to generate a volume mesh for the geometry.. The mesh is displayed in the graphics window and a clipping plane is automatically inserted with a layer of cells drawn so that you can quickly see the details of the volume mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p394_434.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p394_434.jpg)
 
 10. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p394_435.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p394_435.jpg)
 
 *4 1000 Mesh → Check → Perform Mesh Check
 
 11. Save the mesh file (nozzle.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p394_436.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p394_436.jpg)
 
 File → Write → Mesh...
 
@@ -9407,7 +9407,7 @@ Now that a mesh has been generated using Ansys Fluent in meshing mode, you can n
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p394_437.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p394_437.jpg)
 
 Switch to Solution
 
@@ -9423,7 +9423,7 @@ The pressure for this problem is specified in atm, which is not the default unit
 
 0041001 Domain → Mesh → Units...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p395_438.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p395_438.jpg)
 
 a. Select pressure in the Quantities selection list.
 
@@ -9441,7 +9441,7 @@ Setup → General → Density-Based
 
 <!-- page: 396 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p396_439.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p396_439.jpg)
 
 Gravity
 
@@ -9459,13 +9459,13 @@ You will solve for the steady flow through the nozzle initially. In later steps,
 
 1. Enable the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p396_440.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p396_440.jpg)
 
 Physics → Models → Energy
 
 <!-- page: 397 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p397_441.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p397_441.jpg)
 
 **Models**
 
@@ -9475,11 +9475,11 @@ V Energy
 
 Heat Exchanger...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p397_442.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p397_442.jpg)
 
 Multiphase...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p397_443.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p397_443.jpg)
 
 Viscous...
 
@@ -9499,7 +9499,7 @@ H Physics → Models → Viscous...
 
 <!-- page: 398 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p398_444.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p398_444.jpg)
 
 **User-Defined Functions**
 
@@ -9537,7 +9537,7 @@ none
 
 Setup → Materials → Fluid → air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p399_445.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p399_445.jpg)
 
 a. Select ideal-gas from the Density drop-down list in the Properties group box, so that the ideal gas law is used to calculate density.
 
@@ -9559,7 +9559,7 @@ d. Close the Create/Edit Materials dialog box.
 
 Physics → Solver → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p400_446.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p400_446.jpg)
 
 a. Enter 0 atm for Operating Pressure.
 
@@ -9575,7 +9575,7 @@ Setup → Boundary Conditions → Inlet → inlet (pressure-inlet) Edit...
 
 <!-- page: 401 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p401_447.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p401_447.jpg)
 
 a. Enter 0.9 atm for Gauge Total Pressure.
 
@@ -9597,7 +9597,7 @@ Setup → Boundary Conditions → Outlet → outlet (pressure-outlet) Edit...
 
 <!-- page: 402 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p402_448.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p402_448.jpg)
 
 a. Enter 0.7369 atm for Gauge Pressure.
 
@@ -9657,7 +9657,7 @@ a. Retain the default selection of Least Squares Cell Based from the Gradient dr
 
 Solution → Controls → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p404_449.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p404_449.jpg)
 
 **a. Enter 25 for the Courant Number.**
 
@@ -9671,7 +9671,7 @@ b. Retain the default values for the Under-Relaxation Factors.
 
 3. Enable the plotting of residuals.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p405_450.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p405_450.jpg)
 
 HH0001 Solution → Reports → Residuals...
 
@@ -9685,7 +9685,7 @@ Solution → Reports → Definitions → New → Surface Report → Mass Flow Ra
 
 <!-- page: 406 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p406_451.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p406_451.jpg)
 
 a. Enter outlet-mdot for Name.
 
@@ -9703,17 +9703,17 @@ outlet-mdot-rplot and outlet-mdot-rfile are automatically generated by Fluent an
 
 <!-- page: 407 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_452.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_452.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_453.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_453.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_454.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_454.jpg)
 
 e. Modify the output file name.
 
 Solution → Monitors → Report Files → outlet-mdot-rfile Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_455.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_455.jpg)
 
 i. Enter steady-mdot-rfile.out for File Name.
 
@@ -9721,13 +9721,13 @@ ii. Click OK to close the Edit Report File dialog box.
 
 5. Save the case file (nozzle_ss.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_456.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_456.jpg)
 
 File → Write → Case...
 
 6. Initialize the solution.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_457.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_457.jpg)
 
 **Solution → Initialization**
 
@@ -9741,13 +9741,13 @@ Standard
 
 More Settings...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_458.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_458.jpg)
 
 Reset Statistics
 
 Reset DPM
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p407_459.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p407_459.jpg)
 
 a. Keep the Method at the default of Hybrid.
 
@@ -9759,7 +9759,7 @@ b. Click Initialize.
 
 You will enable automatic adaption so that the solver periodically refines the mesh in the vicinity of the shocks as the iterations progress. The shocks are identified by their large pressure gradients.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p408_460.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p408_460.jpg)
 
 Domain → Adapt → Automatic...
 
@@ -9767,7 +9767,7 @@ a. Select Aerodynamics... / Shock Indicator / Density-based from the Predefined 
 
 b. Complete the setup in the Automatic Mesh Adaption dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p408_461.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p408_461.jpg)
 
 i. Enter 20 for Frequency (iteration) of mesh adaption.
 
@@ -9779,11 +9779,11 @@ Solution → Run Calculation → Run Calculation...
 
 <!-- page: 409 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p409_462.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p409_462.jpg)
 
 Run Calculation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p409_463.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p409_463.jpg)
 
 Check Case...
 
@@ -9823,13 +9823,13 @@ b. Click Calculate to start the steady flow simulation.
 
 <!-- page: 410 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图8.3 Mass Flow Rate History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图8.3%20Mass%20Flow%20Rate%20History.jpg)
 
 Figure 8.3: Mass Flow Rate History
 
 9. Save the case and data files (nozzle_ss.cas.h5 and nozzle_ss.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p410_465.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p410_465.jpg)
 
 **Note:**
 
@@ -9843,13 +9843,13 @@ When you write the case and data files at the same time, it does not matter whet
 
 Although the mass flow rate history indicates that the solution is converged, you should also check the mass flux throughout the domain to ensure that mass is being conserved.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p410_466.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p410_466.jpg)
 
 Results → Reports → Fluxes...
 
 <!-- page: 411 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p411_467.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p411_467.jpg)
 
 a. Retain the default selection of Mass Flow Rate.
 
@@ -9869,7 +9869,7 @@ Results → Graphics → Mesh → New...
 
 <!-- page: 412 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p412_468.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p412_468.jpg)
 
 a. Enter mesh-adapted for Mesh Name.
 
@@ -9883,7 +9883,7 @@ The mesh after adaption is displayed in the graphics window (Figure 8.4: 2D Nozz
 
 <!-- page: 413 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图8.4 2D Nozzle Mesh after Adaption.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图8.4%202D%20Nozzle%20Mesh%20after%20Adaption.jpg)
 
 Figure 8.4: 2D Nozzle Mesh after Adaption
 
@@ -9893,13 +9893,13 @@ Notice that the cells in the regions of high pressure gradients have been refine
 
 13. Display the steady flow contours of static pressure.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p413_470.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p413_470.jpg)
 
 4 10 Results → Graphics → Contours → New...
 
 <!-- page: 414 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p414_471.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p414_471.jpg)
 
 a. Enter contour-pressure for Contour Name.
 
@@ -9911,19 +9911,19 @@ d. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 415 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p415_472.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p415_472.jpg)
 
 The steady flow prediction shows the expected pressure distribution, with low pressure near the nozzle throat.
 
 14. Display the steady-flow contours of mach number.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p415_473.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p415_473.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 416 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p416_474.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p416_474.jpg)
 
 a. Enter contour-mach for Contour Name.
 
@@ -9935,7 +9935,7 @@ d. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 417 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p417_475.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p417_475.jpg)
 
 #### 8.4.10. Enabling Time Dependence and Setting Transient Conditions
 
@@ -9965,7 +9965,7 @@ Setup → Boundary Conditions → Outlet → outlet Edit... $\bigcup ^ { \frac {
 
 <!-- page: 418 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p418_476.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p418_476.jpg)
 
 a. Select Expressions from Gauge Pressure drop-down list.
 
@@ -9977,7 +9977,7 @@ b. Click Apply and close the Pressure Outlet dialog box.
 
 4. Update the gradient adaption parameters for the transient case.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p418_477.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p418_477.jpg)
 
 Domain → Adapt → Automatic...
 
@@ -9995,7 +9995,7 @@ c. Click OK to close the Automatic Mesh Adaption dialog box.
 
 Solution → Monitors → Report Files → outlet-mdot-rfile Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p419_478.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p419_478.jpg)
 
 a. Enter trans-mdot-out-rfile.out for File Name.
 
@@ -10009,7 +10009,7 @@ Solution → Monitors → Report Plots → outlet-mdot-rplot Edit... $\bigcup ^ 
 
 <!-- page: 420 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p420_479.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p420_479.jpg)
 
 a. For Get Data Every, retain the value of 1 and select time-step from the drop-down list.
 
@@ -10029,7 +10029,7 @@ Solution → Run Calculation → Run Calculation...
 
 <!-- page: 421 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p421_480.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p421_480.jpg)
 
 Run Calculation
 
@@ -10097,9 +10097,9 @@ By requesting 100 time steps, you are asking Ansys Fluent to compute one pressur
 
 <!-- page: 422 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p422_481.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p422_481.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图8.5 Mass Flow Rate History ·Transient Flow.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图8.5%20Mass%20Flow%20Rate%20History%20·Transient%20Flow.jpg)
 
 Figure 8.5: Mass Flow Rate History (Transient Flow)
 
@@ -10165,7 +10165,7 @@ This tutorial is written with the assumption that you have completed one or more
 
 The problem being analyzed involves a static mixer with two inlets and an outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.1%20Problem%20Schematic.jpg)
 
 Figure 9.1: Problem Schematic
 
@@ -10240,7 +10240,7 @@ As Fluent reads the case/data files, it will report the progress in the console.
 
 You can use the right mouse button to check which zone number corresponds to each boundary. If you click the right mouse button on one of the boundaries in the graphics window, its zone number, name, and type will be printed in the Ansys Fluent console. This feature is especially useful when you have several zones of the same type and you want to distinguish between them quickly.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.2 Mesh Display of the Static Mixer.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.2%20Mesh%20Display%20of%20the%20Static%20Mixer.jpg)
 
 Figure 9.2: Mesh Display of the Static Mixer
 
@@ -10264,7 +10264,7 @@ of the project file. For this tutorial, keep the default name as Static_Mixer.fl
 
 Once you create a project file, you can revisit it at any time by opening the project file using the File menu.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.4 The Case View and Parametric Study View for the Initial.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.4%20The%20Case%20View%20and%20Parametric%20Study%20View%20for%20the%20Initial.jpg)
 
 Figure 9.4: The Case View and Parametric Study View for the Initial Static Mixer Case
 
@@ -10355,7 +10355,7 @@ For this tutorial, you are not making any changes to the settings and organizati
 
 1. Review the settings for the individual design point simulation reports that Fluent will create.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p429_486.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p429_486.jpg)
 
 Parametric → Simulation Report → Design Point Report Settings
 
@@ -10363,7 +10363,7 @@ This opens the Simulation Report Outline task page. When the Current Report is s
 
 <!-- page: 430 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.7 The Simulation Report Outline Task Page for Design Poin.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.7%20The%20Simulation%20Report%20Outline%20Task%20Page%20for%20Design%20Poin.jpg)
 
 Figure 9.7: The Simulation Report Outline Task Page for Design Point Settings
 
@@ -10373,13 +10373,13 @@ For the purposes of this tutorial, you can keep the default settings.
 
 When the Current Report is set to Parametric Report, you can choose to include or exclude various portions of a typical simulation report using the Report Sections tree.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p430_488.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p430_488.jpg)
 
 HH Parametric → Simulation Report → Parametric Report
 
 <!-- page: 431 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.8 The Simulation Report Outline Task Page for Parameter R.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.8%20The%20Simulation%20Report%20Outline%20Task%20Page%20for%20Parameter%20R.jpg)
 
 Figure 9.8: The Simulation Report Outline Task Page for Parameter Report Settings
 
@@ -10428,13 +10428,13 @@ b. View a plot of any existing solution monitors by right-clicking on the design
 
 <!-- page: 433 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.12 The Monitors Window for DP1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.12%20The%20Monitors%20Window%20for%20DP1.jpg)
 
 Figure 9.12: The Monitors Window for DP1
 
 c. View a plot of default residuals of a design point solution by right-clicking on the design point in the table and selecting Show > Residuals from the context menu. The residual plot will appear below the design point table.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.13 The Residuals Window for DP1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.13%20The%20Residuals%20Window%20for%20DP1.jpg)
 
 Figure 9.13: The Residuals Window for DP1
 
@@ -10452,7 +10452,7 @@ Once generated, the report will be displayed in the Fluent interface, tabbed alo
 
 <!-- page: 434 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.14 Simulation Report for a Design Point ·DP1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.14%20Simulation%20Report%20for%20a%20Design%20Point%20·DP1.jpg)
 
 Figure 9.14: Simulation Report for a Design Point (DP1)
 
@@ -10470,7 +10470,7 @@ Once generated, the report will be displayed in the Fluent interface, tabbed alo
 
 <!-- page: 435 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.15 Parametric Report.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.15%20Parametric%20Report.jpg)
 
 Figure 9.15: Parametric Report
 
@@ -10492,37 +10492,37 @@ b. In the Parametric Report, go to the Contours section and review the Contours 
 
 <!-- page: 436 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p436_494.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p436_494.jpg)
 
 c. Use the slider to see the contour plot for the different design points in your study.
 
 <!-- page: 437 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.17 Contours Section of the Parametric Report ·All Design.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.17%20Contours%20Section%20of%20the%20Parametric%20Report%20·All%20Design.jpg)
 
 Figure 9.17: Contours Section of the Parametric Report (All Design Points)
 
 Contour = contour-temp-inlet-plane, Design Point = 1
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p437_496.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p437_496.jpg)
 
 Contour = contour-temp-inlet-plane, Design Point = 2
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p437_497.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p437_497.jpg)
 
 Contour = contour-temp-inlet-plane, Design Point = 3
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p437_498.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p437_498.jpg)
 
 Contour = contour-temp-inlet-plane, Design Point = 4
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p437_499.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p437_499.jpg)
 
 d. Click the Contours Comparison tab to view two plots side-by-side to compare them between two different design point values.
 
 <!-- page: 438 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.18 Contours Section of the Parametric Report ·Contour Com.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.18%20Contours%20Section%20of%20the%20Parametric%20Report%20·Contour%20Com.jpg)
 
 Figure 9.18: Contours Section of the Parametric Report (Contour Comparison of Temperatures on the Inlet Plane)
 
@@ -10530,19 +10530,19 @@ Since there are multiple contour plots availble in the original analysis, they a
 
 <!-- page: 439 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.19 Contours Section of the Parametric Report ·Contour Com.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.19%20Contours%20Section%20of%20the%20Parametric%20Report%20·Contour%20Com.jpg)
 
 Figure 9.19: Contours Section of the Parametric Report (Contour Comparison of Temperature at the Outlet)
 
 <!-- page: 440 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.20 Contours Section of the Parametric Report ·Contour Com.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.20%20Contours%20Section%20of%20the%20Parametric%20Report%20·Contour%20Com.jpg)
 
 Figure 9.20: Contours Section of the Parametric Report (Contour Comparison of Wall Temperature)
 
 <!-- page: 441 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.21 Contours Section of the Parametric Report ·Contour Com.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.21%20Contours%20Section%20of%20the%20Parametric%20Report%20·Contour%20Com.jpg)
 
 Figure 9.21: Contours Section of the Parametric Report (Contour Comparison of Velocity)
 
@@ -10566,11 +10566,11 @@ e. Close the dialog box.
 
 <!-- page: 442 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.22 Elements of Comparison Plots.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.22%20Elements%20of%20Comparison%20Plots.jpg)
 
 Figure 9.22: Elements of Comparison Plots
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图9.23 Plot of Exit Temperature vs Inlet Velocity Value.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图9.23%20Plot%20of%20Exit%20Temperature%20vs%20Inlet%20Velocity%20Value.jpg)
 
 Figure 9.23: Plot of Exit Temperature vs Inlet Velocity Value
 
@@ -10642,7 +10642,7 @@ This tutorial is written with the assumption that you have completed one or more
 
 The problem being analyzed involves a two dimensional heat exchanger geometry with an inlet and an outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.1%20Problem%20Schematic.jpg)
 
 Figure 10.1: Problem Schematic
 
@@ -10745,7 +10745,7 @@ You can use the right mouse button to check which zone number corresponds to eac
 
 <!-- page: 449 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.2 Mesh Display of the 2D Heat Exchanger Geometry.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.2%20Mesh%20Display%20of%20the%202D%20Heat%20Exchanger%20Geometry.jpg)
 
 Figure 10.2: Mesh Display of the 2D Heat Exchanger Geometry
 
@@ -10761,7 +10761,7 @@ a. Create a fixed wall constraint condition to be applied to the inlet, outlet a
 
 <!-- page: 450 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.3 Setting Fixed Wall Constraint Conditions.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.3%20Setting%20Fixed%20Wall%20Constraint%20Conditions.jpg)
 
 Figure 10.3: Setting Fixed Wall Constraint Conditions
 
@@ -10777,7 +10777,7 @@ b. Create a translating wall condition to be applied to one of the circular wall
 
 <!-- page: 451 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.4 Setting Translating Wall Conditions ·wall-1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.4%20Setting%20Translating%20Wall%20Conditions%20·wall-1.jpg)
 
 Figure 10.4: Setting Translating Wall Conditions (wall-1)
 
@@ -10799,7 +10799,7 @@ c. Create a second translating wall condition to be applied to the other circula
 
 <!-- page: 452 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.5 Setting Translating Wall Conditions ·wall-2.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.5%20Setting%20Translating%20Wall%20Conditions%20·wall-2.jpg)
 
 Figure 10.5: Setting Translating Wall Conditions (wall-2)
 
@@ -10821,7 +10821,7 @@ vii. Click Apply.
 
 <!-- page: 453 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.6 The Region Tab of the Parameterize and Explore Dialog.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.6%20The%20Region%20Tab%20of%20the%20Parameterize%20and%20Explore%20Dialog.jpg)
 
 Figure 10.6: The Region Tab of the Parameterize and Explore Dialog Box
 
@@ -10841,7 +10841,7 @@ In the Parameterize and Explore dialog box, in the Region tab, under Region Exte
 
 <!-- page: 454 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.7 The Design Change Tab of the Parameterize and Explore.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.7%20The%20Design%20Change%20Tab%20of%20the%20Parameterize%20and%20Explore.jpg)
 
 Figure 10.7: The Design Change Tab of the Parameterize and Explore Dialog Box
 
@@ -10849,7 +10849,7 @@ a. In the Parameterize and Explore dialog box, in the Design Change tab, review 
 
 b. Once your settings are confirmed, under Mesh, click Preview... to visually inspect the mesh morphing region extents using the Preview Morphing dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.8 Preview Morphing Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.8%20Preview%20Morphing%20Dialog%20Box.jpg)
 
 Figure 10.8: Preview Morphing Dialog Box
 
@@ -10857,7 +10857,7 @@ In the Preview Morphing dialog box, select all surfaces and click Display.
 
 <!-- page: 455 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.9 Preview of the Mesh Morphing Region.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.9%20Preview%20of%20the%20Mesh%20Morphing%20Region.jpg)
 
 Figure 10.9: Preview of the Mesh Morphing Region
 
@@ -10869,7 +10869,7 @@ Using your loaded case file with predefined input parameters, you can start the 
 
 1. Initialize the parametric study.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p455_515.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p455_515.jpg)
 
 10 Parametric → Study → Initialize
 
@@ -10881,7 +10881,7 @@ You will need to manage various files that get created for your parametric study
 
 Once you create a project file, you can revisit it at any time by opening the project file using the File menu.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p455_516.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p455_516.jpg)
 
 File → Parametric Project → Open...
 
@@ -10943,7 +10943,7 @@ This opens the Simulation Report Outline task page. When the Current Report is s
 
 **Figure 10.13: The Simulation Report Outline Task Page for Design Point Settings**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p458_517.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p458_517.jpg)
 
 For the purposes of this tutorial, you can keep the default settings.
 
@@ -10951,17 +10951,17 @@ For the purposes of this tutorial, you can keep the default settings.
 
 When the Current Report is set to Parametric Report, you can choose to include or exclude various portions of a typical simulation report using the Report Sections tree.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p458_518.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p458_518.jpg)
 
 H9 Parametric → Simulation Report → Parametric Report
 
 <!-- page: 459 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p459_519.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p459_519.jpg)
 
 **Figure 10.14: The Simulation Report Outline Task Page for Parameter Report Settings**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p459_520.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p459_520.jpg)
 
 For the purposes of this tutorial, you can keep the default settings.
 
@@ -11162,7 +11162,7 @@ Once generated, the report will be displayed in the Fluent interface, tabbed alo
 
 <!-- page: 463 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.19 Simulation Report for the Optimal Design Point ·DP43.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.19%20Simulation%20Report%20for%20the%20Optimal%20Design%20Point%20·DP43.jpg)
 
 Figure 10.19: Simulation Report for the Optimal Design Point (DP43)
 
@@ -11222,13 +11222,13 @@ b. In the Parametric Report, go to the Contours section and review the Contours 
 
 <!-- page: 465 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p465_522.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p465_522.jpg)
 
 c. Use the slider to see the contour plot for the different design points in your study.
 
 <!-- page: 466 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.22 Contours Section of the Parametric Report ·Select Des.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.22%20Contours%20Section%20of%20the%20Parametric%20Report%20·Select%20Des.jpg)
 
 Figure 10.22: Contours Section of the Parametric Report (Select Design Points)
 
@@ -11240,7 +11240,7 @@ Contour = contour-temp, Design Point = DP10
 
 <!-- page: 467 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图10.23 Contours Section of the Parametric Report ·Contour Co.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图10.23%20Contours%20Section%20of%20the%20Parametric%20Report%20·Contour%20Co.jpg)
 
 Figure 10.23: Contours Section of the Parametric Report (Contour Comparison of Temperatures)
 
@@ -11264,7 +11264,7 @@ Figure 10.24: Static Temperature Distribution at the Exit for All Design Points
 | wall_1_dx [m] (l/P) | V |
 |  |  |
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p468_525.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p468_525.jpg)
 
 f. Figure 10.25: Velocity Magnitude Distribution at the Exit for All Design Points
 
@@ -11280,7 +11280,7 @@ f. Figure 10.25: Velocity Magnitude Distribution at the Exit for All Design Poin
 | wall_1_dx [m] (l/P) | V |
 |  |  |
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p468_526.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p468_526.jpg)
 
 2. Save the case and data files (2d_heat_exchanger.cas.h5 and 2d_heat_exchanger.dat.h5).
 
@@ -11290,7 +11290,7 @@ File → Write → Case & Data...
 
 <!-- page: 469 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p469_527.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p469_527.jpg)
 
 File → Parametric Project → Save...
 
@@ -11344,7 +11344,7 @@ The problem to be considered is the modeling of a centrifugal pump with a volute
 
 <!-- page: 472 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图11.1 Case Geometry.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图11.1%20Case%20Geometry.jpg)
 
 Figure 11.1: Case Geometry
 
@@ -11406,7 +11406,7 @@ Domain → Mesh → Units...
 
 <!-- page: 474 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p474_529.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p474_529.jpg)
 
 a. Select angular-velocity under Quantities.
 
@@ -11450,7 +11450,7 @@ water-liquid appears under Materials > Fluid in the tree view.
 
 Setup → Cell Zone Conditions → Fluid → impeller (fluid, id=36) Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p475_530.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p475_530.jpg)
 
 a. Set the Material Name to water-liquid.
 
@@ -11470,7 +11470,7 @@ Setup → Cell Zone Conditions → Fluid → volute (fluid, id=2) Edit...
 
 <!-- page: 476 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p476_531.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p476_531.jpg)
 
 a. Set the Material Name to water-liquid.
 
@@ -11543,19 +11543,19 @@ Click Apply and close the Mass-Flow Outlet dialog box.
 
 1. Enable the Turbo Models.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p477_532.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p477_532.jpg)
 
 Domain → Turbomachinery and select Turbo Models.
 
 <!-- page: 478 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p478_533.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p478_533.jpg)
 
 **2. Create the turbo interfaces.**
 
 Domain → Turbomachinery → Turbo Create...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p478_534.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p478_534.jpg)
 
 The Frozen Rotor method will be modeled using the No Pitch-Scale (NPS) interface which allows for connecting a 360-degree interface to another 360-degree interface.
 
@@ -11637,7 +11637,7 @@ c. Select Outlet from the Surfaces selection list.
 
 This automatically selects all the outlet boundary conditions that have been specified.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p480_535.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p480_535.jpg)
 
 <!-- page: 481 -->
 
@@ -11653,13 +11653,13 @@ b. Select Pressure... and Total Pressure from the Field Variable drop-down lists
 
 c. Select Inlet from the Surfaces selection list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p481_536.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p481_536.jpg)
 
 d. Click OK to save the surface report definition settings and close the Surface Report Definition dialog box.
 
 4. Create a surface report definition for blade pressure.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p481_537.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p481_537.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Integral...
 
@@ -11671,7 +11671,7 @@ b. Select Pressure... and Static Pressure from the Field Variable drop-down list
 
 c. Select blade from the Surfaces selection list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p482_538.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p482_538.jpg)
 
 d. Click OK to save the surface report definition settings and close the Surface Report Definition dialog box.
 
@@ -11701,7 +11701,7 @@ Solution → Initialization
 
 a. Click More Settings... to open the Hybrid Initialization dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p483_539.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p483_539.jpg)
 
 b. Select Absolute under Reference Frame.
 
@@ -11729,7 +11729,7 @@ c. Click Calculate.
 
 You can monitor the progression of the residuals and the pump head during the run.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图11.2 Convergence History of the Pump Head.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图11.2%20Convergence%20History%20of%20the%20Pump%20Head.jpg)
 
 Figure 11.2: Convergence History of the Pump Head
 
@@ -11751,7 +11751,7 @@ The head generated by the pump and pressure integral on the blade are printed to
 
 <!-- page: 485 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p485_541.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p485_541.jpg)
 
 2. Create a contour showing the flow uniformity at the outlet.
 
@@ -11777,13 +11777,13 @@ i. Click Save/Display and close the Contours dialog box. Orient the view as show
 
 This gives an idea of how the fluid is exiting the volute.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图11.3 Contours of Velocity Magnitude at the Outlet.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图11.3%20Contours%20of%20Velocity%20Magnitude%20at%20the%20Outlet.jpg)
 
 Figure 11.3: Contours of Velocity Magnitude at the Outlet
 
 3. Create a contour showing cross-sectional pressure.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p485_543.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p485_543.jpg)
 
 Results → Graphics → Contours → New...
 
@@ -11805,7 +11805,7 @@ g. Click Save/Display and close the Contours dialog box.
 
 The increasing pressure in the flow domain can be seen in the contour plot.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图11.4 Contours of Static Pressure on the Walls.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图11.4%20Contours%20of%20Static%20Pressure%20on%20the%20Walls.jpg)
 
 Figure 11.4: Contours of Static Pressure on the Walls
 
@@ -11829,13 +11829,13 @@ f. Click Save/Display and close the Contours dialog box.
 
 Pressure distribution in the flow domain is plotted in graphics window.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图11.5 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图11.5%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 11.5: Contours of Static Pressure
 
 5. Save the case file (pump_volute.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p487_546.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p487_546.jpg)
 
 File → Write → Case...
 
@@ -11913,7 +11913,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The problem to be considered is the modeling of a compressor with an inlet guide vane, rotor and stator as shown in Figure 12.1: Case Geometry (p. 458). This geometry is the first three rows of the 4.5 stage axial Hannover compressor (Courtesy of TFD Hannover). The inlet guide vane has 26 vanes, the rotor has 23 blades and rotates at a velocity of 17,100 RPM and the stator has 30 passages. The total pressure at the inlet is 60,000 Pa and a radial equalibrium distribution of static pressure at the outlet, with a static pressure of 60500 Pa at the outlet along the hub.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.1 Case Geometry.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.1%20Case%20Geometry.jpg)
 
 Figure 12.1: Case Geometry
 
@@ -11971,7 +11971,7 @@ b. In the Workflow tab, review the tasks of the workflow.
 
 <!-- page: 492 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p492_548.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p492_548.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. All tasks are initially incomplete and you proceed through the workflow completing all tasks.
 
@@ -11985,13 +11985,13 @@ For the purposes of this tutorial, make the following changes to the Turbo Workf
 
 a. Open the Preferences dialog box and select Turbo Workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p492_549.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p492_549.jpg)
 
 File → Preferences
 
 <!-- page: 493 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.2 The Turbo Workflow Category of the Preferences Dialog.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.2%20The%20Turbo%20Workflow%20Category%20of%20the%20Preferences%20Dialog.jpg)
 
 Figure 12.2: The Turbo Workflow Category of the Preferences Dialog Box
 
@@ -12060,7 +12060,7 @@ The table allows you to select a single row (or multiple rows using the Ctrl key
 
 You can visualize the machine you are planning to model using the schematic in the graphics window.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p495_551.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p495_551.jpg)
 
 **f. Select Describe Component.**
 
@@ -12129,7 +12129,7 @@ Mesh File Path
 
 Imported Mesh Files [0/3]
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p497_552.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p497_552.jpg)
 
 D:/work/fluent/turbo/IGV.gtm
 
@@ -12251,7 +12251,7 @@ b. Click Create CFD Model and proceed to the next task.
 
 <!-- page: 502 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p502_553.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p502_553.jpg)
 
 a. Use the Define Turbo Physics task to assign various turbomachinery-related physical conditions.
 
@@ -12267,11 +12267,11 @@ e. Click Define Turbo Physics and proceed to the next task.
 
 <!-- page: 503 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p503_554.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p503_554.jpg)
 
 Merge Zones
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p503_555.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p503_555.jpg)
 
 a. Use the Define Turbo Regions and Zones task to assign various turbomachinery-related regionbased and zone-based boundary conditions.
 
@@ -12295,7 +12295,7 @@ h. Click Define to assign the region and zone conditions, and proceed to the nex
 
 <!-- page: 504 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p504_556.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p504_556.jpg)
 
 a. Use the Define Turbo Topology task to review the region definitions for the hub, shroud, and casing.
 
@@ -12339,7 +12339,7 @@ d. Click Define Turbo Surfaces to create the iso-surfaces, and proceed to the ne
 | twf_span_50 | 0.5 | yes |
 | twf_span_75 | 0.75 | yes |
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p506_557.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p506_557.jpg)
 
 Create Revert and Edit
 
@@ -12403,7 +12403,7 @@ The workflow also creates several named expressions, specific to the turbomachin
 
 For example, select twf_p_ratio to review its details.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.7 The Expression Manager Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.7%20The%20Expression%20Manager%20Dialog%20Box.jpg)
 
 Figure 12.7: The Expression Manager Dialog Box
 
@@ -12413,7 +12413,7 @@ Figure 12.7: The Expression Manager Dialog Box
 
 For example, double-click twf_p_ratio in the Outline View to display the Expression dialog box, where the pressure ratio named expression is defined as the ratio of the outlet pressure and the inlet pressure.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.8 An Example of a Named Expression from the Turbo Workfl.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.8%20An%20Example%20of%20a%20Named%20Expression%20from%20the%20Turbo%20Workfl.jpg)
 
 Figure 12.8: An Example of a Named Expression from the Turbo Workflow
 
@@ -12467,7 +12467,7 @@ Select p-ratio, for example, to see details of the its report definition, noting
 
 <!-- page: 512 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.9 An Example of the Report Definitions Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.9%20An%20Example%20of%20the%20Report%20Definitions%20Dialog%20Box.jpg)
 
 Figure 12.9: An Example of the Report Definitions Dialog Box
 
@@ -12477,7 +12477,7 @@ For example, double-click p-ratio in the Outline View to display the Expression 
 
 <!-- page: 513 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.10 An Example of a Turbo-Specific Expression Report Defi.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.10%20An%20Example%20of%20a%20Turbo-Specific%20Expression%20Report%20Defi.jpg)
 
 Figure 12.10: An Example of a Turbo-Specific Expression Report Definition
 
@@ -12493,7 +12493,7 @@ Solution → Controls
 
 <!-- page: 514 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p514_562.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p514_562.jpg)
 
 #### 12.4.4.3. Residual Monitors
 
@@ -12501,7 +12501,7 @@ No changes are required for the Residual monitor settings, however, you should n
 
 <!-- page: 515 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p515_563.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p515_563.jpg)
 
 #### 12.4.4.4. Monitors
 
@@ -12509,7 +12509,7 @@ The workflow also creates several report files and report plots, specific to the
 
 <!-- page: 516 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p516_564.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p516_564.jpg)
 
 QMonitors
 
@@ -12559,7 +12559,7 @@ Reset Statistics
 
 Reset DPM
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p516_565.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p516_565.jpg)
 
 Initialize
 
@@ -12569,7 +12569,7 @@ b. Click More Settings... to display the Hybrid Initialization dialog box.
 
 <!-- page: 517 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p517_566.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p517_566.jpg)
 
 a. Set the Reference Frame to Absolute.
 
@@ -12581,7 +12581,7 @@ c. Note that the Initialize has already been performed as an automatic step in t
 
 2. Save the case and data file (turbo_workflow.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p517_567.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p517_567.jpg)
 
 File → Write → Case and data ...
 
@@ -12589,7 +12589,7 @@ File → Write → Case and data ...
 
 <!-- page: 518 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p518_568.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p518_568.jpg)
 
 Solution → Run Calculation
 
@@ -12601,7 +12601,7 @@ c. Click Calculate to begin the iterations.
 
 d. The residuals history will be plotted in the Scaled Residuals tab in the graphics window (Figure 12.11: Residuals (p. 486)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.11 Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.11%20Residuals.jpg)
 
 Figure 12.11: Residuals
 
@@ -12609,19 +12609,19 @@ e. The isentropic efficiency of the compressor will also be plotted in a separat
 
 <!-- page: 519 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.12 Isentropic Efficiency of the Compressor.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.12%20Isentropic%20Efficiency%20of%20the%20Compressor.jpg)
 
 Figure 12.12: Isentropic Efficiency of the Compressor
 
 <!-- page: 520 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.13 Pressure Ratio.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.13%20Pressure%20Ratio.jpg)
 
 Figure 12.13: Pressure Ratio
 
 <!-- page: 521 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.14 Total Mass Flow Rate at the Outlet.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.14%20Total%20Mass%20Flow%20Rate%20at%20the%20Outlet.jpg)
 
 Figure 12.14: Total Mass Flow Rate at the Outlet
 
@@ -12641,13 +12641,13 @@ Recall that the Turbo Workflow automatically creates contour plots at various sp
 
 一 Results → Graphics → Contours → twf_velmag_twf_span_25
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p522_573.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p522_573.jpg)
 
 <!-- page: 523 -->
 
 Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.15 Contours of Velocity Magnitude ·span=25.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.15%20Contours%20of%20Velocity%20Magnitude%20·span=25.jpg)
 
 Figure 12.15: Contours of Velocity Magnitude (span=25)
 
@@ -12657,7 +12657,7 @@ Perform the same operations for the other span-wise locations (twf_velmag_twf_sp
 
 <!-- page: 524 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.16 Contours of Total Pressure ·span=25.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.16%20Contours%20of%20Total%20Pressure%20·span=25.jpg)
 
 Figure 12.16: Contours of Total Pressure (span=25)
 
@@ -12667,7 +12667,7 @@ Perform the same operations for the other span-wise locations (twf_totpress_twf_
 
 <!-- page: 525 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图12.17 Contours of Mach Number ·span=25.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图12.17%20Contours%20of%20Mach%20Number%20·span=25.jpg)
 
 Figure 12.17: Contours of Mach Number (span=25)
 
@@ -12737,7 +12737,7 @@ mixing plane and a transient rotor/stator pitch-scale simulations will be perfor
 
 **Figure 13.1: Case Geometry**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p528_577.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p528_577.jpg)
 
 ### 13.4. Setup and Solution
 
@@ -12813,7 +12813,7 @@ Setup → General → Units...
 
 <!-- page: 530 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p530_578.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p530_578.jpg)
 
 a. Select angular-velocity from the Quantities selection list.
 
@@ -12873,7 +12873,7 @@ Gravity
 
 **Models**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_579.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_579.jpg)
 
 Radiation...
 
@@ -12881,15 +12881,15 @@ V Energy
 
 Heat Exchanger...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_580.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_580.jpg)
 
 Multiphase...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_581.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_581.jpg)
 
 Structure...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_582.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_582.jpg)
 
 Viscous...
 
@@ -12903,13 +12903,13 @@ Discrete Phase...
 
 2. Enable heat transfer by activating the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_583.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_583.jpg)
 
 Setup → Models → Energy On
 
 3. Enable the - SST turbulence model.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p531_584.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p531_584.jpg)
 
 Physics → Models → Viscous...
 
@@ -12927,7 +12927,7 @@ Compared to other two-equation models, the - SST turbulence model effectively pr
 
 Setup → Materials → Fluid → air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p532_585.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p532_585.jpg)
 
 a. Select ideal-gas from the Density drop-down list.
 
@@ -12945,7 +12945,7 @@ Setup → Cell Zone Conditions → Fluid → b-rotor1 Edit...
 
 <!-- page: 533 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p533_586.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p533_586.jpg)
 
 a. Select Frame Motion.
 
@@ -12965,7 +12965,7 @@ Setup → Boundary Conditions → Operating Conditions...
 
 <!-- page: 534 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p534_587.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p534_587.jpg)
 
 The Operating Conditions dialog box can also be accessed from the Cell Zone Conditions task page.
 
@@ -12981,7 +12981,7 @@ Setup → Boundary Conditions → Inlet → inlet → Edit...
 
 <!-- page: 535 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p535_588.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p535_588.jpg)
 
 i. Enter a value of 60000 Pa for Gauge Total Pressure.
 
@@ -12999,13 +12999,13 @@ vii. Click Apply and close the Pressure Inlet dialog box.
 
 2. Set the boundary conditions for the outlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p535_589.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p535_589.jpg)
 
 Setup → Boundary Conditions → Outlet → outlet → Edit...
 
 <!-- page: 536 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p536_590.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p536_590.jpg)
 
 i. Enter a value of 60500 Pa for Gauge Pressure.
 
@@ -13027,7 +13027,7 @@ vii. Click Apply and close the Pressure Outlet dialog box.
 
 **Setup → Boundary Conditions → Wall → rotor1-shroud Edit...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p537_591.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p537_591.jpg)
 
 i. Select Moving Wall for the Wall Motion.
 
@@ -13111,7 +13111,7 @@ Run Calculation
 
 <!-- page: 539 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p539_592.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p539_592.jpg)
 
 i. Enter a value of periodic_igv for Zone Name.
 
@@ -13137,7 +13137,7 @@ a. Enable the Turbo Models and define the topology of the flow domain.
 
 Domain → Turbomachinery and select Turbo Models.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p540_593.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p540_593.jpg)
 
 Turbo Workflow Turbo Topology... Periodic Instancing...
 
@@ -13147,7 +13147,7 @@ Domain → Turbomachinery → Turbo Create...
 
 c. Create a mesh interface for the rotor tip gap.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p540_594.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p540_594.jpg)
 
 i. Enter rotor1-tipgap-int for Interface Name.
 
@@ -13159,7 +13159,7 @@ d. Create a mesh interface between the inlet guide vane and the rotor.
 
 <!-- page: 541 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p541_595.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p541_595.jpg)
 
 i. Enter mpm1 for the Mesh Interface name.
 
@@ -13173,7 +13173,7 @@ v. Click Create/Edit.
 
 e. Create a mesh interface between the rotor and the stator.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p541_596.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p541_596.jpg)
 
 i. Enter mpm2 for the Mesh Interface name.
 
@@ -13193,7 +13193,7 @@ vi. Close the Create/Edit Turbo Interfaces dialog box.
 
 Domain → Turbomachinery → Turbo Topology...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p542_597.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p542_597.jpg)
 
 a. Enter topo1 for the Turbo Topology Name name.
 
@@ -13217,7 +13217,7 @@ h. Click Define and close the Turbo Topology dialog box.
 
 1. Specify the solution methods.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p543_598.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p543_598.jpg)
 
 Solution → Solution → Methods...
 
@@ -13229,7 +13229,7 @@ Retain the default selection of Coupled from the Scheme drop-down list.
 
 Solution → Reports → Definitions → New → Surface Report → Area-Weighted Average...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p544_599.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p544_599.jpg)
 
 a. Enter ave_po_in for the Name of the surface report definition.
 
@@ -13257,7 +13257,7 @@ Solution → Reports → Definitions → New → Surface Report → Mass Flow Ra
 
 Solution → Reports → Definitions → New → Expression...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p545_600.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p545_600.jpg)
 
 a. Enter p-ratio for the Name of the surface report definition.
 
@@ -13277,7 +13277,7 @@ Solution → Reports → Definitions → New → Expression...
 
 Current Value: Refresh value
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p546_601.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p546_601.jpg)
 
 a. Enter mfr_out_360 for Name.
 
@@ -13293,7 +13293,7 @@ d. Click OK to save the expression and close the Expression Report Definition di
 
 Solution → Reports → Definitions → New → Expression...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p547_602.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p547_602.jpg)
 
 a. Enter iso_efficency for Name.
 
@@ -13309,7 +13309,7 @@ d. Click OK to save the expression and close the Expression Report Definition di
 
 <!-- page: 548 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p548_603.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p548_603.jpg)
 
 a. Select Show Advanced Options to open the panel.
 
@@ -13323,15 +13323,15 @@ e. Click OK to close the Residual Monitors dialog box.
 
 7. Initialize the flow field using the Initialization group box of the Solution ribbon tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p548_604.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p548_604.jpg)
 
 Solution → Initialization → More Settings...
 
 <!-- page: 549 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p549_605.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p549_605.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p549_606.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p549_606.jpg)
 
 a. Select Absolute in the Reference Frame group box.
 
@@ -13341,13 +13341,13 @@ c. Click Initialize.
 
 8. Save the case file (hannover_1.5Stage.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p549_607.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p549_607.jpg)
 
 File → Write → Case...
 
 **9. Start the calculation.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p549_608.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p549_608.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -13361,17 +13361,17 @@ b. Enter 100 for Number of Iterations.
 
 d. As the solution progresses, the plots of pressure ratio, outlet mass flow rate and the efficiency all flatten out indicating the solution has converged.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.2 Pressure Ratio.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.2%20Pressure%20Ratio.jpg)
 
 Figure 13.2: Pressure Ratio
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.3 Outlet Mass Flow Rate.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.3%20Outlet%20Mass%20Flow%20Rate.jpg)
 
 Figure 13.3: Outlet Mass Flow Rate
 
 <!-- page: 551 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.4 Efficiency.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.4%20Efficiency.jpg)
 
 Figure 13.4: Efficiency
 
@@ -13385,7 +13385,7 @@ Results → Surface → Create → Iso-Surface...
 
 <!-- page: 552 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p552_612.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p552_612.jpg)
 
 a. Create inlet guide vane spanwise surface
 
@@ -13405,13 +13405,13 @@ vii. In a similar manner, create spanwise surfaces for the rotor-span=0.5 and st
 
 2. Display velocity magnitude contours on the mid span.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p552_613.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p552_613.jpg)
 
 4 104 Results → Graphics → Contours → New...
 
 <!-- page: 553 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.5 Contours of Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.5%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 13.5: Contours of Velocity Magnitude
 
@@ -13439,13 +13439,13 @@ k. Click Save/Display and close the Contours dialog box.
 
 3. Display static pressure contours on the mid span.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p553_615.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p553_615.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 554 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.6 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.6%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 13.6: Contours of Static Pressure
 
@@ -13473,7 +13473,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 555 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.7 Contours of Static Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.7%20Contours%20of%20Static%20Temperature.jpg)
 
 Figure 13.7: Contours of Static Temperature
 
@@ -13511,7 +13511,7 @@ Physics → Solver
 
 Check
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p556_618.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p556_618.jpg)
 
 OSteady
 
@@ -13519,7 +13519,7 @@ Transient
 
 #### 13.4.12. Reference Values
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p556_619.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p556_619.jpg)
 
 **Setup → Reference Values**
 
@@ -13527,7 +13527,7 @@ Set the reference values as the inlet conditions. This will be needed to calcula
 
 <!-- page: 557 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p557_620.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p557_620.jpg)
 
 **Reference Values**
 
@@ -13569,7 +13569,7 @@ a. Create a mesh interface between the inlet guide vane and the rotor.
 
 <!-- page: 558 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p558_621.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p558_621.jpg)
 
 i. Enter ps1 for the Mesh Interface name.
 
@@ -13579,7 +13579,7 @@ iii. Click Create/Edit.
 
 b. Create a mesh interface between the rotor and the stator.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p558_622.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p558_622.jpg)
 
 i. Select the mpm2 interface.
 
@@ -13601,7 +13601,7 @@ The rotor zone needs to modified to use mesh motion.
 
 Setup → Cell Zone Conditions → Fluid → b-rotor1 Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p559_623.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p559_623.jpg)
 
 a. Click Copy to Mesh Motion.
 
@@ -13617,9 +13617,9 @@ Setup → Boundary Conditions → Outlet → outlet → Edit...
 
 <!-- page: 560 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p560_624.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p560_624.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p560_625.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p560_625.jpg)
 
 ii. Click Apply and close the Pressure Outlet dialog box.
 
@@ -13639,11 +13639,11 @@ b. Select Second Order Implicit from the Transient Formulation drop-down list.
 
 Solution → Monitors → Report Plots → iso_effiiciency-rplot Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p561_626.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p561_626.jpg)
 
 a. Ensure that Get Data Every in the Options group box is set to every time-step.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p561_627.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p561_627.jpg)
 
 a. Click Axes... in the Plot Window group box.
 
@@ -13663,7 +13663,7 @@ Similarly, update the report plots for the mfr_out_360-rplot and p-ratio-rplot r
 
 Solution → Run Calculation → Run Calculation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p562_628.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p562_628.jpg)
 
 a. Select Period-Based from the drop-down list for Method in the Time Advancement group box.
 
@@ -13681,23 +13681,23 @@ f. Click Calculate.
 
 g. The plots of pressure ratio, outlet mass flow rate and the efficiency display the transient nature of the solution. The fluctuation in the efficiency, mass flow rate and pressure-ratio is expected, and is due to the blade passing interaction.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.8 Pressure Ratio.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.8%20Pressure%20Ratio.jpg)
 
 Figure 13.8: Pressure Ratio
 
 <!-- page: 564 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.9 Outlet Mass Flow Rate.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.9%20Outlet%20Mass%20Flow%20Rate.jpg)
 
 Figure 13.9: Outlet Mass Flow Rate
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.10 Efficiency.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.10%20Efficiency.jpg)
 
 Figure 13.10: Efficiency
 
 <!-- page: 565 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p565_632.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p565_632.jpg)
 
 4. Save the case and data files (hannover_1.5Stage_trs.cas.h5 and hannover_1.5Stage_trs.dat.h5).
 
@@ -13711,7 +13711,7 @@ Unlike in the steady-state mixing plane solution in transient simulation, the wa
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.11 Contours of Entropy.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.11%20Contours%20of%20Entropy.jpg)
 
 Figure 13.11: Contours of Entropy
 
@@ -13731,7 +13731,7 @@ f. Enter -7 for the Min and 80 for the Max.
 
 g. View → Display → Periodic Instancing...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p566_634.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p566_634.jpg)
 
 i. Select a-igv.
 
@@ -13763,13 +13763,13 @@ xiii.Close the Periodic Instancing... dialog box.
 
 2. Display velocity magnitude contours on the mid span.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p566_635.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p566_635.jpg)
 
 <!-- page: 567 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p567_636.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p567_636.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.12 Contours of Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.12%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 13.12: Contours of Velocity Magnitude
 
@@ -13785,7 +13785,7 @@ Results → Graphics → Contours → contour-span=0.5-pressure Edit...
 
 <!-- page: 568 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.13 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.13%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 13.13: Contours of Static Pressure
 
@@ -13801,7 +13801,7 @@ c. Click Save/Display.
 
 <!-- page: 569 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图13.14 Contours of Static Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图13.14%20Contours%20of%20Static%20Temperature.jpg)
 
 Figure 13.14: Contours of Static Temperature
 
@@ -13859,7 +13859,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The model represents a single-stage axial compressor composed of two blade rows. The first row is the rotor with 16 blades, which is operating at a rotational speed of 37,500 rpm. The second row is the stator with 32 blades. The blade counts are such that the domain is rotationally periodic, with a periodic angle of 22.5 degrees. This enables you to model only a portion of the geometry, namely, one rotor blade and two stator blades. Due to the high Reynolds number of the flow and the relative coarseness of the mesh (both blade rows are composed of only 13,856 cells total), the analysis will employ the inviscid model, so that Ansys Fluent is solving the Euler equations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.1 Rotor-Stator Problem Description.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.1%20Rotor-Stator%20Problem%20Description.jpg)
 
 Figure 14.1: Rotor-Stator Problem Description
 
@@ -13891,7 +13891,7 @@ The following sections describe the setup and solution steps for this tutorial:
 
 <!-- page: 573 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p573_641.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p573_641.jpg)
 
 #### 14.4.1. Preparation
 
@@ -13935,7 +13935,7 @@ Orient the view to display the mesh as shown in Figure 14.2: Rotor-Stator Displa
 
 <!-- page: 574 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.2 Rotor-Stator Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.2%20Rotor-Stator%20Display.jpg)
 
 Figure 14.2: Rotor-Stator Display
 
@@ -13943,7 +13943,7 @@ Figure 14.2: Rotor-Stator Display
 
 Setup → General → Units...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p574_643.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p574_643.jpg)
 
 a. Select angular-velocity from the Quantities selection list.
 
@@ -13977,7 +13977,7 @@ c. Right-click the selected tree items and select Periodic... to open the Create
 
 <!-- page: 577 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p577_644.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p577_644.jpg)
 
 d. Select Rotational in the Type group box.
 
@@ -13999,7 +13999,7 @@ e. Click Create to close the Create Periodic dialog box.
 
 **Setup → Models → Viscous Edit...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p578_645.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p578_645.jpg)
 
 a. Select Inviscid in the Model list.
 
@@ -14013,7 +14013,7 @@ Setup → Materials → Fluid → air Edit...
 
 <!-- page: 579 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p579_646.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_646.jpg)
 
 a. Retain the default entry of air in the Name text entry field.
 
@@ -14027,7 +14027,7 @@ As reported in the console, Ansys Fluent will automatically enable the energy eq
 
 2. Specify that it is a transient problem, to allow mesh motion.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p579_647.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p579_647.jpg)
 
 <!-- page: 580 -->
 
@@ -14053,7 +14053,7 @@ Pressure-Based
 
 Velocity Formulation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p580_648.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p580_648.jpg)
 
 ODensity-Based
 
@@ -14077,7 +14077,7 @@ Setup → Cell Zone Conditions
 
 <!-- page: 581 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p581_649.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p581_649.jpg)
 
 1. Set the cell zone conditions for the fluid in the rotor (fluid-rotor).
 
@@ -14085,7 +14085,7 @@ Setup → Cell Zone Conditions → fluid-rotor → Edit...
 
 <!-- page: 582 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p582_650.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p582_650.jpg)
 
 a. Enable Mesh Motion.
 
@@ -14099,11 +14099,11 @@ e. Click Apply and close the Fluid dialog box.
 
 2. Set the cell zone conditions for the fluid in the stator (fluid-stator).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p582_651.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p582_651.jpg)
 
 <!-- page: 583 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p583_652.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p583_652.jpg)
 
 a. Retain the default values of (0, 0, 1) for X, Y, and Z in the Rotation-Axis Direction group box.
 
@@ -14117,7 +14117,7 @@ Setup → Boundary Conditions → Inlet → rotor-inlet → Edit...
 
 <!-- page: 584 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p584_653.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p584_653.jpg)
 
 a. Enter 1.0 atm for Gauge Total Pressure.
 
@@ -14127,9 +14127,9 @@ c. Click the Thermal tab and enter 288 K for Total Temperature.
 
 <!-- page: 585 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p585_654.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p585_654.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p585_655.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p585_655.jpg)
 
 d. Click Apply and close the Pressure Inlet dialog box.
 
@@ -14139,7 +14139,7 @@ Setup → Boundary Conditions → Outlet → stator-outlet → Edit...
 
 <!-- page: 586 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p586_656.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p586_656.jpg)
 
 a. Enter 1.08 atm for Gauge Pressure.
 
@@ -14149,7 +14149,7 @@ c. Click the Thermal tab and enter 288 K for Backflow Total Temperature.
 
 <!-- page: 587 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p587_657.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p587_657.jpg)
 
 d. Click Apply and close the Pressure Outlet dialog box.
 
@@ -14173,7 +14173,7 @@ For wall zones, Ansys Fluent always imposes zero velocity for the normal velocit
 
 Setup → Boundary Conditions → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p588_658.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p588_658.jpg)
 
 a. Enter 0 atm for Operating Pressure.
 
@@ -14195,7 +14195,7 @@ Setup → Mesh Interfaces New...
 
 b. Click Manual Create... to open the Create/Edit Mesh Interfaces dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p589_659.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p589_659.jpg)
 
 c. Enter int for Mesh Interface.
 
@@ -14233,7 +14233,7 @@ Task Page
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p591_660.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p591_660.jpg)
 
 **Pressure-Velocity Coupling**
 
@@ -14285,13 +14285,13 @@ Select Coupled from the Pressure-Velocity Coupling group box.
 
 **2. Change the Solution Controls**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p591_661.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p591_661.jpg)
 
 Solution → Controls → Controls...
 
 <!-- page: 592 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p592_662.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p592_662.jpg)
 
 a. Enter 0.5 for Momentum and Pressure in the Explicit Relaxation Factors group box.
 
@@ -14299,13 +14299,13 @@ b. Enter 0.9 for Temperature in the Under-Relaxation Factors group box.
 
 3. Enable the plotting of residuals during the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p592_663.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p592_663.jpg)
 
 Solution → Reports → Residuals...
 
 <!-- page: 593 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p593_664.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p593_664.jpg)
 
 a. Ensure that the Plot is selected in the Options group box.
 
@@ -14317,13 +14317,13 @@ d. Click OK to close the Residual Monitors dialog box.
 
 4. Enable the plotting of mass flow rate at the inlet (rotor-inlet).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p593_665.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p593_665.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Mass Flow Rate...
 
 <!-- page: 594 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p594_666.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p594_666.jpg)
 
 a. Enter surf-mon-1 for the Name of the surface report definition.
 
@@ -14343,7 +14343,7 @@ Solution → Reports → Definitions → New → Surface Report → Mass Flow Ra
 
 <!-- page: 595 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p595_667.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p595_667.jpg)
 
 a. Enter surf-mon-2 for the Name of the surface report definition.
 
@@ -14363,7 +14363,7 @@ Solution → Reports → Definitions → New → Surface Report → Area-Weighte
 
 <!-- page: 596 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p596_668.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p596_668.jpg)
 
 a. Enter surf-mon-3 for the Name of the surface report definition.
 
@@ -14381,7 +14381,7 @@ surf-mon-3-rplot and surf-mon-3-rfile that are automatically generated by Fluent
 
 7. Initialize the solution using the values at the inlet (rotor-inlet).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p596_669.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p596_669.jpg)
 
 001000 Solution → Initialization → Options...
 
@@ -14391,7 +14391,7 @@ Task Page
 
 Solution Initialization
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p597_670.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p597_670.jpg)
 
 Initialization Methods
 
@@ -14525,7 +14525,7 @@ c. Retain the default setting of 20 for Max Iterations/Time Step.
 
 The residuals jump at the beginning of each time step and then fall at least two to three orders of magnitude. Also, the relative convergence criteria is achieved before reaching the maximum iteration limit (20) for each time step, indicating the limit does not need to be increased.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.3 Residual History for the First Revolution of the Rotor.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.3%20Residual%20History%20for%20the%20First%20Revolution%20of%20the%20Rotor.jpg)
 
 Figure 14.3: Residual History for the First Revolution of the Rotor
 
@@ -14533,19 +14533,19 @@ Figure 14.3: Residual History for the First Revolution of the Rotor
 
 <!-- page: 600 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.4 Mass Flow Rate at the Inlet During the First Revolutio.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.4%20Mass%20Flow%20Rate%20at%20the%20Inlet%20During%20the%20First%20Revolutio.jpg)
 
 Figure 14.4: Mass Flow Rate at the Inlet During the First Revolution
 
 <!-- page: 601 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.5 Mass Flow Rate at the Outlet During the First Revoluti.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.5%20Mass%20Flow%20Rate%20at%20the%20Outlet%20During%20the%20First%20Revoluti.jpg)
 
 Figure 14.5: Mass Flow Rate at the Outlet During the First Revolution
 
 <!-- page: 602 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.6 Static Pressure at the Interface During the First Revo.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.6%20Static%20Pressure%20at%20the%20Interface%20During%20the%20First%20Revo.jpg)
 
 Figure 14.6: Static Pressure at the Interface During the First Revolution
 
@@ -14553,7 +14553,7 @@ The flow variable histories show that the large variations in flow rate and inte
 
 11. Save the case and data files (axial_comp-0240.cas.h5 and axial_comp-0240.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p602_675.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p602_675.jpg)
 
 File → Write → Case & Data...
 
@@ -14569,7 +14569,7 @@ For transient-state calculations, you can add the character string %t to the fil
 
 <!-- page: 603 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p603_676.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p603_676.jpg)
 
 a. Enter surf-mon-1b.out for Output File Base Name.
 
@@ -14643,19 +14643,19 @@ Calculate
 
 <!-- page: 605 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.7 Mass Flow Rate at the Inlet During the Next 3 Revoluti.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.7%20Mass%20Flow%20Rate%20at%20the%20Inlet%20During%20the%20Next%203%20Revoluti.jpg)
 
 Figure 14.7: Mass Flow Rate at the Inlet During the Next 3 Revolutions
 
 <!-- page: 606 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.8 Mass Flow Rate at the Outlet During the Next 3 Revolut.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.8%20Mass%20Flow%20Rate%20at%20the%20Outlet%20During%20the%20Next%203%20Revolut.jpg)
 
 Figure 14.8: Mass Flow Rate at the Outlet During the Next 3 Revolutions
 
 <!-- page: 607 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.9 Static Pressure at the Interface During the Next 3 Rev.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.9%20Static%20Pressure%20at%20the%20Interface%20During%20the%20Next%203%20Rev.jpg)
 
 Figure 14.9: Static Pressure at the Interface During the Next 3 Revolutions
 
@@ -14685,7 +14685,7 @@ z [m][-0.036
 
 Snap on Probe Click Node Cell Center Off
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p608_680.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p608_680.jpg)
 
 a. Enter -0.02 for x, -0.08 for y, and -0.036 for z in the Point Surface dialog box.
 
@@ -14699,7 +14699,7 @@ Solution → Reports → Definitions → New → Surface Report → Vertex Avera
 
 <!-- page: 609 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p609_681.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p609_681.jpg)
 
 a. Enter surf-mon-4 for the Name of the surface report definition.
 
@@ -14715,7 +14715,7 @@ f. Click OK to save the surface report definition settings and close the Surface
 
 20. Continue the calculation for one final revolution of the rotor, while saving data samples for the postprocessing of the time statistics.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p609_682.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p609_682.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -14803,7 +14803,7 @@ Enabling Data Sampling for Time Statistics causes Ansys Fluent to calculate and 
 
 File → Write → Case & Data...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.10 Static Pressure at a Point on The Stator Interface Du.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.10%20Static%20Pressure%20at%20a%20Point%20on%20The%20Stator%20Interface%20Du.jpg)
 
 Figure 14.10: Static Pressure at a Point on The Stator Interface During the Final Revolution
 
@@ -14825,7 +14825,7 @@ b. Click the Plot/Modify Input Signal... button to open the Plot/Modify Input Si
 
 <!-- page: 612 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p612_684.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p612_684.jpg)
 
 i. Enable Subtract Mean Value in the Options group box.
 
@@ -14843,7 +14843,7 @@ d. Click Axes... to open the Axes - Fourier Transform dialog box.
 
 <!-- page: 613 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p613_685.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p613_685.jpg)
 
 e. Select exponential from the Type drop-down list, and set Precision to 1 in the Number Format group box.
 
@@ -14853,7 +14853,7 @@ g. Click Plot FFT and close the Fourier Transform dialog box.
 
 <!-- page: 614 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.11 FFT of Static Pressure at the Stator.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.11%20FFT%20of%20Static%20Pressure%20at%20the%20Stator.jpg)
 
 Figure 14.11: FFT of Static Pressure at the Stator
 
@@ -14865,7 +14865,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 615 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p615_687.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p615_687.jpg)
 
 a. Enter contour-mean-static-pressure for Contour Name.
 
@@ -14885,9 +14885,9 @@ Shock waves are clearly visible in the flow near the outlets of the rotor and st
 
 <!-- page: 616 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p616_688.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p616_688.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图14.12 Mean Static Pressure on the Outer Shroud of the Axial.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图14.12%20Mean%20Static%20Pressure%20on%20the%20Outer%20Shroud%20of%20the%20Axial.jpg)
 
 Figure 14.12: Mean Static Pressure on the Outer Shroud of the Axial Compressor
 
@@ -14957,7 +14957,7 @@ A rescue pod is dropped from a moving airplane flying at Mach 0.8. As the pod fa
 
 The pod is released from the aircraft at t=0.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图15.1 Schematic of Problem.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图15.1%20Schematic%20of%20Problem.jpg)
 
 Figure 15.1: Schematic of Problem
 
@@ -14965,9 +14965,9 @@ The representation of the problem is shown in Figure 15.1: Schematic of Problem 
 
 <!-- page: 619 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p619_691.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p619_691.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图15.2 Close View of Bay Area.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图15.2%20Close%20View%20of%20Bay%20Area.jpg)
 
 Figure 15.2: Close View of Bay Area
 
@@ -15007,7 +15007,7 @@ Fluent uses the terminology of a component mesh and a background mesh. The mesh 
 
 Select All Mesh Files (*.msh* *.MSH*) from the Files of type: drop down list. Then select Overset-background-mesh.msh
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p620_693.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p620_693.jpg)
 
 2. In this step you will create mesh interfaces between multiple zones in the stationary mesh. This mesh has three cell zones- upstream, downstream, and fluid-background.
 
@@ -15025,7 +15025,7 @@ d. Select interface-background-upstream and interface-upstream-background in the
 
 e. Enter upstream-background for Interface Name Prefix.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p621_694.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p621_694.jpg)
 
 f. Click Create and close the Mesh Interfaces dialog box.
 
@@ -15047,13 +15047,13 @@ Fluent will append the component mesh and two meshes will overlap each other. If
 
 **4. Display the mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p622_695.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p622_695.jpg)
 
 Domain → Mesh → Display
 
 a. Select all surfaces and click Display.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p622_696.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p622_696.jpg)
 
 b. Close the Mesh Display dialog box.
 
@@ -15063,7 +15063,7 @@ There are approximately 110 K mesh elements in this case.
 
 **5. Check the mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p622_697.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p622_697.jpg)
 
 Domain → Mesh → Check → Perform Mesh Check
 
@@ -15085,7 +15085,7 @@ Setup → Boundary Conditions → Overset → overset_boundary Type → overset
 
 <!-- page: 624 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p624_698.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p624_698.jpg)
 
 Results Surfaces + Graphics + Plots + 日 Animations + Reports
 
@@ -15107,7 +15107,7 @@ a. Enter overset-interface for Name.
 
 b. Select fluid-background from the Background group box and component from the Component group box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p625_699.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p625_699.jpg)
 
 c. Click Create to create the overset interface.
 
@@ -15163,13 +15163,13 @@ Physics → Solver
 
 Solver
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p626_700.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p626_700.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p626_701.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p626_701.jpg)
 
 Operating Conditions..
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p626_702.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p626_702.jpg)
 
 Reference Values...
 
@@ -15181,7 +15181,7 @@ Planar
 
 1. Enable the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p626_703.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p626_703.jpg)
 
 Physics → Models → Energy
 
@@ -15197,7 +15197,7 @@ b. Enable the Viscous Heating and Production Limiter options.
 
 <!-- page: 628 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p628_704.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p628_704.jpg)
 
 c. Click OK to close and confirm the model settings.
 
@@ -15233,7 +15233,7 @@ Setup → Boundary Conditions → Inlet → pressure-inlet $\bigcup ^ { \frac { 
 
 <!-- page: 630 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p630_705.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p630_705.jpg)
 
 a. Enter 154419.3 pa for Gauge Total Pressure.
 
@@ -15265,7 +15265,7 @@ d. Click Apply and close the Pressure Outlet dialog box.
 
 **Physics → Solver → Reference Values...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p631_706.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p631_706.jpg)
 
 1. Select pressure-inlet from the Compute from drop-down list.
 
@@ -15287,7 +15287,7 @@ Task Page
 
 Solution Methods
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p632_707.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p632_707.jpg)
 
 Pressure-Velocity Coupling
 
@@ -15339,7 +15339,7 @@ Default
 
 <!-- page: 633 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_708.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_708.jpg)
 
 Solution → Controls → Controls...
 
@@ -15371,7 +15371,7 @@ Turbulent Kinetic Energy
 
 Specific Dissipation Rate
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_709.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_709.jpg)
 
 Turbulent Viscosity
 
@@ -15399,13 +15399,13 @@ d. Click OK to accept the settings.
 
 3. Define a report for the drag coefficient of the pod.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p633_710.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p633_710.jpg)
 
 H Solution → Reports → Definitions → New → Force Report → Drag...
 
 <!-- page: 634 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p634_711.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p634_711.jpg)
 
 a. Enable Report File and Report Plot in the Create group box.
 
@@ -15419,7 +15419,7 @@ For additional information on writing report files, refer to "Creating Report Fi
 
 <!-- page: 635 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p635_712.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p635_712.jpg)
 
 Enter 1e-06 as the Absolute Criterion for all of the Equations and then close the Residual Monitors dialog box.
 
@@ -15439,13 +15439,13 @@ b. Click Calculate.
 
 <!-- page: 636 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p636_713.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p636_713.jpg)
 
 7. Check the mass imbalance for the inlet and outlet to confirm there is not a large difference.
 
 Results → Reports → Fluxes...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p636_714.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p636_714.jpg)
 
 a. Select pressure-inlet and pressure-outlet from the list of Boundaries.
 
@@ -15473,7 +15473,7 @@ Setup → General → Transient
 
 Physics → Solver → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p637_715.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p637_715.jpg)
 
 a. Enable Gravity.
 
@@ -15547,7 +15547,7 @@ vi. Enter 7.6 for X and 18.5 for Y in the Center of Gravity Location group box.
 
 vii. Click Create to create the dynamic zone for the component.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p639_716.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p639_716.jpg)
 
 **Note:**
 
@@ -15557,9 +15557,9 @@ b. Create the dynamic zone for the pod.
 
 <!-- page: 640 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p640_717.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p640_717.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p640_718.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p640_718.jpg)
 
 i. Select wall-pod from the Zone Names drop-down list.
 
@@ -15581,7 +15581,7 @@ Solution → Reports → Definitions → New → Force Report → Drag...
 
 <!-- page: 641 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p641_719.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p641_719.jpg)
 
 1. Enter unsteady-pod-drag for Name.
 
@@ -15597,7 +15597,7 @@ You can click Yes in the Warning Message to create a new report file.
 
 <!-- page: 642 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p642_720.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p642_720.jpg)
 
 #### 15.7.5. Run Calculations for Unsteady Case
 
@@ -15717,7 +15717,7 @@ d. De-select all surfaces in the list of Surfaces.
 
 e. Click Save/Display.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p644_721.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p644_721.jpg)
 
 **f. Close the Contours dialog box.**
 
@@ -15727,7 +15727,7 @@ To capture intermediate images, you can create an animation definition prior to 
 
 2. Save the case file (overset-pod-transient.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p644_722.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p644_722.jpg)
 
 File → Write → Case & Data...
 
@@ -15737,13 +15737,13 @@ a. Read the pod-motion file into Microsoft Excel and plot flow time vs CG-orient
 
 <!-- page: 645 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p645_723.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p645_723.jpg)
 
 b. Plot flow time vs CG-angular orientation of the pod.
 
 <!-- page: 646 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p646_724.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p646_724.jpg)
 
 #### 15.7.8. Diagnosing an Overset Case
 
@@ -15797,7 +15797,7 @@ c. Similarly, create a zone surface for fluid-background.
 
 <!-- page: 648 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p648_725.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p648_725.jpg)
 
 d. Close the Zone Surface dialog box.
 
@@ -15841,17 +15841,17 @@ ii. Click Apply and close the Colormap dialog box.
 
 g. Select component from the list of Surfaces.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p649_726.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p649_726.jpg)
 
 h. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 650 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p650_727.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p650_727.jpg)
 
 i. Repeat the process for fluid-background.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图15.4 Cell Marking on fluid-background.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图15.4%20Cell%20Marking%20on%20fluid-background.jpg)
 
 Figure 15.4: Cell Marking on fluid-background
 
@@ -15873,7 +15873,7 @@ d. Display the dead cells by entering the define/overset-interfaces/display-cell
 
 i. Enter 0 for the text command prompt to display the overset-dead-cells-componentr0 register (you can enter 0 instead of typing the full name of the register).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图15.5 Dead Cells in the Component.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图15.5%20Dead%20Cells%20in%20the%20Component.jpg)
 
 Figure 15.5: Dead Cells in the Component
 
@@ -15881,7 +15881,7 @@ Figure 15.5: Dead Cells in the Component
 
 ii. Enter 1 for the text command prompt to display only the overset-dead-cells-fluidbackground-r1 register.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图15.6 Dead Cells in the Background.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图15.6%20Dead%20Cells%20in%20the%20Background.jpg)
 
 Figure 15.6: Dead Cells in the Background
 
@@ -15939,7 +15939,7 @@ To learn more about chemical reaction modeling, see the Fluent User's Guide and 
 
 The cylindrical combustor considered in this tutorial is shown in Figure 16.1: Combustion of Methane Gas in a Turbulent Diffusion Flame Furnace (p. 622). The flame considered is a turbulent diffusion flame. A small nozzle in the center of the combustor introduces methane at 80 . Ambient air enters the combustor coaxially at 0.5 . The overall equivalence ratio is approximately 0.76 (approximately 28 excess air). The high-speed methane jet initially expands with little interference from the outer wall, and entrains and mixes with the low-speed air. The Reynolds number based on the methane jet diameter is approximately .
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.1 Combustion of Methane Gas in a Turbulent Diffusion Fla.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.1%20Combustion%20of%20Methane%20Gas%20in%20a%20Turbulent%20Diffusion%20Fla.jpg)
 
 Figure 16.1: Combustion of Methane Gas in a Turbulent Diffusion Flame Furnace
 
@@ -15993,7 +15993,7 @@ Read the mesh file gascomb.msh.
 
 1. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p655_732.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p655_732.jpg)
 
 **Domain → Mesh → Check → Perform Mesh Check**
 
@@ -16007,9 +16007,9 @@ Since this mesh was created in units of millimeters, you will need to scale the 
 
 <!-- page: 656 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p656_733.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p656_733.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p656_734.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p656_734.jpg)
 
 a. Select mm from the Mesh Was Created In drop-down list in the Scaling group box.
 
@@ -16037,11 +16037,11 @@ Domain → Mesh → Display...
 
 <!-- page: 657 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p657_735.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p657_735.jpg)
 
 **5. Examine the mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.2 The Quadrilateral Mesh for the Combustor Model.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.2%20The%20Quadrilateral%20Mesh%20for%20the%20Combustor%20Model.jpg)
 
 Figure 16.2: The Quadrilateral Mesh for the Combustor Model
 
@@ -16057,7 +16057,7 @@ of the zone. This feature is especially useful when you have several zones of th
 
 Setup → General
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p658_737.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p658_737.jpg)
 
 Ansys Fluent will display a warning about the symmetry zone in the console. You may have to scroll up to see this warning.
 
@@ -16071,15 +16071,15 @@ Physics → Models → Energy
 
 <!-- page: 659 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p659_738.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p659_738.jpg)
 
 **Models**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p659_739.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p659_739.jpg)
 
 Radiation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p659_740.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p659_740.jpg)
 
 Multiphase...
 
@@ -16105,7 +16105,7 @@ HOO Physics → Models → Viscous...
 
 <!-- page: 660 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p660_741.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p660_741.jpg)
 
 a. Retain the default settings for the k-omega model.
 
@@ -16117,7 +16117,7 @@ Physics → Models → Species...
 
 <!-- page: 661 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p661_742.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p661_742.jpg)
 
 a. Select Species Transport in the Model list.
 
@@ -16151,13 +16151,13 @@ Setup → Materials → Mixture → methane-air Edit...
 
 The Create/Edit Materials dialog box will display the mixture material (methane-air) that was selected in the Species Model dialog box. The properties for this mixture material have been copied from the Fluent Database... and will be modified in the following steps.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p662_743.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p662_743.jpg)
 
 a. Click the Edit... button to the right of the Mixture Species drop-down list to open the Species dialog box.
 
 <!-- page: 663 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p663_744.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p663_744.jpg)
 
 You can add or remove species from the mixture material as necessary using the Species dialog box.
 
@@ -16171,7 +16171,7 @@ b. Click the Edit... button to the right of the Reaction drop-down list to open 
 
 <!-- page: 664 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p664_745.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p664_745.jpg)
 
 The eddy-dissipation reaction model ignores chemical kinetics (the Arrhenius rate) and uses only the parameters in the Mixing Rate group box in the Reactions dialog box. The Arrhenius Rate group box will therefore be inactive. The values for Rate Exponent and Arrhenius Rate parameters are included in the database and are employed when the alternate finite-rate/eddy-dissipation model is used.
 
@@ -16207,7 +16207,7 @@ Setup → Boundary Conditions → Inlet → velocity-inlet-8 Edit...
 
 To determine the zone for the air inlet, display the mesh without the fluid zone to see the boundaries. Use the right mouse button to probe the air inlet. Ansys Fluent will report the zone name (velocityinlet-8) in the console.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p665_746.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p665_746.jpg)
 
 a. Enter air-inlet for Zone Name.
 
@@ -16227,7 +16227,7 @@ f. Click the Thermal tab and retain the default value of 300 for Temperature.
 
 g. Click the Species tab and enter 0.23 for o2 in the Species Mass Fractions group box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p666_747.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p666_747.jpg)
 
 h. Click Apply and close the Velocity Inlet dialog box.
 
@@ -16237,9 +16237,9 @@ Setup → Boundary Conditions → Inlet → velocity-inlet-6 Edit...
 
 <!-- page: 667 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p667_748.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p667_748.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p667_749.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p667_749.jpg)
 
 a. Enter fuel-inlet for Zone Name.
 
@@ -16265,7 +16265,7 @@ Setup → Boundary Conditions → Outlet → pressure-outlet-9 Edit...
 
 <!-- page: 668 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p668_750.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p668_750.jpg)
 
 a. Retain the default value of 0 for Gauge Pressure.
 
@@ -16287,13 +16287,13 @@ The Backflow values in the Pressure Outlet dialog box are utilized only when bac
 
 <!-- page: 669 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p669_751.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p669_751.jpg)
 
 **Setup → Boundary Conditions → Wall → wall-7 Edit...**
 
 Use the mouse-probe method described for the air inlet to determine the zone corresponding to the outer wall.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p669_752.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p669_752.jpg)
 
 a. Enter outer-wall for Zone Name.
 
@@ -16311,7 +16311,7 @@ c. Click Apply and close the Wall dialog box.
 
 <!-- page: 670 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p670_753.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p670_753.jpg)
 
 a. Enter nozzle for Zone Name.
 
@@ -16337,7 +16337,7 @@ Retain the default selections.
 
 2. Ensure the plotting of residuals during the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p671_754.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p671_754.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -16349,7 +16349,7 @@ b. Click OK to close the Residual Monitors dialog box.
 
 Hybrid
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p671_755.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p671_755.jpg)
 
 a. Retain the default Hybrid initialization method and click Initialize to initialize the variables.
 
@@ -16367,7 +16367,7 @@ b. Click OK to close the Select File dialog box.
 
 Solution → Run Calculation → Run Calculation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p672_756.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p672_756.jpg)
 
 Data Sampling for Steady Statistics
 
@@ -16399,15 +16399,15 @@ Review the solution by examining graphical displays of the results and performin
 
 Results → Reports → Fluxes...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p673_757.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p673_757.jpg)
 
 a. Select Total Sensible Heat Transfer Rate in the Options list.
 
 <!-- page: 674 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p674_758.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p674_758.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p674_759.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p674_759.jpg)
 
 b. Select all the boundaries from the Boundaries selection list (you can click the select-all button).
 
@@ -16431,7 +16431,7 @@ d. Select Temperature... and Static Temperature in the Contours of drop-down lis
 
 e. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.3 Contours of Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.3%20Contours%20of%20Temperature.jpg)
 
 Figure 16.3: Contours of Temperature
 
@@ -16443,7 +16443,7 @@ The peak temperature is approximately 2300 .
 
 <!-- page: 675 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p675_761.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p675_761.jpg)
 
 a. Enter vector-vel for Vector Name.
 
@@ -16455,7 +16455,7 @@ d. Click the Vector Options... button to open the Vector Options dialog box.
 
 <!-- page: 676 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p676_762.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p676_762.jpg)
 
 **i. Enable Fixed Length.**
 
@@ -16483,23 +16483,23 @@ c. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 678 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.5 Contours of CH4 Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.5%20Contours%20of%20CH4%20Mass%20Fraction.jpg)
 
 Figure 16.5: Contours of CH4 Mass Fraction
 
 5. In a similar manner, display the contours of mass fraction for the remaining species $\mathrm{O}_{2},\mathrm{CO}_{2},$ and $\mathrm { H } _ { 2 } \mathrm { O }$ (Figure 16.6: Contours of O2 Mass Fraction (p. 646), Figure 16.7: Contours of CO2 Mass Fraction (p. 647), and Figure 16.8: Contours of H2O Mass Fraction (p. 647)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.6 Contours of O2 Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.6%20Contours%20of%20O2%20Mass%20Fraction.jpg)
 
 Figure 16.6: Contours of O2 Mass Fraction
 
 <!-- page: 679 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.7 Contours of CO2 Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.7%20Contours%20of%20CO2%20Mass%20Fraction.jpg)
 
 Figure 16.7: Contours of CO2 Mass Fraction
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.8 Contours of H2O Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.8%20Contours%20of%20H2O%20Mass%20Fraction.jpg)
 
 Figure 16.8: Contours of H2O Mass Fraction
 
@@ -16509,7 +16509,7 @@ H Results → Reports → Surface Integrals...
 
 <!-- page: 680 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p680_767.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p680_767.jpg)
 
 a. Select Mass-Weighted Average from the Report Type drop-down list.
 
@@ -16531,9 +16531,9 @@ Results → Reports → Surface Integrals...
 
 <!-- page: 681 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p681_768.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p681_768.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p681_769.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p681_769.jpg)
 
 a. Select Area-Weighted Average from the Report Type drop-down list.
 
@@ -16563,7 +16563,7 @@ In this section you will extend the Ansys Fluent model to include the prediction
 
 **Setup → Models → Species → NOx Edit...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p682_770.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p682_770.jpg)
 
 a. In the NOx Model dialog box, enable Thermal NOx and Prompt NOx in the Pathways group box.
 
@@ -16575,7 +16575,7 @@ c. Click the Turbulence Interaction Mode tab.
 
 <!-- page: 683 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p683_771.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p683_771.jpg)
 
 i. Select temperature from the PDF Mode drop-down list.
 
@@ -16597,7 +16597,7 @@ ii. In the Prompt tab, retain the default value of 1 for Fuel Carbon Number.
 
 <!-- page: 684 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p684_772.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p684_772.jpg)
 
 **iii. Enter 0.76 for Equivalence Ratio.**
 
@@ -16609,7 +16609,7 @@ e. Click Apply to accept these changes and close the NOx Model dialog box.
 
 Solution → Controls → Equations...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p684_773.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p684_773.jpg)
 
 <!-- page: 685 -->
 
@@ -16623,7 +16623,7 @@ You will predict NOx formation in a postprocessing mode, with the flow field, te
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p685_774.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p685_774.jpg)
 
 a. Ensure that the Absolute Criteria for pollut_no is set to 1e-06.
 
@@ -16653,7 +16653,7 @@ d. Click Save/Display and close the Contours dialog box.
 
 Figure 16.9: Contours of NO Mass Fraction — Prompt and Thermal NOx Formation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.9 Contours of NO Mass Fraction — Prompt and Thermal NOx.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.9%20Contours%20of%20NO%20Mass%20Fraction%20—%20Prompt%20and%20Thermal%20NOx.jpg)
 
 Figure 16.9: Contours of NO Mass Fraction — Prompt and Thermal NOx Formation
 
@@ -16663,7 +16663,7 @@ Results → Reports → Surface Integrals...
 
 <!-- page: 687 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p687_776.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p687_776.jpg)
 
 a. Select Mass-Weighted Average from the Report Type drop-down list.
 
@@ -16691,13 +16691,13 @@ b. Click Apply and close the NOx Model dialog box.
 
 <!-- page: 688 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.10 Contours of NO Mass Fraction—Thermal NOx Formation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.10%20Contours%20of%20NO%20Mass%20Fraction—Thermal%20NOx%20Formation.jpg)
 
 Figure 16.10: Contours of NO Mass Fraction—Thermal NOx Formation
 
 10. Request 25 iterations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p688_778.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p688_778.jpg)
 
 **Solution → Run Calculation**
 
@@ -16705,7 +16705,7 @@ Figure 16.10: Contours of NO Mass Fraction—Thermal NOx Formation
 
 Results → Graphics → Contours → contour-no-mass-fraction Display
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.10 Contours of NO Mass Fraction—Thermal NOx Formation_2.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.10%20Contours%20of%20NO%20Mass%20Fraction—Thermal%20NOx%20Formation_2.jpg)
 
 Figure 16.10: Contours of NO Mass Fraction—Thermal NOx Formation
 
@@ -16713,7 +16713,7 @@ Note that the concentration of NO is slightly lower without the prompt NOx mecha
 
 12. Compute the average exit NO mass fraction with only thermal NOx formation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p688_780.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p688_780.jpg)
 
 **Tip:**
 
@@ -16723,7 +16723,7 @@ The Mass-Weighted Average field will show that the exit NO mass fraction with on
 
 13. Save the new case and data files (gascomb2-thermal.cas.h5 and gascomb2- thermal.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p688_781.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p688_781.jpg)
 
 File → Write → Case & Data...
 
@@ -16741,7 +16741,7 @@ c. Click Apply and close the NOx Model dialog box.
 
 15. Request 25 iterations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p689_782.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p689_782.jpg)
 
 **Solution → Run Calculation**
 
@@ -16749,7 +16749,7 @@ c. Click Apply and close the NOx Model dialog box.
 
 Results → Graphics → Contours → contour-no-mass-fraction Display
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.11 Contours of NO Mass Fraction—Prompt NOx Formation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.11%20Contours%20of%20NO%20Mass%20Fraction—Prompt%20NOx%20Formation.jpg)
 
 Figure 16.11: Contours of NO Mass Fraction—Prompt NOx Formation
 
@@ -16757,7 +16757,7 @@ The prompt NOx mechanism is most significant in fuel-rich flames. In this case t
 
 17. Compute the average exit NO mass fraction only with prompt NOx formation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p689_784.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p689_784.jpg)
 
 100 Results → Reports → Surface Integrals...
 
@@ -16783,11 +16783,11 @@ $$ NOppm = \frac{NOmol/fraction \times 10^{6}}{1 - H_{2}Omole/fraction}\tag{16.4
 
 This is the dry ppm. Therefore, the value is normalized by removing the water mole fraction in the denominator.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p690_785.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p690_785.jpg)
 
 User Defined → Field Functions → Custom...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.12 The Custom Field Function Calculator Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.12%20The%20Custom%20Field%20Function%20Calculator%20Dialog%20Box.jpg)
 
 Figure 16.12: The Custom Field Function Calculator Dialog Box
 
@@ -16825,7 +16825,7 @@ Scroll up the list to find Custom Field Functions....
 
 d. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图16.13 Contours of NO ppm — Prompt NOx Formation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图16.13%20Contours%20of%20NO%20ppm%20—%20Prompt%20NOx%20Formation.jpg)
 
 Figure 16.13: Contours of NO ppm — Prompt NOx Formation
 
@@ -16917,7 +16917,7 @@ Figure 17.1: Case Geometry
 
 1. Front cover
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图17.1 Case Geometry.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图17.1%20Case%20Geometry.jpg)
 
 Figure 17.1: Case Geometry
 
@@ -16964,7 +16964,7 @@ a. In the Workflow tab, select the Watertight Geometry workflow.
 
 b. Review the tasks of the workflow.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p695_789.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p695_789.jpg)
 
 <!-- page: 696 -->
 
@@ -17001,7 +17001,7 @@ This will update the task, display the geometry in the graphics window (Figure 3
 
 <!-- page: 697 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图17.2 The Imported CAD Geometry for the Headlamp.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图17.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Headlamp.jpg)
 
 Figure 17.2: The Imported CAD Geometry for the Headlamp
 
@@ -17017,7 +17017,7 @@ a. In the Add Local Sizing task, you are prompted as to whether or not you would
 
 <!-- page: 698 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p698_791.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p698_791.jpg)
 
 In this tutorial, we will add local sizing in and around the lens, since that is an area where we require a more refined mesh for the radiation simulation. Later, we will apply settings for a coarser surface mesh elsewhere.
 
@@ -17039,7 +17039,7 @@ b. In the Add Local Sizing task, you can add additional local sizing controls to
 
 <!-- page: 699 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p699_792.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p699_792.jpg)
 
 You can now see the boi_lens task in the workflow, which can be selected to change its settings. The Add Local Sizing task can still be used to add more local sizing controls to the geometry.
 
@@ -17061,7 +17061,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 700 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p700_793.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p700_793.jpg)
 
 b. Specify 1 for the Minimum Size.
 
@@ -17079,11 +17079,11 @@ a. Right click Generate the Surface Mesh and Insert Next Task Improve Surface Me
 
 <!-- page: 701 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p701_794.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p701_794.jpg)
 
 **b. In the Improve Surface Mesh task.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p701_795.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p701_795.jpg)
 
 Click Improve Surface Mesh.
 
@@ -17093,7 +17093,7 @@ Click Improve Surface Mesh.
 
 When you select the Describe Geometry task, you are prompted with questions relating to the nature of the imported geometry.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p702_796.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p702_796.jpg)
 
 a. Select The geometry consists of both fluid and solid regions and/or voids option under Geometry Type, since this model contains both fluid and solids, and potential voids.
 
@@ -17105,7 +17105,7 @@ c. Click Describe Geometry to complete this task and proceed to the next task in
 
 <!-- page: 703 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p703_797.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p703_797.jpg)
 
 a. Select the Update Boundaries task, where you can inspect the mesh boundaries and confirm and change any designated boundaries accordingly. Ansys Fluent attempts to determine the correct arrangement of boundaries automatically.
 
@@ -17119,7 +17119,7 @@ b. The proposed boundary is correct, so click Update Boundaries and proceed to t
 
 Estimated Number of Fluid Regions
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p704_798.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p704_798.jpg)
 
 Create Regions Edit Draw Regions
 
@@ -17145,7 +17145,7 @@ c. Click Create Regions.
 | rim-bezel | solid |
 | seating-steel-rim | solid |
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p705_799.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p705_799.jpg)
 
 a. Select the Update Regions task, where you can review and change the tabulated names and types of the various regions that have been generated from your imported geometry, and change them as needed.
 
@@ -17159,7 +17159,7 @@ Would you like to add boundary layers?
 
 no
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p706_800.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p706_800.jpg)
 
 Update Revert and Edit Draw Regions
 
@@ -17207,17 +17207,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 708 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_801.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_801.jpg)
 
 12. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_802.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_802.jpg)
 
 **Mesh → Check → Perform Mesh Check**
 
 13. Save the mesh file (headlamp.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_803.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_803.jpg)
 
 File → Write → Mesh...
 
@@ -17227,7 +17227,7 @@ Now that a high-quality mesh has been generated using Ansys Fluent in meshing mo
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_804.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_804.jpg)
 
 Switch to Solution
 
@@ -17237,13 +17237,13 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 1. Display and examine the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p708_805.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p708_805.jpg)
 
 Domain → Mesh → Display...
 
 <!-- page: 709 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p709_806.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p709_806.jpg)
 
 a. Disable Edges in the Options group box.
 
@@ -17257,7 +17257,7 @@ The graphics display will be updated to show only the headlamp mesh.
 
 <!-- page: 710 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图17.3 Graphics Display of Headlamp Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图17.3%20Graphics%20Display%20of%20Headlamp%20Mesh.jpg)
 
 Figure 17.3: Graphics Display of Headlamp Mesh
 
@@ -17275,7 +17275,7 @@ Physics → Models → Viscous...
 
 <!-- page: 711 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p711_808.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p711_808.jpg)
 
 **Model**
 
@@ -17307,7 +17307,7 @@ Viscous Heating
 
 Low-Pressure Boundary Slip
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p711_809.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p711_809.jpg)
 
 a. Select Laminar in the Model group box.
 
@@ -17319,7 +17319,7 @@ Physics → Models → Radiation...
 
 <!-- page: 712 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p712_810.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p712_810.jpg)
 
 a. Select Monte Carlo (MC).
 
@@ -17341,7 +17341,7 @@ e. Click OK to close the Information dialog box.
 
 <!-- page: 713 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p713_811.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p713_811.jpg)
 
 Physics → Materials → Create/Edit...
 
@@ -17366,7 +17366,7 @@ d. Click Change/Create and select Yes to overwrite aluminum, since it will not b
 
 <!-- page: 714 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p714_812.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p714_812.jpg)
 
 Physics → Materials → Create/Edit...
 
@@ -17448,7 +17448,7 @@ a. Ensure bezel-enclosure is selected in the From Boundary Zone list.
 
 b. Click Select All Shown ( ) to select all boundaries in the To Boundary Zones list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p716_813.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p716_813.jpg)
 
 c. Click Copy.
 
@@ -17548,7 +17548,7 @@ Retain the default settiings.
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p718_814.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p718_814.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -17556,9 +17556,9 @@ b. Enable Show Advanced Options and select none from the Convergence Criterion d
 
 <!-- page: 719 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p719_815.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p719_815.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p719_816.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p719_816.jpg)
 
 c. Click OK to close the Residual Monitors dialog box.
 
@@ -17582,7 +17582,7 @@ e. Click OK to save the surface report definition settings and close the Surface
 
 4. Save the case file (headlamp.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p719_817.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p719_817.jpg)
 
 File → Write → Case...
 
@@ -17608,7 +17608,7 @@ File → Write → Case & Data...
 
 <!-- page: 720 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p720_818.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p720_818.jpg)
 
 Results → Graphics → Contours → New...
 
@@ -17640,7 +17640,7 @@ ii. Close the Mesh Display dialog box.
 
 On highly angular geometries, such as the inner bezel, the Gouraud lighting method (used by default with the Automatic lighting method) will round off corners. You may want to consider changing the lighting method to Flat in the View tab to obtain the view as shown below.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图17.4 Contour of Temperature on Inner Bezel.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图17.4%20Contour%20of%20Temperature%20on%20Inner%20Bezel.jpg)
 
 Figure 17.4: Contour of Temperature on Inner Bezel
 
@@ -17650,7 +17650,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 722 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p722_820.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p722_820.jpg)
 
 a. Enter contour-rad-std for Contour Name.
 
@@ -17666,13 +17666,13 @@ The standard deviation is generally less than 30, but still exceeds this value i
 
 <!-- page: 723 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图17.5 Contour of Radiation Intensity Normalized Standard Dev.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图17.5%20Contour%20of%20Radiation%20Intensity%20Normalized%20Standard%20Dev.jpg)
 
 Figure 17.5: Contour of Radiation Intensity Normalized Standard Deviation on Inner Bezel
 
 3. Save the case file (headlamp.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p723_822.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p723_822.jpg)
 
 File → Write → Case...
 
@@ -17734,7 +17734,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 A can type combustor is a component of a land-based gas turbine in which combustion occurs. Can combustors are designed to burn the fuel efficiently, minimize the emissions, and reduce the wall temperature. The can combustor to be considered in this tutorial is shown schematically in Figure 18.1: Can Combustor Geometry (p. 694).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.1 Can Combustor Geometry.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.1%20Can%20Combustor%20Geometry.jpg)
 
 Figure 18.1: Can Combustor Geometry
 
@@ -17800,7 +17800,7 @@ b. Enable Advanced Options to expose additional options that may be required whe
 
 <!-- page: 728 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p728_824.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p728_824.jpg)
 
 c. Select region for the Separate Zone By.
 
@@ -17818,7 +17818,7 @@ a. Select yes to add local face sizing to the inlets.
 
 <!-- page: 729 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p729_825.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p729_825.jpg)
 
 i. Select Face Size for the Size Control Type.
 
@@ -17832,7 +17832,7 @@ b. Add fuelinlet proximity sizing.
 
 <!-- page: 730 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p730_826.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p730_826.jpg)
 
 i. Change the Size Control Type to Proximity.
 
@@ -17882,7 +17882,7 @@ d. Add face sizing to the inlet vanes.
 
 <!-- page: 732 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p732_827.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p732_827.jpg)
 
 i. Change the Size Control Type to Face Size and enter 1 for the Target Mesh Size.
 
@@ -17898,7 +17898,7 @@ b. Change the Cells Per Gap to be 4 and click Generate the Surface Mesh.
 
 <!-- page: 733 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p733_828.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p733_828.jpg)
 
 5. Describe the geometry.
 
@@ -17924,7 +17924,7 @@ b. Click Generate the Volume Mesh to generate the mesh.
 
 <!-- page: 734 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p734_829.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p734_829.jpg)
 
 10. Check the quality of the mesh
 
@@ -17932,7 +17932,7 @@ a. Select Check from the Mesh drop-down list on the main taskbar.
 
 <!-- page: 735 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p735_830.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p735_830.jpg)
 
 b. Switch to solution mode by clicking the Switch to Solution button on the Fluent ribbon tab.
 
@@ -17994,11 +17994,11 @@ In the Velocity Inlet dialog box, configure the following settings.
 
 2. Set the boundary condition for the primary air inlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p736_831.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p736_831.jpg)
 
 Setup → Boundary Conditions → Inlet → inletair1
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p736_832.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p736_832.jpg)
 
 <!-- page: 737 -->
 
@@ -18099,13 +18099,13 @@ b. Enter 500 for Number of Iterations.
 
 All scaled residuals have met the criteria for a converged solution (Figure 18.2: Scaled Residuals (p. 707)), and the relative amount of $CO _ { 2 }$ exiting the combustor outlet has become stable (Figure 18.3: Convergence History of Mass-Weighted Average $CO_{2}$ on the Outlet $( p .$ 708)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.2 Scaled Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.2%20Scaled%20Residuals.jpg)
 
 Figure 18.2: Scaled Residuals
 
 <!-- page: 740 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.3 Convergence History of Mass-Weighted Average ·mathbf.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.3%20Convergence%20History%20of%20Mass-Weighted%20Average%20·mathbf.jpg)
 
 Figure 18.3: Convergence History of Mass-Weighted Average \mathbf { c o _ { 2 } } on the Outlet
 
@@ -18115,7 +18115,7 @@ Figure 18.3: Convergence History of Mass-Weighted Average \mathbf { c o _ { 2 } 
 
 1. Check the mass flux balance.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p740_835.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p740_835.jpg)
 
 Results → Reports → Fluxes...
 
@@ -18125,7 +18125,7 @@ Although the mass flow rate history indicates that the solution is converged, yo
 
 <!-- page: 741 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p741_836.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p741_836.jpg)
 
 a. Select fuelinlet, inletair1, inletair2 and outlet from the Boundaries selection list.
 
@@ -18143,11 +18143,11 @@ Results → Reports → Fluxes...
 
 <!-- page: 742 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p742_837.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p742_837.jpg)
 
 a. Select Total Sensible Heat Transfer Rate in the Options list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p742_838.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p742_838.jpg)
 
 b. Select all the boundaries from the Boundaries selection list (you can click the select-all button ( ).
 
@@ -18163,7 +18163,7 @@ H Results → Surface → Create → Plane...
 
 <!-- page: 743 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p743_839.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p743_839.jpg)
 
 a. Enter plane_xz in for New Surface Name.
 
@@ -18193,7 +18193,7 @@ e. In the Coloring group box, select Smooth.
 
 f. Click Save/Display, close the Contours dialog box, and rotate the view as shown in Figure 18.4: Contours of $\mathrm { C O } _ { 2 }$ Mass Fraction (p. 712).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.4 Contours of ·mathbf · c o _ · 2 · · Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.4%20Contours%20of%20·mathbf%20·%20c%20o%20_%20·%202%20·%20·%20Mass%20Fraction.jpg)
 
 Figure 18.4: Contours of \mathbf { c o _ { 2 } } Mass Fraction
 
@@ -18217,7 +18217,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 745 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.5 Contours of ·mathbf · o _ · 2 · · Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.5%20Contours%20of%20·mathbf%20·%20o%20_%20·%202%20·%20·%20Mass%20Fraction.jpg)
 
 Figure 18.5: Contours of \mathbf { o _ { 2 } } Mass Fraction
 
@@ -18249,7 +18249,7 @@ k. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 746 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.6 Contours of Static Temperature on the Combustor Walls.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.6%20Contours%20of%20Static%20Temperature%20on%20the%20Combustor%20Walls.jpg)
 
 Figure 18.6: Contours of Static Temperature on the Combustor Walls
 
@@ -18317,7 +18317,7 @@ All boundary species with a mass or mole fraction of zero will be ignored.
 
 <!-- page: 748 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p748_843.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p748_843.jpg)
 
 c. In the Temperature group box, retain the default values of 300 K for Fuel and Oxid.
 
@@ -18421,7 +18421,7 @@ g. In the Coloring group box, select Smooth.
 
 h. Click Save/Display.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.7 Contours of Mean Mixture Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.7%20Contours%20of%20Mean%20Mixture%20Fraction.jpg)
 
 Figure 18.7: Contours of Mean Mixture Fraction
 
@@ -18431,9 +18431,9 @@ Results → Graphics → Contours → co2-mass-fraction Display
 
 <!-- page: 751 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p751_845.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p751_845.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.8 Contours of ·mathbf · c o _ · 2 · · Mass Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.8%20Contours%20of%20·mathbf%20·%20c%20o%20_%20·%202%20·%20·%20Mass%20Fraction.jpg)
 
 Figure 18.8: Contours of \mathbf { c o _ { 2 } } Mass Fraction
 
@@ -18497,7 +18497,7 @@ k. Click Plot and close the Plot Data Sources dialog box.
 
 <!-- page: 753 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图18.9 Convergence History of Mass-Weighted Average ·mathbf.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图18.9%20Convergence%20History%20of%20Mass-Weighted%20Average%20·mathbf.jpg)
 
 Figure 18.9: Convergence History of Mass-Weighted Average \mathbf { c o _ { 2 } } on the Outlet
 
@@ -18563,7 +18563,7 @@ The following sections describe the setup and solution steps for this tutorial: 
 
 The 3D model gas turbine combustor considered in this tutorial is shown in Figure 19.1: 3D model gas turbine combustor with liquid fuel Combustion of Methane (p. 724). The flame considered is a turbulent diffusion flame with fuel supplied by liquid droplets. The air is introduced from the inlet with mass flow rate 0.10962 kg/s. Air flow is split into two streams, one goes through a swirl after which air and evaporated fuel mixed, and the other goes into the shroud. The fuel droplets are injected after the swirl and evaporation will occur. The evaporated fuel is set to be methane. After air and fuel are mixed, the flame is established in the main combustion chamber.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图19.1 3D model gas turbine combustor with liquid fuel Combus.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图19.1%203D%20model%20gas%20turbine%20combustor%20with%20liquid%20fuel%20Combus.jpg)
 
 Figure 19.1: 3D model gas turbine combustor with liquid fuel Combustion of Methane
 
@@ -18618,7 +18618,7 @@ b. Review the tasks of the workflow.
 
 <!-- page: 758 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p758_849.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p758_849.jpg)
 
 Each task is designated with an icon indicating its state (for example, as complete, incomplete, etc. For more information, see Understanding Task States in the Fluent User's Guide). All tasks are initially incomplete and you proceed through the workflow completing all tasks. Additional tasks are also available for the workflow. For more information, see Customizing Workflows in the Fluent User's Guide.
 
@@ -18632,7 +18632,7 @@ c. For File Name, enter the path and file name for the CAD geometry that you wan
 
 <!-- page: 759 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p759_850.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p759_850.jpg)
 
 **Note:**
 
@@ -18644,7 +18644,7 @@ This will update the task, display the geometry in the graphics window and allow
 
 <!-- page: 760 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图19.2 The Imported CAD Geometry for the Combustor.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图19.2%20The%20Imported%20CAD%20Geometry%20for%20the%20Combustor.jpg)
 
 Figure 19.2: The Imported CAD Geometry for the Combustor
 
@@ -18664,7 +18664,7 @@ a. In the Add Local Sizing task, add local sizing controls to the faceted geomet
 
 <!-- page: 761 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p761_852.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p761_852.jpg)
 
 In this tutorial, we will add local sizing around the surfaces of the liner, since they are areas where we require a more refined mesh.
 
@@ -18692,7 +18692,7 @@ a. In the Generate the Surface Mesh task, you can set various properties of the 
 
 <!-- page: 762 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p762_853.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p762_853.jpg)
 
 b. Specify 1 for the Minimum Size.
 
@@ -18737,7 +18737,7 @@ c. Click Describe Geometry to complete this task and proceed to the next task in
 
 <!-- page: 764 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p764_854.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p764_854.jpg)
 
 a. Select the Update Boundaries task, where you can inspect the mesh boundaries and confirm and change any designated boundaries accordingly. Ansys Fluent attempts to determine the correct arrangement of boundaries automatically.
 
@@ -18755,11 +18755,11 @@ f. Click Update Boundaries and proceed to the next task.
 
 <!-- page: 765 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p765_855.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p765_855.jpg)
 
 Right click on the Update Boundaries task, Insert New Task and select Set Up Periodic Boundaries.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p765_856.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p765_856.jpg)
 
 <!-- page: 766 -->
 
@@ -18773,7 +18773,7 @@ d. Click Set Up Periodic Boundaries and proceed to the next task.
 
 8. Update your regions.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p766_857.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p766_857.jpg)
 
 a. Select the Update Regions task, where you can review and change the tabulated names and types of the various regions that have been generated from your imported geometry and change them as needed.
 
@@ -18783,7 +18783,7 @@ b. The proposed region type is correct, so click Update Regions to update your s
 
 <!-- page: 767 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p767_858.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p767_858.jpg)
 
 a. Select the Add Boundary Layers task, where you can set properties of the boundary layer mesh.
 
@@ -18825,7 +18825,7 @@ Global Boundary Layer Settings
 
 + Advanced Options
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p768_859.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p768_859.jpg)
 
 Generate the Volume Mesh Revert and Edit Draw Mesh
 
@@ -18843,17 +18843,17 @@ Ansys Fluent will apply your settings and proceed to generate a volume mesh for 
 
 <!-- page: 769 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p769_860.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_860.jpg)
 
 11. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p769_861.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_861.jpg)
 
 Mesh → Check → Perform Mesh Check
 
 12. Save the mesh file (combustor_effusion.msh.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p769_862.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_862.jpg)
 
 File → Write → Mesh...
 
@@ -18863,7 +18863,7 @@ Now that a mesh has been generated using Ansys Fluent in meshing mode, you can n
 
 Solution
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p769_863.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_863.jpg)
 
 Switch to Solution
 
@@ -18873,13 +18873,13 @@ We have just checked the mesh, so select Yes when prompted to switch to solution
 
 1. Examine the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p769_864.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p769_864.jpg)
 
 Domain → Mesh → Display...
 
 <!-- page: 770 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p770_865.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p770_865.jpg)
 
 a. Enable Edges in the Options group box.
 
@@ -18889,7 +18889,7 @@ c. Select Wall from the Surfaces selection list.
 
 d. Click Display and close the Mesh Display dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p770_866.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p770_866.jpg)
 
 <!-- page: 771 -->
 
@@ -18901,7 +18901,7 @@ In the Solver group box of the Physics ribbon tab, retain the default selection 
 
 General
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_867.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_867.jpg)
 
 Mesh
 
@@ -18921,11 +18921,11 @@ Type
 
 Velocity Formulation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_868.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_868.jpg)
 
 Pressure-Based
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_869.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_869.jpg)
 
 Density-Based
 
@@ -18945,41 +18945,41 @@ Gravity
 
 1. Enable heat transfer by enabling the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_870.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_870.jpg)
 
 Physics → Models → Energy
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_871.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_871.jpg)
 
 Models
 
 Radiation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_872.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_872.jpg)
 
 V Energy
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_873.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_873.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_874.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_874.jpg)
 
 Multiphase...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_875.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_875.jpg)
 
 Structure...
 
 Heat Exchanger...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_876.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_876.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_877.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_877.jpg)
 
 Species...
 
 Viscous...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_878.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_878.jpg)
 
 Acoustics...
 
@@ -18989,13 +18989,13 @@ ooo More
 
 2. Retain the default k-ω SST turbulence model.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p771_879.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p771_879.jpg)
 
 Physics → Models → Viscous...
 
 <!-- page: 772 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p772_880.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p772_880.jpg)
 
 a. Retain the default settings for the k-omega model.
 
@@ -19007,7 +19007,7 @@ Physics → Models → Species...
 
 <!-- page: 773 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p773_881.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p773_881.jpg)
 
 a. Select Partially Premixed Combustion in the Model list.
 
@@ -19029,7 +19029,7 @@ vi. Click Import CHEMKIN Mechanism... to open the Import CHEMKIN Format Mechanis
 
 <!-- page: 774 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p774_882.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p774_882.jpg)
 
 A. Select drm19.inp for the Kinetics Input File.
 
@@ -19041,7 +19041,7 @@ C. Click Import and close the Import CHEMKIN Format Mechanism dialog box.
 
 <!-- page: 775 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p775_883.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p775_883.jpg)
 
 i. Set ch4 to 1.0.
 
@@ -19055,7 +19055,7 @@ e. In the Flamelet tab,
 
 <!-- page: 776 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p776_884.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p776_884.jpg)
 
 i. Enable Automated Grid Refinement.
 
@@ -19085,7 +19085,7 @@ Physics → Models → Discrete Phase...
 
 <!-- page: 777 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p777_885.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p777_885.jpg)
 
 a. Enable the Interaction with Continuous Phase in the Interaction group box.
 
@@ -19095,7 +19095,7 @@ c. In the Numerics Tab
 
 <!-- page: 778 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p778_886.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p778_886.jpg)
 
 i. Enable Linearize Source Terms in the Source Terms group box.
 
@@ -19103,13 +19103,13 @@ ii. Click the Injections button.
 
 <!-- page: 779 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p779_887.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p779_887.jpg)
 
 A. Click the Create button.
 
 <!-- page: 780 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p780_888.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p780_888.jpg)
 
 B. Select Cone as the injection type and set the Number of Streams to 300.
 
@@ -19137,7 +19137,7 @@ L. Set the Total Flow Rate [Kg/s] to 0.003815 Kg/s
 
 **d. In the Turbulent Dispersion tab**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p781_889.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p781_889.jpg)
 
 i. Enable Discrete Random Walk Model and Random Eddy Lifetime.
 
@@ -19157,7 +19157,7 @@ In this step, you will examine the default settings for the droplet material. Th
 
 Setup → Materials → Droplet Particle → kerosene-liquid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p782_890.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p782_890.jpg)
 
 a. Retain the droplet particle properties. In this case, the default properties settings are used so no changes are needed.
 
@@ -19171,7 +19171,7 @@ Setup → Boundary Conditions → Operating Conditions...
 
 <!-- page: 783 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p783_891.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p783_891.jpg)
 
 The Operating Conditions dialog box can also be accessed from the Cell Zone Conditions task page.
 
@@ -19187,7 +19187,7 @@ Setup → Boundary Conditions → Inlet → inlet Edit...
 
 <!-- page: 784 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p784_892.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p784_892.jpg)
 
 a. Enter inlet for Zone Name.
 
@@ -19215,7 +19215,7 @@ Setup → Boundary Conditions → Perforated Walls...
 
 <!-- page: 785 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p785_893.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p785_893.jpg)
 
 a. Click Import Input File dialog box.
 
@@ -19225,7 +19225,7 @@ c. Click Manual Inputs to check the model settings.
 
 <!-- page: 786 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p786_894.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p786_894.jpg)
 
 i. The Number of injection Walls is set to 1.
 
@@ -19235,7 +19235,7 @@ iii. Click Injection Holes Geometry... button to view the detailed setup for Inj
 
 <!-- page: 787 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p787_895.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p787_895.jpg)
 
 Click OK to close the Injection Holes dialog box.
 
@@ -19243,7 +19243,7 @@ iv. Click Dynamic Conditions... button to view the detailed setup for dynamic in
 
 <!-- page: 788 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p788_896.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p788_896.jpg)
 
 d. Click OK to close the Perforated Walls dialog box.
 
@@ -19261,7 +19261,7 @@ Select Second Order for Pressure, Second Order Upwind for Density and First Orde
 
 Solution → Solution → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p789_897.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p789_897.jpg)
 
 Enter 0.1 for all the Pseudo Time Explicit Relaxation Factors, except for Body Forces and Discrete Phase Sources.
 
@@ -19279,7 +19279,7 @@ define operating-conditions reference-pressure-method 1
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p790_898.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p790_898.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -19287,15 +19287,15 @@ b. Click OK to close the Residual Monitors dialog box.
 
 5. Initialize the field variables.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p790_899.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p790_899.jpg)
 
 a. Retain the default Hybrid initialization method and click Initialize to initialize the variables.
 
 <!-- page: 791 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_900.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_900.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_901.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_901.jpg)
 
 6. Save the case file (combustor_effusion.cas.h5).
 
@@ -19309,7 +19309,7 @@ c. Click OK to close the Select File dialog box.
 
 7. Run the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_902.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_902.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -19325,7 +19325,7 @@ Time Scale Factor1
 
 No. of Iterations 300
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_903.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_903.jpg)
 
 Calculate
 
@@ -19335,7 +19335,7 @@ b. Click Calculate.
 
 8. Save the case and data files (combustor_effusion.cas.h5 and combustor_effusion.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_904.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_904.jpg)
 
 **File → Write → Case & Data...**
 
@@ -19349,13 +19349,13 @@ Now model cooling flow with combustion.
 
 1. Initialize the Progress Variable variable used for the ignition model.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p791_905.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p791_905.jpg)
 
 Solution → Initialization
 
 <!-- page: 792 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p792_906.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p792_906.jpg)
 
 a. Click Patch... to initialize the variables.
 
@@ -19375,7 +19375,7 @@ b. Click Calculate.
 
 3. Save the case and data files (combustor_effusion.cas.h5 and combustor_effusion.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p792_907.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p792_907.jpg)
 
 File → Write → Case & Data...
 
@@ -19389,7 +19389,7 @@ Review the solution by examining graphical displays of the results.
 
 1. Display effusion hole locations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p792_908.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p792_908.jpg)
 
 0041000 Results → Graphics → Contours → New...
 
@@ -19407,7 +19407,7 @@ e. Select wall-liner and wall-heatsheild from the Surfaces lists.
 
 f. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p793_909.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p793_909.jpg)
 
 2. Display filled contours of wall temperature.
 
@@ -19429,13 +19429,13 @@ g. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 794 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p794_910.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p794_910.jpg)
 
 3. Create an iso-surface through the combustor geometry.
 
 Results → Surface → Create → Iso-Surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p794_911.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p794_911.jpg)
 
 a. Enter mid-plane for Name.
 
@@ -19467,7 +19467,7 @@ e. Select mid-plane from the Surfaces lists.
 
 f. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p795_912.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p795_912.jpg)
 
 5. Display filled contours of mean mixture fraction.
 
@@ -19485,11 +19485,11 @@ e. Select mid-plane from the Surfaces lists.
 
 <!-- page: 796 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p796_913.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p796_913.jpg)
 
 f. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p796_914.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p796_914.jpg)
 
 6. Save the case file (combustor_effusion.cas.h5).
 
@@ -19577,7 +19577,7 @@ An automotive selective catalytic reduction system shown in Figure 20.1: Schemat
 
 <!-- page: 799 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.1 Schematic of the selective catalytic reduction system.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.1%20Schematic%20of%20the%20selective%20catalytic%20reduction%20system.jpg)
 
 Figure 20.1: Schematic of the selective catalytic reduction system
 
@@ -19665,7 +19665,7 @@ it’s good practice to display one surface at a time to visually confirm that a
 
 Examine the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p801_916.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p801_916.jpg)
 
 Domain → Mesh → Display
 
@@ -19673,7 +19673,7 @@ a. Select the Edges option and retain the default Faces option in the Options gr
 
 b. Deselect all surfaces an then select all the wall surfaces by selecting the Wall surface type.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p801_917.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p801_917.jpg)
 
 Click to deselect all surfaces. Click and select Surface Type under Group By to list the surfaces by type, as shown above.
 
@@ -19683,7 +19683,7 @@ d. Rotate and adjust the magnification of the view.
 
 <!-- page: 802 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.2 Wall Surface Mesh Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.2%20Wall%20Surface%20Mesh%20Display.jpg)
 
 Figure 20.2: Wall Surface Mesh Display
 
@@ -19693,7 +19693,7 @@ b. Click Display to show the mixer and close the Mesh Display dialogue box.
 
 <!-- page: 803 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.3 Mixer Mesh Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.3%20Mixer%20Mesh%20Display.jpg)
 
 Figure 20.3: Mixer Mesh Display
 
@@ -19701,11 +19701,11 @@ Figure 20.3: Mixer Mesh Display
 
 In the Mesh group box of the Domain ribbon tab, set the units for length..
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p803_920.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p803_920.jpg)
 
 Domain → Mesh → Units...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p803_921.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p803_921.jpg)
 
 Display...
 
@@ -19729,7 +19729,7 @@ This opens the Set Units dialog box.
 
 <!-- page: 804 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p804_922.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p804_922.jpg)
 
 1. Select length under Quantities.
 
@@ -19749,7 +19749,7 @@ Physics → Solver → General
 
 Solver
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p804_923.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p804_923.jpg)
 
 Operating Conditions...
 
@@ -19831,7 +19831,7 @@ Setup → Models → Viscous Model → SST k-omega
 
 Physics → Models → Species...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p806_924.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p806_924.jpg)
 
 a. Select Species Transport in the Model list.
 
@@ -19851,7 +19851,7 @@ e. Click OK to close the Species Model dialog box.
 
 <!-- page: 807 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p807_925.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p807_925.jpg)
 
 Physics → Models → Discrete Phase...
 
@@ -19879,7 +19879,7 @@ f. Click the Injections button.
 
 1. Click the Create button.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p808_926.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p808_926.jpg)
 
 <!-- page: 809 -->
 
@@ -19927,7 +19927,7 @@ g. In the Turbulent Dispersion tab
 
 <!-- page: 810 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p810_927.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p810_927.jpg)
 
 **h. Select Discrete Random Walk Model.**
 
@@ -19939,7 +19939,7 @@ This makes sure that particles are not always injected with the same exactly par
 
 <!-- page: 811 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p811_928.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p811_928.jpg)
 
 i. Select co<nh2>2 for the co<nh2>2<l> Component from the Evaporating Species drop–down list and enter 0.325 for its Mass Fraction.
 
@@ -19989,7 +19989,7 @@ Modify the material properties:
 
 Setup → Materials → Mixture → urea-water-air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p812_929.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p812_929.jpg)
 
 a. Click the Edit... button to the right of the Mixture Species drop-down list to open the Species dialog box. Confirm that the last of the 7 species on the list Selected Species is n2.
 
@@ -20005,7 +20005,7 @@ d. Select convection/diffusion-controlled for the Vaporization/Boiling Model.
 
 The convection/diffusion model is recommended for high evaporation rates.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p813_930.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p813_930.jpg)
 
 i. In the Model Options dialog box, enable Variable Lewis Number Formulation in Convection/Diffusion Vaporization Model. This causes the Use the Specific Heat of the Evaporating Species in Boiling Law in Boiling Model to be also enabled.
 
@@ -20021,7 +20021,7 @@ f. In the Create/Edit Materials dialog box, Select press button Fluent Database�
 
 <!-- page: 814 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p814_931.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p814_931.jpg)
 
 i. Select solid from the Material Type drop-down list and steel from the Fluent Solid Materials list.
 
@@ -20035,7 +20035,7 @@ Set the cell zone conditions for the catalyst: Setup → Cell Zone Conditions �
 
 <!-- page: 815 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p815_932.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p815_932.jpg)
 
 1. Enable Porous Zone to activate the porous zone model.
 
@@ -20059,7 +20059,7 @@ ii. For the viscous and inertial resistance directions, enter the values in Tabl
 
 <!-- page: 816 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p816_933.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p816_933.jpg)
 
 Scroll down to access the fields that are not initially visible.
 
@@ -20085,7 +20085,7 @@ Setup → Boundary Conditions → Wall → wall_ext-catalyst Edit...
 
 <!-- page: 817 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p817_934.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p817_934.jpg)
 
 a. Click the Thermal tab.
 
@@ -20097,7 +20097,7 @@ d. Enable Shell Conduction and then select Edit.
 
 <!-- page: 818 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p818_935.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p818_935.jpg)
 
 i. Enter 1 mm for Thickness.
 
@@ -20113,13 +20113,13 @@ e. Select Species tab and confirm that for all species have Specified Mass Flux 
 
 <!-- page: 819 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p819_936.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p819_936.jpg)
 
 **f. Select the DPM tab.**
 
 <!-- page: 820 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p820_937.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p820_937.jpg)
 
 i. Select wall-film from the Discrete Phase BC Type drop–down list in the Discrete Phase Model Boundary Conditions group.
 
@@ -20137,7 +20137,7 @@ g. Click Apply and close the Wall dialog box.
 
 <!-- page: 821 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p821_938.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p821_938.jpg)
 
 Setup → Boundary Conditions → Wall → wall_mixer–pipes Edit...
 
@@ -20149,7 +20149,7 @@ c. Enable Shell Conduction and then select Edit.
 
 <!-- page: 822 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p822_939.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p822_939.jpg)
 
 i. Enter 2 mm for Thickness.
 
@@ -20161,13 +20161,13 @@ d. Select Species tab and confirm that for all species have Specified Mass Flux 
 
 <!-- page: 823 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p823_940.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p823_940.jpg)
 
 **e. Select the DPM tab.**
 
 <!-- page: 824 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p824_941.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p824_941.jpg)
 
 i. Select wall-film from the Discrete Phase BC Type drop–down list in the Discrete Phase Model Boundary Conditions group.
 
@@ -20183,7 +20183,7 @@ Setup → Boundary Conditions → Wall → wall_ext-catalyst Copy...
 
 <!-- page: 825 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p825_942.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p825_942.jpg)
 
 a. Ensure that wall_ext–catalyst is selected from the From Boundary Zone list.
 
@@ -20195,7 +20195,7 @@ c. Click Copy, click OK in the confirmation prompt, and close the Copy Condition
 
 Setup → Boundary Conditions → Wall → wall_mixer-pipes Copy...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p825_943.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p825_943.jpg)
 
 a. Ensure that wall_mixer-pipes is selected from the From Boundary Zone list.
 
@@ -20205,7 +20205,7 @@ c. Click Copy, click OK in the confirmation prompt, and close the Copy Condition
 
 <!-- page: 826 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p826_944.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p826_944.jpg)
 
 5. Set the boundary conditions for the inlet, first change its type from velocity-inlet to mass-flowinlet.
 
@@ -20213,7 +20213,7 @@ Setup → Boundary Conditions → Inlet → inlet Type → mass-flow-inlet
 
 6. Set the conditions for mass-flow-inlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p826_945.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p826_945.jpg)
 
 a. Enter 0.0347754 kg/s for Mass Flow Rate .
 
@@ -20247,7 +20247,7 @@ Thermolysis model applies for both the free particles and wall film. Since wall 
 
 Setup → Materials → Particle Mixture → urea–water → urea-liquid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p827_946.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p827_946.jpg)
 
 a. Select secondary–rate for the Thermolysis Model.
 
@@ -20257,7 +20257,7 @@ Secondary rate thermolysis model allows to define different thermolysis paramete
 
 <!-- page: 828 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p828_947.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p828_947.jpg)
 
 A. Enter 1.0 for the Pre–Exponential Factor in Film Thermolysis Rate group box.
 
@@ -20325,7 +20325,7 @@ c. Select Body Force Weighted for Pressure, Second Order Upwind for Momentum, En
 
 1061 Solution → Solution → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p830_948.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p830_948.jpg)
 
 a. Retain the default Under Relaxation Factors for all variables.
 
@@ -20333,7 +20333,7 @@ b. Click Limits... to open the Solution Limits dialog box.
 
 <!-- page: 831 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p831_949.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p831_949.jpg)
 
 i. Enter -50 C for the Minimum Static Temperature.
 
@@ -20351,7 +20351,7 @@ Solution → Reports → Definitions → New → Surface Report → Uniformity I
 
 <!-- page: 832 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p832_950.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p832_950.jpg)
 
 a. Enter ui_nh3_cat-in for the Name of the report definition.
 
@@ -20377,13 +20377,13 @@ d. Select interior_catalyst-in from the Surfaces selection list.
 
 <!-- page: 833 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_951.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_951.jpg)
 
 e. Click OK to save the surface report definition and close the Surface Report Definition dialog box.
 
 5. Create a surface report definition of the wall film mass.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_952.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_952.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Sum...
 
@@ -20401,7 +20401,7 @@ f. Click OK to save the surface report definition and close the Surface Report D
 
 6. Initialize the flow field using the Initialization group box of the Solution ribbon tab.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_953.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_953.jpg)
 
 **Solution → Initialization**
 
@@ -20419,7 +20419,7 @@ Reset Statistics
 
 Reset DPM
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_954.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_954.jpg)
 
 Initialize
 
@@ -20429,13 +20429,13 @@ b. Click Initialize.
 
 7. Save the case and dat file (scr_initial.cas.h5 and scr_initial.dat.h5.)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_955.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_955.jpg)
 
 File → Write → Case & Data...
 
 **8. Request 2000 iterations.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p833_956.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p833_956.jpg)
 
 **Solution → Run Calculation → Calculate**
 
@@ -20447,19 +20447,19 @@ Convergence in this case is not judged by the residuals, rather from the monitor
 
 **a. Figure 20.4: Scaled Residuals**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p834_957.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p834_957.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.5 Surface Monitor of Uniformity Index ·Area–Weighted· fo.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.5%20Surface%20Monitor%20of%20Uniformity%20Index%20·Area–Weighted·%20fo.jpg)
 
 Figure 20.5: Surface Monitor of Uniformity Index (Area–Weighted) for NH3 Mass Fraction at Catalyst Inlet
 
 <!-- page: 835 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.6 Surface Monitor of Uniformity Index ·Area–Weighted· fo.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.6%20Surface%20Monitor%20of%20Uniformity%20Index%20·Area–Weighted·%20fo.jpg)
 
 Figure 20.6: Surface Monitor of Uniformity Index (Area–Weighted) for Mixture Velocity Magnitude at Catalyst Inlet.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.7 Surface Monitor of Total Wall Film Mass at Each Wall B.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.7%20Surface%20Monitor%20of%20Total%20Wall%20Film%20Mass%20at%20Each%20Wall%20B.jpg)
 
 Figure 20.7: Surface Monitor of Total Wall Film Mass at Each Wall Boundary.
 
@@ -20475,7 +20475,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p836_961.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p836_961.jpg)
 
 a. Enter pressure_walls for Contour Name.
 
@@ -20487,13 +20487,13 @@ d. Click Save/Display.
 
 <!-- page: 837 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.8 Static Pressure Distribution on the System Walls.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.8%20Static%20Pressure%20Distribution%20on%20the%20System%20Walls.jpg)
 
 Figure 20.8: Static Pressure Distribution on the System Walls.
 
 <!-- page: 838 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p838_963.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p838_963.jpg)
 
 ii. Change the Min value to 100 [Pa] and the Max value to 120 [Pa].
 
@@ -20501,7 +20501,7 @@ iii. Click Save/Display.
 
 <!-- page: 839 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.9 Static Pressure Distribution on the System Walls; Limi.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.9%20Static%20Pressure%20Distribution%20on%20the%20System%20Walls;%20Limi.jpg)
 
 Figure 20.9: Static Pressure Distribution on the System Walls; Limited Range.
 
@@ -20511,7 +20511,7 @@ Contours reveal a smaller pressure drop from ~119 to ~111 [Pa] across the mixer.
 
 Create a surface of constant x.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p839_965.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p839_965.jpg)
 
 Results → Surface → Create → Iso-Surface...
 
@@ -20551,7 +20551,7 @@ Results → Graphics → Mesh → New...
 
 <!-- page: 841 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p841_966.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p841_966.jpg)
 
 a. Enter mesh_ext for Mesh Name.
 
@@ -20567,7 +20567,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 842 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p842_967.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p842_967.jpg)
 
 a. Enter temp_mid-planes for Contour Name.
 
@@ -20589,7 +20589,7 @@ Results → Scene New...
 
 <!-- page: 843 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p843_968.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p843_968.jpg)
 
 a. Change the Name to gas_temp.
 
@@ -20603,7 +20603,7 @@ e. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 844 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.10 Static Temperature Distribution at the Two Internal P.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.10%20Static%20Temperature%20Distribution%20at%20the%20Two%20Internal%20P.jpg)
 
 Figure 20.10: Static Temperature Distribution at the Two Internal Planes
 
@@ -20611,13 +20611,13 @@ The gases enter the domain at 400 [C] but when mixed with the cooler droplets (a
 
 6. Create a contour of NH3 distribution on the mixer
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p844_970.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p844_970.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 845 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p845_971.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p845_971.jpg)
 
 a. Enter nh3_int for Contour Name.
 
@@ -20631,19 +20631,19 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 846 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.11 Distribution of NH3 Mass Fraction on the Mixer Walls.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.11%20Distribution%20of%20NH3%20Mass%20Fraction%20on%20the%20Mixer%20Walls.jpg)
 
 Figure 20.11: Distribution of NH3 Mass Fraction on the Mixer Walls.
 
 7. Display contours of Wall Film Height.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p846_973.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p846_973.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 847 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p847_974.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p847_974.jpg)
 
 a. Enter wfh_ext for Contour Name.
 
@@ -20667,7 +20667,7 @@ Results → Scene New...
 
 <!-- page: 848 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p848_975.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p848_975.jpg)
 
 a. Change the Name to wfh.
 
@@ -20681,7 +20681,7 @@ e. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 849 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.12 Distribution of Wall Film Height on the External Wall.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.12%20Distribution%20of%20Wall%20Film%20Height%20on%20the%20External%20Wall.jpg)
 
 Figure 20.12: Distribution of Wall Film Height on the External Walls of the SCR System.
 
@@ -20691,7 +20691,7 @@ Results → Graphics → Particle Tracks → New...
 
 <!-- page: 850 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p850_977.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p850_977.jpg)
 
 a. Enter par-tracks_urea for Particle Tracks Name.
 
@@ -20701,7 +20701,7 @@ c. Click Attributes... and change the Scale to 100.
 
 d. Click Apply and close the Particle Sphere Style Attributes dialogue box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p850_978.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p850_978.jpg)
 
 This will cause the particles to appear as spheres with a size proportional to their diameter and scaled by x100 for clarity.
 
@@ -20725,7 +20725,7 @@ The summary track report provides information about the number of particles in t
 
 Results → Scene New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p851_979.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p851_979.jpg)
 
 a. Change the Name to tracks.
 
@@ -20735,7 +20735,7 @@ c. Enable the mesh_ext and par-tracks_urea graphics object.
 
 <!-- page: 852 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p852_980.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p852_980.jpg)
 
 d. Set the Transparency of mesh_ext object to 50.
 
@@ -20743,7 +20743,7 @@ e. Click Save & Display and close the Scene dialog box.
 
 Figure 20.13: Tracks of Free and Wall Film Particles, Colored by Urea Mass Fraction and Scaled by Particle Diameter.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p852_981.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p852_981.jpg)
 
 The particle track graph shows both the cloud of free droplets, as well as the wall particles that form the wall film. It is evident that water content of the droplets is evaporated upstream the mixer and is associated with the cooling effect observed in the gas temperature contour plot previously.
 
@@ -20753,7 +20753,7 @@ Results → Graphics → Particle Tracks → par-tracks_urea Edit..
 
 <!-- page: 853 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p853_982.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p853_982.jpg)
 
 a. Uncheck Auto Range to be able to manually set the range of the plotted value.
 
@@ -20769,7 +20769,7 @@ f. Select Filter By... to regulate filtering.
 
 <!-- page: 854 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p854_983.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p854_983.jpg)
 
 g. Select Particle Variables... and Mass Fraction of co<nh2>2<l> from the Filter By... dropdown lists.
 
@@ -20787,15 +20787,15 @@ a. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 855 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p855_984.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p855_984.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.14 Tracks of Wall Film Particles with H2O Content Practi.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.14%20Tracks%20of%20Wall%20Film%20Particles%20with%20H2O%20Content%20Practi.jpg)
 
 Figure 20.14: Tracks of Wall Film Particles with H2O Content Practically Evaporated and Scaled by Particle Diameter.
 
 13. Save the case and data files (scr_final.cas.h5 and scr_final.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p855_986.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p855_986.jpg)
 
 File → Write → Case & Data...
 
@@ -20809,7 +20809,7 @@ Physics → Solver → General...
 
 <!-- page: 856 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p856_987.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p856_987.jpg)
 
 General
 
@@ -20829,7 +20829,7 @@ Solver
 
 Type
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p856_988.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p856_988.jpg)
 
 Pressure-Based
 
@@ -20863,7 +20863,7 @@ Physics → Models → Discrete Phase...
 
 <!-- page: 857 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p857_989.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p857_989.jpg)
 
 a. Change the DPM Iteration Interval to 100.
 
@@ -20889,19 +20889,19 @@ e. Fluent has also activated the Data Sampling for Time Statistics in the Run Ca
 
 <!-- page: 859 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p859_990.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_990.jpg)
 
 **DPM Variables**
 
 **Custom Field Functions [4/10]**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p859_991.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_991.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p859_992.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_992.jpg)
 
 **4. Run the calculation.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p859_993.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p859_993.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -20983,7 +20983,7 @@ e. Fluent asks if the existing Report files will be over-written or new ones wil
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p861_994.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p861_994.jpg)
 
 a. Enter risk-analysis for Contour Name.
 
@@ -21021,7 +21021,7 @@ Results → Graphics → Contours → risk-analysis Edit...
 
 <!-- page: 863 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p863_995.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p863_995.jpg)
 
 a. Select SCR Urea Deposition Risk Analysis... and SCR Overall Urea Chemical Deposition Risk from the Contours of drop-down lists.
 
@@ -21035,11 +21035,11 @@ e. Click Save/Display and close the Contours dialog box.
 
 9. Create a scene with the overall deposition risk and the walls of the geometry.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p863_996.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p863_996.jpg)
 
 <!-- page: 864 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p864_997.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p864_997.jpg)
 
 a. Change the Name to overall-depo-risk.
 
@@ -21053,13 +21053,13 @@ e. Click Save & Display and close the Scene dialog box.
 
 <!-- page: 865 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图20.15 Contours of Overall Deposition Risk on the Walls of t.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图20.15%20Contours%20of%20Overall%20Deposition%20Risk%20on%20the%20Walls%20of%20t.jpg)
 
 Figure 20.15: Contours of Overall Deposition Risk on the Walls of the SCR System.
 
 10. Save the case and data files (scr_transient.cas.h5 and scr_transient.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p865_999.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p865_999.jpg)
 
 File → Write → Case & Data...
 
@@ -21105,7 +21105,7 @@ The geometry to be considered in this tutorial is shown in Figure 21.1: Problem 
 
 <!-- page: 868 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.1 Problem Specification.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.1%20Problem%20Specification.jpg)
 
 Figure 21.1: Problem Specification
 
@@ -21163,7 +21163,7 @@ File → Read → Mesh...
 
 Setup → Boundary Conditions → Periodic → periodic-a Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p869_1001.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p869_1001.jpg)
 
 a. Select Rotational in the Periodic Type group box.
 
@@ -21173,7 +21173,7 @@ b. Click Apply and close the Periodic dialog box.
 
 <!-- page: 870 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p870_1002.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p870_1002.jpg)
 
 **4. Check the mesh.**
 
@@ -21185,7 +21185,7 @@ Ansys Fluent will perform various checks on the mesh and report the progress in 
 
 Domain → Mesh → Display...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p870_1003.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p870_1003.jpg)
 
 <!-- page: 871 -->
 
@@ -21197,11 +21197,11 @@ b. Select only atomizer-wall, central_air, and swirling_air from the Surfaces se
 
 To deselect all surfaces click the far-right button at the top of the Surfaces selection list, and then select the desired surfaces from the Surfaces selection list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p871_1004.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p871_1004.jpg)
 
 c. Click the Colors... button to open the Mesh Colors dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p871_1005.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p871_1005.jpg)
 
 i. Select wall from the Types selection list.
 
@@ -21215,7 +21215,7 @@ The graphics display will be updated to show the mesh. Zoom in with the mouse to
 
 <!-- page: 872 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.2 Air-Blast Atomizer Mesh Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.2%20Air-Blast%20Atomizer%20Mesh%20Display.jpg)
 
 Figure 21.2: Air-Blast Atomizer Mesh Display
 
@@ -21227,7 +21227,7 @@ Physics → Solver → General...
 
 <!-- page: 873 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1007.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1007.jpg)
 
 Task Page
 
@@ -21273,17 +21273,17 @@ Gravity
 
 1. Enable heat transfer by enabling the energy equation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1008.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1008.jpg)
 
 Physics → Models → Energy
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1009.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1009.jpg)
 
 Models
 
 Radiation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1010.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1010.jpg)
 
 V Energy
 
@@ -21293,9 +21293,9 @@ A Structure...
 
 Heat Exchanger...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1011.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1011.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1012.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1012.jpg)
 
 Species...
 
@@ -21309,13 +21309,13 @@ ooo More
 
 2. Enable the k-ω SST turbulence model.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p873_1013.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p873_1013.jpg)
 
 Physics → Models → Viscous...
 
 <!-- page: 874 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p874_1014.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p874_1014.jpg)
 
 a. Retain the default selection of k-omega (2 eqn) in the Model list.
 
@@ -21329,7 +21329,7 @@ c. Click OK to close the Viscous Model dialog box.
 
 Physics → Models → Species...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p875_1015.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p875_1015.jpg)
 
 a. Select Species Transport in the Model list.
 
@@ -21351,7 +21351,7 @@ Setup → Materials
 
 Materials
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p876_1016.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p876_1016.jpg)
 
 1. Edit the methyl-alcohol-air mixture material by removing water vapor and carbon dioxide from the mixture species list.
 
@@ -21361,7 +21361,7 @@ a. In the Create/Edit Materials dialog box for the methyl-alcohol-air mixture ma
 
 <!-- page: 877 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p877_1017.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p877_1017.jpg)
 
 i. In the Selected Species selection list, select carbon dioxide (co2).
 
@@ -21387,13 +21387,13 @@ Specify boundary conditions using the Boundary Conditions task page.
 
 <!-- page: 878 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p878_1018.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p878_1018.jpg)
 
 1. Set the boundary conditions for the inner air stream (central_air).
 
 <!-- page: 879 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p879_1019.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p879_1019.jpg)
 
 a. Enter 9.167e-5 kg/s for Mass Flow Rate.
 
@@ -21423,7 +21423,7 @@ k. Click Apply and close the Mass-Flow Inlet dialog box.
 
 Setup → Boundary Conditions → co-flow-air → Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p880_1020.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p880_1020.jpg)
 
 a. Enter 1 m/s for Velocity Magnitude.
 
@@ -21445,7 +21445,7 @@ Setup → Boundary Conditions → outlet → Edit...
 
 <!-- page: 881 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p881_1021.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_1021.jpg)
 
 a. Select From Neighboring Cell from the Backflow Direction Specification Method drop-down list.
 
@@ -21463,11 +21463,11 @@ g. Click Apply and close the Pressure Outlet dialog box.
 
 4. Set the boundary conditions for the swirling annular stream (swirling_air).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p881_1022.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p881_1022.jpg)
 
 <!-- page: 882 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p882_1023.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p882_1023.jpg)
 
 a. Select Magnitude and Direction from the Velocity Specification Method drop-down list. b. Enter 19 m/s for Velocity Magnitude. c. Select Cylindrical (Radial, Tangential, Axial) from the Coordinate System drop-down list. d. Enter 0 for Radial-Component of Flow Direction. e. Enter 0.7071 for Tangential-Component of Flow Direction. f. Enter 0.7071 for Axial-Component of Flow Direction. g. Select Intensity and Hydraulic Diameter from the Specification Method drop-down list. h. Retain the default value of 5 for Turbulent Intensity. i. Enter 0.0043 m for Hydraulic Diameter. j. Click the Thermal tab and enter 293 K for Temperature. k. Click the Species tab and enter 0.23 for o2 in the Species Mass Fractions group box.
 
@@ -21479,7 +21479,7 @@ l. Click Apply and close the Velocity Inlet dialog box.
 
 Setup → Boundary Conditions → outer-wall → Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p883_1024.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p883_1024.jpg)
 
 a. Select Specified Shear in the Shear Condition list.
 
@@ -21497,7 +21497,7 @@ Solution → Solution → Methods...
 
 <!-- page: 884 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p884_1025.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p884_1025.jpg)
 
 Task Page
 
@@ -21529,13 +21529,13 @@ Retain the default selections.
 
 **2. Retain the default under-relaxation factors.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p884_1026.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p884_1026.jpg)
 
 Solution → Controls → Controls...
 
 <!-- page: 885 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p885_1027.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p885_1027.jpg)
 
 Task Page
 
@@ -21587,7 +21587,7 @@ Solution → Reports → Residuals...
 
 <!-- page: 886 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p886_1028.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p886_1028.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -21595,7 +21595,7 @@ b. Click OK to close the Residual Monitors dialog box.
 
 4. Initialize the flow field.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p886_1029.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p886_1029.jpg)
 
 a. Retain the Method at the default of Hybrid.
 
@@ -21621,13 +21621,13 @@ b. Enter 150 for Number of Iterations.
 
 c. Click Calculate.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.3 Scaled Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.3%20Scaled%20Residuals.jpg)
 
 Figure 21.3: Scaled Residuals
 
 7. Save the case and data files (spray1.cas.h5 and spray1.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p887_1031.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p887_1031.jpg)
 
 File → Write → Case & Data...
 
@@ -21641,7 +21641,7 @@ Ansys Fluent will ask you to confirm that the previous case file is to be overwr
 
 *4 H Results → Surface → Create → Iso-Surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p888_1032.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p888_1032.jpg)
 
 a. Enter angle=15 for New Surface Name.
 
@@ -21661,7 +21661,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 889 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p889_1033.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p889_1033.jpg)
 
 a. Enter contour-vel for Contour Name.
 
@@ -21685,7 +21685,7 @@ g. Use the mouse to obtain the view shown in Figure 21.4: Velocity Magnitude at 
 
 <!-- page: 890 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.4 Velocity Magnitude at Mid-Point of Atomizer Section.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.4%20Velocity%20Magnitude%20at%20Mid-Point%20of%20Atomizer%20Section.jpg)
 
 Figure 21.4: Velocity Magnitude at Mid-Point of Atomizer Section
 
@@ -21693,7 +21693,7 @@ Figure 21.4: Velocity Magnitude at Mid-Point of Atomizer Section
 
 Results → Graphics → Pathlines → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p890_1035.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p890_1035.jpg)
 
 <!-- page: 891 -->
 
@@ -21715,7 +21715,7 @@ e. Click Save/Display and close the Pathlines dialog box.
 
 f. Use the mouse to obtain the view shown in Figure 21.5: Pathlines of Air in the Swirling Annular Stream (p. 859).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.5 Pathlines of Air in the Swirling Annular Stream.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.5%20Pathlines%20of%20Air%20in%20the%20Swirling%20Annular%20Stream.jpg)
 
 Figure 21.5: Pathlines of Air in the Swirling Annular Stream
 
@@ -21723,13 +21723,13 @@ Figure 21.5: Pathlines of Air in the Swirling Annular Stream
 
 1. Define the discrete phase modeling parameters.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p891_1037.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p891_1037.jpg)
 
 Physics → Models → Discrete Phase...
 
 <!-- page: 892 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p892_1038.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p892_1038.jpg)
 
 a. Select Interaction with Continuous Phase in the Interaction group box.
 
@@ -21749,7 +21749,7 @@ g. Under the Physical Models tab, enable Temperature Dependent Latent Heat and B
 
 <!-- page: 893 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p893_1039.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p893_1039.jpg)
 
 h. Under the Numerics tab, select Linearize Source Terms (Source Terms group).
 
@@ -21761,13 +21761,13 @@ In this step, you will define the characteristics of the atomizer.
 
 <!-- page: 894 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p894_1040.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p894_1040.jpg)
 
 An Information dialog box appears indicating that the Max. Number of Steps has been changed from 50000 to 500. Click OK in the Information dialog box to continue.
 
 j. Click the Create button to create the spray injection.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p894_1041.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p894_1041.jpg)
 
 <!-- page: 895 -->
 
@@ -21819,7 +21819,7 @@ p. In the Physical Models tab, specify the breakup model and drag parameters.
 
 <!-- page: 896 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p896_1042.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p896_1042.jpg)
 
 i. In the Drag Parameters group box, select dynamic-drag from the Drag Law drop-down list.
 
@@ -21833,7 +21833,7 @@ q. In the Turbulent Dispersion tab, define the turbulent dispersion.
 
 <!-- page: 897 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p897_1043.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p897_1043.jpg)
 
 i. Select Discrete Random Walk Model and enable Random Eddy Lifetime in the Stochastic Tracking group box.
 
@@ -21861,7 +21861,7 @@ Setup → Materials → methyl-alcohol-liquid → Create/Edit...
 
 When secondary atomization models (such as Breakup) are used, several droplet properties need to be specified.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p898_1044.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p898_1044.jpg)
 
 a. Ensure droplet-particle is selected in the Material Type drop-down list.
 
@@ -21887,7 +21887,7 @@ h. Click Change/Create to accept the change in properties for the methanol dropl
 
 Solution → Controls → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p899_1045.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p899_1045.jpg)
 
 In the Pseudo Time Explicit Relaxation Factors group box, change the under-relaxation factor for Discrete Phase Sources to 0.9.
 
@@ -21897,7 +21897,7 @@ Solution → Reports → Residuals...
 
 <!-- page: 900 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p900_1046.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p900_1046.jpg)
 
 a. Enable Show Advanced Options and select none from the Convergence Criterion dropdown list.
 
@@ -21909,9 +21909,9 @@ Solution → Reports → Definitions → New → Surface Report → Mass-Weighte
 
 <!-- page: 901 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p901_1047.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p901_1047.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p901_1048.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p901_1048.jpg)
 
 a. Enter ch3oh_outlet for Name of the surface report definition.
 
@@ -21931,7 +21931,7 @@ HH Solution → Reports → Definitions → New → Volume Report → Sum...
 
 <!-- page: 902 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p902_1049.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p902_1049.jpg)
 
 a. Enter dpm-mass-source for Name.
 
@@ -21951,11 +21951,11 @@ Solution → Monitors → Report Plots → dpm-mass-source-rplot Edit...
 
 <!-- page: 903 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p903_1050.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p903_1050.jpg)
 
 i. Click the Axes... button to open the Axes dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p903_1051.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p903_1051.jpg)
 
 ii. Select Y in the Axis list.
 
@@ -21973,7 +21973,7 @@ vi. Click OK to close the Edit Report Plot dialog box.
 
 一 Solution → Reports → Definitions → New → DPM Report → Mass in Domain...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p904_1052.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p904_1052.jpg)
 
 a. Enter dpm-mass-in-domain for Name.
 
@@ -21987,7 +21987,7 @@ e. Click OK to save the volume report definition settings and close the DPM Repo
 
 <!-- page: 905 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p905_1053.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p905_1053.jpg)
 
 Fluent automatically generates the dpm-mass-in-domain-rplot report plot under Solution/Monitors/Report Plots tree branch.
 
@@ -22013,7 +22013,7 @@ Solution → Reports → Definitions → New → DPM Report → Evaporated Mass.
 
 <!-- page: 906 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p906_1054.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p906_1054.jpg)
 
 a. Enter dpm-evaporated-mass for Name.
 
@@ -22037,25 +22037,25 @@ f. Modify the attributes of the dpm-evaporated-mass-rplot report plot axes in a 
 
 It can be concluded that the solution is converged because the number of particle tracks are constant and the flow variable plots are flat.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.6 Convergence History of Mass Fraction of ch3oh on Fluid.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.6%20Convergence%20History%20of%20Mass%20Fraction%20of%20ch3oh%20on%20Fluid.jpg)
 
 Figure 21.6: Convergence History of Mass Fraction of ch3oh on Fluid
 
 <!-- page: 908 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.7 Convergence History of DPM Mass Source on Fluid.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.7%20Convergence%20History%20of%20DPM%20Mass%20Source%20on%20Fluid.jpg)
 
 Figure 21.7: Convergence History of DPM Mass Source on Fluid
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.8 Convergence History of Total Mass in Domain.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.8%20Convergence%20History%20of%20Total%20Mass%20in%20Domain.jpg)
 
 Figure 21.8: Convergence History of Total Mass in Domain
 
 <!-- page: 909 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p909_1058.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p909_1058.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.9 Convergence History of Evaporated Particle Mass.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.9%20Convergence%20History%20of%20Evaporated%20Particle%20Mass.jpg)
 
 Figure 21.9: Convergence History of Evaporated Particle Mass
 
@@ -22073,7 +22073,7 @@ Results → Graphics → Particle Tracks → New...
 
 <!-- page: 910 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p910_1060.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p910_1060.jpg)
 
 a. Enter particle-tracks-droplets for Particle Tracks Name.
 
@@ -22101,7 +22101,7 @@ g. Close the Particle Tracks dialog box.
 
 h. Use the mouse to obtain the view shown in Figure 21.10: Particle Tracks for the Spray Injection (p. 879).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.10 Particle Tracks for the Spray Injection.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.10%20Particle%20Tracks%20for%20the%20Spray%20Injection.jpg)
 
 Figure 21.10: Particle Tracks for the Spray Injection
 
@@ -22121,7 +22121,7 @@ the secondary models employed. However, once a droplet has been introduced into 
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p912_1062.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p912_1062.jpg)
 
 a. Enter contour-dpm-temp for Contour Name.
 
@@ -22147,7 +22147,7 @@ i. Click Save/Display and close the Contours dialog box.
 
 j. Use the mouse to obtain the view shown in Figure 21.11: Contours of DPM Temperature (p. 881).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.11 Contours of DPM Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.11%20Contours%20of%20DPM%20Temperature.jpg)
 
 Figure 21.11: Contours of DPM Temperature
 
@@ -22169,7 +22169,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 914 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.12 Contours of DPM Sauter Diameter.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.12%20Contours%20of%20DPM%20Sauter%20Diameter.jpg)
 
 Figure 21.12: Contours of DPM Sauter Diameter
 
@@ -22179,7 +22179,7 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 915 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p915_1065.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p915_1065.jpg)
 
 a. Enter vector-dpm-vel for Vector Name.
 
@@ -22197,7 +22197,7 @@ g. Click Save/Display and close the Vectors dialog box.
 
 <!-- page: 916 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.13 Vectors of DPM Mean Velocity Colored by DPM Velocity.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.13%20Vectors%20of%20DPM%20Mean%20Velocity%20Colored%20by%20DPM%20Velocity.jpg)
 
 Figure 21.13: Vectors of DPM Mean Velocity Colored by DPM Velocity Magnitude
 
@@ -22205,7 +22205,7 @@ Figure 21.13: Vectors of DPM Mean Velocity Colored by DPM Velocity Magnitude
 
 H Results → Surface → Create → Iso-Surface...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p916_1067.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p916_1067.jpg)
 
 <!-- page: 917 -->
 
@@ -22223,7 +22223,7 @@ e. Click Create and then close the Iso-Surface dialog box.
 
 01000 Results → Graphics → Mesh → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p917_1068.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p917_1068.jpg)
 
 a. Deselect atomizer-wall and central_air in the Surfaces selection list.
 
@@ -22237,9 +22237,9 @@ The graphics display will be updated to show the isosurface.
 
 7. Modify the view to include the entire atomizer.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p918_1069.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p918_1069.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p918_1070.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p918_1070.jpg)
 
 a. Select fluid from the Cell Zones list.
 
@@ -22257,7 +22257,7 @@ g. Use the mouse to obtain the view shown in Figure 21.14: Full Atomizer Display
 
 <!-- page: 919 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.14 Full Atomizer Display with Surface of Constant Methan.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.14%20Full%20Atomizer%20Display%20with%20Surface%20of%20Constant%20Methan.jpg)
 
 Figure 21.14: Full Atomizer Display with Surface of Constant Methanol Mass Fraction
 
@@ -22273,7 +22273,7 @@ iii. Click Save/Display.
 
 iv. In the Periodic Instancing dialog box, change the Number of Repeats to 6.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p919_1072.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p919_1072.jpg)
 
 View → Display → Periodic Instancing...
 
@@ -22285,13 +22285,13 @@ vii. In the View ribbon tab, enable the Headlight and Lighting display options a
 
 <!-- page: 920 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图21.15 Atomizer Display with Surface of Constant Methanol Ma.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图21.15%20Atomizer%20Display%20with%20Surface%20of%20Constant%20Methanol%20Ma.jpg)
 
 Figure 21.15: Atomizer Display with Surface of Constant Methanol Mass Fraction Enhanced
 
 8. Save the case and data files (spray3.cas.h5 and spray3.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p920_1074.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p920_1074.jpg)
 
 File → Write → Case & Data...
 
@@ -22343,7 +22343,7 @@ The problem considers the transient tracking of a liquid-gas interface in the ge
 
 <!-- page: 922 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.1 Schematic of the Problem.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.1%20Schematic%20of%20the%20Problem.jpg)
 
 Figure 22.1: Schematic of the Problem
 
@@ -22409,7 +22409,7 @@ File → Read → Mesh...
 
 Figure 22.2: Default Display of the Nozzle Mesh
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.2 Default Display of the Nozzle Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.2%20Default%20Display%20of%20the%20Nozzle%20Mesh.jpg)
 
 Figure 22.2: Default Display of the Nozzle Mesh
 
@@ -22419,7 +22419,7 @@ Zoom in by dragging the middle mouse button with the Shift key pressed, so that 
 
 <!-- page: 925 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.3 The Quadrilateral Mesh.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.3%20The%20Quadrilateral%20Mesh.jpg)
 
 Figure 22.3: The Quadrilateral Mesh
 
@@ -22427,7 +22427,7 @@ Figure 22.3: The Quadrilateral Mesh
 
 View → Display → Options...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p925_1078.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p925_1078.jpg)
 
 a. Ensure that All is selected from the Animation Option drop-down list.
 
@@ -22439,7 +22439,7 @@ Selecting All will allow you to see the movement of the entire mesh as you manip
 
 5. Manipulate the mesh display to show the full chamber upright.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p926_1079.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p926_1079.jpg)
 
 View → Display → Views...
 
@@ -22455,7 +22455,7 @@ d. Click the Camera... button to open the Camera Parameters dialog box.
 
 <!-- page: 927 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p927_1080.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p927_1080.jpg)
 
 **Note:**
 
@@ -22463,7 +22463,7 @@ You may notice that the scale of the dimensions in the Camera Parameters dialog 
 
 <!-- page: 928 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.4 Mesh Display of the Nozzle Mirrored and Upright.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.4%20Mesh%20Display%20of%20the%20Nozzle%20Mirrored%20and%20Upright.jpg)
 
 Figure 22.4: Mesh Display of the Nozzle Mirrored and Upright
 
@@ -22485,7 +22485,7 @@ Domain → Mesh → Scale...
 
 <!-- page: 929 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p929_1082.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p929_1082.jpg)
 
 a. Select Specify Scaling Factors from the Scaling group box.
 
@@ -22497,11 +22497,11 @@ d. Right-click in the graphics window and select Refresh Display
 
 e. Click the Fit to Window icon, , to center the graphic in the window.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p929_1083.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p929_1083.jpg)
 
 3. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p929_1084.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p929_1084.jpg)
 
 Domain → Mesh → Check → Perform Mesh Check
 
@@ -22511,15 +22511,15 @@ It is a good idea to check the mesh after you manipulate it (that is, scale, con
 
 **4. Define the units for the mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p929_1085.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p929_1085.jpg)
 
 Domain → Mesh → Units...
 
 <!-- page: 930 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p930_1086.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p930_1086.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p930_1087.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p930_1087.jpg)
 
 a. Select length from the Quantities list.
 
@@ -22603,7 +22603,7 @@ b. Click OK to close the Viscous Model dialog box.
 
 <!-- page: 932 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p932_1088.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p932_1088.jpg)
 
 a. Select Volume of Fluid from the Model list.
 
@@ -22627,7 +22627,7 @@ a. Click Fluent Database... in the Create/Edit Materials dialog box to open the 
 
 <!-- page: 933 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p933_1089.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p933_1089.jpg)
 
 i. Select water-liquid (h2o < l >) from the Fluent Fluid Materials selection list. Scroll down the Fluent Fluid Materials list to locate water-liquid (h2o < l >).
 
@@ -22637,7 +22637,7 @@ iii. Close the Fluent Database Materials dialog box.
 
 <!-- page: 934 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p934_1090.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p934_1090.jpg)
 
 b. Click Change/Create and close the Create/Edit Materials dialog box.
 
@@ -22655,7 +22655,7 @@ a. Select phase-1 – Primary Phase in the Phases selection list.
 
 <!-- page: 935 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p935_1091.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p935_1091.jpg)
 
 b. Enter air for Name.
 
@@ -22669,7 +22669,7 @@ a. In the Phases selection list, select phase-2 – Secondary Phase.
 
 <!-- page: 936 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p936_1092.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p936_1092.jpg)
 
 b. Enter water-liquid for Name.
 
@@ -22677,7 +22677,7 @@ c. Select water-liquid from the Phase Material drop-down list.
 
 <!-- page: 937 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p937_1093.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p937_1093.jpg)
 
 **d. Click Apply.**
 
@@ -22687,7 +22687,7 @@ In the Multiphase Model dialog box, open the Phase Interaction tab.
 
 <!-- page: 938 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p938_1094.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p938_1094.jpg)
 
 a. In the Force tab, select Surface Tension Force Modeling (Global Options group box).
 
@@ -22709,7 +22709,7 @@ Setup → Boundary Conditions → Operating Conditions...
 
 <!-- page: 939 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p939_1095.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p939_1095.jpg)
 
 You will set the Reference Pressure Location to be a point where the fluid will always be 100 air.
 
@@ -22725,7 +22725,7 @@ c. Click OK to close the Operating Conditions dialog box.
 
 Setup → Boundary Conditions → Inlet → inlet Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p939_1096.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p939_1096.jpg)
 
 a. Select expression from the Velocity Magnitude drop-down list.
 
@@ -22735,7 +22735,7 @@ b. Enter the expression in the Expression Editor dialog box as shown and click O
 
 IF(t<=10e-06[sec],3.58[m/s]*cos(PI*t/30e-6[s]),0[m/s])
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p940_1097.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p940_1097.jpg)
 
 c. Click Apply and close the Velocity Inlet dialog box.
 
@@ -22745,7 +22745,7 @@ Setup → Boundary Conditions → Inlet → inlet → water-liquid Edit...
 
 <!-- page: 941 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p941_1098.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p941_1098.jpg)
 
 a. Click the Multiphase tab and enter 1 for the Volume Fraction.
 
@@ -22755,7 +22755,7 @@ b. Click Apply and close the Velocity Inlet dialog box.
 
 Setup → Boundary Conditions → Outlet → outlet → water-liquid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p941_1099.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p941_1099.jpg)
 
 a. Click the Multiphase tab and retain the default setting of 0 for the Backflow Volume Fraction.
 
@@ -22767,7 +22767,7 @@ Setup → Boundary Conditions → Wall → wall_no_wet Edit...
 
 <!-- page: 942 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p942_1100.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p942_1100.jpg)
 
 a. Enter 175 degrees for Contact Angles [deg].
 
@@ -22783,7 +22783,7 @@ Setup → Boundary Conditions → Wall → wall_wet Edit...
 
 <!-- page: 943 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p943_1101.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p943_1101.jpg)
 
 b. Click Apply and close the Wall dialog box.
 
@@ -22821,7 +22821,7 @@ Volume Fraction
 
 Compressive
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p944_1102.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p944_1102.jpg)
 
 Transient Formulation
 
@@ -22863,7 +22863,7 @@ f. Select Compressive from the Volume-Fraction drop-down list.
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p945_1103.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p945_1103.jpg)
 
 a. Ensure Plot is selected in the Options group box.
 
@@ -22875,9 +22875,9 @@ Solution → Initialization → Options...
 
 <!-- page: 946 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p946_1104.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p946_1104.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p946_1105.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p946_1105.jpg)
 
 Solution Initialization
 
@@ -22921,13 +22921,13 @@ a. Retain the default settings for all the parameters and click Initialize (eith
 
 4. Define a register for the ink chamber region.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p946_1106.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p946_1106.jpg)
 
 Solution → Cell Registers New → Region...
 
 <!-- page: 947 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p947_1107.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p947_1107.jpg)
 
 **Outline View**
 
@@ -23027,7 +23027,7 @@ Patch...
 
 <!-- page: 948 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p948_1108.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p948_1108.jpg)
 
 a. Enter a setting of 0 mm for X Min and Y Min in the Input Coordinates group box.
 
@@ -23041,7 +23041,7 @@ d. Click Save and close the Region Register dialog box.
 
 H Solution → Initialization → Patch...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p948_1109.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p948_1109.jpg)
 
 a. Select water-liquid from the Phase drop-down list.
 
@@ -23059,7 +23059,7 @@ e. Click Patch and close the Patch dialog box.
 
 004 1000 Solution → Activities → Autosave...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p949_1110.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p949_1110.jpg)
 
 a. Enter 200 for Save Data File Every (Time Steps).
 
@@ -23073,21 +23073,21 @@ d. Click OK to close the Autosave dialog box.
 
 7. Save the initial case file (inkjet.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p949_1111.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p949_1111.jpg)
 
 File → Write → Case...
 
 <!-- page: 950 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p950_1112.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p950_1112.jpg)
 
 **8. Run the calculation.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p950_1113.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p950_1113.jpg)
 
 **Solution → Run Calculation**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p950_1114.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p950_1114.jpg)
 
 a. Enter 1e-8 seconds for the Time Step Size (s).
 
@@ -23113,7 +23113,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 951 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p951_1115.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p951_1115.jpg)
 
 a. Change the Contour Name to contour-volume-fraction.
 
@@ -23129,13 +23129,13 @@ Tip:
 
 In order to display the contour plot in the graphics window, you may need to click the
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p951_1116.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p951_1116.jpg)
 
 Fit to Window button
 
 **3. Save the case file (inkjet.cas.h5).**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p951_1117.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p951_1117.jpg)
 
 File → Write → Case...
 
@@ -23155,27 +23155,27 @@ c. Repeat these steps for the 18, 24, and 30 microseconds files.
 
 Figure 22.5: Contours of Water Volume Fraction After 6 μs
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.5 Contours of Water Volume Fraction After 6 μs.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.5%20Contours%20of%20Water%20Volume%20Fraction%20After%206%20μs.jpg)
 
 Figure 22.5: Contours of Water Volume Fraction After 6 μs
 
 <!-- page: 953 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.6 Contours of Water Volume Fraction After 12 μs.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.6%20Contours%20of%20Water%20Volume%20Fraction%20After%2012%20μs.jpg)
 
 Figure 22.6: Contours of Water Volume Fraction After 12 μs
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.7 Contours of Water Volume Fraction After 18 μs.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.7%20Contours%20of%20Water%20Volume%20Fraction%20After%2018%20μs.jpg)
 
 Figure 22.7: Contours of Water Volume Fraction After 18 μs
 
 <!-- page: 954 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.8 Contours of Water Volume Fraction After 24 μs.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.8%20Contours%20of%20Water%20Volume%20Fraction%20After%2024%20μs.jpg)
 
 Figure 22.8: Contours of Water Volume Fraction After 24 μs
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图22.9 Contours of Water Volume Fraction After 30 μs.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图22.9%20Contours%20of%20Water%20Volume%20Fraction%20After%2030%20μs.jpg)
 
 Figure 22.9: Contours of Water Volume Fraction After 30 μs
 
@@ -23221,7 +23221,7 @@ The problem considers the cavitation caused by the flow separation after a sharp
 
 <!-- page: 956 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.1%20Problem%20Schematic.jpg)
 
 Figure 23.1: Problem Schematic
 
@@ -23289,7 +23289,7 @@ Domain → Mesh → Check → Perform Mesh Check
 
 Domain → Mesh → Scale...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p957_1124.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p957_1124.jpg)
 
 a. Retain the default settings.
 
@@ -23299,7 +23299,7 @@ b. Close the Scale Mesh dialog box.
 
 <!-- page: 958 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.2 The Mesh in the Orifice.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.2%20The%20Mesh%20in%20the%20Orifice.jpg)
 
 Figure 23.2: The Mesh in the Orifice
 
@@ -23319,7 +23319,7 @@ Setup → General
 
 **General**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p959_1126.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p959_1126.jpg)
 
 **Mesh**
 
@@ -23381,7 +23381,7 @@ Physics → Models → Multiphase...
 
 <!-- page: 960 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p960_1127.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p960_1127.jpg)
 
 a. Select Mixture in the Model list.
 
@@ -23403,7 +23403,7 @@ Physics → Models → Viscous...
 
 <!-- page: 961 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p961_1128.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p961_1128.jpg)
 
 a. Retain the default selection of k-omega (2 eqn) in the Model list.
 
@@ -23419,7 +23419,7 @@ For the purposes of this tutorial, you will be modeling the liquid and vapor pha
 
 <!-- page: 962 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p962_1129.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p962_1129.jpg)
 
 a. Enter water for Name.
 
@@ -23435,7 +23435,7 @@ a. In the Create/Edit Materials dialog box, click the Fluent Database... button 
 
 <!-- page: 963 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p963_1130.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p963_1130.jpg)
 
 i. Select water-vapor (h2o) from the Fluent Fluid Materials selection list. Scroll down the list to find water-vapor (h2o).
 
@@ -23445,7 +23445,7 @@ iii. Close the Fluent Database Materials dialog box.
 
 <!-- page: 964 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p964_1131.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p964_1131.jpg)
 
 b. Enter 0.02558 $\mathsf { k g } / \mathsf { m } ^ { 3 }$ for Density.
 
@@ -23465,7 +23465,7 @@ a. In the Phases selection list, select phase-1 – Primary Phase.
 
 <!-- page: 965 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p965_1132.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p965_1132.jpg)
 
 b. Enter liquid for Name.
 
@@ -23479,7 +23479,7 @@ a. In the Phases selection list, select phase-2 – Secondary Phase.
 
 <!-- page: 966 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p966_1133.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p966_1133.jpg)
 
 b. Enter vapor for Name.
 
@@ -23493,7 +23493,7 @@ a. In the Multiphase Model dialog box, go to the Phase Interaction tab.
 
 <!-- page: 967 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p967_1134.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p967_1134.jpg)
 
 b. In the Heat, Mass, Reaction tab, set Number of Mass Transfer Mechanisms to 1.
 
@@ -23509,7 +23509,7 @@ The Cavitation Model dialog box will open to show the cavitation inputs.
 
 <!-- page: 968 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p968_1135.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p968_1135.jpg)
 
 i. Retain the value of 3540 Pa for Vaporization Pressure.
 
@@ -23529,7 +23529,7 @@ Setup → Boundary Conditions
 
 <!-- page: 969 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p969_1136.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p969_1136.jpg)
 
 1. Set the boundary conditions at inlet_1 for the mixture. Ensure that mixture is selected from the Phase drop-down list in the Boundary Conditions task page.
 
@@ -23537,7 +23537,7 @@ Setup → Boundary Conditions
 
 Setup → Boundary Conditions → inlet_1 → Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p970_1137.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p970_1137.jpg)
 
 a. Enter 500000 Pa for Gauge Total Pressure.
 
@@ -23553,7 +23553,7 @@ e. Click Apply and close the Pressure Inlet dialog box.
 
 2. Set the boundary conditions at inlet_1 for the secondary phase.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p970_1138.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p970_1138.jpg)
 
 a. Select vapor from the Phase drop-down list.
 
@@ -23561,7 +23561,7 @@ b. Click Edit... to open the Pressure Inlet dialog box.
 
 <!-- page: 971 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p971_1139.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p971_1139.jpg)
 
 i. In the Multiphase tab, retain the default value of 0 for Volume Fraction.
 
@@ -23575,7 +23575,7 @@ a. Select mixture from the Phase drop-down list.
 
 b. Click Copy... to open the Copy Conditions dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p971_1140.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p971_1140.jpg)
 
 i. Select inlet_1 from the From Boundary Zone selection list.
 
@@ -23587,7 +23587,7 @@ A Question dialog box will open, asking if you want to copy inlet_1 boundary con
 
 <!-- page: 972 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p972_1141.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p972_1141.jpg)
 
 iv. Close the Copy Conditions dialog box.
 
@@ -23595,7 +23595,7 @@ iv. Close the Copy Conditions dialog box.
 
 Setup → Boundary Conditions → outlet → Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p972_1142.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p972_1142.jpg)
 
 a. Enter 95000 for Gauge Pressure.
 
@@ -23613,7 +23613,7 @@ b. Click Edit... to open the Pressure Outlet dialog box.
 
 <!-- page: 973 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p973_1143.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p973_1143.jpg)
 
 i. In the Multiphase tab, retain the default value of 0 for Backflow Volume Fraction.
 
@@ -23625,7 +23625,7 @@ ii. Click Apply and close the Pressure Outlet dialog box.
 
 Setup → Boundary Conditions → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p973_1144.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p973_1144.jpg)
 
 a. Enter 0 Pa for Operating Pressure.
 
@@ -23635,7 +23635,7 @@ b. Click OK to close the Operating Conditions dialog box.
 
 1. Set the solution parameters.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p973_1145.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p973_1145.jpg)
 
 Solution → Solution → Methods...
 
@@ -23645,7 +23645,7 @@ Task Page
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p974_1146.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p974_1146.jpg)
 
 Pressure-Velocity Coupling
 
@@ -23715,19 +23715,19 @@ The relaxation of high order terms will help to improve the solution behavior of
 
 Solution → Controls → Controls...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p975_1147.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p975_1147.jpg)
 
 a. Set the pseudo time explicit relaxation factor for Volume Fraction to 0.3.
 
 3. Enable the plotting of residuals during the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p975_1148.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p975_1148.jpg)
 
 Solution → Reports → Residuals...
 
 <!-- page: 976 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p976_1149.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p976_1149.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -23739,7 +23739,7 @@ c. Click OK to close the Residual Monitors dialog box.
 
 4. Initialize the solution.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p976_1150.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p976_1150.jpg)
 
 a. Select Hybrid from the Initialization group box.
 
@@ -23747,7 +23747,7 @@ b. Click More Settings... to open the Hybrid Initialization dialog box.
 
 <!-- page: 977 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p977_1151.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p977_1151.jpg)
 
 c. Enable Use Specified Initial Pressure on Inlets in the Initialization Options group box. The velocity will now be initialized to the Initial Gauge Pressure value that you set in the Pressure Inlet boundary condition dialog box. For more information on initialization options, see hybrid initialization in the Fluent User's Guide.
 
@@ -23819,7 +23819,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p979_1152.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p979_1152.jpg)
 
 a. Change Contour Name to contour-static-pressure
 
@@ -23835,7 +23835,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 The contour-static-pressure contour definition appears under the Results/Graphics/Contours tree branch. Once you create a plot definition, you can use a right-click menu to display this definition at a later time, for instance, in subsequent simulations with different settings ;or in combination with other plot definitions.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.3 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.3%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 23.3: Contours of Static Pressure
 
@@ -23849,17 +23849,17 @@ Mirroring the display across the centerline gives a more realistic view.
 
 <!-- page: 981 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p981_1154.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p981_1154.jpg)
 
 b. Click Apply and close the Views dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.4 Mirrored View of Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.4%20Mirrored%20View%20of%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 23.4: Mirrored View of Contours of Static Pressure
 
 3. Create and plot a contour definition of the turbulent kinetic energy (Figure 23.5: Contours of Turbulent Kinetic Energy (p. 950)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p981_1156.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p981_1156.jpg)
 
 Results → Graphics → Contours → New...
 
@@ -23875,7 +23875,7 @@ d. Select Turbulence... and Turbulent Kinetic Energy(k) from the Contours of dro
 
 e. Click Save/Display.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.5 Contours of Turbulent Kinetic Energy.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.5%20Contours%20of%20Turbulent%20Kinetic%20Energy.jpg)
 
 Figure 23.5: Contours of Turbulent Kinetic Energy
 
@@ -23899,7 +23899,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 983 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图23.6 Contours of Vapor Volume Fraction.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图23.6%20Contours%20of%20Vapor%20Volume%20Fraction.jpg)
 
 Figure 23.6: Contours of Vapor Volume Fraction
 
@@ -23959,7 +23959,7 @@ The problem to be modeled in this tutorial is shown schematically in Figure 24.1
 
 <!-- page: 986 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.1%20Problem%20Schematic.jpg)
 
 Figure 24.1: Problem Schematic
 
@@ -24029,7 +24029,7 @@ c. Click Display and close the Mesh Display dialog box.
 
 You can use the right mouse button to check which zone number corresponds to each boundary. If you click the right mouse button on one of the boundaries in the graphics window, its zone number, name, and type will be printed in the Ansys Fluent console. This feature is especially useful when you have several zones of the same type and you want to distinguish between them quickly.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.2 Mesh Display of the Mixing Tank.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.2%20Mesh%20Display%20of%20the%20Mixing%20Tank.jpg)
 
 Figure 24.2: Mesh Display of the Mixing Tank
 
@@ -24091,7 +24091,7 @@ Enabling the Eulerian multiphase model will also automatically enable the operat
 
 2. Verify the operating density.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p989_1161.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p989_1161.jpg)
 
 Physics → Solver → Operating Conditions...
 
@@ -24127,7 +24127,7 @@ a. Click Fluent Database... in the Create/Edit Materials dialog box to open the 
 
 <!-- page: 991 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p991_1162.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p991_1162.jpg)
 
 i. Select water-liquid (h2o<l>) in the Fluent Fluid Materials selection list.
 
@@ -24191,7 +24191,7 @@ d. Click Apply and close the Multiphase Model dialog box.
 
 The mesh has three fluid cell zones: fluid_mrf_1-1 and fluid_mrf_2-0 are zones associated with the Rushton blade turbine and pitch blade turbine, respectively, and fluid_tank-2 represents the rest of the tank. In this section, you will use multiple reference frames to define boundary conditions for the cell zones that contain rotating components. Moving reference frames enable you to model the flow around rotating parts as steady-state with respect to the moving frames.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p992_1163.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p992_1163.jpg)
 
 **Physics → Zones → Cell Zones**
 
@@ -24313,7 +24313,7 @@ d. Click Calculate.
 
 It may take significant time and computer resources to complete the problem calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.3 Residual History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.3%20Residual%20History.jpg)
 
 Figure 24.3: Residual History
 
@@ -24331,7 +24331,7 @@ File → Write → Case & Data...
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p996_1165.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p996_1165.jpg)
 
 a. Enter contour-air-vf-xz for Contour Name.
 
@@ -24339,7 +24339,7 @@ b. From the Contours of drop-down lists, select Phases... and Volume Fraction.
 
 c. From the Phase drop-down lists, select air.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p996_1166.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p996_1166.jpg)
 
 d. In the Surfaces selection list, deselect all surfaces by clicking and then select y=0, wall_impeller_1, and wall_impeller_2.
 
@@ -24355,7 +24355,7 @@ The specified range will allow you to better view the volume fraction variation.
 
 h. Select Draw Mesh to open the Mesh Display dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p997_1167.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p997_1167.jpg)
 
 i. In the Mesh Display dialog box, click next to the Surfaces filter to deselect all surfaces and then select wall_baffle_1, wall_sparger, and all walls whose names begin with wall_shaft.
 
@@ -24371,7 +24371,7 @@ j. Click Save/Display and use the interactive triad to orient the view as shown 
 
 You may need to deselect Headlight and Lighting in the View ribbon tab (Display group).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.4 Contours of Air Volume Fraction on the XZ plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.4%20Contours%20of%20Air%20Volume%20Fraction%20on%20the%20XZ%20plane.jpg)
 
 Figure 24.4: Contours of Air Volume Fraction on the XZ plane
 
@@ -24389,11 +24389,11 @@ b. Set up the contour plot in a similar manner to step 1, except using the z=0.0
 
 c. Click Save/Display and close the Contours dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p998_1169.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p998_1169.jpg)
 
 d. In the View Tools toolbar, from the Set View drop-down list ( ), select the view from the positive Z axis $( \frac { \int _ { z } ^ { Y } } { \Phi } )$ to obtain the view shown in Figure 24.5: Contours of Air Volume Fraction on the z=0.08 plane (p. 966).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.5 Contours of Air Volume Fraction on the z=0.08 plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.5%20Contours%20of%20Air%20Volume%20Fraction%20on%20the%20z=0.08%20plane.jpg)
 
 Figure 24.5: Contours of Air Volume Fraction on the z=0.08 plane
 
@@ -24423,13 +24423,13 @@ g. From the Color by drop-down lists, select Velocity... and Velocity Magnitude.
 
 h. Retain the selection of water from the Phase drop-down list.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p999_1171.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p999_1171.jpg)
 
 i. In the Surfaces selection list, deselect all surfaces by clicking and then select y=0, wall_impeller_1, and wall_impeller_2.
 
 j. Click Save/Display, close the Vectors dialog box, and use the interactive triad to orient the view as shown in Figure 24.6: Vectors of Water Velocity Magnitude on the XZ plane (p. 967).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.6 Vectors of Water Velocity Magnitude on the XZ plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.6%20Vectors%20of%20Water%20Velocity%20Magnitude%20on%20the%20XZ%20plane.jpg)
 
 Figure 24.6: Vectors of Water Velocity Magnitude on the XZ plane
 
@@ -24451,13 +24451,13 @@ d. Under Vectors of, select air from the Phase drop-down list.
 
 e. Under Color by, select Velocity... and Velocity Magnitude.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1000_1173.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1000_1173.jpg)
 
 f. In the Surfaces selection list, deselect all surfaces by clicking and then select y=0, wall_impeller_1, and wall_impeller_2.
 
 g. Click Save/Display and close the Vectors dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图24.7 Vectors of Air Velocity Magnitude on the XZ plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图24.7%20Vectors%20of%20Air%20Velocity%20Magnitude%20on%20the%20XZ%20plane.jpg)
 
 Figure 24.7: Vectors of Air Velocity Magnitude on the XZ plane
 
@@ -24477,7 +24477,7 @@ c. In the Moment Axis group box, enter 0, 0, and -1 for X, Y, Z, respectively.
 
 d. From the Wall Zones selection list, deselect all zones by clicking and then select wall_impeller_1.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1001_1175.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1001_1175.jpg)
 
 e. Click Print and close the Force Reports dialog box.
 
@@ -24539,7 +24539,7 @@ Starting with an existing 2D mesh, the details regarding the setup and solution 
 
 initial condition. Then, the fluid flow is enabled to investigate the effect of natural and Marangoni convection in a transient fashion.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.1 Solidification in Czochralski Model.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.1%20Solidification%20in%20Czochralski%20Model.jpg)
 
 Figure 25.1: Solidification in Czochralski Model
 
@@ -24593,7 +24593,7 @@ The mesh file solid.msh can be found in the folder.
 
 1. Read the mesh file solid.msh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1005_1177.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1005_1177.jpg)
 
 **File → Read → Mesh...**
 
@@ -24603,7 +24603,7 @@ A warning about the use of axis boundary conditions is displayed in the console.
 
 **2. Check the mesh.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1005_1178.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1005_1178.jpg)
 
 **Domain → Mesh → Check → Perform Mesh Check**
 
@@ -24613,7 +24613,7 @@ Ansys Fluent will perform various checks on the mesh and will report the progres
 
 <!-- page: 1006 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.2 Mesh Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.2%20Mesh%20Display.jpg)
 
 Figure 25.2: Mesh Display
 
@@ -24625,7 +24625,7 @@ Setup → General → Gravity
 
 <!-- page: 1007 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1007_1180.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1007_1180.jpg)
 
 Task Page
 
@@ -24659,7 +24659,7 @@ Relative
 
 Time
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1007_1181.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1007_1181.jpg)
 
 Steady
 
@@ -24703,7 +24703,7 @@ a. Select Laminar in the Model group box.
 
 Setup → Models → Solidification & Melting Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1008_1182.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1008_1182.jpg)
 
 a. Enable the Solidification/Melting option in the Solidification and Melting dialog box.
 
@@ -24739,7 +24739,7 @@ In this step, you will create a new material and specify its properties, includi
 
 Setup → Materials → Fluid → air Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1009_1183.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1009_1183.jpg)
 
 a. Enter liquid-metal for Name.
 
@@ -24749,7 +24749,7 @@ c. Configure the following settings In the Polynomial Profile dialog box:
 
 <!-- page: 1010 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1010_1184.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1010_1184.jpg)
 
 **i. Set Coefficients to 2.**
 
@@ -24787,7 +24787,7 @@ k. Click Change/Create and close the Create/Edit Materials dialog box.
 
 Setup → Cell Zone Conditions → Fluid → fluid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1011_1185.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1011_1185.jpg)
 
 a. Ensure liquid-metal is selected from the Material Name drop-down list.
 
@@ -24801,9 +24801,9 @@ Setup → Boundary Conditions → Inlet → inlet Edit...
 
 <!-- page: 1012 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1012_1186.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1012_1186.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1012_1187.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1012_1187.jpg)
 
 a. Enter 0.00101 for Velocity Magnitude.
 
@@ -24819,7 +24819,7 @@ Setup → Boundary Conditions → Inlet → outlet Edit...
 
 Here, the solid is pulled out with a specified velocity, so a velocity inlet boundary condition is used with a positive axial velocity component.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1013_1188.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1013_1188.jpg)
 
 a. From the Velocity Specification Method drop-down list, select Components.
 
@@ -24841,7 +24841,7 @@ a. Click the Thermal tab.
 
 <!-- page: 1014 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1014_1189.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1014_1189.jpg)
 
 i. Select Temperature in the Thermal Conditions group box.
 
@@ -24857,7 +24857,7 @@ The specified shear and Marangoni stress boundary conditions are useful in model
 
 <!-- page: 1015 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1015_1190.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1015_1190.jpg)
 
 a. Select Marangoni Stress in the Shear Condition group box.
 
@@ -24869,7 +24869,7 @@ c. Click the Thermal tab to specify the thermal conditions.
 
 <!-- page: 1016 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1016_1191.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1016_1191.jpg)
 
 i. Select Convection from the Thermal Conditions group box.
 
@@ -24887,7 +24887,7 @@ a. Click the Thermal tab.
 
 <!-- page: 1017 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1017_1192.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1017_1192.jpg)
 
 i. Select Temperature from the Thermal Conditions group box.
 
@@ -24901,7 +24901,7 @@ Setup → Boundary Conditions → Wall → solid-wall Edit...
 
 <!-- page: 1018 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1018_1193.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1018_1193.jpg)
 
 a. From the Wall Motion group box, select Moving Wall. The Wall dialog box is expanded to show additional parameters.
 
@@ -24923,7 +24923,7 @@ In this step, you will specify the discretization schemes to be used and tempora
 
 <!-- page: 1019 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1019_1194.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1019_1194.jpg)
 
 **1. Set the solution parameters.**
 
@@ -24931,7 +24931,7 @@ Solution → Solution → Methods...
 
 Solution Methods
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1019_1195.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1019_1195.jpg)
 
 Pressure-Velocity Coupling
 
@@ -24993,7 +24993,7 @@ This Pseudo Time Method enables an algorithm in the coupled pressure-based solve
 
 Solution → Controls → Equations...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1020_1196.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1020_1196.jpg)
 
 a. Deselect Flow and Swirl Velocity from the Equations selection list to disable the calculation of flow and swirl velocity equations.
 
@@ -25005,7 +25005,7 @@ Solution → Controls → Controls...
 
 <!-- page: 1021 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1021_1197.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1021_1197.jpg)
 
 Default
 
@@ -25015,13 +25015,13 @@ Retain the default values.
 
 4. Enable the plotting of residuals during the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1021_1198.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1021_1198.jpg)
 
 Solution → Reports → Residuals...
 
 <!-- page: 1022 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1022_1199.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1022_1199.jpg)
 
 a. Ensure Plot is enabled in the Options group box.
 
@@ -25031,7 +25031,7 @@ b. Click OK to accept the remaining default settings and close the Residual Moni
 
 Solution → Initialization
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1022_1200.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1022_1200.jpg)
 
 a. Retain the Method at the default of Hybrid in the Initialization group.
 
@@ -25047,7 +25047,7 @@ Parameters & Customization → Custom Field Functions New...
 
 In this step, you will define a field function to be used to patch a variable value for the swirl pull velocity in the next step. The swirl pull velocity is equal to , where is the angular velocity, and is the radial coordinate. Since = 1 rad/s, you can simplify the equation to simply . In this example, the value of is included for demonstration purposes.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1023_1201.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1023_1201.jpg)
 
 a. From the Field Functions drop-down lists, select Mesh... and Radial Coordinate.
 
@@ -25073,7 +25073,7 @@ g. Close the Custom Field Function Calculator dialog box.
 
 **7. Patch the pull velocities.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1023_1202.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1023_1202.jpg)
 
 Solution → Initialization → Patch...
 
@@ -25081,7 +25081,7 @@ As noted earlier, you will patch values for the pull velocities, rather than hav
 
 <!-- page: 1024 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1024_1203.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1024_1203.jpg)
 
 a. From the Variable selection list, select Axial Pull Velocity.
 
@@ -25093,7 +25093,7 @@ d. Click Patch.
 
 You have just patched the axial pull velocity. Next you will patch the swirl pull velocity.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1024_1204.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1024_1204.jpg)
 
 e. From the Variable selection list, select Swirl Pull Velocity. Scroll down the list to find Swirl Pull Velocity.
 
@@ -25113,7 +25113,7 @@ File → Write → Case & Data...
 
 9. Start the calculation by requesting 20 iterations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1025_1205.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1025_1205.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -25177,7 +25177,7 @@ d. Click Calculate.
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1026_1206.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1026_1206.jpg)
 
 a. Enter temperature for Contour Name.
 
@@ -25193,13 +25193,13 @@ The temperature contour definition appear under the Results/Graphics/Contours tr
 
 <!-- page: 1027 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.3 Contours of Temperature for the Steady Conduction Solu.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.3%20Contours%20of%20Temperature%20for%20the%20Steady%20Conduction%20Solu.jpg)
 
 Figure 25.3: Contours of Temperature for the Steady Conduction Solution
 
 <!-- page: 1028 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1028_1208.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1028_1208.jpg)
 
 a. Enter temperature-mushy for Contour Name.
 
@@ -25219,7 +25219,7 @@ g. Click Save/Display (See Figure 25.4: Contours of Temperature (Mushy Zone) for
 
 <!-- page: 1029 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.4 Contours of Temperature ·Mushy Zone· for the Steady Co.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.4%20Contours%20of%20Temperature%20·Mushy%20Zone·%20for%20the%20Steady%20Co.jpg)
 
 Figure 25.4: Contours of Temperature (Mushy Zone) for the Steady Conduction Solution
 
@@ -25243,7 +25243,7 @@ Setup → General
 
 **Mesh**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1030_1210.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1030_1210.jpg)
 
 Scale...
 
@@ -25293,7 +25293,7 @@ Y [m/s²]0
 
 **2. Set the solution parameters.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1030_1211.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1030_1211.jpg)
 
 Solution → Solution → Methods...
 
@@ -25303,7 +25303,7 @@ Task Page
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1031_1212.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1031_1212.jpg)
 
 Pressure-Velocity Coupling
 
@@ -25359,7 +25359,7 @@ b. Ensure that PRESTO! is selected from the Pressure drop-down list in the Spati
 
 <!-- page: 1032 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1032_1213.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1032_1213.jpg)
 
 **Solution → Controls → Equations...**
 
@@ -25395,7 +25395,7 @@ Body Forces
 
 Swirl Velocity
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1033_1214.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1033_1214.jpg)
 
 0.1
 
@@ -25415,15 +25415,15 @@ File → Write → Case & Data...
 
 6. Run the calculation for 2 time steps.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1033_1215.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1033_1215.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
 <!-- page: 1034 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1034_1216.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1034_1216.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1034_1217.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1034_1217.jpg)
 
 Run Calculation
 
@@ -25493,7 +25493,7 @@ Results → Graphics → Contours → temperature Display
 
 <!-- page: 1035 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.5 Contours of Temperature at t=0.2 s.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.5%20Contours%20of%20Temperature%20at%20t=0.2%20s.jpg)
 
 Figure 25.5: Contours of Temperature at t=0.2 s
 
@@ -25513,7 +25513,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1036 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.6 Contours of Liquid Fraction at t=0.2 s.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.6%20Contours%20of%20Liquid%20Fraction%20at%20t=0.2%20s.jpg)
 
 Figure 25.6: Contours of Liquid Fraction at t=0.2 s
 
@@ -25521,7 +25521,7 @@ The liquid fraction contours show the current position of the melt front. Note t
 
 9. Continue the calculation for 48 additional time steps.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1036_1220.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1036_1220.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -25537,7 +25537,7 @@ Results → Graphics → Contours → temperature Display
 
 <!-- page: 1037 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.7 Contours of Temperature at t=5 s.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.7%20Contours%20of%20Temperature%20at%20t=5%20s.jpg)
 
 Figure 25.7: Contours of Temperature at t=5 s
 
@@ -25553,7 +25553,7 @@ The introduction of liquid material at the left of the domain is balanced by the
 
 <!-- page: 1038 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图25.8 Contours of Liquid Fraction at t=5 s.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图25.8%20Contours%20of%20Liquid%20Fraction%20at%20t=5%20s.jpg)
 
 Figure 25.8: Contours of Liquid Fraction at t=5 s
 
@@ -25613,7 +25613,7 @@ This problem considers a hot gas fluidized bed in which air flows upwards throug
 
 amined, which you can then compare with analytical results [1]. The geometry and data for the problem are shown in Figure 26.1: Problem Schematic (p. 1008).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.1%20Problem%20Schematic.jpg)
 
 Figure 26.1: Problem Schematic
 
@@ -25669,7 +25669,7 @@ The double precision solver is recommended for modeling multiphase flow simulati
 
 1. Read the mesh file fluid-bed.msh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1041_1224.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1041_1224.jpg)
 
 File → Read → Mesh...
 
@@ -25677,7 +25677,7 @@ As Ansys Fluent reads the mesh file, it will report the progress in the console.
 
 2. Check the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1041_1225.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1041_1225.jpg)
 
 Domain → Mesh → Check → Perform Mesh Check
 
@@ -25693,7 +25693,7 @@ You can use the right mouse button to check which zone number corresponds to eac
 
 window, its zone number, name, and type will be printed in the Ansys Fluent console. This feature is especially useful when you have several zones of the same type and you want to distinguish between them quickly.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.2 Mesh Display of the Fluidized Bed.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.2%20Mesh%20Display%20of%20the%20Fluidized%20Bed.jpg)
 
 Figure 26.2: Mesh Display of the Fluidized Bed
 
@@ -25733,7 +25733,7 @@ Density-Based
 
 Absolute
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1043_1227.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1043_1227.jpg)
 
 ORelative
 
@@ -25775,7 +25775,7 @@ d. Enter -9.81 ${ \sf m } / { \sf s } ^ { 2 }$ for the Gravitational Acceleratio
 
 You will use the default settings for the Eulerian model, so you can enable it directly from the tree by right-clicking the Multiphase node and choosing Eulerian from the context menu.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1043_1228.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1043_1228.jpg)
 
 Setup → Models → Multiphase
 
@@ -25799,7 +25799,7 @@ Setup → Models → Viscous Model → Laminar
 
 User Defined → User Defined → Functions → Compiled...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1044_1229.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1044_1229.jpg)
 
 a. Click the Add... button below the Source Files option to open the Select File dialog box.
 
@@ -25823,7 +25823,7 @@ Setup → Materials → air → Create/Edit...
 
 The properties used for air are modified to match data used by Kuipers et al. [1]
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1045_1230.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1045_1230.jpg)
 
 a. Enter 1.2 kg/m3 for Density.
 
@@ -25843,7 +25843,7 @@ Setup → Materials → air → Create/Edit...
 
 <!-- page: 1046 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1046_1231.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1046_1231.jpg)
 
 a. Enter solids for Name.
 
@@ -25873,7 +25873,7 @@ Setup → Models → Multiphase Edit...
 
 <!-- page: 1047 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1047_1232.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1047_1232.jpg)
 
 a. In the Phases selection list, select phase-1 – Primary Phase.
 
@@ -25889,7 +25889,7 @@ When setting up your case, if you have made changes in the current tab, you shou
 
 <!-- page: 1048 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1048_1233.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1048_1233.jpg)
 
 a. In the Phases selection list, select phase-2 – Secondary Phase.
 
@@ -25917,7 +25917,7 @@ j. Enter 0.6 for the Packing Limit.
 
 3. In the Phases Interaction tab of the Multiphase Model dialog box, define the interphase interactions formulations to be used.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1049_1234.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1049_1234.jpg)
 
 a. In the Forces tab, select syamlal-obrien from the Coefficient drop-down list (Drag Coefficient group box).
 
@@ -25947,7 +25947,7 @@ Setup → Boundary Conditions
 
 <!-- page: 1051 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1051_1235.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1051_1235.jpg)
 
 1. Set the boundary conditions for the lower velocity inlet (v_uniform) for the primary phase.
 
@@ -25961,7 +25961,7 @@ a. Select air from the Phase drop-down list.
 
 b. Click the Edit... button to open the Velocity Inlet dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1052_1236.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1052_1236.jpg)
 
 i. Retain the default selection of Magnitude, Normal to Boundary from the Velocity Specification Method drop-down list.
 
@@ -25975,7 +25975,7 @@ c. i. Select solids from the Phase drop-down list.
 
 ii. Click the Edit... button to open the Velocity Inlet dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1052_1237.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1052_1237.jpg)
 
 <!-- page: 1053 -->
 
@@ -25989,7 +25989,7 @@ a. Select air from the Phase drop-down list.
 
 b. Click the Edit... button to open the Velocity Inlet dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1053_1238.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1053_1238.jpg)
 
 i. Retain the default Velocity Specification Method and Reference Frame.
 
@@ -26007,7 +26007,7 @@ ii. Click the Edit... button to open the Velocity Inlet dialog box.
 
 <!-- page: 1054 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1054_1239.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1054_1239.jpg)
 
 A. Retain the default Velocity Specification Method and Reference Frame.
 
@@ -26037,7 +26037,7 @@ ii. Click Apply and close the Pressure Outlet dialog box.
 
 4. Set the boundary conditions for the pressure outlet (poutlet) for the primary phase.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1054_1240.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1054_1240.jpg)
 
 a. Select air from the Phase drop-down list.
 
@@ -26045,7 +26045,7 @@ a. Select air from the Phase drop-down list.
 
 b. Click the Edit... button to open the Pressure Outlet dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1055_1241.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1055_1241.jpg)
 
 i. In the Thermal tab, enter 293 K for Backflow Total Temperature.
 
@@ -26055,7 +26055,7 @@ c. i. Select solids from the Phase drop-down list.
 
 ii. Click the Edit... button to open the Pressure Outlet dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1055_1242.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1055_1242.jpg)
 
 A. In the Thermal tab, enter 293 K for the Backflow Total Temperature.
 
@@ -26065,7 +26065,7 @@ C. Click Apply and close the Pressure Outlet dialog box.
 
 5. Set the boundary conditions for the heated wall (wall_hot) for the mixture.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1055_1243.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1055_1243.jpg)
 
 **Setup → Boundary Conditions → wall_hot**
 
@@ -26077,7 +26077,7 @@ b. Click the Edit... button to open the Wall dialog box.
 
 <!-- page: 1056 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1056_1244.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1056_1244.jpg)
 
 i. In the Thermal tab, select Temperature from the Thermal Conditions list.
 
@@ -26095,9 +26095,9 @@ b. Click the Edit... button to open the Wall dialog box.
 
 <!-- page: 1057 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1057_1245.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1057_1245.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1057_1246.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1057_1246.jpg)
 
 c. Retain the default No Slip condition and click Apply and close the Wall dialog box.
 
@@ -26115,13 +26115,13 @@ Solution → Solution → Methods...
 
 <!-- page: 1058 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1058_1247.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1058_1247.jpg)
 
 Task Page
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1058_1248.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1058_1248.jpg)
 
 Pressure-Velocity Coupling
 
@@ -26211,7 +26211,7 @@ Volume Fraction
 
 Energy
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1059_1249.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1059_1249.jpg)
 
 Default
 
@@ -26237,7 +26237,7 @@ Initially, you will define functions for the mixture temperature, and thermal co
 
 <!-- page: 1060 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1060_1250.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1060_1250.jpg)
 
 a. Define the function t_mix.
 
@@ -26263,7 +26263,7 @@ b. Define the function k_mix.
 
 <!-- page: 1061 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1061_1251.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1061_1251.jpg)
 
 i. Select Properties... and Thermal Conductivity from the Field Functions drop-down lists.
 
@@ -26285,7 +26285,7 @@ ix. Click Define.
 
 c. Define the function ave_htc.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1061_1252.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1061_1252.jpg)
 
 <!-- page: 1062 -->
 
@@ -26303,7 +26303,7 @@ v. Click Define and close the Custom Field Function Calculator dialog box.
 
 5. Define the point surface in the cell next to the wall on the plane .
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1062_1253.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1062_1253.jpg)
 
 a. Enter y=0.24 for New Surface Name.
 
@@ -26313,13 +26313,13 @@ c. Click Create and close the Point Surface dialog box.
 
 6. Create a surface report definition for the heat transfer coefficient.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1062_1254.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1062_1254.jpg)
 
 Solution → Reports → Definitions → New → Surface Report → Facet Average...
 
 <!-- page: 1063 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1063_1255.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1063_1255.jpg)
 
 a. Enter surf-mon-1 for Name of the surface report definition.
 
@@ -26339,7 +26339,7 @@ Solution → Monitors → Report Files → surf-mon-1-rfile Edit...
 
 <!-- page: 1064 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1064_1256.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1064_1256.jpg)
 
 i. Enter htc-024.out for Output File Base Name.
 
@@ -26349,7 +26349,7 @@ ii. Click OK to close the Edit Report File dialog box.
 
 Solution → Cell Registers New → Region...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1064_1257.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1064_1257.jpg)
 
 <!-- page: 1065 -->
 
@@ -26369,7 +26369,7 @@ Standard Initialization
 
 Absolute
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1065_1258.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1065_1258.jpg)
 
 solids Y Velocity [m/s]
 
@@ -26389,7 +26389,7 @@ b. Retain the default values and click Initialize.
 
 1 Solution → Initialization → Patch...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1066_1259.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1066_1259.jpg)
 
 a. Select solids from the Phase drop-down list.
 
@@ -26419,7 +26419,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1067 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.3 Initial Volume Fraction of Granular Phase ·solids.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.3%20Initial%20Volume%20Fraction%20of%20Granular%20Phase%20·solids.jpg)
 
 Figure 26.3: Initial Volume Fraction of Granular Phase (solids)
 
@@ -26497,7 +26497,7 @@ The plot of the value of the mixture-averaged heat transfer coefficient in the c
 
 <!-- page: 1069 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.4 Plot of Mixture-Averaged Heat Transfer Coefficient in.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.4%20Plot%20of%20Mixture-Averaged%20Heat%20Transfer%20Coefficient%20in.jpg)
 
 Figure 26.4: Plot of Mixture-Averaged Heat Transfer Coefficient in the Cell Next to the Heated Wall Versus Time
 
@@ -26513,7 +26513,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 1070 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1070_1262.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1070_1262.jpg)
 
 a. Enter contour-pressure for Contour Name.
 
@@ -26527,7 +26527,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1071 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.5 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.5%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 26.5: Contours of Static Pressure
 
@@ -26551,7 +26551,7 @@ Note that the region occupied by the granular phase has expanded slightly, as a 
 
 <!-- page: 1072 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图26.6 Contours of Volume Fraction of Solids.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图26.6%20Contours%20of%20Volume%20Fraction%20of%20Solids.jpg)
 
 Figure 26.6: Contours of Volume Fraction of Solids
 
@@ -26607,7 +26607,7 @@ $$ r { = } A p ^ { n } $$
 
 where is the surface moving rate, is the absolute pressure, and and are model parameters. In the considered case, = 5 and = 0.1.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.1%20Problem%20Schematic.jpg)
 
 Figure 27.1: Problem Schematic
 
@@ -26653,7 +26653,7 @@ Ansys Fluent will perform various checks on the mesh and report the progress in 
 
 Domain → Mesh → Display...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1075_1266.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1075_1266.jpg)
 
 a. In the Options group box, disable Faces and enable Edges.
 
@@ -26663,7 +26663,7 @@ b. From the Surfaces selection list, select inlet, outlet, and wall-ablation.
 
 Tip:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1076_1267.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1076_1267.jpg)
 
 To deselect all surfaces click the far-right button at the top of the Surfaces selection list, and then select the desired surfaces from the Surfaces selection list.
 
@@ -26673,19 +26673,19 @@ d. Click Display and close the Mesh Display dialog box.
 
 The graphics display will be updated to show the mesh (see Figure 27.2: Wedge Mesh Display (p. 1044)). The inlet is colored blue, the walls are colored gray, the symmetry planes are colored yellow, and the outlet is colored red.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.2 Wedge Mesh Display.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.2%20Wedge%20Mesh%20Display.jpg)
 
 Figure 27.2: Wedge Mesh Display
 
 <!-- page: 1077 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1077_1269.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1077_1269.jpg)
 
 #### 27.4.3. Solver
 
 Solver
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1077_1270.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1077_1270.jpg)
 
 Operating Conditions...
 
@@ -26707,7 +26707,7 @@ Setup → General → Transient
 
 Physics → Solver → Operating Conditions...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1077_1271.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1077_1271.jpg)
 
 a. Enter 0 for Operating Pressure.
 
@@ -26725,7 +26725,7 @@ Physics → Models → Energy
 
 Physics → Models → Viscous...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1078_1272.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1078_1272.jpg)
 
 <!-- page: 1079 -->
 
@@ -26743,7 +26743,7 @@ Ablation Dynamic Mesh Coupling Model
 
 ✓Ablation Dynamic Mesh Coupling
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1079_1273.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1079_1273.jpg)
 
 a. In the Ablation Dynamic Mesh Coupling Model dialog box, enable Ablation Dynamic Mesh Coupling.
 
@@ -26759,7 +26759,7 @@ Setup → Materials → Fluid → air Edit...
 
 <!-- page: 1080 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1080_1274.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1080_1274.jpg)
 
 a. In the Properties group, select ideal-gas from the Density drop-down list.
 
@@ -26783,15 +26783,15 @@ b. From the Type drop-down list, select pressure-far-field.
 
 <!-- page: 1081 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1081_1275.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1081_1275.jpg)
 
 c. Click Edit... to open the Pressure Far-Field dialog box.
 
 <!-- page: 1082 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1082_1276.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1082_1276.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1082_1277.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1082_1277.jpg)
 
 d. In the Pressure Far-Field dialog box, configure the following settings:
 
@@ -26811,7 +26811,7 @@ Setup → Boundary Conditions → outlet → Edit...
 
 <!-- page: 1083 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1083_1278.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1083_1278.jpg)
 
 a. In the Pressure Outlet dialog box, configure the following settings:
 
@@ -26826,7 +26826,7 @@ b. Click Apply and close the Pressure Outlet dialog box.
 
 Setup → Boundary Conditions → wall_ablation → Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1083_1279.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1083_1279.jpg)
 
 a. In the Wall dialog box, configure the following settings:
 
@@ -26864,7 +26864,7 @@ In general, there is no need to modify the dynamic mesh settings automatically c
 
 <!-- page: 1085 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1085_1280.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1085_1280.jpg)
 
 a. From the Zone Names drop-down list, select interior--flow. b. From the Type list, select Deforming. c. In the Meshing Options tab, disable Smoothing. d. Retain the remaining default settings and click Create.
 
@@ -26886,7 +26886,7 @@ e. In the Point on Plane group box, enter 0, -0.04, and 0 for X, Y, and Z.
 
 f. In the Plane Normal group box, enter 0, -1, and 0 for X, Y, and Z.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1086_1281.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1086_1281.jpg)
 
 **g. Click Create.**
 
@@ -26896,13 +26896,13 @@ Click Create.
 
 <!-- page: 1087 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1087_1282.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1087_1282.jpg)
 
 8. Enable the movement of the adjacent boundary layer mesh with the moving face zone for the wall_ablation dynamic zone.
 
 <!-- page: 1088 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1088_1283.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1088_1283.jpg)
 
 a. From the Zone Names drop-down list, select wall_ablation.
 
@@ -26916,7 +26916,7 @@ d. Click Create and close the Dynamic Mesh Zones dialog box.
 
 1. Set the solution methods.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1088_1284.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1088_1284.jpg)
 
 H Solution → Solution → Methods...
 
@@ -26926,7 +26926,7 @@ Task Page
 
 **Solution Methods**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1089_1285.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1089_1285.jpg)
 
 Formulation
 
@@ -26996,7 +26996,7 @@ Specific Dissipation Rate
 
 Turbulent Viscosity
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1090_1286.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1090_1286.jpg)
 
 Solid
 
@@ -27022,7 +27022,7 @@ Maximum Absolute Pressure [Pa]| 5e+10
 
 Minimum Static Temperature [K][1
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1090_1287.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1090_1287.jpg)
 
 Maximum Static Temperature [K][ 25000
 
@@ -27044,7 +27044,7 @@ d. Click OK to close the Solution Limits dialog box.
 
 Solution → Reports → Residuals...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1091_1288.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1091_1288.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -27058,7 +27058,7 @@ Solution → Reports → Definitions → New → Force Report → Drag...
 
 <!-- page: 1092 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1092_1289.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1092_1289.jpg)
 
 1. In the Drag Report Definition dialog box, enter drag_force_x for Name.
 
@@ -27080,7 +27080,7 @@ Solution → Monitors → Report Plots → drag_force_x-rplot Edit...
 
 a. In the Edit Report Plots dialog box, click the Axes... button to open the Axes - Report Plots dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1093_1290.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1093_1290.jpg)
 
 b. In the Axis list, select Y.
 
@@ -27098,7 +27098,7 @@ Solution → Reports → Definitions → New → Surface Report → Area-Weighte
 
 <!-- page: 1094 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1094_1291.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1094_1291.jpg)
 
 a. In the Surface Report Definition dialog box, enter pressure_avg_abl_wall for Name.
 
@@ -27118,7 +27118,7 @@ f. Modify the attributes of the pressure_avg_abl_wall-rplot report plot axes in 
 
 Solution → Reports → Definitions → New → Surface Report → Vertex Maximum...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1095_1292.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1095_1292.jpg)
 
 a. In the Surface Report Definition dialog box, enter recede_point for Name.
 
@@ -27138,7 +27138,7 @@ f. Modify the attributes of the recede_point-rplot report plot axes in a manner 
 
 Solution → Initialization → Options...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1096_1293.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1096_1293.jpg)
 
 a. In the Solution Initialization task page, select the Standard Initialization from the Initialization Methods group.
 
@@ -27146,7 +27146,7 @@ b. Select inlet from the Compute from drop-down list.
 
 <!-- page: 1097 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1097_1294.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1097_1294.jpg)
 
 c. Click Initialize to initialize the variables.
 
@@ -27158,7 +27158,7 @@ File → Write → Case...
 
 Solution → Run Calculation → Run Calculation...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1097_1295.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1097_1295.jpg)
 
 a. Enter 100 for Number of Time Steps.
 
@@ -27172,23 +27172,23 @@ b. Enter 1e-6 for Time Step Size.
 
 It may take significant time and computer resources to complete the problem calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.3 Scaled Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.3%20Scaled%20Residuals.jpg)
 
 Figure 27.3: Scaled Residuals
 
 <!-- page: 1099 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.4 History of the Drag Force on the Ablation Wall.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.4%20History%20of%20the%20Drag%20Force%20on%20the%20Ablation%20Wall.jpg)
 
 Figure 27.4: History of the Drag Force on the Ablation Wall
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.5 History of the Averaged Pressure on the Ablation Wall.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.5%20History%20of%20the%20Averaged%20Pressure%20on%20the%20Ablation%20Wall.jpg)
 
 Figure 27.5: History of the Averaged Pressure on the Ablation Wall
 
 <!-- page: 1100 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.6 History of the Maximum Z Coordinate of the Ablation Wa.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.6%20History%20of%20the%20Maximum%20Z%20Coordinate%20of%20the%20Ablation%20Wa.jpg)
 
 Figure 27.6: History of the Maximum Z Coordinate of the Ablation Wall
 
@@ -27204,7 +27204,7 @@ Results → Surface → Create → Iso-Surface...
 
 <!-- page: 1101 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1101_1300.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1101_1300.jpg)
 
 a. Enter mid_plane for the New Surface Name.
 
@@ -27236,7 +27236,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1102 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.7 Contours of Static Pressure.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.7%20Contours%20of%20Static%20Pressure.jpg)
 
 Figure 27.7: Contours of Static Pressure
 
@@ -27262,7 +27262,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1103 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图27.8 Contours of Mach Number.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图27.8%20Contours%20of%20Mach%20Number.jpg)
 
 Figure 27.8: Contours of Mach Number
 
@@ -27270,7 +27270,7 @@ In Figure 27.8: Contours of Mach Number (p. 1071), you can observe an oblique sh
 
 4. Save the case and data files (ablation.cas.h5 and ablation.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1103_1303.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1103_1303.jpg)
 
 File → Write → Case & Data...
 
@@ -27324,7 +27324,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The problem to be modeled in this tutorial is shown schematically in Figure 28.1: Problem Schematic (p. 1074).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图28.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图28.1%20Problem%20Schematic.jpg)
 
 Figure 28.1: Problem Schematic
 
@@ -27356,7 +27356,7 @@ To prepare for running this tutorial:
 
 <!-- page: 1107 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1107_1305.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1107_1305.jpg)
 
 2. Unzip fsi_1way.zip to your working directory.
 
@@ -27384,13 +27384,13 @@ As Fluent reads the journal file, it will report the text commands and solution 
 
 <!-- page: 1108 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图28.2 Velocity Magnitude on the Symmetry Plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图28.2%20Velocity%20Magnitude%20on%20the%20Symmetry%20Plane.jpg)
 
 Figure 28.2: Velocity Magnitude on the Symmetry Plane
 
 10. Save the initial case and data files as probe_fluid.cas.h5 and probe_fluid.dat.h5.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1108_1307.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1108_1307.jpg)
 
 File → Write → Case & Data...
 
@@ -27408,9 +27408,9 @@ Setup General ⑦ Models Materials Cell Zone Conditions一 Fluid flow (fluid, id
 
 2. Enable the linear elasticity structural model.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1109_1308.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1109_1308.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1109_1309.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1109_1309.jpg)
 
 Edit...
 
@@ -27438,23 +27438,23 @@ b. Click OK to close the Structural Model dialog box.
 
 1. Add steel to the list of solid materials by copying it from the Ansys Fluent materials database.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1109_1310.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1109_1310.jpg)
 
 Setup → Materials → Solid → aluminum
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1109_1311.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1109_1311.jpg)
 
 Edit...
 
 <!-- page: 1110 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1110_1312.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1110_1312.jpg)
 
 a. Click the Fluent Database... button in the Create/Edit Materials dialog box to open the Fluent Database Materials dialog box.
 
 <!-- page: 1111 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1111_1313.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1111_1313.jpg)
 
 b. Select solid from the Material Type drop-down list.
 
@@ -27478,7 +27478,7 @@ f. Click Change/Create and close the Create/Edit Materials dialog box.
 
 Setup → Cell Zone Conditions → Solid → solid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1112_1314.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1112_1314.jpg)
 
 a. Select steel from the Material Name drop-down list.
 
@@ -27494,7 +27494,7 @@ Setup → Boundary Conditions → Wall → solid-top Edit...
 
 <!-- page: 1113 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1113_1315.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1113_1315.jpg)
 
 a. Click the Structure tab.
 
@@ -27510,7 +27510,7 @@ Setup → Boundary Conditions → Wall → solid-symmetry Edit...
 
 <!-- page: 1114 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1114_1316.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1114_1316.jpg)
 
 i. Click the Structure tab.
 
@@ -27526,7 +27526,7 @@ b. Copy the boundary conditions from solid-symmetry to solid-symmetry:011.
 
 Setup → Boundary Conditions → Wall → solid-symmetry Copy...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1114_1317.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1114_1317.jpg)
 
 i. Make sure that solid-symmetry is selected in the From Boundary Zone list.
 
@@ -27546,7 +27546,7 @@ a. Set the boundary conditions for fsisurface-solid-shadow.
 
 Setup → Boundary Conditions → Wall → fsisurface-solid-shadow Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1115_1318.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1115_1318.jpg)
 
 Note that the Adjacent Cell Zone for this wall is flow, which is the fluid zone. The side of the wall / wall-shadow pair that is immediately adjacent to the fluid does not require any settings in the Structure tab, and so this tab is not available.
 
@@ -27560,7 +27560,7 @@ b. Set the boundary conditions for fsisurface-solid.
 
 Setup → Boundary Conditions → Wall → fsisurface-solid Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1116_1319.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1116_1319.jpg)
 
 Note that the Adjacent Cell Zone for this wall is solid, which is the solid zone. The side of the wall / wall-shadow pair that is immediately adjacent to the solid does require structural settings (that is, displacement boundary conditions).
 
@@ -27580,13 +27580,13 @@ iii. Click Apply and close the Wall dialog box.
 
 <!-- page: 1117 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1117_1320.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1117_1320.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1117_1321.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1117_1321.jpg)
 
 **Solution → Controls Equations...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1117_1322.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1117_1322.jpg)
 
 Equations [1/3]
 
@@ -27606,15 +27606,15 @@ c. Click OK to close the Equations dialog box.
 
 3. Review the convergence criteria for the displacement residual equations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1117_1323.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1117_1323.jpg)
 
 Solution → Monitors → Residual Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1117_1324.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1117_1324.jpg)
 
 <!-- page: 1118 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1118_1325.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1118_1325.jpg)
 
 a. Retain the default settings for the x-, y-, and z-displacement equations.
 
@@ -27628,7 +27628,7 @@ HH File → Write → Case...
 
 Solution → Run Calculation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1118_1326.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1118_1326.jpg)
 
 **a. Enter 2 for No. of Iterations.**
 
@@ -27648,13 +27648,13 @@ File → Write → Case & Data...
 
 \*\*4 196 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1119_1327.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1119_1327.jpg)
 
 a. Enter contour-disp for Contour Name.
 
 b. Select Structure... and Total Displacement from the Contours of drop-down lists.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1119_1328.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1119_1328.jpg)
 
 c. Deselect all surfaces in the Surfaces selection list by clicking , and then select solid.
 
@@ -27662,7 +27662,7 @@ d. Click Save/Display, close the Contours dialog box, and rotate and magnify the
 
 <!-- page: 1120 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图28.3 Contours of Total Displacement.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图28.3%20Contours%20of%20Total%20Displacement.jpg)
 
 Figure 28.3: Contours of Total Displacement
 
@@ -27722,7 +27722,7 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The problem to be modeled in this tutorial is shown schematically in Figure 29.1: Problem Schematic (p. 1090).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.1%20Problem%20Schematic.jpg)
 
 Figure 29.1: Problem Schematic
 
@@ -27778,7 +27778,7 @@ The files flap.msh and steady_fluid_flow.jou can be found in the folder. Note th
 
 9. Read the journal file steady_fluid_flow.jou.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1123_1331.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1123_1331.jpg)
 
 **File → Read → Journal...**
 
@@ -27788,13 +27788,13 @@ As Fluent reads the journal file, it will report the text commands and solution 
 
 <!-- page: 1124 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.2 Steady-State Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.2%20Steady-State%20Velocity%20Magnitude.jpg)
 
 Figure 29.2: Steady-State Velocity Magnitude
 
 10. Mirror the display across the centerline (Figure 29.3: Duct with Mirroring (p. 1093)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1124_1333.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1124_1333.jpg)
 
 View → Display → Views...
 
@@ -27806,7 +27806,7 @@ b. Click Apply to refresh the display.
 
 c. Close the Views dialog box and reposition the view as shown in Figure 29.3: Duct with Mirroring (p. 1093).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.3 Duct with Mirroring.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.3%20Duct%20with%20Mirroring.jpg)
 
 Figure 29.3: Duct with Mirroring
 
@@ -27848,7 +27848,7 @@ Pressure-Based
 
 Density-Based
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1126_1335.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1126_1335.jpg)
 
 Velocity Formulation
 
@@ -27906,7 +27906,7 @@ b. Click OK to close the Structural Model dialog box.
 
 <!-- page: 1128 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1128_1336.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1128_1336.jpg)
 
 Setup → Materials → Solid New...
 
@@ -27932,7 +27932,7 @@ Setup → Cell Zone Conditions → Solid → solid.5 Edit...
 
 <!-- page: 1129 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1129_1337.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1129_1337.jpg)
 
 b. Click Apply and close the Solid dialog box.
 
@@ -27946,7 +27946,7 @@ Setup → Boundary Conditions → Wall → flap_attach Edit...
 
 <!-- page: 1130 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1130_1338.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1130_1338.jpg)
 
 a. In the Structure tab, select displacement boundary conditions (that is, Node X-Displacement from the X-Displacement Boundary Condition drop-down list with 0 for the X-Displacement, and so on).
 
@@ -27960,7 +27960,7 @@ Setup → Boundary Conditions → Wall → flap_wall-shadow Edit...
 
 <!-- page: 1131 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1131_1339.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1131_1339.jpg)
 
 Note that the Adjacent Cell Zone for this wall is fluid.4, which is the fluid zone. The side of the wall / wall-shadow pair that is immediately adjacent to the fluid does not require any settings in the Structure tab, and so this tab is not available.
 
@@ -27974,7 +27974,7 @@ Setup → Boundary Conditions → Wall → flap_wall Edit...
 
 <!-- page: 1132 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1132_1340.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1132_1340.jpg)
 
 Note that the Adjacent Cell Zone for this wall is solid.5, which is the solid zone. The side of the wall / wall-shadow pair that is immediately adjacent to the solid does require structural settings (that is, displacement boundary conditions).
 
@@ -27990,7 +27990,7 @@ iii. Click Apply and close the Wall dialog box.
 
 For two-way FSI simulations, you must define dynamic mesh properties to allow the mesh to handle the deformation of the solid zone.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1132_1341.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1132_1341.jpg)
 
 Domain → Mesh Models → Dynamic Mesh...
 
@@ -28050,7 +28050,7 @@ Preview Mesh Motion...
 
 <!-- page: 1134 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1134_1342.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1134_1342.jpg)
 
 a. Select Linearly Elastic Solid from the Method list.
 
@@ -28062,7 +28062,7 @@ b. Click OK to close the Mesh Method Settings dialog box.
 
 <!-- page: 1135 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1135_1343.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1135_1343.jpg)
 
 a. Select po.3 (the pressure outlet) from the Zone Names drop-down list, select Stationary from the Type list, and click Create. This ensures the boundary zone does not deform.
 
@@ -28072,7 +28072,7 @@ c. Select flap_wall-shadow (the side of the wall / wall-shadow pair that is imme
 
 <!-- page: 1136 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1136_1344.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1136_1344.jpg)
 
 d. Close the Dynamic Mesh Zones dialog box.
 
@@ -28088,7 +28088,7 @@ Results → Scene New...
 
 <!-- page: 1137 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1137_1345.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1137_1345.jpg)
 
 a. Enter vel_bound for the Name.
 
@@ -28096,7 +28096,7 @@ b. Click New Object and select Mesh... from the drop-down list to open the assoc
 
 <!-- page: 1138 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1138_1346.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1138_1346.jpg)
 
 i. Enter boundaries for the Mesh Name.
 
@@ -28104,7 +28104,7 @@ ii. Select Edges under the Options list.
 
 iii. Deselect all surfaces in the Surfaces selection list by clicking , and then select flap_wallshadow, po.3, velocity_inlet.1, and wall.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1138_1347.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1138_1347.jpg)
 
 iv. Click Save/Display and close the Mesh Display dialog box.
 
@@ -28112,7 +28112,7 @@ c. Click New Object and select Contours... from the drop-down list to open the a
 
 <!-- page: 1139 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1139_1348.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1139_1348.jpg)
 
 i. Enter vel_mag for the Contour Name.
 
@@ -28124,7 +28124,7 @@ Disabling the Auto Range ensures that all of the results in the animation have t
 
 iv. Deselect all surfaces in the Surfaces selection list by clicking
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1139_1349.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1139_1349.jpg)
 
 For 2D cases, if no surface is selected, contouring is done on the entire domain.
 
@@ -28134,9 +28134,9 @@ d. Click the Save & Display button, and then click Cancel to close the Scene dia
 
 <!-- page: 1140 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1140_1350.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1140_1350.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1140_1351.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1140_1351.jpg)
 
 2. Create an animation definition for the fluid velocity and boundaries scene.
 
@@ -28144,7 +28144,7 @@ Solution → Calculation Activities → Solution Animations New...
 
 <!-- page: 1141 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1141_1352.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1141_1352.jpg)
 
 a. Enter vel_animation for the Name.
 
@@ -28164,7 +28164,7 @@ e. Click OK to create the animation definition.
 
 **Solution → Calculation Activities → Solution Animations New...**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1142_1353.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1142_1353.jpg)
 
 a. Enter disp_animation for the Name.
 
@@ -28176,7 +28176,7 @@ d. Click New Object and select Contours... from the drop-down list to open the a
 
 <!-- page: 1143 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1143_1354.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1143_1354.jpg)
 
 i. Enter disp for the Contour Name.
 
@@ -28194,13 +28194,13 @@ f. Click OK to create the animation definition.
 
 4. Create an animation definition for the mesh.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1143_1355.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1143_1355.jpg)
 
 Solution → Calculation Activities → Solution Animations New...
 
 <!-- page: 1144 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1144_1356.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1144_1356.jpg)
 
 a. Enter mesh_animation for the Name.
 
@@ -28212,13 +28212,13 @@ d. Click New Object and select Mesh... from the drop-down list to open the assoc
 
 <!-- page: 1145 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1145_1357.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1145_1357.jpg)
 
 i. Enter mesh for the Mesh Name.
 
 ii. Disable the Faces option.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1145_1358.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1145_1358.jpg)
 
 iii. Deselect all surfaces in the Surfaces selection list by clicking , and then select fluid.4 and solid.5.
 
@@ -28230,7 +28230,7 @@ f. Click OK to create the animation definition.
 
 5. Add a structural point surface to a location of interest within the solid zone.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1145_1359.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1145_1359.jpg)
 
 New → Structural Point...
 
@@ -28238,7 +28238,7 @@ The Structural Point Surface dialog appears, as does a point triad in the graphi
 
 <!-- page: 1146 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1146_1360.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1146_1360.jpg)
 
 a. Enter structural-point-flap for the Name.
 
@@ -28252,15 +28252,15 @@ d. Close the Structural Point Surface dialog box.
 
 6. Create a report definition to monitor displacement of the flap.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1146_1361.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1146_1361.jpg)
 
 Solution → Report Definitions New → Surface Report → Vertex Average...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1146_1362.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1146_1362.jpg)
 
 <!-- page: 1147 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1147_1363.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1147_1363.jpg)
 
 a. Enter report-def-surf for the Name.
 
@@ -28278,13 +28278,13 @@ This report definition will monitor and plot the vertex average of the displacem
 
 1. Disable the checking of convergence for the displacement residual equations.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1147_1364.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1147_1364.jpg)
 
 Solution → Monitors → Residual Edit...
 
 <!-- page: 1148 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1148_1365.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1148_1365.jpg)
 
 a. Disable the Check Convergence options for the x- and y-displacement equations.
 
@@ -28376,7 +28376,7 @@ File → Write → Case & Data...
 
 1. View the displacement of the flap's point surface (Figure 29.4: The Vertex Average Displacement of the Flap's Point Surface (p. 1118)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.4 The Vertex Average Displacement of the Flap's Point Su.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.4%20The%20Vertex%20Average%20Displacement%20of%20the%20Flap's%20Point%20Su.jpg)
 
 Figure 29.4: The Vertex Average Displacement of the Flap's Point Surface
 
@@ -28384,13 +28384,13 @@ The monitored plot of the vertex average of the displacement at the point surfac
 
 2. View the animations of the results.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1150_1367.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1150_1367.jpg)
 
 Results → Animations → Playback Edit...
 
 <!-- page: 1151 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1151_1368.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1151_1368.jpg)
 
 a. Select Auto Repeat from the Playback Mode drop-down list.
 
@@ -28400,7 +28400,7 @@ c. Select vel_animation from the Animation Sequences list.
 
 d. Decrease the Replay Speed by clicking the button four times.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1151_1369.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1151_1369.jpg)
 
 e. Click the play button (the second from the right in the group of buttons in the Playback group box).
 
@@ -28408,9 +28408,9 @@ f. Magnify the view as shown in Figure 29.5: Contours of Velocity Magnitude (p. 
 
 <!-- page: 1152 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1152_1370.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1152_1370.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.5 Contours of Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.5%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 29.5: Contours of Velocity Magnitude
 
@@ -28422,13 +28422,13 @@ i. Click the play button.
 
 j. Magnify the view as shown in Figure 29.6: Contours of Total Displacement (p. 1120).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.6 Contours of Total Displacement.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.6%20Contours%20of%20Total%20Displacement.jpg)
 
 Figure 29.6: Contours of Total Displacement
 
 <!-- page: 1153 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1153_1373.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1153_1373.jpg)
 
 k. Click the button to stop the animation.
 
@@ -28438,13 +28438,13 @@ m. Click the play button.
 
 n. Magnify the view as shown in Figure 29.7: The Mesh of the Displaced Flap (p. 1121).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图29.7 The Mesh of the Displaced Flap.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图29.7%20The%20Mesh%20of%20the%20Displaced%20Flap.jpg)
 
 Figure 29.7: The Mesh of the Displaced Flap
 
 o. Click the
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1153_1375.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1153_1375.jpg)
 
 button to stop the animation.
 
@@ -28542,11 +28542,11 @@ The data file contains a previously computed flow solution that will serve as th
 
 <!-- page: 1157 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.1 Mesh Close to the Cylinder Surface.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.1%20Mesh%20Close%20to%20the%20Cylinder%20Surface.jpg)
 
 Figure 30.1: Mesh Close to the Cylinder Surface
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.2 Contours of Velocity Magnitude.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.2%20Contours%20of%20Velocity%20Magnitude.jpg)
 
 Figure 30.2: Contours of Velocity Magnitude
 
@@ -28558,13 +28558,13 @@ Begin setting up the adjoint solver by opening the Adjoint Observables dialog bo
 
 Design → Gradient-Based → Observable...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.3 Adjoint Observables Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.3%20Adjoint%20Observables%20Dialog%20Box.jpg)
 
 Figure 30.3: Adjoint Observables Dialog Box
 
 1. Click the Manage... button to open the Manage Adjoint Observables dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.4 Manage Adjoint Observables Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.4%20Manage%20Adjoint%20Observables%20Dialog%20Box.jpg)
 
 Figure 30.4: Manage Adjoint Observables Dialog Box
 
@@ -28574,7 +28574,7 @@ Figure 30.4: Manage Adjoint Observables Dialog Box
 
 <!-- page: 1159 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1159_1380.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1159_1380.jpg)
 
 a. Ensure that force-01 is selected from the Observables list.
 
@@ -28602,7 +28602,7 @@ When you have configured the force-lift observable, click OK to commit the setti
 
 1. In the Adjoint Observables dialog box (Figure 30.5: Adjoint Observables Dialog Box (p. 1128)) specify that you will solve for the drag sensitivity.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.5 Adjoint Observables Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.5%20Adjoint%20Observables%20Dialog%20Box.jpg)
 
 Figure 30.5: Adjoint Observables Dialog Box
 
@@ -28648,13 +28648,13 @@ b. Enable Show Advancement Controls.
 
 <!-- page: 1162 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1162_1382.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1162_1382.jpg)
 
 c. Select Stabilization Settings and enable Auto Detection?.
 
 <!-- page: 1163 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.7 Adjoint Residual Monitors Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.7%20Adjoint%20Residual%20Monitors%20Dialog%20Box.jpg)
 
 Figure 30.7: Adjoint Residual Monitors Dialog Box
 
@@ -28674,7 +28674,7 @@ Design → Gradient-Based → Monitors...
 
 <!-- page: 1164 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.8 Adjoint Residual Monitors Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.8%20Adjoint%20Residual%20Monitors%20Dialog%20Box.jpg)
 
 Figure 30.8: Adjoint Residual Monitors Dialog Box
 
@@ -28690,7 +28690,7 @@ c. Click Apply and then OK to close the dialog box.
 
 Design → Gradient-Based → Calculate...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.9 Run Adjoint Calculation Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.9%20Run%20Adjoint%20Calculation%20Dialog%20Box.jpg)
 
 Figure 30.9: Run Adjoint Calculation Dialog Box
 
@@ -28702,7 +28702,7 @@ b. Set the Number of Iterations to 200. The adjoint solver is fully configured t
 
 c. Click the Calculate button to advance the solver to convergence.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.10 Residuals for the Converged Solution.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.10%20Residuals%20for%20the%20Converged%20Solution.jpg)
 
 Figure 30.10: Residuals for the Converged Solution
 
@@ -28718,7 +28718,7 @@ In this section, postprocessing options for the adjoint solution are presented.
 
 Design → Gradient-Based → Postprocess Options...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.11 Adjoint Postprocess Options Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.11%20Adjoint%20Postprocess%20Options%20Dialog%20Box.jpg)
 
 Figure 30.11: Adjoint Postprocess Options Dialog Box
 
@@ -28736,7 +28736,7 @@ Design → Gradient-Based → Reporting...
 
 Figure 30.12: Adjoint Reporting Dialog Box
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.12 Adjoint Reporting Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.12%20Adjoint%20Reporting%20Dialog%20Box.jpg)
 
 Figure 30.12: Adjoint Reporting Dialog Box
 
@@ -28756,7 +28756,7 @@ Figure 30.12: Adjoint Reporting Dialog Box
 
 4. Select Sensitivities... and Sensitivity to Body Force X-Component (Cell Values) from the Contours of drop-down lists.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.13 Contours Dialog Box When Plotting Adjoint Fields.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.13%20Contours%20Dialog%20Box%20When%20Plotting%20Adjoint%20Fields.jpg)
 
 Figure 30.13: Contours Dialog Box When Plotting Adjoint Fields
 
@@ -28764,7 +28764,7 @@ Figure 30.13: Contours Dialog Box When Plotting Adjoint Fields
 
 <!-- page: 1168 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.14 Adjoint Sensitivity to Body Force X-Component Contour.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.14%20Adjoint%20Sensitivity%20to%20Body%20Force%20X-Component%20Contour.jpg)
 
 Figure 30.14: Adjoint Sensitivity to Body Force X-Component Contours
 
@@ -28774,13 +28774,13 @@ Figure 30.14: Adjoint Sensitivity to Body Force X-Component Contours (p. 1136) s
 
 1. Open the Vectors dialog box (Figure 30.15: Vectors Dialog Box (p. 1137))
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1168_1391.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1168_1391.jpg)
 
 Results → Graphics → Vectors → New...
 
 <!-- page: 1169 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.15 Vectors Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.15%20Vectors%20Dialog%20Box.jpg)
 
 Figure 30.15: Vectors Dialog Box
 
@@ -28804,9 +28804,9 @@ Tip:
 
 In order to display the vector plot in the graphics window, you may need to click the Fit to Window button
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1170_1393.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1170_1393.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.16 Shape Sensitivity Colored by Sensitivity to Mass Sour.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.16%20Shape%20Sensitivity%20Colored%20by%20Sensitivity%20to%20Mass%20Sour.jpg)
 
 Figure 30.16: Shape Sensitivity Colored by Sensitivity to Mass Sources (Cell Values)
 
@@ -28822,13 +28822,13 @@ Design → Gradient-Based → Design Tool...
 
 <!-- page: 1171 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.17 The Design Tool Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.17%20The%20Design%20Tool%20Dialog%20Box.jpg)
 
 Figure 30.17: The Design Tool Dialog Box
 
 2. In the Region tab, define the region that will be modified for the design change.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1171_1396.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1171_1396.jpg)
 
 a. Ensure that Cartesian is selected from the Region Geometry drop-down list.
 
@@ -28850,7 +28850,7 @@ Click Save/Display and close the Mesh Display dialog box.
 
 e. Click Larger Region several times until the X and Y Limits are ±1.907349 m (Figure 30.18: Morphing Region Around Cylinder (p. 1140)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.18 Morphing Region Around Cylinder.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.18%20Morphing%20Region%20Around%20Cylinder.jpg)
 
 Figure 30.18: Morphing Region Around Cylinder
 
@@ -28858,7 +28858,7 @@ f. In the Objectives tab, click Manage Data....
 
 <!-- page: 1173 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.19 The Design Tool Dialog Box Objectives Tab.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.19%20The%20Design%20Tool%20Dialog%20Box%20Objectives%20Tab.jpg)
 
 Figure 30.19: The Design Tool Dialog Box Objectives Tab
 
@@ -28874,9 +28874,9 @@ Design → Gradient-Based → Observable...
 
 <!-- page: 1174 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1174_1399.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1174_1399.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1174_1400.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1174_1400.jpg)
 
 a. Select force-lift from the list of Observable Names, then click Close to close the Adjoint Observables dialog box.
 
@@ -28912,7 +28912,7 @@ This morphing method is appropriate when you prefer mesh quality over adherence 
 
 The force-lift observable is already listed because Include current data is enabled.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1175_1401.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1175_1401.jpg)
 
 b. Click Manage Data... to open the Manage Sensitivity Data dialog box.
 
@@ -28936,7 +28936,7 @@ This indicates that you want to increase the lift, but are not prescribing a spe
 
 This setting is used to normalize the scale of the change in value of the observable, which can be important in cases where multiple observables are considered that may be of different scales.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1176_1402.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1176_1402.jpg)
 
 d. Select force_drag.sens in the list of observables.
 
@@ -28950,7 +28950,7 @@ f. Enter -10 for Target/Reference Change and enable the As Percentage option.
 
 <!-- page: 1177 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1177_1403.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1177_1403.jpg)
 
 **5. Configure the morphing region.**
 
@@ -28986,7 +28986,7 @@ These settings allow you to adjust the magnitude of the attempted design change 
 
 The Results list is updated to reflect the Expected change for each observable.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1178_1404.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1178_1404.jpg)
 
 Note that the drag is predicted to decrease by 10% as you requested, and the lift is predicted to increase.
 
@@ -28998,7 +28998,7 @@ Click OK in the Warning dialog box that appears.
 
 <!-- page: 1179 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图30.20 Morphing Preview of Cylinder.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图30.20%20Morphing%20Preview%20of%20Cylinder.jpg)
 
 Figure 30.20: Morphing Preview of Cylinder
 
@@ -29016,17 +29016,17 @@ The effect on the mesh is shown in Figure 30.21: Mesh After Deformation (p. 1148
 
 **Figure 30.21: Mesh After Deformation**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1180_1406.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1180_1406.jpg)
 
 j. Re-converge the conventional flow calculation for this new geometry in the Run Calculation task page.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1180_1407.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1180_1407.jpg)
 
 **Solution → Run Calculation → Calculate**
 
 The currently loaded case file already has report definitions defined for lift and drag, or you can Evaluate the new values in the Adjoint Observables dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1180_1408.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1180_1408.jpg)
 
 H00H Design → Gradient-Based → Observable...
 
@@ -29036,7 +29036,7 @@ Note that the drag has changed by -120.55 N or -9.5% compared to the drag on the
 
 7. Save the case and data files (cylinder-adjoint.cas.h5 and cylinder-adjoint.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1180_1409.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1180_1409.jpg)
 
 <!-- page: 1181 -->
 
@@ -29096,7 +29096,7 @@ The discharge behavior of a lithium-ion battery described in Kim’s paper [2] w
 
 **Figure 31.1: Schematic of the Battery Cell Problem**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1184_1410.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1184_1410.jpg)
 
 For external and internal short-circuit treatment, you will consider an extreme case where external and internal short-circuits occur at the same time. You will simulate post-short-circuit battery processes. You can assume that the internal short is caused by a nail penetration occurring near the center of the battery.
 
@@ -29186,7 +29186,7 @@ The dialog box expands to display the battery model’s settings.
 
 <!-- page: 1186 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.2 Model Options.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.2%20Model%20Options.jpg)
 
 Figure 31.2: Model Options
 
@@ -29218,7 +29218,7 @@ c. Under the Conductive Zones tab (Figure 31.3: Conductive Zones (p. 1155)), con
 
 For this single cell case, there are no busbar zones. Electro-chemical reactions occur only in the active zone. Battery tabs are usually modeled as passive zones, in which the potential field is also solved.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.3 Conductive Zones.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.3%20Conductive%20Zones.jpg)
 
 Figure 31.3: Conductive Zones
 
@@ -29235,7 +29235,7 @@ The corresponding current or voltage boundary condition will be applied to those
 
 Under the Electric Contacts tab, you can also define extra contact resistance for each zone.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.4 Electric Contacts.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.4%20Electric%20Contacts.jpg)
 
 Figure 31.4: Electric Contacts
 
@@ -29273,7 +29273,7 @@ Physics → Materials → Create/Edit...
 
 <!-- page: 1190 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1190_1414.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1190_1414.jpg)
 
 a. In the Create/Edit Materials dialog box, select solid from the Material Type drop-down list.
 
@@ -29291,7 +29291,7 @@ g. In the UDS Diffusion Coefficients dialog box, specify the user-defined scalar
 
 <!-- page: 1191 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1191_1415.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1191_1415.jpg)
 
 i. Select uds-0 in the User-Defined Scalar Diffusion list.
 
@@ -29311,7 +29311,7 @@ Refer to Appendix (p. 1190) for information on how to calculate the battery cell
 
 <!-- page: 1192 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1192_1416.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1192_1416.jpg)
 
 a. In the Create/Edit Materials dialog box, click Fluent Database....
 
@@ -29421,7 +29421,7 @@ Solution → Reports → Definitions → New → Surface Report → Area-Weighte
 
 <!-- page: 1195 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1195_1417.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1195_1417.jpg)
 
 a. In the Surface Report Definition dialog box, enter voltage_vp for Name.
 
@@ -29439,7 +29439,7 @@ Solution → Monitors → Report Files → voltage_vp-rfile Edit...
 
 <!-- page: 1196 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1196_1418.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1196_1418.jpg)
 
 i. Enter ntgk-1c.out for File Name.
 
@@ -29473,7 +29473,7 @@ vii. Click OK to close the Edit Report Plot dialog box.
 
 Solution → Reports → Definitions → New → Volume Report → Max...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1197_1419.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1197_1419.jpg)
 
 a. In the Volume Report Definition dialog box, enter max_temp for Name.
 
@@ -29531,15 +29531,15 @@ The residual plot, the report for voltage at the positive tab and the history of
 
 <!-- page: 1199 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.5 Residual History of the Simulation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.5%20Residual%20History%20of%20the%20Simulation.jpg)
 
 Figure 31.5: Residual History of the Simulation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.6 Report Plot of Discharge Curve at 1 C.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.6%20Report%20Plot%20of%20Discharge%20Curve%20at%201%20C.jpg)
 
 Figure 31.6: Report Plot of Discharge Curve at 1 C
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.7 History of Maximum Temperature in the Domain.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.7%20History%20of%20Maximum%20Temperature%20in%20the%20Domain.jpg)
 
 Figure 31.7: History of Maximum Temperature in the Domain
 
@@ -29555,7 +29555,7 @@ In this section, postprocessing capabilities for the MSMD battery model solution
 
 Results → Graphics → Contours → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1200_1423.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1200_1423.jpg)
 
 a. Enter contour-phi+ for Contour Name.
 
@@ -29569,7 +29569,7 @@ e. From the Surfaces selection list, under Wall, select wall_active.
 
 <!-- page: 1201 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1201_1424.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1201_1424.jpg)
 
 **f. Click Save/Display and close the Contours dialog box.**
 
@@ -29577,7 +29577,7 @@ e. From the Surfaces selection list, under Wall, select wall_active.
 
 To change the precision for the colormap labels, click Colormap Options... to open the Colormap dialog box, and increase the value of Precision.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.8 Contour Plot of Phase Potential for the Positive Elect.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.8%20Contour%20Plot%20of%20Phase%20Potential%20for%20the%20Positive%20Elect.jpg)
 
 Figure 31.8: Contour Plot of Phase Potential for the Positive Electrode
 
@@ -29587,7 +29587,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 1202 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1202_1426.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1202_1426.jpg)
 
 a. Enter contour-phi- for Contour Name.
 
@@ -29601,7 +29601,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1203 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.9 Contour Plot of Phase Potential for the Negative Elect.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.9%20Contour%20Plot%20of%20Phase%20Potential%20for%20the%20Negative%20Elect.jpg)
 
 Figure 31.9: Contour Plot of Phase Potential for the Negative Electrode
 
@@ -29609,7 +29609,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 1204 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1204_1428.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1204_1428.jpg)
 
 a. Enter contour-phi-passive for Contour Name.
 
@@ -29623,13 +29623,13 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1205 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.10 Contour Plot of Phase Potential for Passive Zones.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.10%20Contour%20Plot%20of%20Phase%20Potential%20for%20Passive%20Zones.jpg)
 
 Figure 31.10: Contour Plot of Phase Potential for Passive Zones
 
 <!-- page: 1206 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1206_1430.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1206_1430.jpg)
 
 a. Enter contour-temp for Contour Name.
 
@@ -29645,7 +29645,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1207 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.11 Contour Plot of Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.11%20Contour%20Plot%20of%20Temperature.jpg)
 
 Figure 31.11: Contour Plot of Temperature
 
@@ -29655,7 +29655,7 @@ Results → Graphics → Vectors → New...
 
 <!-- page: 1208 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1208_1432.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1208_1432.jpg)
 
 a. Enter vector-current-dens for Vector Name.
 
@@ -29675,7 +29675,7 @@ h. Click Save/Display and close the Vectors dialog box.
 
 <!-- page: 1209 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.12 Vector Plot of Current Density.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.12%20Vector%20Plot%20of%20Current%20Density.jpg)
 
 Figure 31.12: Vector Plot of Current Density
 
@@ -29734,7 +29734,7 @@ The Figure 31.13: NTGK Model: Discharge Curves (p. 1179) shows the discharge cur
 
 <!-- page: 1211 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.13 NTGK Model· Discharge Curves.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.13%20NTGK%20Model·%20Discharge%20Curves.jpg)
 
 Figure 31.13: NTGK Model: Discharge Curves
 
@@ -29742,7 +29742,7 @@ Figure 31.13: NTGK Model: Discharge Curves
 
 Figure 31.14: NTGK Model: Maximum Temperature in the Domain (p. 1179) shows the maximum temperature curves in the simulation for different discharge rates.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.14 NTGK Model· Maximum Temperature in the Domain.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.14%20NTGK%20Model·%20Maximum%20Temperature%20in%20the%20Domain.jpg)
 
 Figure 31.14: NTGK Model: Maximum Temperature in the Domain
 
@@ -29786,7 +29786,7 @@ The battery pulse discharge is summarized in Figure 31.15: Battery Pulse Dischar
 
 <!-- page: 1213 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.15 Battery Pulse Discharge.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.15%20Battery%20Pulse%20Discharge.jpg)
 
 Figure 31.15: Battery Pulse Discharge
 
@@ -29840,7 +29840,7 @@ Solution → Cell Registers New → Region...
 
 <!-- page: 1215 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.16 Internal Short Circuit Region Marked for Patching.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.16%20Internal%20Short%20Circuit%20Region%20Marked%20for%20Patching.jpg)
 
 Figure 31.16: Internal Short Circuit Region Marked for Patching
 
@@ -29864,7 +29864,7 @@ Solution → Initialization → Patch...
 
 <!-- page: 1216 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1216_1438.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1216_1438.jpg)
 
 a. In the Patch dialog box, select Battery Short Resistance under Variable.
 
@@ -29898,7 +29898,7 @@ Results → Reports → Surface Integrals...
 
 <!-- page: 1217 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1217_1439.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1217_1439.jpg)
 
 a. In the Surface Integrals dialog box, from the Report Type drop-down list, select Area-Weighted Average.
 
@@ -29916,7 +29916,7 @@ Results → Reports → Volume Integrals...
 
 <!-- page: 1218 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1218_1440.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1218_1440.jpg)
 
 a. In the Report Type group box, select Volume Integrals.
 
@@ -29952,7 +29952,7 @@ g. The plot shows the vector plot of electric current flow in the positive curre
 
 <!-- page: 1219 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图31.17 The Vector Plots of Current at the Positive Current C.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图31.17%20The%20Vector%20Plots%20of%20Current%20at%20the%20Positive%20Current%20C.jpg)
 
 Figure 31.17: The Vector Plots of Current at the Positive Current Collectors
 
@@ -29993,7 +29993,7 @@ Results → Graphics → Contours → contour-temp Display
 
 **a. Figure 31.19: Contour Plot of Temperature**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1221_1442.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1221_1442.jpg)
 
 Figure 31.19: Contour Plot of Temperature (p. 1189) shows a temperature hotspot in the internal shorted area of the battery cell.
 
@@ -30042,7 +30042,7 @@ For more information about using the Dual-Potential MSMD Battery model, see the 
 
 The battery cell cross-section is shown in the figure below.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1222_1443.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1222_1443.jpg)
 
 <!-- page: 1223 -->
 
@@ -30124,7 +30124,7 @@ This problem considers a small 1 P3S battery pack, that is, the three battery ce
 
 <!-- page: 1226 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.1 Schematic of the Battery Pack Problem.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.1%20Schematic%20of%20the%20Battery%20Pack%20Problem.jpg)
 
 Figure 32.1: Schematic of the Battery Pack Problem
 
@@ -30192,13 +30192,13 @@ c. Click Scale and close the Scale Mesh dialog box.
 
 <!-- page: 1228 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1228_1445.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1228_1445.jpg)
 
 d. Right click in the graphics window and select Refresh Display.
 
 e. Click the Fit to Window icon, , to fit and center the mesh in the graphics window.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1228_1446.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1228_1446.jpg)
 
 4. Check the mesh.
 
@@ -30236,7 +30236,7 @@ a. In the Battery Model dialog box, select Enable Battery Model.
 
 The dialog box expands to display the battery model’s settings.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.2 Model Options.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.2%20Model%20Options.jpg)
 
 Figure 32.2: Model Options
 
@@ -30274,7 +30274,7 @@ d. Under the Conductive Zones tab (Figure 32.3: Conductive Zones (p. 1199)), con
 
 <!-- page: 1231 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.3 Conductive Zones.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.3%20Conductive%20Zones.jpg)
 
 Figure 32.3: Conductive Zones
 
@@ -30289,7 +30289,7 @@ The corresponding current or voltage boundary condition will be applied to those
 
 <!-- page: 1232 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.4 Electric Contacts.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.4%20Electric%20Contacts.jpg)
 
 Figure 32.4: Electric Contacts
 
@@ -30321,7 +30321,7 @@ Setup → Materials → Solid → aluminum Edit...
 
 <!-- page: 1234 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1234_1450.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1234_1450.jpg)
 
 a. In the Create/Edit Materials dialog box, enter e_material for Name and e for Chemical Formula.
 
@@ -30333,7 +30333,7 @@ d. In the UDS Diffusion Coefficients dialog box, set the constant value of 1.0 e
 
 <!-- page: 1235 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1235_1451.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1235_1451.jpg)
 
 i. Select uds-0 in the User-Defined Scalar Diffusion list.
 
@@ -30355,7 +30355,7 @@ Setup → Materials → Solid → e-material Edit...
 
 <!-- page: 1236 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1236_1452.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1236_1452.jpg)
 
 As stated in the problem description, you will use the same material for busbars and tabs.
 
@@ -30431,7 +30431,7 @@ Setup → Boundary Conditions → wall-cell_1 → Copy...
 
 <!-- page: 1238 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1238_1453.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1238_1453.jpg)
 
 #### 32.4.3.5. Specifying Solution Settings
 
@@ -30457,7 +30457,7 @@ Solution → Reports → Definitions → New → Surface Report → Area-Weighte
 
 <!-- page: 1239 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1239_1454.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1239_1454.jpg)
 
 a. In the Surface Report Definition dialog box, enter surf-mon-1 for Name.
 
@@ -30499,7 +30499,7 @@ Solution → Reports → Definitions → New → Volume Report → Max...
 
 <!-- page: 1241 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1241_1455.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1241_1455.jpg)
 
 a. In the Volume Report Definition dialog box, enter vol-mon-1 for Name.
 
@@ -30553,7 +30553,7 @@ You do not need to modify the Initial Values in the Solution Initialization task
 
 2. Run the simulation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1242_1456.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1242_1456.jpg)
 
 Solution → Run Calculation
 
@@ -30567,17 +30567,17 @@ The residual plot, the history of the voltage at the positive tab and the histor
 
 tion (p. 1211), Figure 32.6: Surface Report Plot of Discharge Curve at 200W (p. 1212), and Figure 32.7: Volume Report Plot of Maximum Temperature in the Domain (p. 1212), respectively.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.5 Residual History of the Simulation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.5%20Residual%20History%20of%20the%20Simulation.jpg)
 
 Figure 32.5: Residual History of the Simulation
 
 <!-- page: 1244 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.6 Surface Report Plot of Discharge Curve at 200W.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.6%20Surface%20Report%20Plot%20of%20Discharge%20Curve%20at%20200W.jpg)
 
 Figure 32.6: Surface Report Plot of Discharge Curve at 200W
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.7 Volume Report Plot of Maximum Temperature in the Domai.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.7%20Volume%20Report%20Plot%20of%20Maximum%20Temperature%20in%20the%20Domai.jpg)
 
 Figure 32.7: Volume Report Plot of Maximum Temperature in the Domain
 
@@ -30595,7 +30595,7 @@ In this section, postprocessing options for the MSMD battery model solution are 
 
 Results → Graphics → Vectors → New...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1245_1460.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1245_1460.jpg)
 
 a. Enter vector-current-dens for Vector Name
 
@@ -30637,7 +30637,7 @@ Scale Head
 
 Tessellation
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1246_1461.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1246_1461.jpg)
 
 ✓Z Component
 
@@ -30659,7 +30659,7 @@ j. Click Save/Display and close the Vectors dialog box.
 
 <!-- page: 1247 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.8 Vector Plot of Current Density.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.8%20Vector%20Plot%20of%20Current%20Density.jpg)
 
 Figure 32.8: Vector Plot of Current Density
 
@@ -30667,13 +30667,13 @@ Use the Headlight and Lighting display options under the View ribbon tab to mani
 
 2. Display the contour plot of the temperature.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1247_1463.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1247_1463.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 1248 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1248_1464.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1248_1464.jpg)
 
 a. Enter contour-temp for Contour Name.
 
@@ -30689,7 +30689,7 @@ f. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1249 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.9 Contour Plot of Temperature.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.9%20Contour%20Plot%20of%20Temperature.jpg)
 
 Figure 32.9: Contour Plot of Temperature
 
@@ -30699,7 +30699,7 @@ Figure 32.9: Contour Plot of Temperature
 
 <!-- page: 1250 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1250_1466.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1250_1466.jpg)
 
 a. Enter contour-ohmic-source for Contour Name.
 
@@ -30713,7 +30713,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1251 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.10 Ohmic Heat Generation Rate.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.10%20Ohmic%20Heat%20Generation%20Rate.jpg)
 
 Figure 32.10: Ohmic Heat Generation Rate
 
@@ -30723,7 +30723,7 @@ Figure 32.10: Ohmic Heat Generation Rate
 
 <!-- page: 1252 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1252_1468.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1252_1468.jpg)
 
 a. Enter contour-total-source for Contour Name.
 
@@ -30737,7 +30737,7 @@ e. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1253 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图32.11 Total Heat Generation Rate.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图32.11%20Total%20Heat%20Generation%20Rate.jpg)
 
 Figure 32.11: Total Heat Generation Rate
 
@@ -30795,13 +30795,13 @@ This tutorial is written with the assumption that you have completed the introdu
 
 The 3D electrolyzer model described in [1] (p. 1249) is considered in this tutorial. The geometry of the PEM electrolyzer with bipolar plates is schematically shown in Figure 33.1: Schematic of the Electrolyzer Problem (p. 1224).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.1 Schematic of the Electrolyzer Problem.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.1%20Schematic%20of%20the%20Electrolyzer%20Problem.jpg)
 
 Figure 33.1: Schematic of the Electrolyzer Problem
 
 Liquid water is supplied through the anode flow channel at 333.15 K and a mass flow rate of 0.000404 kg/s. It flows through the porous layers to the catalyst layers where electrochemistry reactions occur. During the electrochemistry reactions, gaseous hydrogen is produced in the cathode catalyst layer, and oxygen is produced in the anode catalyst layer. Then gaseous hydrogen and oxygen are transported out of the catalyst layer through the flow channels to the anode and cathode outlets where hydrogen and oxygen, along with the remaining liquid water, are discharged from the electrolyzer. See Figure 33.2: The Electrolyzer Cross-Section (p. 1224).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.2 The Electrolyzer Cross-Section.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.2%20The%20Electrolyzer%20Cross-Section.jpg)
 
 Figure 33.2: The Electrolyzer Cross-Section
 
@@ -30859,7 +30859,7 @@ Once you read in the mesh, it is displayed in the embedded graphics windows.
 
 <!-- page: 1258 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1258_1472.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1258_1472.jpg)
 
 **2. Check the mesh.**
 
@@ -30889,7 +30889,7 @@ Physics → Solver → General...
 
 Solver
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1258_1473.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1258_1473.jpg)
 
 Operating Conditions...
 
@@ -30915,7 +30915,7 @@ The dialog box expands to display the electrolysis model’s settings.
 
 <!-- page: 1259 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.3 Potential·Electrochemistry Dialog Box - Model Tab.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.3%20Potential·Electrochemistry%20Dialog%20Box%20-%20Model%20Tab.jpg)
 
 Figure 33.3: Potential/Electrochemistry Dialog Box - Model Tab
 
@@ -30955,7 +30955,7 @@ Figure 33.3: Potential/Electrochemistry Dialog Box - Model Tab
 
 <!-- page: 1261 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.4 Potential·Electrochemistry Dialog Box - Parameters Tab.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.4%20Potential·Electrochemistry%20Dialog%20Box%20-%20Parameters%20Tab.jpg)
 
 Figure 33.4: Potential/Electrochemistry Dialog Box - Parameters Tab
 
@@ -30969,7 +30969,7 @@ a. In the Anode Zone Type group box, select Current Collector, and then in the Z
 
 <!-- page: 1262 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.5 Potential·Electrochemistry Dialog Box - Anode Collecto.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.5%20Potential·Electrochemistry%20Dialog%20Box%20-%20Anode%20Collecto.jpg)
 
 Figure 33.5: Potential/Electrochemistry Dialog Box - Anode Collector
 
@@ -30977,7 +30977,7 @@ b. In the Anode Zone Type group box, select Flow Channel, and then in the Zone(s
 
 <!-- page: 1263 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.6 Potential·Electrochemistry Dialog Box - Anode Flow Cha.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.6%20Potential·Electrochemistry%20Dialog%20Box%20-%20Anode%20Flow%20Cha.jpg)
 
 Figure 33.6: Potential/Electrochemistry Dialog Box - Anode Flow Channel
 
@@ -30997,7 +30997,7 @@ ii. In the Cell Zone Conditions group box, modify the following settings:
 
 <!-- page: 1264 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.7 Potential·Electrochemistry Dialog Box - Anode Porous L.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.7%20Potential·Electrochemistry%20Dialog%20Box%20-%20Anode%20Porous%20L.jpg)
 
 Figure 33.7: Potential/Electrochemistry Dialog Box - Anode Porous Layer
 
@@ -31017,7 +31017,7 @@ ii. In the Cell Zone Conditions group box, modify the following settings:
 
 <!-- page: 1265 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.8 Potential·Electrochemistry Dialog Box - Anode Catalyst.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.8%20Potential·Electrochemistry%20Dialog%20Box%20-%20Anode%20Catalyst.jpg)
 
 Figure 33.8: Potential/Electrochemistry Dialog Box - Anode Catalyst Layer
 
@@ -31032,7 +31032,7 @@ Figure 33.8: Potential/Electrochemistry Dialog Box - Anode Catalyst Layer
 
 <!-- page: 1266 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.9 Potential·Electrochemistry Dialog Box - Electrolyte Ta.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.9%20Potential·Electrochemistry%20Dialog%20Box%20-%20Electrolyte%20Ta.jpg)
 
 Figure 33.9: Potential/Electrochemistry Dialog Box - Electrolyte Tab
 
@@ -31081,7 +31081,7 @@ d. For the cathode catalyst layer, configure the following settings:
 
 <!-- page: 1268 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.10 Potential·Electrochemistry Dialog Box - Electrolyte T.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.10%20Potential·Electrochemistry%20Dialog%20Box%20-%20Electrolyte%20T.jpg)
 
 Figure 33.10: Potential/Electrochemistry Dialog Box - Electrolyte Tab
 
@@ -31111,7 +31111,7 @@ Adjust electrical conductivity and electrolyte conductivity for the solid materi
 
 Setup → Materials → Solid → collector-default Edit...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1269_1482.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1269_1482.jpg)
 
 a. In the Create/Edit Materials dialog box, make sure that solid is selected for Material Type, and collector-default is selected for Fluent Solid Materials.
 
@@ -31148,7 +31148,7 @@ Setup → Boundary Conditions → Inlet → anode_in Edit...
 
 2. In the Mass Flow Inlet dialog box that opens, define the boundary conditions for the mixture phase.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1270_1483.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1270_1483.jpg)
 
 a. Make sure that mixture is selected from the Phase drop-down list.
 
@@ -31182,7 +31182,7 @@ Solution → Solution → Methods...
 
 <!-- page: 1272 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1272_1484.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1272_1484.jpg)
 
 Solve N-Phase Volume Fraction Equations
 
@@ -31196,13 +31196,13 @@ Set All Species Discretizations Together
 
 **2. In the Solution Controls task page, adjust the solution settings.**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1272_1485.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1272_1485.jpg)
 
 H Solution → Controls → Controls...
 
 <!-- page: 1273 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1273_1486.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1273_1486.jpg)
 
 a. Enter 1.0 for Volume Fraction in the Under-Relaxation Factors group box.
 
@@ -31216,7 +31216,7 @@ Solution → Reports → Residuals...
 
 <!-- page: 1274 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1274_1487.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1274_1487.jpg)
 
 a. Ensure that Plot is enabled in the Options group box.
 
@@ -31226,7 +31226,7 @@ b. Click OK to close the Residual Monitors dialog box.
 
 1. Initialize the field variables using the Standard Initialization method.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1274_1488.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1274_1488.jpg)
 
 a. Retain the selection of Standard from the Initialization Methods group box.
 
@@ -31242,7 +31242,7 @@ c. Click Initialize.
 
 d. Save the case file (electrolysis.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1274_1489.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1274_1489.jpg)
 
 File → Write → Case...
 
@@ -31250,7 +31250,7 @@ File → Write → Case...
 
 <!-- page: 1275 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1275_1490.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1275_1490.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -31260,13 +31260,13 @@ a. Enter 300 for Number of Iterations.
 
 As the solution progresses, the residuals history will be plotted in the Scaled Residuals tab in the graphics window (see Figure 32.5: Residual History of the Simulation (p. 1211).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.11 Residual History of the Simulation.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.11%20Residual%20History%20of%20the%20Simulation.jpg)
 
 Figure 33.11: Residual History of the Simulation
 
 c. Save the case and data files (electrolysis.cas.h5 and electrolysis.dat.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1275_1492.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1275_1492.jpg)
 
 HH File → Write → Case & Data...
 
@@ -31274,13 +31274,13 @@ HH File → Write → Case & Data...
 
 1. Compute the volume integral of transfer current at the anode and cathode catalyst layers to verify that they have the same values (which indicates the total current at the anode and cathode sides are the same).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1275_1493.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1275_1493.jpg)
 
 Results → Reports → Volume Integrals...
 
 <!-- page: 1276 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1276_1494.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1276_1494.jpg)
 
 a. Select Volume Integral as the Report Type.
 
@@ -31302,7 +31302,7 @@ Results → Surface → Create → Iso-Surface...
 
 <!-- page: 1277 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1277_1495.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1277_1495.jpg)
 
 a. In the Iso-Surface dialog box, enter z-mid for Name.
 
@@ -31334,7 +31334,7 @@ Results → Graphics → Contours → New...
 
 <!-- page: 1278 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1278_1496.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1278_1496.jpg)
 
 a. In the Contours dialog box, enter potential for Contour Name.
 
@@ -31352,7 +31352,7 @@ g. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1279 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.12 Electric Potential Distribution.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.12%20Electric%20Potential%20Distribution.jpg)
 
 Figure 33.12: Electric Potential Distribution
 
@@ -31360,13 +31360,13 @@ Figure 33.12: Electric Potential Distribution (p. 1247) shows that electric pote
 
 4. In a similar manner, display the contour of volume fraction of phase-1(pem-mixture) on the x-mid and z-mid iso-surfaces.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1279_1498.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1279_1498.jpg)
 
 Results → Graphics → Contours → New...
 
 <!-- page: 1280 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1280_1499.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1280_1499.jpg)
 
 a. Enter volume-fraction for Contour Name.
 
@@ -31384,7 +31384,7 @@ g. Click Save/Display and close the Contours dialog box.
 
 <!-- page: 1281 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图33.13 Total Heat Generation Rate.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图33.13%20Total%20Heat%20Generation%20Rate.jpg)
 
 Figure 33.13: Total Heat Generation Rate
 
@@ -31392,7 +31392,7 @@ Figure 33.13: Total Heat Generation Rate (p. 1249) shows that the volume fractio
 
 5. Save the case file (electrolysis.cas.h5).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1281_1501.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1281_1501.jpg)
 
 File → Write → Case...
 
@@ -31486,7 +31486,7 @@ $$ J { = } \frac { V _ { x } } { \varOmega r _ { t i p } } $$
 
 <!-- page: 1285 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.1 Simple Helicopter in the GIT Wind Tunnel Test Section.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.1%20Simple%20Helicopter%20in%20the%20GIT%20Wind%20Tunnel%20Test%20Section.jpg)
 
 Figure 34.1: Simple Helicopter in the GIT Wind Tunnel Test Section
 
@@ -31578,7 +31578,7 @@ As shown in Figure 34.2: From Left to Right, the Three Components of the live1 C
 
 If this arrangement is not respected, the VBM will not work properly in Embedded Disk Mode.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.2 From Left to Right, the Three Components of the live1.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.2%20From%20Left%20to%20Right,%20the%20Three%20Components%20of%20the%20live1.jpg)
 
 Figure 34.2: From Left to Right, the Three Components of the live1 Cell Zone: Int_Rotor, Int_live1 and Int_Live.
 
@@ -31850,7 +31850,7 @@ Set up the VBM rotor.
 
 9. Click Change/Create to save the settings. Click OK if the following warning message appears:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1293_1504.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1293_1504.jpg)
 
 10. Click Apply to close the VBM Rotor Inputs dialog box.
 
@@ -31866,11 +31866,11 @@ Consult Airfoil File Format within the Fluent User's Guide for more information 
 
 <!-- page: 1294 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.3 General Disk Data Configuration Window.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.3%20General%20Disk%20Data%20Configuration%20Window.jpg)
 
 Figure 34.3: General Disk Data Configuration Window
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.4 Geometry Configuration Window.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.4%20Geometry%20Configuration%20Window.jpg)
 
 Figure 34.4: Geometry Configuration Window
 
@@ -31890,7 +31890,7 @@ Solution → Reports → Residuals…
 
 4. Click OK to close the Residual Monitors dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.5 Solution Residuals Configuration.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.5%20Solution%20Residuals%20Configuration.jpg)
 
 Figure 34.5: Solution Residuals Configuration
 
@@ -31930,7 +31930,7 @@ Additionally, the convergence histories of the thrust, torque, power, moments an
 
 When the calculation begins, the rotor thrust convergence history will be displayed in the Graphics window, printed in the Console and written in main-rotor-pressure-rfile.out.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1296_1508.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1296_1508.jpg)
 
 (residual/pressure-integral/rotor-thrust convergence history)
 
@@ -31974,7 +31974,7 @@ d. Close the Plane Surface dialog box.
 
 <!-- page: 1298 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.6 Create Plane Surface Plane-y=0.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.6%20Create%20Plane%20Surface%20Plane-y=0.jpg)
 
 Figure 34.6: Create Plane Surface Plane-y=0
 
@@ -31982,13 +31982,13 @@ Figure 34.6: Create Plane Surface Plane-y=0
 
 To properly visualize the VBM results, it's necessary to have a plane surface that intersects the entire rotor cell zone as VBM variables are cell-based. You will need to determine the surface normal vector and a point on the plane to create it. For this purpose, you may utilize the Rotor Disk Normal and Rotor Disk Origin.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1298_1510.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1298_1510.jpg)
 
 Results → Surface → Create → Plane...
 
 <!-- page: 1299 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1299_1511.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1299_1511.jpg)
 
 The Plane Surface panel is shown in Figure 34.7: Create Plane Surface Plane-Disk (p. 1267).
 
@@ -32004,7 +32004,7 @@ The Plane Surface panel is shown in Figure 34.7: Create Plane Surface Plane-Disk
 
 6. Close the Plane Surface dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.7 Create Plane Surface Plane-Disk.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.7%20Create%20Plane%20Surface%20Plane-Disk.jpg)
 
 Figure 34.7: Create Plane Surface Plane-Disk
 
@@ -32034,7 +32034,7 @@ This operation creates a curve at the intersection of the cylindrical fuselage a
 
 To define the next curve, do not close Iso-Surface dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.8 Iso-Surface Creation Panel.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.8%20Iso-Surface%20Creation%20Panel.jpg)
 
 Figure 34.8: Iso-Surface Creation Panel
 
@@ -32080,7 +32080,7 @@ g. Click the Create button.
 
 To define the next curve, do not close the Iso-Clip dialog box.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.9 Iso-Clip Panel for the Creation of the Clip-Port Curve.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.9%20Iso-Clip%20Panel%20for%20the%20Creation%20of%20the%20Clip-Port%20Curve.jpg)
 
 Figure 34.9: Iso-Clip Panel for the Creation of the Clip-Port Curve
 
@@ -32168,7 +32168,7 @@ User-Defined → Field Functions → Custom…
 
 To change/modify an already defined custom field function, click the Manage… button.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.10 Custom Field Function Configuration Panel.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.10%20Custom%20Field%20Function%20Configuration%20Panel.jpg)
 
 Figure 34.10: Custom Field Function Configuration Panel
 
@@ -32220,17 +32220,17 @@ The convergence history of the residuals is shown in Figure 34.11: Convergence H
 
 <!-- page: 1305 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.11 Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.11%20Convergence%20History.jpg)
 
 Figure 34.11: Convergence History
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.12 Pressure Monitor Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.12%20Pressure%20Monitor%20Convergence%20History.jpg)
 
 Figure 34.12: Pressure Monitor Convergence History
 
 <!-- page: 1306 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.13 Rotor Thrust Monitor Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.13%20Rotor%20Thrust%20Monitor%20Convergence%20History.jpg)
 
 Figure 34.13: Rotor Thrust Monitor Convergence History
 
@@ -32244,7 +32244,7 @@ b. Click the Save/Display button to display the image in the graphics window.
 
 <!-- page: 1307 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.14 Pressure Distribution Contours on the Y=0 Plane.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.14%20Pressure%20Distribution%20Contours%20on%20the%20Y=0%20Plane.jpg)
 
 Figure 34.14: Pressure Distribution Contours on the Y=0 Plane
 
@@ -32258,13 +32258,13 @@ View → Graphics → Lights…
 
 <!-- page: 1308 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.15 Pressure Distribution with Fixed Blade Pitch, Y=0 Cut.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.15%20Pressure%20Distribution%20with%20Fixed%20Blade%20Pitch,%20Y=0%20Cut.jpg)
 
 Figure 34.15: Pressure Distribution with Fixed Blade Pitch, Y=0 Cutting Plane
 
 f. Create a similar contour for the plane-x=0.3 to see the image of Figure 34.16: Pressure Distribution with Fixed Blade Pitch, X=0.3 Cutting Plane (p. 1276). Use the axis triad, rotation controls, and Lights dialog box as needed.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.16 Pressure Distribution with Fixed Blade Pitch, X=0.3 C.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.16%20Pressure%20Distribution%20with%20Fixed%20Blade%20Pitch,%20X=0.3%20C.jpg)
 
 Figure 34.16: Pressure Distribution with Fixed Blade Pitch, X=0.3 Cutting Plane
 
@@ -32286,7 +32286,7 @@ b. Ensure Node Value and all other options are deselected in the Options group b
 
 The VBM variables are cell-based. Therefore Node Value must be de-selected for the values to display correctly.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.17 Setup Contours to Display the Vbm AoA Distribution fo.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.17%20Setup%20Contours%20to%20Display%20the%20Vbm%20AoA%20Distribution%20fo.jpg)
 
 Figure 34.17: Setup Contours to Display the Vbm AoA Distribution for Main-Rotor
 
@@ -32296,7 +32296,7 @@ c. Click the Save/Display button to display the image in the Graphics window.
 
 d. Modify Colormap Options..., rotate the view and zoom in to get the display shown in Figure 34.18: VBM AoA Distribution for Main-Rotor (p. 1278)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.18 VBM AoA Distribution for Main-Rotor.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.18%20VBM%20AoA%20Distribution%20for%20Main-Rotor.jpg)
 
 Figure 34.18: VBM AoA Distribution for Main-Rotor
 
@@ -32381,7 +32381,7 @@ Set a value of 600 in the No. of Iterations box and press the Calculate button.
 
 At convergence the residual history will look like Figure 34.19: Convergence History with Collective and Cyclic Angles Trimming (p. 1280).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.19 Convergence History with Collective and Cyclic Angles.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.19%20Convergence%20History%20with%20Collective%20and%20Cyclic%20Angles.jpg)
 
 Figure 34.19: Convergence History with Collective and Cyclic Angles Trimming
 
@@ -32397,21 +32397,21 @@ and the coefficient of cyclic cosine and sine components of the blade pitch angl
 
 Figure 34.20: Pressure Distribution with Collective and Cyclic Trimming, Y=0 Cutting Plane (p. 1281) and Figure 34.21: Pressure Distribution with Collective and Cyclic Trimming, X=0.3 Cutting Plane (p. 1281) show that the cyclic trimming has balanced the pressure distribution almost equally along, and especially across, the rotor.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.20 Pressure Distribution with Collective and Cyclic Trim.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.20%20Pressure%20Distribution%20with%20Collective%20and%20Cyclic%20Trim.jpg)
 
 Figure 34.20: Pressure Distribution with Collective and Cyclic Trimming, Y=0 Cutting Plane
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.21 Pressure Distribution with Collective and Cyclic Trim.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.21%20Pressure%20Distribution%20with%20Collective%20and%20Cyclic%20Trim.jpg)
 
 Figure 34.21: Pressure Distribution with Collective and Cyclic Trimming, X=0.3 Cutting Plane
 
 <!-- page: 1314 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1527.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1527.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1528.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1528.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1529.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1529.jpg)
 
 4. Exit Fluent by selecting Exit in the File ribbon tab or by clicking the X icon in the top right corner of the application. For the latter, a Warning dialog box will open. Press OK to exit Fluent.
 
@@ -32439,13 +32439,13 @@ and click the Initialize button.
 
 Before creating the floating disk, an initial solution should be loaded or initialized. Otherwise, Fluent will give a warning message to do so.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1530.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1530.jpg)
 
 Warning
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1531.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1531.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1314_1532.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1314_1532.jpg)
 
 Please initialize or load a solution before creating the floating disk
 
@@ -32473,13 +32473,13 @@ Retain all other settings as shown in Figure 34.22: General Disk Data Configurat
 
 • Click Apply to close the VBM Rotor Inputs dialog.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.22 General Disk Data Configuration Window, FDM, Fixed Pi.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.22%20General%20Disk%20Data%20Configuration%20Window,%20FDM,%20Fixed%20Pi.jpg)
 
 Figure 34.22: General Disk Data Configuration Window, FDM, Fixed Pitch
 
 **6. To run calculation, go to:**
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1315_1534.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1315_1534.jpg)
 
 Solution → Run Calculation → Run Calculation...
 
@@ -32491,17 +32491,17 @@ The convergence history of the residuals is shown in Figure 34.23: Convergence H
 
 of the current simulation using FDM is similar to that of using EDM (see Rotor Simulation with Fixed-Pitch Using EDM (p. 1272)).
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.23 Convergence History, FDM, Fixed Pitch.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.23%20Convergence%20History,%20FDM,%20Fixed%20Pitch.jpg)
 
 Figure 34.23: Convergence History, FDM, Fixed Pitch
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.24 Pressure Monitor Convergence History, FDM, Fixed Pitc.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.24%20Pressure%20Monitor%20Convergence%20History,%20FDM,%20Fixed%20Pitc.jpg)
 
 Figure 34.24: Pressure Monitor Convergence History, FDM, Fixed Pitch
 
 <!-- page: 1317 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.25 Rotor Thrust Monitor Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.25%20Rotor%20Thrust%20Monitor%20Convergence%20History.jpg)
 
 Figure 34.25: Rotor Thrust Monitor Convergence History
 
@@ -32556,7 +32556,7 @@ The convergence history of the residuals is shown in Figure 34.23: Convergence H
 
 <!-- page: 1319 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.26 Convergence History, FDM, Restarting From Previous Sa.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.26%20Convergence%20History,%20FDM,%20Restarting%20From%20Previous%20Sa.jpg)
 
 Figure 34.26: Convergence History, FDM, Restarting From Previous Saved Data File
 
@@ -32574,7 +32574,7 @@ Even though the purpose of this tutorial is to illustrate the usage of Fluent VB
 
 1. To re-read the case and solution files, go to:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1319_1539.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1319_1539.jpg)
 
 File→ Read→ Case…
 
@@ -32614,13 +32614,13 @@ Figure 34.27: Pressure Coefficient Distribution Along the Top and Bottom of the 
 
 <!-- page: 1321 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1321_1540.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1321_1540.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.27 Pressure Coefficient Distribution Along the Top and B.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.27%20Pressure%20Coefficient%20Distribution%20Along%20the%20Top%20and%20B.jpg)
 
 Figure 34.27: Pressure Coefficient Distribution Along the Top and Bottom of the Fuselage
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.28 Pressure Coefficient Distribution Along the Port and.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.28%20Pressure%20Coefficient%20Distribution%20Along%20the%20Port%20and.jpg)
 
 Figure 34.28: Pressure Coefficient Distribution Along the Port and Starboard Sides of the Fuselage
 
@@ -32636,11 +32636,11 @@ and re-read the VBM_helicopter_tutorial_Co_Cy.cas and VBM_helicopter_tutori-$\ma
 
 Figure 34.29: Pressure Coefficient Distribution Along the Top and Bottom of the Fuselage Obtained with Collective and Cyclic Trimming (p. 1290) shows the comparison of the numerical and experimental pressure coefficient along the top and bottom of the fuselage. Figure 34.30: Pressure Coefficient Distribution Along the Port and Starboard Sides of the Fuselage Obtained with Collective and Cyclic Trimming (p. 1290) shows the comparison of the numerical and experimental pressure coefficient along the port and starboard sides of the fuselage.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.29 Pressure Coefficient Distribution Along the Top and B.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.29%20Pressure%20Coefficient%20Distribution%20Along%20the%20Top%20and%20B.jpg)
 
 Figure 34.29: Pressure Coefficient Distribution Along the Top and Bottom of the Fuselage Obtained with Collective and Cyclic Trimming
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.30 Pressure Coefficient Distribution Along the Port and.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.30%20Pressure%20Coefficient%20Distribution%20Along%20the%20Port%20and.jpg)
 
 Figure 34.30: Pressure Coefficient Distribution Along the Port and Starboard Sides of the Fuselage Obtained with Collective and Cyclic Trimming
 
@@ -32777,7 +32777,7 @@ where
 
 $V _ { x }$ – propeller axial flow velocity (m/s)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.31 Simple Propeller, Modeled by an Actuator Disk ·Green.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.31%20Simple%20Propeller,%20Modeled%20by%20an%20Actuator%20Disk%20·Green.jpg)
 
 Figure 34.31: Simple Propeller, Modeled by an Actuator Disk (Green), Inside a Cylindrical Domain
 
@@ -32799,17 +32799,17 @@ The geometric characteristics of the propeller blade are listed in Table 34.5: G
 
 <!-- page: 1327 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.32 Radial Distribution of Blade Chord and Twist.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.32%20Radial%20Distribution%20of%20Blade%20Chord%20and%20Twist.jpg)
 
 Figure 34.32: Radial Distribution of Blade Chord and Twist
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1327_1547.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1327_1547.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.33 Lift and Drag Coefficients of the Modified NACA 16016.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.33%20Lift%20and%20Drag%20Coefficients%20of%20the%20Modified%20NACA%2016016.jpg)
 
 Figure 34.33: Lift and Drag Coefficients of the Modified NACA 16016 Airfoil
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1327_1549.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1327_1549.jpg)
 
 • Fixed pitch
 
@@ -32907,13 +32907,13 @@ As shown in Figure 34.34: From Left to Right, the Three Components of the Disk C
 
 If this arrangement is not respected, the VBM will not work properly.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.34 From Left to Right, the Three Components of the Disk.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.34%20From%20Left%20to%20Right,%20the%20Three%20Components%20of%20the%20Disk.jpg)
 
 Figure 34.34: From Left to Right, the Three Components of the Disk Cell Zone: Int_Acdisk, Int_Disk and Int_Disk:003
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1329_1551.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1329_1551.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1329_1552.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1329_1552.jpg)
 
 Since this tutorial uses the Embedded Disk VBM Mode, the following mesh topology requirements must be respected:
 
@@ -33183,13 +33183,13 @@ The VBM will append the .dat suffix to the airfoil file names if it is omitted i
 
 Consult Airfoil File Format within the Fluent User's Guide for more information on the geometry of the rotor disk and the effect of the parameters.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.35 General Disk Data Configuration Window.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.35%20General%20Disk%20Data%20Configuration%20Window.jpg)
 
 Figure 34.35: General Disk Data Configuration Window
 
 <!-- page: 1336 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.36 Geometry Configuration Window.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.36%20Geometry%20Configuration%20Window.jpg)
 
 Figure 34.36: Geometry Configuration Window
 
@@ -33209,7 +33209,7 @@ d. Click OK to close the Residual Monitors dialog box.
 
 <!-- page: 1337 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.37 Solution Residuals Configuration.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.37%20Solution%20Residuals%20Configuration.jpg)
 
 Figure 34.37: Solution Residuals Configuration
 
@@ -33249,7 +33249,7 @@ f. Click OK to close the VBM Report Definition dialog box.
 
 When the calculation begins, the rotor thrust convergence history will be displayed in the Graphics window, printed in the Console and written in main-rotor-thrust-rfile.out.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1338_1556.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1338_1556.jpg)
 
 Example 34.2: The ribbon at the top of the Graphics window can be used to change the view options defined above.
 
@@ -33261,7 +33261,7 @@ It's recommended to set up and save the post-processing configuration before pro
 
 Create a cutting plane through the wake of the propeller to visualize the momentum changes produced by the actuator disk. The cutting plane will also enable a comparison of the effect of trimming on the solution. Go to:
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1338_1557.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1338_1557.jpg)
 
 Results → Surface → Create → Plane…
 
@@ -33297,7 +33297,7 @@ Create a cutting plane through the rotor zone, parallel to the disk, such that i
 
 The two simulations can now be executed to demonstrate the capabilities of the VBM. Before starting the simulation, it is a good idea to save the work at this point. Go to
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1339_1558.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1339_1558.jpg)
 
 **H*H File → Write → Case…**
 
@@ -33313,17 +33313,17 @@ Set the No. of Iterations value to 600 and click the Calculate button. The conve
 
 <!-- page: 1340 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.38 Convergence History with Fixed Pitch.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.38%20Convergence%20History%20with%20Fixed%20Pitch.jpg)
 
 Figure 34.38: Convergence History with Fixed Pitch
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.39 Pressure Monitor Convergence History with Fixed Pitch.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.39%20Pressure%20Monitor%20Convergence%20History%20with%20Fixed%20Pitch.jpg)
 
 Figure 34.39: Pressure Monitor Convergence History with Fixed Pitch
 
 <!-- page: 1341 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.40 Rotor Thrust Monitor Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.40%20Rotor%20Thrust%20Monitor%20Convergence%20History.jpg)
 
 Figure 34.40: Rotor Thrust Monitor Convergence History
 
@@ -33341,7 +33341,7 @@ b. Click the Save/Display button to display the image in the graphics window.
 
 <!-- page: 1342 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.41 Display the Velocity Distribution on the Z = 0 Cuttin.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.41%20Display%20the%20Velocity%20Distribution%20on%20the%20Z%20=%200%20Cuttin.jpg)
 
 Figure 34.41: Display the Velocity Distribution on the Z = 0 Cutting Plane
 
@@ -33351,7 +33351,7 @@ d. To change the colormap, click Colormap Options… to open the Colormap dialog
 
 <!-- page: 1343 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.42 Velocity Magnitude Distribution Around the Actuator D.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.42%20Velocity%20Magnitude%20Distribution%20Around%20the%20Actuator%20D.jpg)
 
 Figure 34.42: Velocity Magnitude Distribution Around the Actuator Disk, Z = 0 Cutting Plane
 
@@ -33375,9 +33375,9 @@ The contours of Angle of Attack (AoA) are shown in Figure 34.43: Angle of Attack
 
 <!-- page: 1344 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1344_1564.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1344_1564.jpg)
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.43 Angle of Attack Distribution on the Actuator Disk.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.43%20Angle%20of%20Attack%20Distribution%20on%20the%20Actuator%20Disk.jpg)
 
 Figure 34.43: Angle of Attack Distribution on the Actuator Disk
 
@@ -33447,17 +33447,17 @@ The converged rotor thrust with collective trimming is listed in the third colum
 
 <!-- page: 1346 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.44 Convergence History with Collective Trimming.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.44%20Convergence%20History%20with%20Collective%20Trimming.jpg)
 
 Figure 34.44: Convergence History with Collective Trimming
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.45 Pressure Monitor Convergence History with Collective.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.45%20Pressure%20Monitor%20Convergence%20History%20with%20Collective.jpg)
 
 Figure 34.45: Pressure Monitor Convergence History with Collective Trimming
 
 <!-- page: 1347 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图34.46 Rotor Thrust Monitor Convergence History.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图34.46%20Rotor%20Thrust%20Monitor%20Convergence%20History.jpg)
 
 Figure 34.46: Rotor Thrust Monitor Convergence History
 
@@ -33523,7 +33523,7 @@ The problem considers the turbulent flow of air around a sedan at a free stream 
 
 <!-- page: 1350 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图35.1 Problem Schematic.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图35.1%20Problem%20Schematic.jpg)
 
 Figure 35.1: Problem Schematic
 
@@ -33553,7 +33553,7 @@ To prepare for running this tutorial:
 
 <!-- page: 1351 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1351_1570.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1351_1570.jpg)
 
 5. Select Solution in the top-left selection list.
 
@@ -33585,7 +33585,7 @@ For this tutorial, the converted settings are satisfactory.
 
 0004H Physics → Models → Viscous...
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图35.2 Viscous Model Dialog Box.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图35.2%20Viscous%20Model%20Dialog%20Box.jpg)
 
 Figure 35.2: Viscous Model Dialog Box
 
@@ -33603,7 +33603,7 @@ Note that after enabling the GEKO k-omega model, the discretization scheme for t
 
 <!-- page: 1353 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图35.3 Solution Methods Task Page.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图35.3%20Solution%20Methods%20Task%20Page.jpg)
 
 Figure 35.3: Solution Methods Task Page
 
@@ -33619,7 +33619,7 @@ Solution → Initialization → Options...
 
 <!-- page: 1354 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1354_1573.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1354_1573.jpg)
 
 Initialize Reset Patch...
 
@@ -33631,13 +33631,13 @@ c. Click the Initialize button to initialize the solution.
 
 3. Specify the Run Calculation settings.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1354_1574.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1354_1574.jpg)
 
 Solution → Calculation → Run Calculation...
 
 <!-- page: 1355 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1355_1575.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1355_1575.jpg)
 
 Run Calculation
 
@@ -33703,10 +33703,10 @@ Solution → Calculation → Run Calculation...
 
 <!-- page: 1356 -->
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/整页图-p1356_1576.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/整页图-p1356_1576.jpg)
 
 a. Enter 100 for Number of Iterations, then click the Calculate button to start the calculation.
 
-![](Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024---图片/图35.4 Residuals.jpg)
+![](Ansys%20Fluent%20Tutorial%20Guide_Ansys_2024%20R2_2024---图片/图35.4%20Residuals.jpg)
 
 Figure 35.4: Residuals

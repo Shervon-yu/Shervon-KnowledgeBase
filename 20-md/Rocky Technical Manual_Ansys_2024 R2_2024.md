@@ -18,7 +18,7 @@ missing: ""
 
 <!-- page: 1 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p1_1.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p1_1.jpg)
 
 Ansys 2024/R2
 
@@ -252,7 +252,7 @@ DEM is a mesh-free method and does not solve the continuum equations of motion. 
 
 <!-- page: 10 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图1.1 Schematics of a typical normal force–overlap response f.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图1.1%20Schematics%20of%20a%20typical%20normal%20force–overlap%20response%20f.jpg)
 
 Figure 1.1: Schematics of a typical normal force–overlap response for the hysteretic linear spring model.
 
@@ -324,15 +324,15 @@ $K _ { n l }$ and $K _ { n u }$ are the values of loading and unloading contact 
 
 A typical cycle of loading/unloading is depicted in Figure 2.1: Schematics of a typical normal forceoverlap response for the hysteretic linear spring model. (p. 14). Between points A and B, we have the loading process, in which the normal force overlap increases linearly with slope $K _ { n l }$ . After reaching the maximum overlap, the unloading follows a steeper line between points B and C, in which the slope is $K _ { n u } .$ . The plastic deformation for the contact only exists during the contact, so any residual deformation is forgotten after the contact ceases. The energy dissipated in the collision is numerically equal to the shaded area in the force-deformation diagram of Figure 2.1: Schematics of a typical normal force-overlap response for the hysteretic linear spring model. (p. 14).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.1 Schematics of a typical normal force-overlap response f.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.1%20Schematics%20of%20a%20typical%20normal%20force-overlap%20response%20f.jpg)
 
 Figure 2.1: Schematics of a typical normal force-overlap response for the hysteretic linear spring model.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p14_4.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p14_4.jpg)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p14_5.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p14_5.jpg)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p14_6.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p14_6.jpg)
 
 <!-- page: 15 -->
 
@@ -406,7 +406,7 @@ As can be seen in Figure 2.2: Graph of the relationship between the damping rati
 
 <!-- page: 17 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.2 Graph of the relationship between the damping ratio and.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.2%20Graph%20of%20the%20relationship%20between%20the%20damping%20ratio%20and.jpg)
 
 Figure 2.2: Graph of the relationship between the damping ratio and the restitution coefficient .
 
@@ -626,7 +626,7 @@ The linear adhesive model, in essence, behaves like an attractive linear spring.
 
 <!-- page: 23 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.3 Examples of force-overlap plots for different adhesive.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.3%20Examples%20of%20force-overlap%20plots%20for%20different%20adhesive.jpg)
 
 Figure 2.3: Examples of force-overlap plots for different adhesive stiffness fractions. (p. 23) shows some examples of the force-overlap response of a particle collision with a wall, for both dry and adhesive impacts. The hysteretic linear spring model is used as normal contact force in all cases, and the stiffness fraction varies from 0 to 0.5, for the linear adhesion model. It is evident that the larger the contact overlap, the larger the attractive force, therefore allowing an accurate model to represent the stress consolidation of granular materials.
 
@@ -928,7 +928,7 @@ $t _ { n }$ is the percentage of fragments passing a screen size of th of the or
 
 $\alpha _ { n }$ and $\beta _ { n }$ are model parameters fitted to experimental data. In Rocky, the user can introduce values for these parameters, corresponding to different values of $n ,$ in a table provided in the corresponding data editor panel.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.4 Examples of fragment size distributions for different v.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.4%20Examples%20of%20fragment%20size%20distributions%20for%20different%20v.jpg)
 
 Figure 2.4: Examples of fragment size distributions for different values of t _ { 1 0 ^ { \circ } }
 
@@ -976,11 +976,11 @@ $C { = } k / H$ is a constant provided by the user. In Rocky, every imported bou
 
 Figure 2.5: Schematic depiction of the wear of a surface. (p. 33) illustrates schematically the application of Equation 2.52 (p. 32) in Rocky. Since all boundaries in Rocky are defined as triangulated surfaces, the effect of removing the volume is achieved by displacing their vertices inwards. The distance that every vertex is displaced is calculated in order to make the volume variation equal to the value of calculated with Equation 2.52 (p. 32). It is worth noting that during this process the topology of the boundary triangulation is maintained unchanged. Because of this, in order to capture adequately geometry changes, it is desirable that regions expected to suffer wear present triangulations sufficiently refined.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p33_10.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p33_10.jpg)
 
 (a) Time t
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p33_11.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p33_11.jpg)
 
 The tangential work done by the particles colliding with a boundary is computed triangle by triangle. Vertices adjacent to triangles that receive more shear work will displace more and, consequently, these regions will show more wear in a simulation. The tangential work per triangle is calculated by adding the tangential work contributions of all collisions occurring in a triangle during a simulation timestep. Conventionally, the work that produces wear over a boundary at a single particle-to-boundary contact is considered to be one half of the total work done by the respective tangential contact force. That is:
 
@@ -1044,7 +1044,7 @@ $R ^ { * }$ is the equivalent radius, defined in Equation 2.15 (p. 18).
 
 $E ^ { * }$ is the effective Young's modulus, defined in Equation 2.14 (p. 18).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.6 Heat transfer between two colliding particles.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.6%20Heat%20transfer%20between%20two%20colliding%20particles.jpg)
 
 Figure 2.6: Heat transfer between two colliding particles.
 
@@ -1078,7 +1078,7 @@ $$ k _ { j } { = } r _ { k } ^ { j } k\tag{2.65} $$
 
 where is the thermal conductivity of the particle's material and $r _ { k } ^ { j }$ is a user input parameter, listed in the Rocky UI on the Composition sub-tab for the Particle set as Conductivity Ratio. This parameter allows users to make fine adjustments to the joint's thermal conductivity without modifying the particle's thermal conductivity, which is used in the calculation of the contact conductance as well. Allowed values for the conductivity ratio are in the range from 0.01 to 100.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.7 Heat transfer between two elements in a flexible fiber.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.7%20Heat%20transfer%20between%20two%20elements%20in%20a%20flexible%20fiber.jpg)
 
 Figure 2.7: Heat transfer between two elements in a flexible fiber.
 
@@ -1096,7 +1096,7 @@ where $A _ { \mathrm { m i n } }$ is the smallest cross sectional area between t
 
 Figure 2.8: Example of a multi-branched custom fiber. In this case, the number of coincident elements $N _ { e } ^ { j } { = } 4 .$ For the joint between the green and blue elements, $A _ { \mathrm { m i n } }$ is the cross sectional area of the blue element (the one with the smallest diameter).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p37_14.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p37_14.jpg)
 
 #### 2.6.3.Thermal conduction correction models
 
@@ -1138,7 +1138,7 @@ The scaled-up particle, usually referred to as a parcel, is defined by the origi
 
 <!-- page: 39 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.9 A collection of small ·original· particles is replaced.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.9%20A%20collection%20of%20small%20·original·%20particles%20is%20replaced.jpg)
 
 Figure 2.9: A collection of small (original) particles is replaced by a larger parcel (scaled-up particle). The parcel mass is the sum of the original particle masses. In this example f _ { _ { C G M } } = 2.
 
@@ -1162,7 +1162,7 @@ Considering a constant effective contact mass, in order to conserve the kinetic 
 
 <!-- page: 41 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图2.10 Eight contacts of the original system are represented.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图2.10%20Eight%20contacts%20of%20the%20original%20system%20are%20represented.jpg)
 
 Figure 2.10: Eight contacts of the original system are represented by a single contact on the scaled-up system with \boldsymbol { f } _ { C G M } = \mathbf { 2 } .
 
@@ -1228,19 +1228,19 @@ Original system
 
 pre-contact
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p45_17.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p45_17.jpg)
 
 Scaled-up system
 
 pre-contact
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p45_18.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p45_18.jpg)
 
 averaged temperatures before contact
 
 post-contact
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p45_19.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p45_19.jpg)
 
 averaged temperatures after contact
 
@@ -1268,7 +1268,7 @@ The second type of contact missed by the scaling up are some inter-parcel contac
 
 Figure 2.12: Two groups of particles scaled up with CGM. Particles within the smaller circles represent four contacts that were missed due to the scalingup process: three due to intra-particle collisions and one due to an inter-parcel collision. $\boldsymbol { f } _ { C G M } = \mathbf { 2 } .$
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p47_20.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p47_20.jpg)
 
 To better represent the outcome of these missed collisions, the Radl et al. model introduces a correction to the parcels' velocity at each time step. This velocity correction simulates the effect of the energy dissipated by the missed collisions. The corrected velocity, is calculated using the expression:
 
@@ -1310,7 +1310,7 @@ Prior to v4.3, the only rheological model available in Rocky for flexible partic
 
 Fiber is a category of particle shapes that are mainly one-dimensional. At any time, the main geometry of a fiber can be described by a line or a group of lines in a three-dimensional space. As shown in Figure 3.1: a) Schematic representation of a flexible straight fiber. (b) Forces and moments that a joint exerts on the two contiguous fiber elements. (p. 49) (a), the central line of a straight fiber is subdivided into a certain number of segments, that will give rise to the same number of sphero-cylindric elements. The end points of a segment coincide with the center points that generate the hemispherical cap surfaces at both ends of an element. Moreover, in the undeformed initial state of a fiber, the location of the end points of two adjacent elements always coincide.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.1 a· Schematic representation of a flexible straight fibe.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.1%20a·%20Schematic%20representation%20of%20a%20flexible%20straight%20fibe.jpg)
 
 Figure 3.1: a) Schematic representation of a flexible straight fiber. (b) Forces and moments that a joint exerts on the two contiguous fiber elements.
 
@@ -1318,13 +1318,13 @@ Figure 3.1: a) Schematic representation of a flexible straight fiber. (b) Forces
 
 When modeling the dynamics of a flexible fiber, forces and moments opposing deformations are considered acting at the end points of the centerline segments of two adjacent sphero-cylinders. These forces and moments are supposed to be the reaction to deformations of a joint entity that connects those points. As depicted schematically in Figure 3.1: a) Schematic representation of a flexible straight fiber. (b) Forces and moments that a joint exerts on the two contiguous fiber elements. (p. 49) (b), the forces and moments acting on the two elements connected by a joint have the same magnitude, but opposite directions. The magnitude of the joint forces and moments will be a function of the linear and angular deformations, and sometimes of the velocity of deformation as well. They normally will tend to bring the fiber back to its undeformed state.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.2 Relative displacement vector and definition of the norm.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.2%20Relative%20displacement%20vector%20and%20definition%20of%20the%20norm.jpg)
 
 Figure 3.2: Relative displacement vector and definition of the normal direction.
 
 The linear deformation of a joint, caused by the relative translational movement of the connected elements, is quantified by the relative displacement vector $\mathbf { d } ^ { r e l }$ . As illustrated in Figure 3.2: Relative displacement vector and definition of the normal direction. (p. 50), this vector joins the end points of the two adjacent centerline segments, which are coincident in the undeformed state of the fiber. In order to write the model equations for the tensile and shear forces, it is usually needed to decompose the displacement, as well other magnitudes, into normal and tangential components. The normal direction for such decomposition is defined by the unit vector $\mathbf { n } ^ { \wedge } { = } \frac { \hat { a } _ { 1 } { + } \hat { a } _ { 2 } } { \left| \hat { a } _ { 1 } { + } \hat { a } _ { 2 } \right| }$ , where $\hat { a } _ { 1 }$ and $\hat { a } _ { 2 }$ are unit vectors parallel to the direction of the two elements connected by the joint, as depicted in Figure 3.2: Relative displacement vector and definition of the normal direction. (p. 50).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.3 Decomposition of the relative displacement vector.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.3%20Decomposition%20of%20the%20relative%20displacement%20vector.jpg)
 
 Figure 3.3: Decomposition of the relative displacement vector.
 
@@ -1340,7 +1340,7 @@ $$ { \bf d } _ { \tau } ^ { r e l } { = } { \bf d } ^ { r e l } { - } { \bf d } 
 
 There are two type of angular deformations between elements in fibers. The first one is the torsional deformation, which arises when two adjacent elements rotate a different angle about its own axis. The second one is bending, in which one element rotates relative to the other in the same plane defined by their centerlines. The angle $\theta _ { B }$ depicted in is a bending angle.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.4 Example of a multibranched custom fiber. Six coincident.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.4%20Example%20of%20a%20multibranched%20custom%20fiber.%20Six%20coincident.jpg)
 
 Figure 3.4: Example of a multibranched custom fiber. Six coincident joints are located at point A.
 
@@ -1358,7 +1358,7 @@ Depending on the number of total elements specified for the flexible custom fibe
 
 The geometry of shell particles is generated by assigning a uniform thickness to a user-provided twodimensional surface mesh. The modeling of flexible shells is an extension of the modeling of fibers described in the previous section. As depicted in Figure 3.5: Portion of a flexible shell. (p. 52), every element making up a flexible shell is a sphero-triangle, which is a thin triangular prism with rounded borders. The thickness of each one of these elements is equal to the thickness specified for the shell particle as a whole, whereas the radius of the rounded parts is equal to one half of that thickness.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.5 Portion of a flexible shell.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.5%20Portion%20of%20a%20flexible%20shell.jpg)
 
 Figure 3.5: Portion of a flexible shell.
 
@@ -1370,7 +1370,7 @@ As a response to linear and angular deformations, a joint will react by exerting
 
 shown also in the referred figure, the forces are supposed to be acting at the midpoint of the base triangle's edge adjacent to the joint.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p53_26.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p53_26.jpg)
 
 Three angular deformations can be considered between two shell elements, as illustrated in Figure 3.7: Angular deformations in a shell joint. The orange arrows indicate the rotation axes. (p. 54), around three mutually orthogonal axes. Two of them are bending deformations: \theta _ { B 1 } , around an axis parallel to the common edge, and \theta _ { B 2 ^ { \prime } } around an axis perpendicular to that edge but in a plane containing it. The third one is a torsional deformation, \theta _ { \tau } , around an axis perpendicular to the other two.
 
@@ -1380,7 +1380,7 @@ Figure 3.7: Angular deformations in a shell joint. The orange arrows indicate th
 
 <!-- page: 55 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p55_27.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p55_27.jpg)
 
 <!-- page: 56 -->
 
@@ -1390,7 +1390,7 @@ Both built-in and custom polyhedral shapes can be turned into flexible solid par
 
 When modeling a flexible solid particle, a joint entity is considered to be acting between any two tetrahedral elements that have a coincident triangular face in the undeformed state of the particle. Any of those joints behave in the same way described previously for fibers and shells. The linear deformation vector is computed considering the translational displacements of the centroids of the connected triangular faces. There are, in general, three deformation angles. One torsional angle, whose axis is orthogonal to the plane of the triangular faces, and two bending angles, similarly to what was described for shell elements. Joints in flexible solid particles exert forces and moments over the constituent elements in the same way as in shells. This is illustrated schematically in Figure 3.8: Forces and moments exerted by a joint between two tetrahedral elements. (p. 56). The normal and tangential components of the joint forces act at the centroid of the triangular connected faces. The joint moments are decomposed also in a torsional component and two bending components, acting with opposite orientations on each connected element.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.8 Forces and moments exerted by a joint between two tetra.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.8%20Forces%20and%20moments%20exerted%20by%20a%20joint%20between%20two%20tetra.jpg)
 
 Figure 3.8: Forces and moments exerted by a joint between two tetrahedral elements.
 
@@ -1472,7 +1472,7 @@ $$ \scriptstyle { r _ { K } ^ { j } = { \frac { K _ { \tau } ^ { '' } } { K _ { 
 
 <!-- page: 59 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.9 ·a· Dimensionless Young's modulus and ·b· Poisson's rat.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.9%20·a·%20Dimensionless%20Young's%20modulus%20and%20·b·%20Poisson's%20rat.jpg)
 
 Figure 3.9: (a) Dimensionless Young's modulus and (b) Poisson's ratio as a function of the stiffness ratio for composite bodies formed by Delaunay tetrahedra. Extracted from Potapov & Campbell (1996).
 
@@ -1480,7 +1480,7 @@ Figure 3.9: (a) Dimensionless Young's modulus and (b) Poisson's ratio as a funct
 
 (b)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p59_30.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p59_30.jpg)
 
 The dimensionless Young's modulus is defined here as:
 
@@ -1576,7 +1576,7 @@ $$ K _ { e p } ^ { j } { = } r _ { e p } K _ { e } ^ { j }\tag{3.29} $$
 
 where $r _ { e p }$ is a model parameter listed in the Rocky UI as . Admissible values for this parameter are in the [0, 1] interval. In the limit $r _ { e p } { = } 0$ , the model will behave as a elastic-perfectly plastic model, while in the other end, $r _ { e p } { = } 1$ , there would not be change of regime at all and the model would reduce to the linear elastic model. For any other intermediate value of the plastic ratio, the response of the model will be as the green line in Figure 3.10: Typical loading-unloading-reloading cycle for the bilinear elastoplastic model in Rocky. (p. 62) , with a sudden reduction of slope at $\theta { = } \theta _ { e } .$
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.10 Typical loading-unloading-reloading cycle for the bili.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.10%20Typical%20loading-unloading-reloading%20cycle%20for%20the%20bili.jpg)
 
 Figure 3.10: Typical loading-unloading-reloading cycle for the bilinear elastoplastic model in Rocky.
 
@@ -1598,7 +1598,7 @@ where $r _ { f }$ is a model parameter listed in the Rocky UI as Failure Ratio, 
 
 <!-- page: 64 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.11 Cycle of loading-unloading-reloading for the bilinear.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.11%20Cycle%20of%20loading-unloading-reloading%20for%20the%20bilinear.jpg)
 
 Figure 3.11: Cycle of loading-unloading-reloading for the bilinear elastoplastic model with failure. (p. 64) shows an example of a cycle of deformation when the failure option is enabled for the bilinear elastoplastic model. After the failure moment reduction, the behavior of the paths of unloading and reloading is similar to the ones described for the cycle without failure. The difference is in the extension of the portion with slope K _ { e } on the unloading and reloading paths. As depicted in , there will be a change to a slope K _ { e p } when the variation on the moment will reach a value equal to 2 \bigl ( M _ { e } { - } \varDelta M _ { f } \bigr )
 
@@ -1624,7 +1624,7 @@ $\nu _ { p }$ is the translational velocity of the parent particle that contains
 
 $C _ { e } ^ { \nu }$ is the element damping coefficient, which is defined later on in Equation 3.33 (p. 66).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.12 Damping force proportional to the relative element vel.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.12%20Damping%20force%20proportional%20to%20the%20relative%20element%20vel.jpg)
 
 Figure 3.12: Damping force proportional to the relative element velocity in relation to the parent particle's velocity. (p. 65) illustrates how this force is related to the velocities \nu _ { e } and \nu _ { p } . As a matter of fact, the difference \nu _ { e } { - } \nu _ { p } is actually the velocity of the element relative to a frame of reference moving with the center of mass of the parent particle. If that particle is moving as a rigid body, with all elements having the same velocity, no damping force will be applied to the elements, according to Equation 3.31 (p. 65). On the other hand, when the particle collides and the velocity of an element is perturbed, an element damping force will be applied opposing to the relative velocity \nu _ { e } { - } \nu _ { p } at all times. Its net effect will be to reduce that relative velocity, making the element velocity gradually approach the velocity of the parent particle. As time passes, if no new perturbations arise, all elements of the particle will tend to move with the same velocity, that is, the whole particle will tend to move as a rigid body again, without internal deformations.
 
@@ -1658,15 +1658,15 @@ Joint breakage models are used to determine if a joint between two elements in a
 
 Figure 3.13: Vertices related to an undeformed joint between two elements of (a) a flexible fiber, (b) a flexible shell and (c) a flexible solid.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p67_34.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p67_34.jpg)
 
 (a)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p67_35.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p67_35.jpg)
 
 (b)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p67_36.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p67_36.jpg)
 
 (c)
 
@@ -1676,11 +1676,11 @@ As only one vertex is associated to a joint in a fiber, when the criterion for j
 
 <!-- page: 68 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p68_37.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p68_37.jpg)
 
 (a)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p68_38.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p68_38.jpg)
 
 In the general case, when both translational and rotational displacements of the joined elements are considered in conjunction, it is expected a linear variation of the stress along the joint, as depicted in Figure 3.14: Example of partial breakage of a joint in a flexible shell (p. 68)(a). If with a given deformation state all values of tensile stress become larger than the limit stress for breakage at the same time, the joint will fully break instantaneously. On the other hand, it is more likely to occur a situation as the one depicted in Figure 3.14: Example of partial breakage of a joint in a flexible shell (p. 68)(b), with the actual stress being larger than the limit stress only in a portion of the joint. This characterizes a partial joint breakage in Rocky.
 
@@ -1704,7 +1704,7 @@ $d _ { B 1 }$ s maximum linear deformation caused by the bending angular deforma
 
 $\delta$ is the shell thickness.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图3.15 Tensile deformation due to bending around the first be.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图3.15%20Tensile%20deformation%20due%20to%20bending%20around%20the%20first%20be.jpg)
 
 Figure 3.15: Tensile deformation due to bending around the first bending axis, for a joint in a flexible shell
 
@@ -1864,7 +1864,7 @@ Normally, the main contribution to the dissipation of energy in a collision will
 
 $$ W _ { \kappa } ^ { i m p } { = } \int \limits _ { \kappa , l o a d i n g } F _ { n } d s _ { n }\tag{4.10} $$
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p75_40.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p75_40.jpg)
 
 For the built-in contact models in Rocky, particularized expressions derived from are used in order to compute the impact work. For instance, the expression used along with the hysteretic linear spring model is the following:
 
@@ -1910,7 +1910,7 @@ For the exclusive use in the CFD coupling statistics module, the following impul
 
 <!-- page: 77 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p77_41.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p77_41.jpg)
 
 $$ { \scriptstyle \int _ { f \rightarrow p } } = \int _ { \varDelta t _ { p , o u t } } \bigl | \mathbb { F } _ { f \rightarrow p } \bigr | d t \approx \sum _ { \varDelta t _ { p , o u t } } \bigl | \mathbb { F } _ { f \rightarrow p } \bigr | \varDelta t .\tag{4.17} $$
 
@@ -1928,7 +1928,7 @@ where $N _ { \kappa }$ is the total number of collisions registered on the data 
 
 Since Rocky v4.4, four collision statistics modules are available in Rocky. The main difference between them is the spatial scope of the data collection and the way data is associated to geometrical entities for the purpose of visualization and post-processing. This is shown schematically in Figure 4.2: Four built-in collision statistics modules in Rocky. (p. 77).
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.2 Four built-in collision statistics modules in Rocky.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.2%20Four%20built-in%20collision%20statistics%20modules%20in%20Rocky.jpg)
 
 Figure 4.2: Four built-in collision statistics modules in Rocky.
 
@@ -1940,7 +1940,7 @@ or a particle group-boundary pair. The specifics of each one of these modules ar
 
 The lapse of time in which all collision statistics modules collect collision data is the interval between two consecutive output times. Although statistical properties are generated from collision data registered during a data collection interval, they still will be associated to an output time for the purpose of visualization and post-processing. As indicated schematically in Figure 4.3: Data collection time interval. (p. 78), if two output times i and i+1 delimit the data collection interval i, the statistical properties generated from collision data collected in that interval will be associated to the output time i+1. In other words, any statistical property available at a given output time corresponds to the interval delimited by that output time and the previous one.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.3 Data collection time interval.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.3%20Data%20collection%20time%20interval.jpg)
 
 Figure 4.3: Data collection time interval.
 
@@ -2055,7 +2055,7 @@ The intra-particle collision statistics module keeps track of all collisions inv
 
 As of v4.4, intra-particle collision statistics is available for polyhedral single-sized rigid particles and for both flexible fibers and flexible solid particles. As illustrated in Figure 4.4: Data collection region for intra-particle collision statistics on (a) rigid polyhedral particles and (b) flexible fibers. (p. 82), the data collection region for polyhedral particles is a non-planar region around a vertex on the particle surface, while for flexible particles it is the whole surface of an element making up the particle. In the case of a polyhedral particle, statistics values are associated to the surface vertices, therefore, the color displayed at a vertex is related to the value attributed to that location. Colors at points other than vertices are determined via interpolation, so the visual representation of the available statistics usually shows a smooth variation over the particle's surface. On the other hand, the statistics calculated for flexible particles are represented as a single color per element.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.4 Data collection region for intra-particle collision sta.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.4%20Data%20collection%20region%20for%20intra-particle%20collision%20sta.jpg)
 
 Figure 4.4: Data collection region for intra-particle collision statistics on (a) rigid polyhedral particles and (b) flexible fibers.
 
@@ -2065,7 +2065,7 @@ It is worth discussing now the criteria considered to associate the collision da
 
 surface. Obviously, in that event the data is associated directly to that vertex. On the other hand, if the contact point is located on an edge, the association is made to the nearest vertex on that edge. Moreover, when a collision point is located inside a triangle, a barycentric subdivision of the triangle is considered in order to determine to which vertex the collision data must be associated. In this kind of subdivision, a triangle is divided into three sub-regions of equal area, each one limited by two line segments whose endpoints are the triangle centroid and an edge midpoint, as shown in Figure 4.5: Construction of a data collection region on a polyhedral particle. (p. 83). If a collision point lies on one of these sub-regions, then the collision data is associated to the corresponding vertex.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.5 Construction of a data collection region on a polyhedra.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.5%20Construction%20of%20a%20data%20collection%20region%20on%20a%20polyhedra.jpg)
 
 Figure 4.5: Construction of a data collection region on a polyhedral particle.
 
@@ -2263,7 +2263,7 @@ Each one of the energy spectra plots generated by this module involves one of th
 
 <!-- page: 90 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p90_46.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p90_46.jpg)
 
 The contacts energy spectra module follows the same approach considered in the inter-group collision statistics module to classify collision energy data. Therefore, an individual contact-based energy spectra curve will be generated potentially for each pair of particle groups present in a simulation. And similarly for every particle-group-boundary pair.
 
@@ -2283,7 +2283,7 @@ $$ P _ { i } ^ { \alpha } = \frac { \sum _ { \kappa } E _ { \kappa } ^ { \alpha 
 
 where $t _ { o u t }$ is the output time to which the plot corresponds, whereas $t _ { s t a r t }$ is the time at which the energy data began to be registered. The value of $t _ { s t a r t }$ can be specified in the Rocky UI through Start Time. Another parameter that controls when the energy data begins to be collected is Time Delay After Release. Data of any collision occurring to a particle is ignored after its entrance into the simulation, during a time lapse equal to the value of that parameter. The sum in Equation 4.41 (p. 91) comprehends all collisions that fulfill the time constraint cited above and involves particles that belong to a given pair of particle groups or a pair particle-group-boundary. As mentioned before, each curve in a contact-based energy spectra plot is always related to one of such pairs.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.7 Overlap-time diagram of a collision with multiple loadi.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.7%20Overlap-time%20diagram%20of%20a%20collision%20with%20multiple%20loadi.jpg)
 
 Figure 4.7: Overlap-time diagram of a collision with multiple loading-unloading periods.
 
@@ -2301,7 +2301,7 @@ $$ C \big ( P _ { i } ^ { \alpha } \big )   =   \sum _ { j = 1 } ^ { n _ { b } }
 
 That is, the vertical coordinate of a cumulative power point results from the sum of the vertical co-ordinates of all points in the power curve located to the right, up to the given point.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.8 Example of a cumulative power curve ·in purple· generat.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.8%20Example%20of%20a%20cumulative%20power%20curve%20·in%20purple·%20generat.jpg)
 
 Figure 4.8: Example of a cumulative power curve (in purple) generated from a power distribution curve (in green).
 
@@ -2317,7 +2317,7 @@ $$ e _ { p } ^ { \alpha } { = } \frac { E _ { p } ^ { \alpha } } { m _ { p } }\t
 
 where $m _ { p }$ is the particle's mass, and $E _ { p } ^ { \alpha }$ is the energy per particle in a single registration event. As previously stated, is used to indicate one of the three types of energy considered in energy spectra plots: impact, shear, or dissipated.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图4.9 Schematics of a typical particles energy spectra plot.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图4.9%20Schematics%20of%20a%20typical%20particles%20energy%20spectra%20plot.jpg)
 
 Figure 4.9: Schematics of a typical particles energy spectra plot.
 
@@ -2357,13 +2357,13 @@ In order to optimize processing time, contact detection operations are performed
 
 <!-- page: 96 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.1 Contact detection stages in the general algorithm in Ro.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.1%20Contact%20detection%20stages%20in%20the%20general%20algorithm%20in%20Ro.jpg)
 
 Figure 5.1: Contact detection stages in the general algorithm in Rocky.
 
 <!-- page: 97 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.2 Neighborhood region of a particle in Rocky.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.2%20Neighborhood%20region%20of%20a%20particle%20in%20Rocky.jpg)
 
 Figure 5.2: Neighborhood region of a particle in Rocky.
 
@@ -2373,11 +2373,11 @@ In the second stage of contact detection, neighbor pairs of particle-particle or
 
 <!-- page: 98 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.3 Exact distance calculation between neighbor particles.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.3%20Exact%20distance%20calculation%20between%20neighbor%20particles.jpg)
 
 Figure 5.3: Exact distance calculation between neighbor particles.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p98_53.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p98_53.jpg)
 
 Regardless of the actual complexity of the algorithms, the end result is the set of all relevant geometrical parameters associated to a contact, such as the distance between particles, the application point of the contact forces, the orientation of the normal to the contact, etc. Physical contact will arise whenever the calculated distance between two particles or between a particle and a boundary is negative. The distance in this case is the normal overlap, needed for the calculation of the normal contact force.
 
@@ -2385,7 +2385,7 @@ After some number of timesteps, the list of neighbors for all particles in the s
 
 <!-- page: 99 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.4 Before updating neighbor lists, the maximum distance th.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.4%20Before%20updating%20neighbor%20lists,%20the%20maximum%20distance%20th.jpg)
 
 Figure 5.4: Before updating neighbor lists, the maximum distance that any pair of non-neighbor particles can move relative to each other is \delta _ { n e i g h b o r i n g } .
 
@@ -2395,11 +2395,11 @@ The neighboring distance $\delta _ { n e i g h b o r i n g }$ plays an important
 
 neighbor lists, and, consequently the total processing time of the first stage of contact detection may be high. On the other hand, in the situation depicted in Figure 5.5: Two cases with different magnitude of the neighboring distance $\delta _ { n e i g h b o r i n g }$ (p. 100)(b), when the value of $\delta _ { n e i g h b o r i n g }$ is relatively large, the opposite behavior is usually observed. In this case, the elevation in the number of neighbors per particle will produce a significant increase in the processing time of the second stage. But, at the same time, less frequent updates of the neighbor lists will be needed, therefore, the amount of processing time of the first stage will decrease.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.5 Two cases with different magnitude of the neighboring d.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.5%20Two%20cases%20with%20different%20magnitude%20of%20the%20neighboring%20d.jpg)
 
 Figure 5.5: Two cases with different magnitude of the neighboring distance \delta _ { n e i g h b o r i n g }
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p100_56.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p100_56.jpg)
 
 Users can override the default value of \delta _ { n e i g h b o r i n g } determined internally in Rocky. This parameter can be specified in the Advanced sub-tab of the Solver panel, where it is listed as Neighboring Distance. As \delta _ { n e i g h b o r i n g } can have a huge impact on the total processing time of a simulation, users must be very careful when specifying its value.
 
@@ -2463,7 +2463,7 @@ The sieve size of a particle is defined as the dimension of the smallest square 
 
 <!-- page: 103 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.6 Sieve size of a polyhedral particle.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.6%20Sieve%20size%20of%20a%20polyhedral%20particle.jpg)
 
 Figure 5.6: Sieve size of a polyhedral particle.
 
@@ -2471,7 +2471,7 @@ As a first step, the major axis of the particle is determined. In order to do th
 
 <!-- page: 104 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.7 Example of a slice considered for determining sieve siz.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.7%20Example%20of%20a%20slice%20considered%20for%20determining%20sieve%20siz.jpg)
 
 Figure 5.7: Example of a slice considered for determining sieve size candidates.
 
@@ -2481,7 +2481,7 @@ Then, all vertices contained between the two limiting planes are projected ortho
 
 <!-- page: 105 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.8 Projection of the vertices onto an orthogonal plane to.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.8%20Projection%20of%20the%20vertices%20onto%20an%20orthogonal%20plane%20to.jpg)
 
 Figure 5.8: Projection of the vertices onto an orthogonal plane to the major axis.
 
@@ -2499,7 +2499,7 @@ During a simulation, Rocky solves the motion equations for every single particle
 
 Figure 5.9: Axis-angle representation of a rotation in a 3D space.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.9 Axis-angle representation of a rotation in a 3D space.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.9%20Axis-angle%20representation%20of%20a%20rotation%20in%20a%203D%20space.jpg)
 
 Figure 5.9: Axis-angle representation of a rotation in a 3D space.
 
@@ -2515,27 +2515,27 @@ The effect of multiplying the rotation matrix by a vector expressed in the parti
 
 <!-- page: 107 -->
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.10 Examples of the orientation of a particle represented.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.10%20Examples%20of%20the%20orientation%20of%20a%20particle%20represented.jpg)
 
 Figure 5.10: Examples of the orientation of a particle represented with the axisangle formalism.
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/图5.10 Examples of the orientation of a particle represented_2.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/图5.10%20Examples%20of%20the%20orientation%20of%20a%20particle%20represented_2.jpg)
 
 Figure 5.10: Examples of the orientation of a particle represented with the axisangle formalism.
 
 (a)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p107_63.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p107_63.jpg)
 
 (b)
 
 $$ \begin{array} { r } { \mathbf { u } = ( 1 , 0 , 0 ) , } \\ { \pmb { \theta } = \pmb { 9 0 ^ { o } } . } \end{array} $$
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p107_64.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p107_64.jpg)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p107_65.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p107_65.jpg)
 
-![](Rocky Technical Manual_Ansys_2024 R2_2024---图片/整页图-p107_66.jpg)
+![](Rocky%20Technical%20Manual_Ansys_2024%20R2_2024---图片/整页图-p107_66.jpg)
 
 <!-- page: 108 -->
 
