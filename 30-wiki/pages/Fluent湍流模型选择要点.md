@@ -11,9 +11,9 @@ sources:
   - book: Ansys Fluent User's Guide
     section: §15.2
     lines: "#L61493-#L61604"
-related: ["[[Fluent空间离散格式的选择]]", "[[Fluent网格质量评价指标]]", "[[Ansys Fluent User's Guide]]"]
+related: ["[[Fluent空间离散格式的选择]]", "[[Fluent网格质量评价指标]]", "[[Ansys Fluent User's Guide]]", "[[Ansys Fluent Theory Guide]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Fluent湍流模型选择要点
@@ -41,3 +41,5 @@ Fluent 提供 RANS、SRS 等湍流模型系列；§15.2 先讨论模型选择的
 ## 低雷诺数项与近壁处理
 
 $k$-$\omega$ 模型的低雷诺数项（low-Re）可模拟层流-湍流转捩，但标定并不充分；对壁面边界层转捩，手册更推荐 SST 配合 Transition SST、Intermittency Transition 或 Transition $k$-$kl$-$\omega$ 模型，因此不鼓励使用 low-Re 项（`#L61557-#L61559`）。
+
+各模型的完整控制方程与模型常数推导见 [[Ansys Fluent Theory Guide]]（理论手册，本批未建页）。

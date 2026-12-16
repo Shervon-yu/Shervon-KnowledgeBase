@@ -11,9 +11,9 @@ sources:
   - book: Ansys Fluent User's Guide
     section: §36.2
     lines: "#L103532-#L103761"
-related: ["[[Fluent压力速度耦合算法与欠松弛]]", "[[Fluent残差定义与收敛判据]]", "[[Fluent多相流模型设置流程与体积分数格式]]", "[[Ansys Fluent User's Guide]]"]
+related: ["[[Fluent压力速度耦合算法与欠松弛]]", "[[Fluent残差定义与收敛判据]]", "[[Fluent多相流模型设置流程与体积分数格式]]", "[[Ansys Fluent User's Guide]]", "[[Ansys Fluent Theory Guide]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Fluent空间离散格式的选择
@@ -49,3 +49,5 @@ updated: 2026-12-15
 ## 适用范围与边界
 
 以上是用户手册对通用设置的建议，具体网格类型、流动条件与其余模型设置需联合判断；模型兼容性问题另见手册附录 A（`#L103532-#L103761`）。
+
+离散格式与求解器理论推导见 [[Ansys Fluent Theory Guide]]（理论手册，本批未建页）。
