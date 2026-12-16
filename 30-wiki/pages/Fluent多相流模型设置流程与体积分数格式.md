@@ -14,7 +14,7 @@ sources:
   - book: Ansys Fluent User's Guide
     section: §26.2
     lines: "#L85110-#L85225"
-related: ["[[Fluent空间离散格式的选择]]", "[[Fluent压力速度耦合算法与欠松弛]]", "[[Ansys Fluent User's Guide]]", "[[Rocky User Manual]]"]
+related: ["[[Fluent空间离散格式的选择]]", "[[Fluent压力速度耦合算法与欠松弛]]", "[[Ansys Fluent User's Guide]]", "[[Rocky User Manual]]", "[[Fluent Workspaces Tutorials]]"]
 supersedes: []
 updated: 2026-12-16
 ---
@@ -60,3 +60,4 @@ VOF、Mixture 及开启 Multi-Fluid VOF 的 Eulerian 模型需指定 Interface M
 ## 延伸
 
 - DEM 颗粒侧的操作入口与耦合设置见 [[Rocky User Manual]]。
+- Workspaces 环境中涉及多相流/材料加工的算例流程见 [[Fluent Workspaces Tutorials]]。
