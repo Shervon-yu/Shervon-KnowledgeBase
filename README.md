@@ -13,8 +13,11 @@ LLM Wiki 落地库（v3.18，2026-11-23）：原件只读 + 解析全文 + 542 �
 | `20-md\` | 解析出的正文 `.md` + 1858 张图（119.4 MB） | 脚本生成（`ingest.ps1` → MinerU → `ingest-build.ps1`） |
 | `30-wiki\` 机器区 | `manifest.csv` / `catalog.md` / `todo.md` / `issues.log` / `figures-*.md` / `index*.md` / `_lint.md` | 脚本重建（`catalog.ps1`、`wiki-index.ps1`、`wiki-lint.ps1`、`figure-index.py`） |
 | `30-wiki\` 人写区 | `pages\` 542 页（概念/实体/总览）、`sources\` 5 页书源、`openq\` 3 页冲突、`howto\` 0 页（项目复盘预留，rules §12.2 五目录之四，comparisons 未单建、对比页暂放 pages）；`glossary.md`、`log.md` | 只有 LLM 写；人在 Obsidian 只读 |
-| `40-scratch\` | 一次性脚本、parse 中间产物、备份 | 只往这里放新建物 |
-| `90-tool\` | `rules.md` v3.18、`AGENTS.wiki.md` v1.2、`prompt-dsh.md` v3.3、`prompt.md`、`taxonomy.md`、`VERSION`、`scripts\` 15 个 | 改规则时 |
+| `40-scratch\` | 建库阶段一次性脚本、parse 中间产物、备份（草稿区） | 建库过程新建物只往这里放；不承接真实工程项目文档 |
+| `50-handoff\` | 部署交接包：DSH 全局规则、kb 语义库快照、Obsidian 安装包说明 | 维护交接包时 |
+| `60-illustration\` | 知识库介绍插图 6 张（PNG，编号 01–06） | 改说明图时 |
+| `70-workdocs\` | 用知识库解决真实工程项目问题时产出的中间文档（非草稿） | 用户或按用户当次请求的 LLM 写入；不回写原料层 |
+| `90-tool\` | `rules.md` v3.30、`AGENTS.wiki.md` v1.8、`prompt-dsh.md` v3.6、`prompt.md`、`taxonomy.md`、`VERSION`、`scripts\` 15 个 | 改规则时 |
 
 一本书的正文与图：
 
@@ -41,8 +44,8 @@ LLM Wiki 落地库（v3.18，2026-11-23）：原件只读 + 解析全文 + 542 �
 ## 设计文档
 
 - **设计与实施方案**：`kb-blueprint.md`，2262 行（2026-11-23 复测更新 §2/§3、删除过时 §7、新增 §8.7 四方案复评）。
-- **写 wiki 的编辑契约**：`90-tool\AGENTS.wiki.md` v1.7（写者边界、页面契约、Ingest 六步、Query 四步、Lint 十项、禁止）。
-- **解析层规则**：`90-tool\rules.md` v3.27（§12 30-wiki 层、§13 页面契约、§14 引用格式、§15 SOP、§16 生成规范）。
+- **写 wiki 的编辑契约**：`90-tool\AGENTS.wiki.md` v1.8（写者边界、页面契约、Ingest 六步、Query 四步、Lint 十项、禁止）。
+- **解析层规则**：`90-tool\rules.md` v3.30（§12 30-wiki 层、§13 页面契约、§14 引用格式、§15 SOP、§16 生成规范）。
 - **建页规则**：`90-tool\rules-page.md` v0.3（细读建页：边读边判、页型模板套用与登记、溯源指针、不要求公式）。
 - **入库 SOP**：`90-tool\prompt-dsh.md` v3.6（十二步、20 元上限口径）。
 - **Obsidian**：本夹直接作 vault 打开；`.obsidian\app.json` 已排除 `10-source\`、`20-md\`、`40-scratch\`、`90-tool\`、`00-inbox\`；`.obsidian\` 不进版本库（`.gitignore`）。
