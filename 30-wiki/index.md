@@ -1,7 +1,7 @@
 # Wiki 索引（领域树）
 
 > 本文件由 `90-tool\scripts\wiki-index.ps1` 生成。按领域与 section 两级拆成分册（index-<领域>-<section>.md），单册超 300 行再按条数分块。
-> 生成时间：2026-12-16 10:06
+> 生成时间：2026-12-23 14:29
 
 | 领域 | 页数 | 分册 |
 |:---|---:|:---|
@@ -11,5 +11,7 @@
 | 压力容器标准 | 62 | index-压力容器标准-pages.md index-压力容器标准-sources.md |
 | 计算流体力学 | 50 | index-计算流体力学-pages.md index-计算流体力学-sources.md |
 | 离散元 | 4 | index-离散元-sources.md |
+| 永磁材料 | 3 | index-永磁材料-pages.md index-永磁材料-sources.md |
+| 稀土永磁材料 | 2 | index-稀土永磁材料-sources.md |
 | 高分子材料 | 1 | index-高分子材料-sources.md |
 
