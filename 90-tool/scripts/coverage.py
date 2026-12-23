@@ -69,6 +69,9 @@ def parse_range(text):
 
 def find_sources_page(book):
     key = book.split('_')[0]
+    exact = os.path.join(ROOT, '30-wiki', 'sources', key + '.md')
+    if os.path.isfile(exact):
+        return exact, io.open(exact, encoding='utf-8').read()
     for f in glob.glob(os.path.join(ROOT, '30-wiki', 'sources', '*.md')):
         t = io.open(f, encoding='utf-8').read()
         if key in os.path.basename(f) or key in t[:2000]:
