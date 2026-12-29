@@ -29,10 +29,27 @@ $scripts = Split-Path -Parent $PSCommandPath
 $root = Split-Path -Parent (Split-Path -Parent $scripts)
 $py = 'C:\Users\shervon\.local\mineru\Scripts\python.exe'
 if (-not (Test-Path $py)) { $py = 'python' }
-$md = Join-Path $root "20-md\$Book.md"
-$img = Join-Path $root "20-md\$Book---图片"
-
-if (-not (Test-Path $md)) { throw "找不到 md：$md（先用 ingest.ps1 解析并建夹）" }
+# 20-md 已按主题分组：入库夹名可能在 20-md\<主题>\<入库夹>.md（兼容旧的根层平铺）
+$md = ''
+$direct = Join-Path $root "20-md\$Book.md"
+if (Test-Path -LiteralPath $direct -PathType Leaf) {
+    $md = $direct
+} else {
+    $mdRoot = Join-Path $root '20-md'
+    $hits = @()
+    if (Test-Path -LiteralPath $mdRoot) {
+        $hits = @(Get-ChildItem -LiteralPath $mdRoot -Recurse -File -Filter '*.md' -ErrorAction SilentlyContinue |
+                  Where-Object { $_.Name -eq ($Book + '.md') -and $_.FullName -notmatch '\\_quarantine\\' } |
+                  Sort-Object -Property FullName)
+    }
+    if ($hits.Count -eq 1) {
+        $md = $hits[0].FullName
+    } elseif ($hits.Count -gt 1) {
+        throw "20-md 下有多个同名 md：$Book（$($hits.FullName -join '；')）"
+    }
+}
+if (-not $md -or -not (Test-Path -LiteralPath $md -PathType Leaf)) { throw "找不到 md：20-md 下（含主题子目录）$Book.md（先用 ingest.ps1 解析并建夹）" }
+$img = Join-Path (Split-Path -Parent $md) "$Book---图片"
 
 $zipArgs = @()
 if ($ZipDir) { $zipArgs = @('--zipdir', $ZipDir) }

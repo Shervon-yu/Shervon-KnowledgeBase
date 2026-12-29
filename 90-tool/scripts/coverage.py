@@ -31,9 +31,24 @@ SUSPECT_SPAN = 1200      # 单页 sources.lines 跨度告警阈值（行）
 SUSPECT_UNBUILT = 0.15   # 未建+并入 占比下限
 
 
+def find_md(book):
+    """在 20-md 根及主题子目录（排除 _quarantine）定位 <入库夹名>.md。"""
+    direct = os.path.join(ROOT, '20-md', book + '.md')
+    if os.path.isfile(direct):
+        return direct
+    hits = []
+    for base, dirs, files in os.walk(os.path.join(ROOT, '20-md')):
+        dirs[:] = [d for d in dirs if d != '_quarantine']
+        if book + '.md' in files:
+            hits.append(os.path.join(base, book + '.md'))
+    if len(hits) > 1:
+        raise SystemExit('20-md 下有多个同名 md：%s（%s）' % (book, '、'.join(sorted(hits))))
+    return sorted(hits)[0] if hits else None
+
+
 def md_lines(book):
-    p = os.path.join(ROOT, '20-md', book + '.md')
-    if not os.path.exists(p):
+    p = find_md(book)
+    if not p:
         return None
     return io.open(p, encoding='utf-8').read().split('\n')
 
@@ -263,7 +278,7 @@ def main():
     book = a.Book
     lines = md_lines(book)
     if lines is None:
-        print('md 不存在：' + os.path.join(ROOT, '20-md', book + '.md'))
+        print('md 不存在：20-md 下（含主题子目录，排除 _quarantine）找不到 ' + book + '.md')
         return 2
     secs = sections(lines)
     h3 = [s for s in secs if s['level'] == 3]

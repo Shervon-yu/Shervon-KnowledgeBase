@@ -53,11 +53,19 @@ def main():
     ap.add_argument("--maxdist", type=int, default=25)
     a = ap.parse_args()
 
-    mds = glob.glob(os.path.join(MDROOT, a.book + ".md"))
+    # 20-md 已按主题分组：md 与同名图夹在 20-md\<主题>\ 下
+    mds = []
+    for base, dirs, files in os.walk(MDROOT):
+        dirs[:] = [d for d in dirs if d != "_quarantine"]
+        if a.book + ".md" in files:
+            mds.append(os.path.join(base, a.book + ".md"))
+    mds.sort()
     if not mds:
-        raise SystemExit("找不到 md：%s" % os.path.join(MDROOT, a.book + ".md"))
+        raise SystemExit("找不到 md：20-md 下（含主题子目录）%s.md" % a.book)
+    if len(mds) > 1:
+        raise SystemExit("20-md 下有多个同名 md：%s（%s）" % (a.book, "、".join(mds)))
     path = mds[0]
-    imgdir = os.path.join(MDROOT, a.book + "---图片")
+    imgdir = os.path.join(os.path.dirname(path), a.book + "---图片")
     L = io.open(path, encoding="utf-8").read().split("\n")
 
     page_of, cp = [], "1"

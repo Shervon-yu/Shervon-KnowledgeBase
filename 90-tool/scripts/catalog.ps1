@@ -46,7 +46,7 @@ $KindLabel = @{ 'book' = '教材 / 图书'; 'standard' = '标准规范'; 'paper'
 $LayerLabel = @{ '(扁平)' = '未分组（扁平）'; 'NA' = '未分组（扁平）' }
 function Get-Layer([string]$relMd) {
     $p = ($relMd -replace '^20-md/', '') -split '/'
-    if ($p.Count -ge 3) { return (($p[0..($p.Count - 2)]) -join '/') }
+    if ($p.Count -ge 2) { return (($p[0..($p.Count - 2)]) -join '/') }
     return '(扁平)'
 }
 
@@ -61,6 +61,13 @@ if (Test-Path -LiteralPath $MdRoot) {
         if ($fm['kind'] -eq 'note') { $notes++; continue }
         $rel = ($f.FullName.Substring($Root.Length + 1)) -replace '\\', '/'
         $layer = Get-Layer $rel
+        # 主题分组：md 实际所在子目录（20-md/<主题>/<md>）即主题；src 同理落在 10-source/<主题>/<入库夹>
+        $mdSub = $rel -replace '^20-md/', ''
+        $segs = $mdSub -split '/'
+        $pathTopic = if ($segs.Count -ge 2 -and $segs[0] -ne '_quarantine') { $segs[0] } else { '' }
+        $derivedSrc = '10-source/' + ($mdSub -replace '\.md$', '')
+        $srcVal = if ($pathTopic -and (Test-Path -LiteralPath (Join-Path $Root $derivedSrc) -PathType Container)) { $derivedSrc } else { $fm['src'] }
+        $topicVal = if ($pathTopic) { $pathTopic } else { $fm['topic'] }
         $q = if ($fm['quality']) { $fm['quality'] } else { 'ok' }
         $st = if ($q -eq 'ok' -or $q -eq 'warn') { 'ok' } else { 'quarantine' }
         [void]$docs.Add([pscustomobject]@{
@@ -70,13 +77,13 @@ if (Test-Path -LiteralPath $MdRoot) {
             edition  = if ($fm['edition']) { $fm['edition'] } else { 'NA' }
             year     = $fm['year']
             kind     = if ($fm['kind']) { $fm['kind'] } else { 'book' }
-            topic    = if ($fm['topic']) { $fm['topic'] } else { 'NA' }
+            topic    = if ($topicVal) { $topicVal } else { 'NA' }
             layer    = $layer
             pages    = $fm['pages']
             ocr      = $fm['ocr']
             quality  = $q
             md       = $rel
-            src      = $fm['src']
+            src      = $srcVal
             sha256   = $fm['sha256']
             added    = $fm['added']
             status   = $st

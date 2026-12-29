@@ -1,8 +1,9 @@
-﻿# -*- coding: utf-8 -*-
-"""生成图索引：30-wiki/figures-<入库夹名>.md
+# -*- coding: utf-8 -*-
+"""生成图索引：30-wiki/figures/figures-<入库夹名>.md
 每条：行号 | 图名 | 所在节 | 是否整页图 | 是否有题
 """
 import io, os, re, sys, argparse
+from urllib.parse import unquote
 
 ap = argparse.ArgumentParser()
 ap.add_argument('-Book', required=True, help='入库夹名')
@@ -11,6 +12,16 @@ a = ap.parse_args()
 book = a.Book
 ROOT = a.Root
 md = os.path.join(ROOT, '20-md', book + '.md')
+if not os.path.isfile(md):
+    hits = []
+    for base, dirs, files in os.walk(os.path.join(ROOT, '20-md')):
+        dirs[:] = [d for d in dirs if d != '_quarantine']
+        if book + '.md' in files:
+            hits.append(os.path.join(base, book + '.md'))
+    hits.sort()
+    if len(hits) != 1:
+        raise SystemExit(f'20-md 下找不到唯一 md：{book}.md（命中 {len(hits)}）')
+    md = hits[0]
 L = io.open(md, encoding='utf-8').read().split('\n')
 
 sec = ''
@@ -19,7 +30,7 @@ for i, s in enumerate(L, 1):
     if s.startswith('## ') or s.startswith('### '):
         sec = re.sub(r'#+\s*', '', s).strip()
     for m in re.finditer(r'!\[\]\([^)]*图片/([^)]+)\)', s):
-        name = m.group(1)
+        name = unquote(m.group(1))
         wholepage = bool(re.match(r'整页图-p\d+_\d+', name))
         noCap = wholepage or name.startswith('未命名图') or re.match(r'^[a-z] ', name) is not None
         rows.append((i, name, sec, '整页' if wholepage else '', '无题' if noCap else '有题'))

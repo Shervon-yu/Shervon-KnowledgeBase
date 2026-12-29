@@ -253,4 +253,4 @@ Fluent 2024 R2 求解器与物理模型理论手册，覆盖基本流动控制�
 
 ## 溯源约定
 
-本书引用统一写成 `《Ansys Fluent Theory Guide》§节号（#L行号）`，行号是 `20-md\Ansys Fluent Theory Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Ansys Fluent Theory Guide》§节号（#L行号）`，行号是 `20-md/流体仿真/Ansys Fluent Theory Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

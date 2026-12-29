@@ -709,7 +709,7 @@ def build(book, mode):
         print("  preview -> %%TEMP%%\\preview-%s.md" % book)
         return
 
-    mdpath = os.path.join(MDROOT, cfg["name"])
+    mdpath = cfg.get("mdpath") or os.path.join(cfg["outdir"], cfg["name"])
     # 保留既有 YAML frontmatter（重建正文不重写元数据；catalog.ps1 依赖它）
     fm = ""
     if os.path.exists(mdpath):
@@ -718,7 +718,7 @@ def build(book, mode):
             end = old_txt.find("\n---", 3)
             if end > 0:
                 fm = old_txt[: end + 4].rstrip("\n") + "\n\n"
-    imgdir = os.path.join(MDROOT, cfg["name"][:-3] + "---图片")
+    imgdir = os.path.join(os.path.dirname(mdpath), cfg["name"][:-3] + "---图片")
     if not os.path.isdir(imgdir):
         os.makedirs(imgdir)
     io.open(mdpath, "w", encoding="utf-8", newline="\n").write(fm + text)
@@ -733,32 +733,92 @@ def build(book, mode):
     print("  wrote %s ; images copied=%d" % (mdpath, copied))
 
 
+def _find_md(key):
+    """解析入库夹名 / 带主题的 md 路径 / 任意 md 路径 → md 绝对路径。
+    在 20-md 根及主题子目录（排除 _quarantine）中查找：精确名优先；
+    无路径分隔符的前缀仅在唯一匹配时接受，避免把书稿写到错误的主题目录。"""
+    if os.path.isfile(key) and key.lower().endswith(".md"):
+        return os.path.abspath(key)
+    if os.path.isdir(key):
+        kd = key.rstrip("\\/")
+        if kd.endswith("---图片"):
+            d = os.path.dirname(kd)
+            cand = os.path.join(d, os.path.basename(d) + ".md")
+            if os.path.isfile(cand):
+                return os.path.abspath(cand)
+        cands = sorted(glob.glob(os.path.join(kd, "*.md")))
+        if len(cands) == 1:
+            return os.path.abspath(cands[0])
+        raise SystemExit("目录里找不到唯一 md：%s" % key)
+    norm = key.replace("\\", "/").strip("/")
+    if norm.startswith("20-md/"):
+        norm = norm[5:]
+    if norm.endswith("---图片"):
+        norm = norm[:-5]
+    if norm.lower().endswith(".md"):
+        norm = norm[:-3]
+    direct = os.path.join(MDROOT, *norm.split("/")) + ".md"
+    if os.path.isfile(direct):
+        return os.path.abspath(direct)
+    exact, pref = [], []
+    has_sep = "/" in norm
+    for base, dirs, files in os.walk(MDROOT):
+        dirs[:] = [d for d in dirs if d != "_quarantine"]
+        for fn in sorted(files):
+            if not fn.lower().endswith(".md"):
+                continue
+            stem = fn[:-3]
+            full = os.path.join(base, fn)
+            if has_sep:
+                rel = os.path.relpath(full, MDROOT).replace("\\", "/")[:-3]
+                if rel == norm:
+                    exact.append(full)
+            elif stem == norm:
+                exact.append(full)
+            elif stem.startswith(norm):
+                pref.append(full)
+    hits = sorted(set(exact)) if exact else sorted(set(pref))
+    if not hits:
+        raise SystemExit("20-md 下（含主题子目录）找不到 md：%s" % key)
+    if len(hits) > 1:
+        raise SystemExit("20-md 下有多个候选 md（请给完整入库夹名）：%s" % "；".join(hits))
+    return os.path.abspath(hits[0])
+
+
 def _resolve(key):
-    """按入库夹名解析 outdir / md 名 / zip 目录，并登记到 BOOKS。"""
+    """按入库夹名解析 md 所在目录(outdir) / md 名 / zip 目录，并登记到 BOOKS。
+    md 可位于 20-md/<主题>/；解析产物可在 10-source/<主题>/<入库夹>/。"""
     if key in BOOKS:
         return BOOKS[key]
-    outdir = MDROOT
-    key_md = os.path.join(MDROOT, key + ".md")
-    mds = [key_md] if os.path.isfile(key_md) else glob.glob(os.path.join(MDROOT, key + "*.md"))
-    if not mds:
-        raise SystemExit("20-md 根找不到 md：%s" % key)
-    name = os.path.basename(mds[0])
+    mdpath = _find_md(key)
+    outdir = os.path.dirname(mdpath)
+    name = os.path.basename(mdpath)
     zipdir = _ZIP_OVERRIDE
     if not zipdir:
         cands = [os.path.join(SRC, key), os.path.join(tempfile.gettempdir(), "mk-full", key)]
-        # 回退：按书名前缀匹配解析器产物目录（mk-full\<书名>、mk-full\化工原理）
-        for root in (SRC, os.path.join(tempfile.gettempdir(), "mk-full")):
-            if os.path.isdir(root):
-                for d in os.listdir(root):
-                    if key.startswith(d):
-                        cands.append(os.path.join(root, d))
+        # 回退：按书名前缀匹配解析器产物目录（旧平铺 10-source\<入库夹> / mk-full\<书名>；
+        # 主题分组 10-source\<主题>\<入库夹>）
+        for root, grouped in ((SRC, True), (os.path.join(tempfile.gettempdir(), "mk-full"), False)):
+            if not os.path.isdir(root):
+                continue
+            for d in sorted(os.listdir(root)):
+                p = os.path.join(root, d)
+                if not os.path.isdir(p):
+                    continue
+                if key.startswith(d):
+                    cands.append(p)
+                if grouped:
+                    for d2 in sorted(os.listdir(p)):
+                        p2 = os.path.join(p, d2)
+                        if os.path.isdir(p2) and key.startswith(d2):
+                            cands.append(p2)
         for cand in cands:
             if os.path.isdir(cand) and glob.glob(os.path.join(cand, "*.zip")):
                 zipdir = cand
                 break
     if not zipdir:
         raise SystemExit("找不到解析产物目录（用 --zipdir 指定）：%s" % key)
-    BOOKS[key] = dict(zipdir=zipdir, outdir=outdir, name=name)
+    BOOKS[key] = dict(zipdir=zipdir, outdir=outdir, name=name, mdpath=mdpath)
     return BOOKS[key]
 
 
@@ -768,23 +828,19 @@ def _build_book(key, mode):
 
 
 def _resolve_md(key):
-    """只解析 20-md 根下的 md 名，不需要 MinerU 产物（v3.24：产物用完即删，
+    """只解析 20-md（含主题子目录）下的 md 路径，不需要 MinerU 产物（v3.24：产物用完即删，
     prune / verify 这类只靠 md + 图夹的工序不得因缺产物而失败）。"""
-    key_md = os.path.join(MDROOT, key + ".md")
-    mds = [key_md] if os.path.isfile(key_md) else glob.glob(os.path.join(MDROOT, key + "*.md"))
-    if not mds:
-        raise SystemExit("20-md 根找不到 md：%s" % key)
-    return os.path.basename(mds[0])
+    return _find_md(key)
 
 
 def _prune(key):
     """把 md 里没有引用的图片移到 40-scratch\\_acl\\orphan-images\\<入库夹名>\\ 暂存；
     验收全过后 ingest-build.ps1 会清空该书归档（v3.24 起归档只作验收前的回滚窗口）。"""
-    name = _resolve_md(key)
-    md = os.path.join(MDROOT, name)
+    md = _resolve_md(key)
+    name = os.path.basename(md)
     s = io.open(md, encoding="utf-8").read()
     ref = set(re.findall(r"---图片/([^)]+?\.jpg)", s))
-    imgdir = os.path.join(MDROOT, name[:-3] + "---图片")
+    imgdir = os.path.join(os.path.dirname(md), name[:-3] + "---图片")
     files = sorted(f for f in os.listdir(imgdir) if f.lower().endswith(".jpg"))
     orph = [f for f in files if f not in ref]
     print("  [prune] md=%s refs=%d files=%d orph=%d" % (name, len(ref), len(files), len(orph)))
@@ -923,16 +979,7 @@ def _lab_family(k):
 
 def _md_from_arg(arg):
     """入库夹名 / 夹内 md 路径 / 任意 md 路径 → md 绝对路径。"""
-    if os.path.isfile(arg) and arg.lower().endswith(".md"):
-        return os.path.abspath(arg)
-    p = os.path.join(MDROOT, arg + ".md")
-    if os.path.isfile(p):
-        return p
-    pat = os.path.join(MDROOT, arg + "*.md") if not os.path.isabs(arg) else os.path.join(arg, "*.md")
-    cands = glob.glob(pat)
-    if len(cands) == 1:
-        return cands[0]
-    raise SystemExit("找不到 md：%s" % arg)
+    return _find_md(arg)
 
 
 def verify(arg):

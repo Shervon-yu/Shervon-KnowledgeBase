@@ -21,15 +21,22 @@ def _latest_backup():
 
 BK = _latest_backup()
 PAIRS = {}
-for d in sorted(glob.glob(os.path.join(MDROOT, "*"))):
-    if not os.path.isdir(d):
-        continue
-    base = os.path.basename(d)
-    new_md = os.path.join(d, base + ".md")
-    old_md = os.path.join(BK, base + ".md")
-    if os.path.exists(new_md) and os.path.exists(old_md):
-        key = base.split("_")[0]
-        PAIRS[key] = (old_md, new_md)
+# 新版 md 位于 20-md\<主题>\<入库夹>.md（兼容旧根层平铺）；旧备份可在根层或子目录
+for base_dir, dirs, files in os.walk(MDROOT):
+    dirs[:] = sorted(d for d in dirs if d != "_quarantine" and not d.endswith("---图片"))
+    for fn in sorted(files):
+        if not fn.lower().endswith(".md"):
+            continue
+        base = fn[:-3]
+        new_md = os.path.join(base_dir, fn)
+        old_md = os.path.join(BK, fn)
+        if not os.path.exists(old_md):
+            cand = sorted(glob.glob(os.path.join(BK, "**", fn), recursive=True))
+            if len(cand) == 1:
+                old_md = cand[0]
+        if os.path.exists(new_md) and os.path.exists(old_md):
+            key = base.split("_")[0]
+            PAIRS[key] = (old_md, new_md)
 
 TR = str.maketrans({"（": "(", "）": ")", "，": ",", "：": ":", "；": ";", "．": ".", "－": "-", "—": "-", "…": "."})
 KEEP = re.compile(r"[^\u3400-\u9fffA-Za-z0-9]+")

@@ -1,345 +1,229 @@
-# 入库规则 v3.30
+# 入库规则 v3.31（2026-12-29）
 
-本文件是解析层规则的唯一来源；建页判据正文在 `rules-page.md`（v3.25 起）。`prompt-dsh.md`（DSH 会话）和 `prompt.md`（外部免费 agent）都只是把执行者引到这里。
-改规则：改本文件，同步 `VERSION` 与 `CHANGELOG.md`；所有规则文件（rules.md / AGENTS.wiki.md / prompt-dsh.md / rules-page.md / schema.md）的改动明细一律只记在 `CHANGELOG.md`，不写在被改的文件里。
+解析层（`10-source` / `20-md` → `30-wiki`）规则的唯一来源。建页判据见 `rules-page.md`；wiki 页面写作契约见 `AGENTS.wiki.md`；frontmatter 机器口径见 `schema.md`。冲突时执行更严的一条。
+改规则：同步本文件版本、`VERSION`、`CHANGELOG.md`；变更历史只记 CHANGELOG。
 
 ## 1. 总则
 
-**一个会话 = 一本书 = `00-inbox` 下一个文件夹 = 一个入库夹。** 不并行、不批量、不跳步。文件夹缺失时按第 2 节自动建，不停下询问。
-下文「入库夹」= 因一次入库而生成的那个文件夹，形如 `书名_作者_版次_年份`。
+**一个会话 = 一本书 = `00-inbox` 下一个非 `_` 文件夹 = 一个入库夹。** 不并行、不批量、不跳步。`ingest.ps1` 会顺序处理它看到的全部文件夹，所以运行前必须只留本书这一个文件夹；多于一个就停下问用户。
+下文「入库夹」= `书名_作者_版次_年份`。
 
 ## 2. 输入
 
-- `00-inbox` 顶层只认一个入库单元：**恰好一个文件夹 → 用它**；**只有散文件 → 自动建入库夹、把顶层散文件全部移入，继续，不询问**；**2 个以上文件夹 → 停，问处理哪一个**（不许自己挑）；**空 → 停，告诉用户放书**。
-- 自动建夹的命名：取文件名里的书名与作者，缺项写 `NA`，形如 `书名_作者_NA_NA`；文件名带 `(作者编著)`/`（作者主编）` 的，去掉括号与「编著/主编/著/编」；书名内全角 `－` 归一为半角 `-`。**这只是初值**：解析完必须用正文版权页/CIP 校准书名、版次、年份（例：文件名「汽液」而版权页是「气液」），不符就改名——入库夹、md 文件名、`10-source` 目录、frontmatter 的 `title/src` 同步改，改完重跑 `catalog.ps1`。
-- 文件夹名：`书名_作者_版次_年份`，缺项写 `NA`，例：`机械设计手册_成大先_第5版_2008`。
-- 一个文件夹内可有多个文件（分册、扫描页、补充图），按文件名排序依次解析，合并成一份正文。
-- 支持：`.pdf .png .jpg .jpeg .webp .bmp .tif .tiff`（走 MinerU）、`.md .txt`、`.docx .pptx .xlsx`（直接读 OOXML，不需要 Office）、`.html`（粗提取）。
-- **入库成功后，`00-inbox` 里这个文件夹若已空则删除**（原件此时已移进 `10-source`，inbox 只作传送带，不作仓库）。解析失败或走第 9 节手工回退时**保留原文件**，并在 `todo.md` 留痕。
-- 不支持：`.doc .ppt .xls`（97-2003）——要求另存为新格式。
+- `00-inbox` 顶层：恰好一个文件夹 → 用它；只有散文件 → 执行者先建入库夹并把散文件全部移入（脚本不自动建夹、不搬散文件）；2 个以上文件夹 → 停，问处理哪一个；空 → 停。
+- 入库夹初值 `书名_作者_NA_NA`：去掉文件名里的 `(作者编著)`、`（作者主编）` 等括号及「编著/主编/著/编」，全角 `－` 归一为 `-`。解析后用版权页/CIP 校准书名、版次、年份；不符则改入库夹目录、md 文件名、`10-source\<主题>\` 下目录名及 frontmatter 的 `title/edition/year/src`，`missing` 改为剩余缺项，重跑 `catalog.ps1`。
+- 文件夹名 `书名_作者_版次_年份`，缺项写 `NA`。一夹多文件（分册、扫描页、补充图）按文件名排序解析，合并成一份正文。
+- 支持：`.pdf .png .jpg .jpeg .webp .bmp .tif .tiff`（MinerU）、`.md .txt`、`.docx .pptx .xlsx`（直接读 OOXML，不需 Office）、`.html`（粗提取）；不支持 `.doc .ppt .xls`，要求另存为新格式。
+- 成功后 `00-inbox` 中已空的本书文件夹删除（原件已移入 `10-source`）。解析失败记 `30-wiki\issues.log` 并跳过该文件；整本无可读文本则整本不入库、原件留在 inbox，汇报「未完成」。不得声称脚本会写 `pending` 或 `todo.md`。
+- `70-workdocs\` 存真实工程项目中间文档，不是建库草稿区，不写入、不回写本链三层。
 
-## 3. 输出
+## 3. 输出与主题
 
-- 原件 → `10-source\<层级>\<入库夹>\`（移动，保持原文件名）
-- 正文与其他文档 → `20-md\<入库夹>.md`（**正文 md 平铺在 `20-md` 根**，不建书目录；2026-11-25 结构调整，旧布局 `20-md\<入库夹>\<入库夹>.md` 废止）
-- 图示 → `20-md\<层级>\<入库夹>---图片\`（**图夹与 md 同级、夹名带 `---图片` 后缀**；原 `20-md\<层级>\<入库夹>\图片\` 废止；文件名见第 5 节）
+- 原件 → `10-source\<主题>\<入库夹>\`（移动，保持原文件名）
+- 正文 → `20-md\<主题>\<入库夹>.md`
+- 图示 → `20-md\<主题>\<入库夹>---图片\`（图夹与正文 md 同主题目录、同级，夹名带 `---图片`）
 - 隔离 → `20-md\_quarantine\Q-<入库夹>.md`
-- 索引 → `30-wiki\manifest.csv`、`catalog.md`、`todo.md`（由 `catalog.ps1` 重建）
-- 建库过程的新建物（脚本/日志/临时目录）→ `40-scratch\`，一律不许落到根目录或 `20-md`、`10-source` 里；`40-scratch\` 是建库草稿区，不承接真实工程项目文档。
-- 真实工程项目用库过程中产出的中间文档（调研、计算书、操作流程、阶段方案、交付清单等）→ 根目录 `70-workdocs\`（v3.30 新增；写者：用户或按用户当次请求的 LLM），按 `<YYYY-MM-DD>_<主题>.md` 命名；不是草稿区，不得放进 `40-scratch\`，默认不回写 `10-source`、`20-md`、`30-wiki`。
+- 索引 → `30-wiki\manifest.csv`、`catalog.md`、`todo.md`，由 `catalog.ps1` 重建，不手改
+- 脚本/日志/临时目录 → `40-scratch\`
 
-`<层级>` 只作用于 `---图片` 图夹（正文 md 始终在 `20-md` 根），默认为空即 `20-md\<入库夹>---图片\`；只有第 4 节阈值触发时才出现分类夹。`10-source` 与 `20-md` 的层级仍须完全镜像。
+**主题契约**：现有主题 `化工工艺与设备`、`压力容器`、`永磁材料`、`流体仿真`（归口见 `taxonomy.md`）。一本书的三处产物必须同主题；禁止在 `10-source` 或 `20-md` 根平铺，禁止自造未登记主题。
+`ingest.ps1` 已有主题时必须传 `-Topic "<主题>"`；缺失或无效时脚本报错、列出可用主题并 `exit 2`，不会自动建组、不会静默平铺（旧别名 `-Layer` 仍可用，不作为步骤写法）。主题由用户确认后建目录，流程见 §4。
 
-frontmatter 字段：
+frontmatter 十五字段（顺序固定）：
 
 ```
 id / title / authors / edition / year / kind / topic / pages / ocr /
 quality / sha256 / src / files / added / missing
 ```
 
-`kind` 取值：`book spec paper project web other note`（`spec` = 标准/规范，避免与解析档位 `standard` 混淆）。`topic` 填分类夹名；扁平时填 `NA`；分组后手工补或由 `catalog.ps1` 回写。
+`kind` 取 `book / standard / paper / project / web / note`（standard = 标准/规范；`note` 书目不入 catalog）。`topic` 填主题名，与所在目录一致。
 
-## 4. 分层（v2.0 核心）
+## 4. 主题归口与 N 计数
 
-### 4.1 硬上限
-
-任一文件夹的直接子项（子文件夹数）**不得超过 40 个**。超过即为违规，必须先分组再入库。
-
-### 4.2 阈值
-
-令 **N** = `20-md` 下现有的图夹总数（`<入库夹>---图片\`，不含 `_quarantine`，含已被分组的）；正文 md 一律平铺在 `20-md` 根，不参与分层计数。
-
-| N | 规则 |
-|:---|:---|
-| N < 20 | **只许扁平**：图夹直接放 `20-md\`，不建任何分类夹 |
-| 20 ≤ N ≤ 40 | **可选分组**：能一眼看出某一主题 **≥ 3 个**图夹同类时，可建一个分类夹把它们移进去；看不出就继续扁平 |
-| N > 40 | **必须分组**：直到层数 x 满足 `40^(x-1) < N ≤ 40^x`，且每个文件夹直接子项 ≤ 40 |
-
-- 例：N=41 → 至少 1 层分类夹、`20-md` 下 ≤40 个子项；N=1601 → 至少 2 层。
-- 允许**分类夹与图夹同层混放**（例如 `20-md\机械\` 与 `20-md\化工原理_…---图片\` 并列）。
-- 「明显同类」指同一学科、同一项目或同一来源的成套资料，不是硬性分类学。
-
-### 4.3 分类夹命名
-
-- 用主题词：`机械`、`流体`、`仪表`、`公司项目`、`奇门遁甲`……中英文皆可，不带序号前缀。
-- 已存在同名或同义分类夹就**复用它**，不许建 `机械2`、`mechanical` 两个并列夹。
-- 分类夹名不写进 `taxonomy.md` 也可以建；`taxonomy.md` 只是**建议清单**，不再是白名单。
-
-### 4.4 重排时机（每进一本就重排）
-
-**每次新增一个入库夹时，先判定它归哪个分类夹，再决定放哪一层**，不要等到硬阈值才动。
-
-1. 先看现有一级/各级分类夹里**已经装着什么入库夹**——判断依据是夹内实际内容，不是夹名。
-2. 有一看就合适的 → 直接放进去（需要时先建该分类夹）。
-3. 没有合适的，但存在若干个能凑成一类的入库夹 → 新建分类夹，**只把本次这一本放进去；别人的入库夹不动**（批量归并见 4.5）。
-4. 夹名不再贴合内容时**允许改名**（`仪表` → `测量与控制`）；改名后必须重跑 `catalog.ps1`。
-5. 每次重排后自检：任一文件夹直接子项 ≤ 40；`20-md` 与 `10-source` 层级完全镜像。
-
-### 4.5 谁负责重排
-
-- 外部 agent：只决定**自己这一本**应放哪一层（复用已有分类夹或按 4.2 新建一个），**不移动别人的入库夹**。
-- 全局重排（把散落入库夹归并、拆超限夹）由 **DSH** 负责；外部 agent 建分类夹时可移动本次入库的夹，归并既有夹只有 DSH 能做；`catalog.ps1` 会在 `todo.md` 里报「层级体检」（当前 N、是否超限、建议动作）。
-- 任何移动之后必须重跑 `catalog.ps1`，否则索引路径失效。
+- **N** = `20-md` 下全部入库正文 md 数（含 warn，不含 `_quarantine` 与 note）。N 用于 §10 汇报与 `todo.md` 旧体检文案；规模触发器用 §17 页数口径。**分类不再按 N 阈值决定**。
+- 规则：新书必须按 `taxonomy.md` 归入现有四主题之一，三处同主题。N 小于 20 或超过 40 都不改变这一点。
+- `todo.md` 第 4 节仍由 `catalog.ps1` 打印旧「层级体检」阈值文字；若出现「保持扁平」「必须分组」等字样，不据此移动或新建分类夹，分组只按本节执行。
+- 归口拿不准（两主题都说得通）→ 停，问用户；不看文献类型下菜（标准也按内容归口）。
+- **扩展主题**（仅用户确认）：在 `10-source\`、`20-md\` 下各建一个同名目录（目录内不得有同名 `<主题>.md`，否则 `ingest.ps1` 会当成入库夹），登记 `taxonomy.md` 后再用 `-Topic`；脚本不会自动建主题。
+- 已有书改主题、改名、移动只由 DSH 在用户明确授权后做；任何移动后必须重跑 `catalog.ps1`。全程保持 `10-source\<主题>\<入库夹>\` ↔ `20-md\<主题>\<入库夹>.md` + `---图片` 镜像。
 
 ## 5. 图示规则（强制）
 
-原文出现"图X.X 说明"（含"如图所示（图 3-1 …）"）时：
-
-- **正文**：文字照常转换，图号与说明原样保留（`图3-1 结构示意图`），不改写法、不删图号。
-- **图片**：由 MinerU 导出（`--format zip` 的 `images/`），脚本读 `middle_json.json` 定位图题，改名后放入入库夹的 `图片\` 子目录。
-- **文件名**：`图1.1 问题描述.jpg` = 图号 + 一个空格 + 说明；图号归一为 `图X.Y`；说明超 60 字截断。
-- **禁用字符**：`( ) [ ] { } * ? : " < > | / \ # %` 一律换成空格或下划线——括号/方括号会截断 markdown 的 `![](...)` 链接，是硬错误；图题里的引用号（`[31]`、`[31-33]`）在命名前先剥掉。
-- **多子图**：`图3.1 结构示意图_a.jpg`、`_b`、`_c`（不用 `(a)`）。
-- **无图号**：`未命名图1.jpg`、`未命名图2.jpg`……
-- **md 链接**：`![](<入库夹>---图片/图1.1 问题描述.jpg)`——带 `<入库夹>---图片/` 前缀，不出现绝对路径；**目标写真实文件名，含空格照写，不加 `%20`**（`check-links.ps1` 按原文判：含 `%` 一律记 bad，即使解码后文件存在）。
-- **同号重复**：第二次起加 `_2`、`_3`，再与子图后缀组合为 `_a_2`。
+- 正文：原文图号与图题原样保留（如 `图3-1 结构示意图`），不删图号、不改写法。
+- 图片：由 MinerU 导出，脚本按 `middle_json.json` 定位图题并改名，放入 `20-md\<主题>\<入库夹>---图片\`（旧 `图片\` 子目录作废）。
+- 文件名：`图X.Y 说明.jpg`（图号归一为 `图X.Y`，如 `图1.1 问题描述.jpg`）；说明超 60 字截断；图题引用号 `[31]`、`[31-33]` 命名前剥掉。
+- 禁用字符 `( ) [ ] { } * ? : " < > | / \ # %` 换成空格或下划线。子图用 `_a`、`_b`；同号重复用 `_2`、`_3`，与子图组合为 `_a_2`。无图号图按 §16 第 4 条定名，不编造图号。
+- md 链接：`![](<入库夹>---图片/图1.1 问题描述.jpg)`，只用相对路径；真实文件名含空格照写，不主动写 `%20`/百分号编码（`check-links.ps1` 解码后校验，兼容已有编码链接）。
 
 ## 6. 命名
 
-`书名_作者_版次_年份.ext`；正文 md 与入库夹同名。入库夹名与 md 名必须一致。
+文件名 `书名_作者_版次_年份.ext`；正文 md、入库夹、图夹前缀、frontmatter `title` 同名。
 
-## 7. 质检（自动，`ingest.ps1` 内）
+## 7. 质检（`ingest.ps1` 内自动）
 
 | 指标 | 阈值 | 处置 |
 |---|---|---|
-| 有效字符（去空白） | < 200 | `quarantine` → `20-md\_quarantine\Q-*.md` |
-| 有效字符 | 200 ~ 2000 | `warn`，照常入库，记 `todo.md` |
-| U+FFFD 占比 | > 2% | `quarantine` |
-| 单个 md/txt | > 5 MiB | 记 `todo.md`，不拦 |
-| PDF 解析失败 | — | 原件归档，正文记 `pending`，进 `todo.md` |
-| 图题存在但 MinerU 未导出图 | — | `figures.py`/`check-links.ps1` 报缺图数 + 清单，进 `todo.md`（可选：按页重解析补齐） |
+| 有效字符（去空白） | < 200 | quarantine → `20-md\_quarantine\Q-<入库夹>.md` |
+| 有效字符 | 200 ~ 1999 | warn，照常入库；manifest/catalog 标「注意」 |
+| U+FFFD 占比 | > 2% | quarantine |
+| 单个 md/txt | > 5 MiB | 记 `30-wiki\issues.log`，不拦 |
+| 解析失败 | — | 记 `30-wiki\issues.log`，跳过；整本失败见 §2 |
+| 图题存在但 MinerU 未导出图 | — | `figures.py`/`check-links.ps1` 报缺图清单与 `40-scratch\gen\figures-report-<入库夹>.json`；可重解析补齐 |
 
-隔离不等于删除：原件照样进 `10-source`，md 进 `_quarantine`，`manifest.csv` 与 `todo.md` 都留痕。
+隔离不等于删除：原件照进 `10-source\<主题>\<入库夹>\`，md 进 `_quarantine`，`manifest.csv`/`todo.md` 都留痕。
 
 ## 8. 禁止（九条）
 
-1. 不删任何文件（原件、md、图片）；例外三条：`figures.py --dedupe` 删**同字节副本**（第 11 节）；`00-inbox` 里已成功入库且已清空的文件夹（第 2 节）；`check-links.ps1` 只删**指向不存在文件的链接标记**，不删图。
+1. 不删任何文件（原件、md、图片）。例外：`figures.py --dedupe` 只删同字节副本；成功入库后已空的 inbox 夹；`check-links.ps1` 只删指向不存在文件的链接标记，不删图。
 2. 不改 `10-source` 里的文件内容。
 3. 不覆盖已有 md。
-4. 不移动、不改名别人已入库的入库夹（全局重排是 DSH 的活）。
+4. 不移动、不改名已入库的入库夹或书；不擅自给已有书换主题（仅用户授权的 DSH 可做全局重排）。
 5. 不联网（不上传、不下载模型）。
 6. 不安装软件。
-7. 不新增分类夹以外的目录层级；层数超出第 4 节公式即违规。
-8. 不跳过 MinerU 解析直接手写正文（预览可跳过，解析不可跳过）。
-9. 不直接写 DSH 检索索引（插件私有 JSON，只能由 DSH 写）。
+7. 不新增未登记主题或分类层级；不在 `10-source`、`20-md` 根平铺。
+8. 不跳过 MinerU 解析手写正文；`.md/.txt` 直读与 §9 手工回退除外，Preview 不能替代解析。
+9. 不直接写 DSH 检索索引（插件私有存储，只能由 DSH 在用户要求时写）。
 
 ## 9. 手工回退（执行者不能跑命令时）
 
-1. 能直接读的（`.md/.txt`）→ 按第 3、5、6 节写 md + frontmatter，放进对应目录。
-2. PDF / 图片 → 用本机任何工具转文字（**不许上传到任何网站**）；转不出就整本留在 `00-inbox`，记进 `todo.md` 的"待解析"。
-3. 原件**复制**（不是移动）到 `10-source` 对应目录，`00-inbox` 里的原文件夹保留。
-4. 不生成 `manifest.csv`，交给 DSH 跑 `catalog.ps1` 重建。
-5. 汇报里注明"手工完成，未跑脚本"。
-6. 留在 `00-inbox` 的文件夹里放一个空的 `_done` 标记文件；下次会话按第 2 节跳过它，并在 `todo.md` 里记一笔。
+1. 能直读的 `.md/.txt`：按 §3、§5、§6 写 md + frontmatter，放进对应主题目录。
+2. PDF / 图片：只用本机工具转文字，不许上传网站、不许联网；转不出则整本留在 `00-inbox`，把文件夹改名为 `_待处理-<原夹名>`（`ingest.ps1` 跳过 `_`/`.` 开头目录），汇报未完成。
+3. 原件**复制**（不是移动）到 `10-source\<主题>\<入库夹>\`，inbox 原文件夹保留；完成后把该夹改名为 `_done-<原夹名>`，下次脚本自动忽略。旧「夹内放 `_done` 标记文件」做法作废。
+4. 不生成 `manifest.csv`，交 DSH 跑 `catalog.ps1` 重建。
+5. 汇报注明「手工完成，未跑脚本」。
 
 ## 10. 汇报格式
 
 ```
 书名：
+主题：
 入库夹：搅拌与混合设备设计选用手册_陈志平_第1版_2004
-图夹：20-md\<入库夹>---图片\     （或 20-md\<分组>\<入库夹>---图片\）
-正文：20-md\<入库夹>.md（平铺在 20-md 根）
+图夹：20-md\<主题>\<入库夹>---图片\
+正文：20-md\<主题>\<入库夹>.md
 文件：3 个（2 PDF + 1 图）
 图示：12 张（<入库夹>---图片\ 内，图3.1 … 图3.12）
 inbox：已清空
 质检：ok / warn / quarantine
 图链：SELFCHECK refs=N ok=N unresolved=0
-缺图：N 张（清单见 todo.md）
+缺图：N 张（报告：40-scratch\gen\figures-report-<入库夹>.json）
 元数据缺失：edition, year
-20-md 当前入库夹数：N（<20 扁平 / 20~40 可分组 / >40 必须分组）
+20-md 当前入库正文 N：N（化工工艺与设备 x / 压力容器 y / 永磁材料 z / 流体仿真 w）
 未完成：无 / 具体清单
 ```
 
-## 11. 图名归一工序（DSH 专用，入库后跑）
+## 11. 图名归一（DSH 专用）
 
-`90-tool\scripts\figures.py`：读 MinerU 产物 → 按 bbox 把图题配回图片 → 按 SHA256 去重 → 改名为 `图X.Y 说明[_a].jpg` 并放进 `<入库夹>---图片\` → 改写 md 引用为 `<入库夹>---图片/...` → 报告写 `40-scratch\gen\figures-report-<入库夹>.json`。**它由 `ingest.ps1` 内部调用；v3.23 起 MinerU 产物用完即删**——要重跑图名归一，先从 `10-source\<书>.pdf` 重新解析一次 `mineru-kit parse`，`--mineru` 指向那次产物。
+`figures.py` 读 MinerU 产物，按 bbox 配回图题，按 SHA256 去重，改名 `图X.Y 说明[_a].jpg` 放进 `<入库夹>---图片\`，改写 md 链接为 `<入库夹>---图片/...`，报告写 `40-scratch\gen\figures-report-<入库夹>.json`。`ingest.ps1` 成功路径会内部调用；MinerU 产物是临时的，成功后清理，需重跑时从 `10-source\<主题>\<入库夹>\` 的原件重新解析。
 
 ```
 python -X utf8 "D:\Shervon_KnowledgeBase\90-tool\scripts\figures.py" `
-  --mineru "<mineru 输出目录>" --book "20-md\<层级>\<入库夹>---图片" --dedupe [--apply]
+  --mineru "<本次 MinerU 产物目录>" --book "20-md\<主题>\<入库夹>---图片" --dedupe [--apply]
 ```
 
-- 默认 dry-run；`--apply` 才动文件和 md。
-- `--dedupe` 只删**同字节副本**，且把引用重指向保留件；删前已核对唯一性。
-- 同一本书重复跑是安全的（幂等）。
-- 跑完必须重新检查：`broken` 应为 0。用 `check-links.ps1 -Md <md>`（默认 dry-run，`-Fix` 才修），输出 `unresolved=0` 才算过。
+默认 dry-run，`--apply` 才动文件与 md；`--dedupe` 只删同字节副本并把引用指向保留件；重复跑幂等。跑完用 `check-links.ps1 -Md "20-md\<主题>\<入库夹>.md"`（默认 dry-run，`-Fix` 才修）确认 `unresolved=0`。
 
-## 12. 30-wiki 层（LLM Wiki）
+## 12. 30-wiki 层
 
-三层结构：raw（`10-source` + `20-md`）→ wiki（`30-wiki`）→ schema（`90-tool\AGENTS.wiki.md` + 本文件）。v3.13 起原 `30-index` 与 `50-wiki` 合并为单一 `30-wiki`。
+三层：raw（`10-source` + `20-md`）→ wiki（`30-wiki`）→ schema（`AGENTS.wiki.md`、`schema.md`、本文件）。
 
-`30-wiki` 分两块，写者不同，不得越界：
-
-- **机器区**（脚本生成，人不手改）：`catalog.md`、`manifest.csv`、`todo.md`、`issues.log`、`figures\figures-<入库夹名>.md`（以上由 `catalog.ps1`/`figure-index.py` 写）、`index.md` 与 `index\index-<领域>-<section>.md`（`wiki-index.ps1`）、`_lint.md`（`wiki-lint.ps1`）。
-- **人写区**（只有 LLM 写）：五个子目录 `pages` / `notes` / `sources` / `comparisons` / `openq`，外加 `glossary.md`（唯一译名表）与 `log.md`（变更日志）。人只在 Obsidian 里读，改动靠 git 审计。
-- **两区两规（v3.19）**：`pages\` 是资料区——外部资料编译出的知识页，永久有效、无年龄告警；`notes\` 是经验区——会话结晶（`type: note`）与项目复盘（`type: howto`），`updated` 硬必填，超 90 天由 lint 第 11 项告警。原 `howto\` 并入 `notes\`（2026-11-25 时 0 页，无迁移）。frontmatter 机器口径见 `90-tool\schema.md`。
-- 一次提交只含一本书的 ingest，不混两本。
-- 页面级编辑契约全文见 `90-tool\AGENTS.wiki.md`；与本文件冲突时以更严的一条为准。
-- 新增子目录前必须先改 `AGENTS.wiki.md` 第 0 节，不得擅自开新层级。
+- **机器区**（脚本生成，不手改）：`catalog.md`、`manifest.csv`、`todo.md`、`issues.log`、`figures\figures-<入库夹名>.md`、`index.md` 与 `index\index-<领域>-<section>.md`、`_lint.md`。
+- **人写区**（只有 LLM 写）：四个子目录 `pages\`（资料区）、`notes\`（经验区）、`sources\`（书页）、`openq\`（缺口），外加 `glossary.md`、`log.md`。写者边界见 `AGENTS.wiki.md` §0。
+- `comparisons\` 目录与 `comparison` 类型已撤销（库内从未形成该目录）；跨书口径差异按 §12.2 处理。
+- 两区：`pages\` 永久有效、无年龄告警；`notes\` 的 `updated` 硬必填、超 90 天 lint 第 11 项告警。机器口径见 `schema.md`。
+- 一次提交只含一本书的 ingest；新增 `30-wiki` 子目录前先改 `AGENTS.wiki.md` §0。页面写作契约全文见 `AGENTS.wiki.md`。
 
 ### 12.1 建页判据（正文见 `rules-page.md`）
 
-- 建页判据的唯一正文是 `90-tool\rules-page.md`（v3.25 起）；本节只留指针，避免两处定义漂移。
-- 建页流程：细读 `20-md` 原文，边读边判断「这是不是一个可独立建页的知识」——判断靠理解内容（能否独立被问/被引/被用、是否自闭合），不靠条件清单；页型模板见 `rules-page.md` §3/§6，有则套用，无则就地建页、入库收尾按 §2 登记草案。
-- 本节仍管：每页必带 `question`（一个疑问句，见 §13），全库唯一；重复即合并或改页。
-- 页数不设上限，也不设「每书页数」目标。
-- 主题总览页：每个工程主题 1 页，放 `pages\`，命名 `<主题>-总览`，只做导航与取舍、不写推导；该主题的知识点页链回它。
-- 非知识条目（思考题/参考文献/符号说明/索引）不建页，在该书 `sources\` 页章节地图与台账里标注「未建」。
+- 唯一正文是 `rules-page.md`。细读 `20-md\<主题>\<入库夹>.md` 原文，边读边判断「是否一个可独立建页的知识」（能独立被问/被引/被用、自闭合），不靠条件清单；页型有则套用，无则就地建页，入库收尾按 `rules-page.md` §2 登记。
+- 每页必带全库唯一的疑问句 `question`；页数不设上限，不设每书页数目标。
+- 工程主题总览页各 1 页，放 `pages\`，命名 `<主题>-总览`，只导航与取舍；该主题知识点页链回它。
+- 思考题、参考文献、符号说明、索引不建页，在 `sources\` 页台账标「未建」。
 
-### 12.2 五目录职责（v3.19 起：howto 并入 notes，新增经验区）
+### 12.2 四目录职责
 
-- `pages\`：知识页——书内知识的一切落地页：机理与定义、公式/判据、参数范围、适用边界；设备结构与型式、零件；测量与实验方法；设计步骤；放大与工程实例；主题总览。`type` 用 `concept` 或 `entity`，两者同目录。
-- `sources\`：每本书 1 页章节地图，只导航、不复述知识。
-- `comparisons\`：跨书/跨标准同一量的口径差异，至少两处出处，写清差异性质。
-- `openq\`：缺口与矛盾——无来源、单来源存疑、两源冲突、OCR 待核。有来源可解的不进这里。
-- `notes\`：**经验区**——两类页，都记「知识 → 用法」的证据链，不是知识的复述：
-  - `type: howto` **项目复盘**（用户 2026-11-19 定义）：用库内知识解决了一个具体工程难题之后，把那次事件提炼成一页存入库中——问题是什么、约束条件有哪些、用到库里哪些页（逐条 `[[...]]`）、怎么选/怎么算、结论与事后验证、哪些环节知识不够用。
-  - `type: note` **会话结晶**：一次会话或一个项目得出的结论与教训，正文按 digest 四字段 `question` / `findings` / `entities` / `lessons` 写（结构见 `AGENTS.wiki.md` §3）。
+- `pages\`：书内知识落地页——机理与定义、公式/判据、参数范围、适用边界；设备结构与型式、零件；测量与实验方法；设计步骤；放大与工程实例；主题总览。`type` 用 `concept` 或 `entity`。跨书/跨标准口径差异有据可判时写入 `pages\` 页，逐源列明适用条件；无法判定则开 `openq\`。
+- `sources\`：每本书 1 页章节地图 + 台账，只导航、不复述知识。
+- `openq\`：缺口与矛盾——无来源、单来源存疑、两源冲突、OCR 待核；有来源可解的不进。
+- `notes\`：经验区，两类：
+  - `type: howto` 项目复盘：问题、硬约束、用到库内哪些页（逐条 `[[...]]`）、怎么选/算、结论与验证、知识缺口。
+  - `type: note` 会话结晶：正文按 digest 四字段 `question / findings / entities / lessons` 写。
+  - 命名 `notes\<日期>-<主题>.md`；必须链回所用知识页，入链 ≥2 同样适用；只写「这次怎么用知识解决」，不抄书。
+  - 由用户发起或确认后建，LLM 不擅自结晶。自推结论 `confidence` 不超过 `medium`，标「本会话推导（日期）」；库内结论写《书名》§节号 + `#L`。
+  - 进门槛：带库内 `§节号 + #L` 引用，或整页标「本会话推导」且 `confidence ≤ medium`；两者都没有不许写入。暴露的缺口同步记 `openq\` 并互链。`updated` 硬必填。
 
-`notes\` 页的额外约束：
+## 13. 页面契约
 
-- 命名 `notes\<日期>-<主题>.md`（例：`notes\2026-11-25-DN800 轴封选型.md`）；复盘页可沿用任务名。
-- 必须链回所用知识页（入链 ≥2 规则同样适用），否则这次经验就脱离知识网、下次检索不到。
-- 只写「这次是怎么用知识解决问题的」，不抄书的操作步骤；书里的东西由 `pages\` 承担，经验页只引用。
-- 由用户发起（用户说「这次怎么做的记一下」「这个记下来」），LLM 不擅自建、不自动结晶；LLM 在解题过程中发现「库内知识被组合使用」时可提议，经用户确认后再建。
-- 会话里自己推的结论，`confidence` 不超过 `medium`，正文标「本会话推导（日期）」；库内查到的按 §14 双轨写《书名》§节号 + `#L`。
-- 进 `notes\` 的门槛（至少满足一条）：带库内 `§节号 + #L` 引用；或整页标「本会话推导」且 `confidence ≤ medium`。两样都没有的不许写入。
-- 页里暴露的知识缺口，同步在 `openq\` 记一条并互相链接。
-- `updated` 硬必填，超 90 天由 lint 第 11 项告警复检；资料区 `pages\` 不设年龄告警。
+本文件不重复抄写页面契约：字段顺序、必填、枚举、`type` 与目录、两区规格、非字段硬约束以 `schema.md` 为准（`wiki-lint.ps1` 第 0 项直接读取）；写作口径、模板与正文结构以 `AGENTS.wiki.md` §3 为准。与解析层规则冲突时执行更严的一条并报告。
 
-## 13. 页面契约（frontmatter 与硬约束）
+## 14. 引用格式（书名 + 节号 + 行号）
 
-字段顺序固定，不得增删或调序（机器口径：`90-tool\schema.md` §1，lint 第 0 项校验）：
+正文与 `sources` 引用一律 `《书名》§节号（#L行号）`，如 `《搅拌与混合设备设计选用手册》§1.4（#L960-#L1064）`。
 
-```
----
-type: concept
-title: 搅拌功率-功率准数
-question: 搅拌功率怎么计算？
-description: 给搅拌功率的两种算法、各自适用区间，以及 Np 取值表的出处。
-aliases: [功率准数, Np]
-domain: 搅拌与混合设备
-status: draft
-confidence: high
-sources:
-  - book: 搅拌与混合设备设计选用手册
-    section: §1.4
-    lines: "#L960-#L1064"
-related: ["[[搅拌功率-永田进治关联式]]"]
-supersedes: []
-updated: 2026-11-16
----
-```
-
-- `type` 七选一：`concept` / `entity` / `source` / `comparison` / `howto` / `openq` / `note`；除 `concept`、`entity` 同放 `pages\` 外，其余必须与所在目录一致（`howto`、`note` 落 `notes\`）。
-- `question` 必填：一个疑问句（以 `？` 或 `?` 结尾），全库唯一；空、非疑问句、重复都会被 `wiki-lint.ps1` 第 10 项判错。
-- `description` 必填范围见 `schema.md`：`notes\` 页硬必填（≤200 字，写「这页回答什么问题、给什么数」，不许复制标题）；`pages\` 页 P0 起只统计覆盖率、P1 补满。
-- `status` 四选一：`draft` / `stable` / `superseded` / `open`。
-- `confidence` 三选一：`high` / `medium` / `low`；`low` 需在正文首段说明为何低。
-- `sources` 必填（`openq` 页同样要有来源）；`updated` 除 `openq` 外必填，`openq` 用 `opened` 记日期；`notes\` 的 `updated` 超 90 天由 lint 第 11 项告警。
-- 两区规格（来源、TTL、supersedes 方向、confidence 初始）见 `90-tool\schema.md` §3。
-- 单页 ≤300 行；超了拆页，原页留「→ 已拆至 `[[新页]]`」。
-- **例外**：`index.md` 与 `index\` 下各分册（`index-<领域>-<section>.md`）不设行数上限（由脚本生成、按 type/领域分表，行数随入库量线性增长），lint 第 4 项不检查这两类文件。
-- 每页入链 ≥2，否则合并或删除。
-- 图引用必须附 ≥1 句文字转述；转述不出则走视觉模型并在 `log.md` 记一条。
-- **表格与公式（v3.17）**：单元格内公式一律行内 `$...$` 包裹（块级 `$$...$$` 在表格里不渲染）；单元格内不得出现裸 `|`——绝对值/条件概率用 `\vert`，成对定界用 `\lvert x\rvert`，`\left|`/`\right|` 写成 `\left\vert`/`\right\vert`；不得用 `\begin{array}` 伪造合并单元格，合并语义改 HTML 表格 `rowspan`/`colspan` 或拆行拆列，重建不了在 `openq\` 记一条。
-- 文件名 = `title` = 正名；禁用字符 `\ / : * ? " < > |`。
-- `sources` 必须块状三行写法（`book:` / `section:` / `lines:`）；行内 `sources: [书名]` 会被 `wiki-lint.ps1` 判「无来源」。
-- 新建 `.ps1` 脚本必须带 UTF-8 BOM（`EF BB BF`），否则 PowerShell 5.1 按 ANSI 读中文会报语法错。
-- 含中文的脚本一律用 `write` 工具落盘，不要用 `Out-File`/here-string（PS 5.1 会写出乱码）。
-
-## 14. 引用格式（书名 + 节号 + 行号双轨）
-
-正文引用一律写成：`《书名》§节号（#L行号）`，例：
-
-```
-《搅拌与混合设备设计选用手册》§1.4（#L960-#L1064）
-```
-
-- 节号用书中真实章节号，不自行编号、不猜。
-- 行号指 `20-md\<入库夹>.md` 的绝对行号（md 平铺在 20-md 根）。
-- 行号随重解析漂移：md 重建后须按 §14 重算引用行号。v3.4 起锚点统一为物理页序，若仅锚点号变化而正文行序不变，行号只会在首页 frontmatter 分隔行处整体平移（本次入库实测 +2），按锚点比对即可校正，不必全量重扫。
-- 只写书名不写节号 = 无来源，按 `AGENTS.wiki.md` §2 处理（进 `openq`）。
+- 节号用书中真实章节号，不自编、不猜；只写书名不写节号 = 无来源，进 `openq\`。
+- 行号是 `20-md\<主题>\<入库夹>.md` 的绝对行号；md 重建会整体换行号，按 §16 重算。
 - 同一断言跨书时逐条列全，不合并成一条。
 
-## 15. SOP（ingest / query / lint）
+## 15. SOP 与巡检
 
-**ingest 十步**：0 查重（`glossary.md` + `pages\` + `notes\` + `question` 全库）→ 1 章节地图（`(n)` 假标题降级为粗体）→ 2 写 `sources\` 页（元信息 + 章节地图，仅导航）→ 3 细读建页（逐节读 `20-md`，边读边判断「是否一个可独立建页的知识」；是 → 查 `rules-page.md` 已登记页型套用，无则就地建页；否 → 台账记「未建 + 原因」；每页随建随写 `sources.lines`；正文不得含 API key、密码、令牌、个人隐私，遇到即删）→ 4 模板登记（本次用到的新结构按 `rules-page.md` §2 记草案行）→ 5 转述图 → 6 回改受影响页（冲突开 `openq`）→ 7 更新 `index.md` → 8 追加 `log.md`（记 token 与成本）→ 9 `wiki-lint.ps1` + `git commit`。
-
-**query 四步**：grep `index.md` 与 `30-wiki` → 读 ≤10 候选页 → 回答带 §节号与 `#L` 行号 → 判断回填（crystallize 落 `notes\` 或 `pages\`）并登记 `index.md`。
-
-**lint 十二项**：0 schema 校验（读 `90-tool\schema.md`）/ 1 死链 / 2 孤儿页 / 3 无来源 / 4 超长页 / 5 同义重复 / 6 过期断言 / 7 index 漂移 / 8 图无转述 / 9 别名遮蔽页名 / 10 question 不合规 / 11 `notes\` 年龄（`updated` 超 90 天，只告警不计错）。命令：
+wiki 侧入库/查询步骤见 `AGENTS.wiki.md` §5/§6；建页判据见 `rules-page.md`；生成验收与完成判据见 §16。巡检命令：
 
 ```
+powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90-tool\scripts\wiki-index.ps1"
 powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90-tool\scripts\wiki-lint.ps1"
 ```
 
-报告写 `30-wiki\_lint.md`（生成物，不进版本库）。
+`wiki-index.ps1` 重建 `index.md` 与 `index\index-<领域>-<section>.md`；`wiki-lint.ps1` 写 `30-wiki\_lint.md`，十二项判据见 `schema.md` §5（第 0–10 项计错；第 11 项 `notes\` 年龄只告警）。
+提交信息：`wiki(ingest): <书名> touch=N`；`crystallize`、`lint` 分别用 `wiki(crystallize):`、`wiki(lint):` 前缀。
 
-**提交信息格式**：`wiki(ingest): <书名> touch=N`；`crystallize` 与 `lint` 分别用 `wiki(crystallize):` / `wiki(lint):` 前缀。
+## 16. 解析产物 → 20-md：生成与验收
 
-## 16. 解析产物 → 20-md：生成规范（v3.2）
-
-一条命令（MinerU 产物不再常驻：`-ZipDir` 指向一份现场存在的解析产物，或用 `%TEMP%\mk-full\<入库夹名>\`；缺了就先 `mineru-kit parse <10-source\<书>.pdf>` 重跑一次）：
+一条命令（`-Book` 为入库夹名，不带主题；脚本在 `20-md` 各主题目录下定位 md）：
 
 ```
 powershell -NoProfile -ExecutionPolicy Bypass -File "90-tool\scripts\ingest-build.ps1" -Book "<入库夹名>"
 ```
 
-内部七步：`md-build.py write`（按页序重建）→ `fig-names.py apply`（无图题图定名）→ `md-build.py prune`（未引用图暂存到 `_acl\orphan-images`）→ `check-links.ps1`（图链自检）→ `md-build.py verify`（标题体检，v3.16）→ 验收表 8 行 → 验收全过后清空该书未引用图归档（v3.24）。
+内部：`md-build.py write`（按页序重建）→ `fig-names.py apply`（无图题图定名）→ `md-build.py prune`（未引用图暂存 `40-scratch\_acl\orphan-images\`）→ `check-links.ps1`（图链自检）→ `md-build.py verify`（标题体检）→ 验收表 8 行 → 全过后清空该书未引用图归档。
+只有 `write` 需要 MinerU 产物；需要重建时先解析 `10-source\<主题>\<入库夹>\` 的原件，把 `-ZipDir` 指向现场产物目录。`ingest.ps1` 在 md 尚无锚点时自动调用本脚本；成功后清理自己的临时产物，并自动跑 `catalog.ps1`。单独手跑用于重建（`-Force`）。
 
-产物只服务第一步 `write`（重建必须从中间产物重排）。`fig-names`、`prune`、`check-links`、`verify` 只读 md 与图夹，缺产物也能跑（v3.24 起 `_prune` 不再要求产物目录）。
+**硬性产出（八条）**：
 
-v3.3 起 `ingest.ps1` 收尾**自动**调用本脚本（md 尚无锚点时）；v3.23 起不再把 MinerU zip 复制进仓库（原先复制到 `40-scratch\parse\` 永久保留的做法取消，见第 3 节）。单独手跑仅用于重建（`-Force`），需自备一份新解析的产物。
+1. 逐页 `<!-- page: N -->`，N 用物理页序 `page_idx+1`（不用页脚印刷页码）；锚点数 = PDF 页数，且 1..N 连续无缺。
+2. `equation` 块 → 独立 `$$ ... $$`；`equation_inline` → 行内 `$...$`；不得丢公式。
+3. `table_body` HTML → pipe 表格（colspan 补空列、rowspan 后续行留空），表题/表注各占一行。
+4. 图名四级：① 有图号图题 → `图X.Y 说明.jpg`；② 同页紧跟无号文字 → 用它作图名；③ 方形小图（长边 ≤200 px 且宽高差 ≤15%）→ `二维码-第NN页.jpg`；④ 仍无 → `图_第NN页_n.jpg` 并进 `openq\` 登记，**不编造图号**。
+5. `write` 保留原 md 的 YAML frontmatter。
+6. 目录页 `paragraph_title` 只输出 `- 文本` 列表，禁止生成 `## 第三章 ...` 假章标题。
+7. 标题体检：`python 90-tool\scripts\md-build.py verify "<入库夹名>"`（或 `ingest-build.ps1` 内）必须 `TITLE-CHECK OK`。三类硬伤当场补标题后重跑：粗体假标题（如 `**1 范围**`、`**附录A**`）；整族标题没生成（目录有章/附录而 md 无，或正文引用附录却无标题行）；可比族内部缺失（目录与 md 同类数量差 ≤30% 时逐条比对）。孤立 h3/h4、章号跳号仅警告，`--strict` 才失败。
+8. 表格单元格内公式必须行内 `$...$`，裸 `|` 改 `\vert`（`\left|`/`\right|` → `\left\vert`/`\right\vert`）；`\begin{array}` 伪造合并单元格须按 PDF 原表重建。该补丁目前是人工后处理，重建 md 后重做。
 
-**七条硬性产出**（缺一条都不算入库完成）：
+**守卫**：
 
-1. 逐页 `<!-- page: N -->`，N 一律用**物理页序** `page_idx+1`（v3.4 起不再用页脚印刷页码；前后置页会让印刷页码与物理页序错位，混用两套编号会出现「锚点数对得上、页号却缺一半」的假通过）。锚点数必须等于 PDF 页数，且 1..N 连续无缺。
-2. `type=equation` 的 block → 独立公式 `$$ ... $$`；`equation_inline` → 行内 `$...$`。丢公式是最常见的静默错误。
-3. `table_body` 的 HTML → pipe 表格（colspan 补空列、rowspan 后续行留空），表题/表注各占一行。
-4. 图名四级：①有图号图题 → `图X-Y 说明.jpg`；②同页紧跟的无号文字 → 该文字作图名；③方形小图（长边 ≤200 且宽高差 ≤15%）→ `二维码-第NN页.jpg`；④都没有 → `图_第NN页_n.jpg` 并进 `openq\` 登记，**不得编造图号**。
-5. write 时必须保留原 md 的 YAML frontmatter（`catalog.ps1` 靠它认书目）。
-6. 目录页的 `paragraph_title` 一律输出为 `- 文本` 列表，禁止生成 `## 第三章 ...` 假章标题。
-7. **标题体检（v3.16）**：生成后必须跑 `python 90-tool\scripts\md-build.py verify "<入库夹名>"`，输出 `TITLE-CHECK OK` 才算过。`FAIL` 的三类硬伤必须当场补标题后重跑，不得只靠肉眼翻 md：
-   - **粗体假标题**：该是标题的行还停在 `**1 范围**`、`**第 1 部分:通用要求**`、`**附录A**` 形态。GB/T 150 就是这么整本 0 个真标题的。
-   - **整族标题没生成**：目录里有 `第X章`/`附录X`/裸编号章，md 里同类一个都没有；或正文引用了「附录 A」而 md 里没有任何附录标题行（GB/T 150 丢了 18 个附录标题行，正文全悬空）。
-   - **可比族内部缺失**（目录与 md 同类数量差 ≤30% 时才逐条比对并列出缺项；差得更远视为「目录与正文不同源」，打印「跳过族」不报警）。
-   孤立 h3/h4（无上级）、章号跳号属软警告，默认只提示；`--strict` 才按失败处理（GB/T 150.2 实际缺第 3、4 章，跳号是书的问题，不该卡流程）。
-8. **表格公式定界符（v3.17）**：表格单元格内的公式必须写成行内 `$...$`——MinerU 直出的 pipe 表格常整列丢定界符（2026-11-19 实测 20-md 9986 行表格里 1361 行是裸 LaTeX，Obsidian 里显示成反斜杠源码）；单元格内裸 `|` 改 `\vert`（`\left|`/`\right|` → `\left\vert`/`\right\vert`），否则被当作列分隔符切断列。该补丁目前是人工后处理、未脚本化，重解析重建 md 后必须重做；`\begin{array}` 伪造的合并单元格须对 PDF 原表重建，不得保留。
+- md 已是生成版（锚点 ≥10 且无 `图_第NN页_`）时 `ingest-build.ps1` 默认跳过重建；确需重建加 `-Force`。
+- 新书（`refs-remap.py` 未收录）不用 refs-remap，按 §14 用旧/新 md 逐行比对重取行号，只改本书专用页。
+- 旧书重建换行号：先 `git checkout -- '30-wiki' kb-blueprint.md` → 从 `10-source` 原件重新解析 → `refs-remap.py dry`（报告落 `%TEMP%`）→ 人工核 LCS<14 条目 → `refs-remap.py apply`。重复 apply 会二次映射，每次重试前先 checkout。
+- `md-build.py prune` 只把未引用图暂存到 `40-scratch\_acl\orphan-images\<入库夹名>\`；验收（`check-links` + 标题体检）全过后由 `ingest-build.ps1` 清空，未过则保留供回滚。
+- 提交前：暂存本次改动（不要 `git add -A`），先跑 `powershell -File 90-tool\scripts\precommit-guard.ps1`；暂存区有删除项即中止，确认有意删除才加 `-AllowDelete`。
 
-**守卫与代价**：
+**完成判据（八条全过才算入库完成）**：
 
-- md 已是生成版（锚点 ≥10 且无 `图_第NN页_`）时，`ingest-build.ps1` 默认跳过重建，避免把人工定好的图名打回页码名；确需重建加 `-Force`。
-- 新书（`refs-remap.py` 的 `book_of()` 未收录）**一律不用 refs-remap**，按 §14 用「旧/新 md 逐行比对 + 逐条原文校验」手工重取行号，只改本书专用页。
-- 重建会换掉全部行号（旧书）。步骤固定：`git checkout -- '30-wiki' kb-blueprint.md` → `refs-remap.py dry`（报告落 `%TEMP%`）→ 人工核 LCS<14 的条目 → `refs-remap.py apply`。**同一批文件重复 apply 会把新行号再当旧行号映射一次**，每次重试前必须先 `git checkout`。
-- `md-build.py prune` 把 md 未引用的图片移到 `40-scratch\_acl\orphan-images\<入库夹名>\` 暂存；**验收（check-links + 标题体检）全过后由 `ingest-build.ps1` 自动清空该书归档**，验收未过则保留供回滚（v3.24 起：归档只是验收前的窗口，不是长期留存）。
-
-**提交守卫（v3.7）**：`git add -A` 之后、`git commit` 之前先跑 `powershell -File 90-tool\scripts\precommit-guard.ps1`；暂存区出现删除项即中止，确认是有意删除再加 `-AllowDelete`。动机：2026-11-18 一次 `git add -A` 把一整本试点书的删除（md+319 图+11 个 wiki 页）一并提交，靠 `git checkout <旧提交> -- <路径>` 才恢复。
-
-**完成判据（v3.25）**：八条全过才算入库完成，缺一不许写成「已入库」——
-1. `ingest-build.ps1` 验收表八行全过（含标题体检 `OK`）+ `SELFCHECK unresolved=0`；
-2. `wiki-lint.ps1` 0 条（十项）；
-3. **覆盖率门** `coverage.py -Book "<入库夹名>" --strict` 退出码 0（本书 md 的每个 `###` 小节都至少被 wiki 引用一次；未被覆盖的节必须当场成页，不能留到汇报里）；
-4. 图索引：`python 90-tool\scripts\figure-index.py -Book "<入库夹名>"` 生成 `30-wiki\figures\figures-<入库夹名>.md`，行数（表体）须等于 20-md 内 `](...---图片/...)` 链接数；`整页图-pNN_n`、`未命名图N` 类无题图在 sources 页声明「无题非缺图」，缺图另见 `40-scratch\gen\figures-report-*.json`；
-5. 每页 `question` 非空、疑问句、全库唯一（lint 第 10 项 0 条）；
+1. `ingest-build.ps1` 验收表八行全过（含 `TITLE-CHECK OK`）+ `SELFCHECK refs=N ok=N unresolved=0`；
+2. `wiki-lint.ps1` 硬项 0 条（十二项；第 11 项告警如实报告）；
+3. 引用覆盖率门：`python 90-tool\scripts\coverage.py -Book "<入库夹名>" --strict` 退出码 0；未覆盖的 `###` 当场成页，不留到汇报；
+4. 图索引：`python 90-tool\scripts\figure-index.py -Book "<入库夹名>"` 生成 `30-wiki\figures\figures-<入库夹名>.md`，表体行数 = 20-md 内 `](...---图片/...)` 链接数；`整页图-pNN_n`、`未命名图N` 无题图在 sources 页声明「无题非缺图」，缺图见 `40-scratch\gen\figures-report-<入库夹名>.json`；
+5. 每页 `question` 非空、疑问句、全库唯一；
 6. 已 `git commit`；
-7. 表格内无未包裹 LaTeX：逐行检查 `20-md\<入库夹>.md`，凡 `|` 开头且含 `\` 命令的行必须含 `$`。
-8. **台账覆盖率门**（v3.26 起新书强制、存量豁免）`python 90-tool\scripts\coverage.py -Book "<入库夹名>" --judged --strict` 退出码 0：本书 md 每个 `###` 在 `sources\` 页台账有记录（区间相交）；「建页/并入」行去向非空、指向已存在页且行范围被去向页 `sources.lines` 覆盖；「未建」行摘要（原因）非空；每页 `lines` 非空、格式合法、起 ≤ 止、不超 md 行数。
+7. 表格内无未包裹 LaTeX：逐行检查 `20-md\<主题>\<入库夹>.md`，凡 `|` 开头且含 `\` 命令的行必须含 `$`；
+8. 台账覆盖率门（新书强制，存量豁免）：`python 90-tool\scripts\coverage.py -Book "<入库夹名>" --judged --strict` 退出码 0；每个 `###` 在 `sources\` 页台账有记录；「建页/并入」去向非空、指向存在页且行范围被该页 `sources.lines` 覆盖；「未建」原因非空；每页 `lines` 非空、格式合法、起 ≤ 止、不超 md 行数。
 
-> 教训（v3.6）：v3.3~v3.5 的判据只到「lint 0 + commit」，于是入库可以交出一个 8 页的 wiki 就宣布完成——判据里没有「书的内容被覆盖」这一项，机器又不会自己发现。覆盖率门就是补这个洞：它把「读没读完」变成可计算的退出码。
-
-## 17. 规模触发器（P4 值守，2026-11-25 起）
-
-本节把「页数到多少、做什么」从蓝图搬进工具层：入库、巡检、月度体检都读这里，不必回翻 `kb-blueprint.md` §3.3.5。
+## 17. 规模触发器（P4 值守）
 
 | 触发条件 | 动作 | 谁做 |
 |:---|:---|:---|
-| 页数 ≤ 2,000 | 维持现状：`kb-search.ps1` 倒排索引 + `wiki-lint` | 不用管 |
-| 页数 > 2,000 | 实测 `kb-search.ps1 -Q` 单次响应；> 5 秒则把倒排索引从 JSON 迁到 SQLite，只换存储层，检索参数与输出格式不动 | DSH，先量后动 |
-| 页数 > 5,000 | 重跑 golden set；Recall@5 < 85% 或「库里没有」误命中 > 20% 时，才评估引入向量层 | DSH，需用户点头 |
+| 页数 ≤ 2,000 | 维持 `kb-search.ps1` 倒排索引 + `wiki-lint` | 不用管 |
+| 页数 > 2,000 | 实测 `kb-search.ps1 -Q` 单次响应；> 5 秒才把倒排索引从 JSON 迁到 SQLite，只换存储层 | DSH，先量后动 |
+| 页数 > 5,000 | 重跑 golden set；Recall@5 < 85% 或「库里没有」误命中 > 20% 才评估向量层 | DSH，需用户同意 |
 
-- 页数口径：`30-wiki\pages` + `30-wiki\notes` 下 `*.md` 总数（不含 index、figures、sources、openq）。
-- 计数命令：`(Get-ChildItem '30-wiki\pages','30-wiki\notes' -Filter *.md -Recurse).Count`
-- 关节点：每次入库收尾、每次月度体检各查一次，跨档就按本表动作，不提前升级、不越档硬扛。
-- 现状（2026-11-25）：570 页，落在第一档。
-
+- 页数口径：`30-wiki\pages` + `30-wiki\notes` 下 `*.md` 总数（不含 index、figures、sources、openq、根目录台账）。
+- 计数：`(Get-ChildItem '30-wiki\pages','30-wiki\notes' -Filter *.md -Recurse).Count`
+- 每次入库收尾与月度体检各查一次；不提前升级、不越档硬扛。

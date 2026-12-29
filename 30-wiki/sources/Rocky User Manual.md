@@ -120,4 +120,4 @@ Rocky 2024 R2 用户手册，覆盖界面与工作区、项目设置与处理、
 
 ## 溯源约定
 
-本书引用统一写成 `《Rocky User Manual》§节号（#L行号）`，行号是 `20-md\Rocky User Manual_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Rocky User Manual》§节号（#L行号）`，行号是 `20-md/流体仿真/Rocky User Manual_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

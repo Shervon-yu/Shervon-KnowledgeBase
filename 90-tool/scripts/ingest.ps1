@@ -9,17 +9,20 @@
   用法：
     powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Preview
     powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1
-    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Layer 机械
+    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器
 
-  v2.0：默认扁平放 20-md\<入库夹>；20-md 入库夹数 N>=20 时按 rules.md 第 4 节
-        自动复用/新建分类夹；N>40 必须分组，可用 -Layer 指定（如 -Layer 机械\泵）。
+  v3.0（主题分组）：-Topic <主题> 必填（只要 20-md 下已有主题目录）。新书落到
+        10-source\<主题>\<入库夹>\、20-md\<主题>\<入库夹>.md、20-md\<主题>\<入库夹>---图片\；
+        缺失/无效主题直接报错并列出可用主题，绝不静默平铺。旧参数名 -Layer 保留为 -Topic 的别名。
+        仅当库中尚无任何主题目录（双侧同名）时才兼容旧的扁平放置。
 #>
 [CmdletBinding()]
 param(
     [switch]$Preview,
     [ValidateSet('flash','standard','basic','advanced')]
     [string]$Tier = 'standard',
-    [string]$Layer = ''
+    [Alias('Layer')]
+    [string]$Topic = ''
 )
 
 $ErrorActionPreference = 'Stop'
@@ -29,13 +32,6 @@ $ToolDir  = Split-Path -Parent $PSScriptRoot
 $Root     = Split-Path -Parent $ToolDir
 $Inbox    = Join-Path $Root '00-inbox'
 $LockFile = Join-Path $Root '40-scratch\.ingest.lock'
-if (-not $Preview) {
-    if (Test-Path -LiteralPath $LockFile) {
-        Write-Host "已有入库任务在跑（$LockFile），本次退出。" -ForegroundColor Red
-        exit 1
-    }
-    New-Item -ItemType File -Path $LockFile -Force | Out-Null
-}
 $SrcRoot  = Join-Path $Root '10-source'
 $MdRoot   = Join-Path $Root '20-md'
 $Idx      = Join-Path $Root '30-wiki'
@@ -44,6 +40,51 @@ $NewRoot  = Join-Path $Root '40-scratch'
 $Manifest = Join-Path $Idx 'manifest.csv'
 $Issues   = Join-Path $Idx 'issues.log'
 $Pending  = Join-Path $Idx 'pending.json'
+
+# ---------- 主题校验：已有主题目录时必须显式 -Topic ----------
+function Get-AvailableTopics {
+    # 可用主题 = 20-md 与 10-source 下同时存在、且不是入库夹的顶层目录
+    $names = @()
+    if (-not (Test-Path -LiteralPath $MdRoot)) { return @() }
+    foreach ($d in Get-ChildItem -LiteralPath $MdRoot -Directory -ErrorAction SilentlyContinue) {
+        if ($d.Name -like '_*') { continue }
+        if (Test-Path -LiteralPath (Join-Path $d.FullName ($d.Name + '.md'))) { continue }
+        if (-not (Test-Path -LiteralPath (Join-Path $SrcRoot $d.Name) -PathType Container)) { continue }
+        $names += $d.Name
+    }
+    return @($names | Sort-Object)
+}
+
+$script:TopicName = ''
+$availTopics = @(Get-AvailableTopics)
+$topicArg = if ($null -eq $Topic) { '' } else { $Topic.Trim() }
+if ($availTopics.Count -gt 0) {
+    if ($topicArg -eq '') {
+        Write-Host "错误：未指定主题。当前书库已按主题分组，入库必须加 -Topic <主题>，不会静默放到 20-md 根。" -ForegroundColor Red
+        Write-Host ("可用主题：" + ($availTopics -join '、')) -ForegroundColor Yellow
+        exit 2
+    }
+    $hit = @($availTopics | Where-Object { $_ -ieq $topicArg })
+    if ($hit.Count -eq 0) {
+        Write-Host "错误：无效主题「$Topic」。入库只接受已存在的主题目录（20-md 与 10-source 同名且都存在），不会自动新建分组。" -ForegroundColor Red
+        Write-Host ("可用主题：" + ($availTopics -join '、')) -ForegroundColor Yellow
+        exit 2
+    }
+    $script:TopicName = $hit[0]
+    $Topic = $hit[0]
+} elseif ($topicArg -ne '') {
+    Write-Host "错误：无效主题「$Topic」。当前 20-md/10-source 下没有双侧同名的已建主题目录，无可用主题。" -ForegroundColor Red
+    Write-Host "可用主题：（无）" -ForegroundColor Yellow
+    exit 2
+}
+
+if (-not $Preview) {
+    if (Test-Path -LiteralPath $LockFile) {
+        Write-Host "已有入库任务在跑（$LockFile），本次退出。" -ForegroundColor Red
+        exit 1
+    }
+    New-Item -ItemType File -Path $LockFile -Force | Out-Null
+}
 
 foreach ($d in @($Inbox, $SrcRoot, $MdRoot, $Idx, $Quar, $NewRoot)) {
     if (-not (Test-Path -LiteralPath $d)) { New-Item -ItemType Directory -Force -Path $d | Out-Null }
@@ -54,7 +95,7 @@ $RulesVer = if (Test-Path -LiteralPath $verFile) { (Get-Content -LiteralPath $ve
 $modeText = if ($Preview) { '预览模式（不会改动任何文件）' } else { '执行模式' }
 Write-Host "规则版本 v$RulesVer  |  解析档位 $Tier  |  $modeText" -ForegroundColor Cyan
 
-# ---------- 层级：v2.0 扁平优先 + 阈值分组（rules.md 第 4 节） ----------
+# ---------- 入库夹扫描（递归主题目录） ----------
 function Get-IngestFolders {
     # 入库夹 = 直接含 <同名>.md 的文件夹
     $res = New-Object System.Collections.ArrayList
@@ -64,43 +105,6 @@ function Get-IngestFolders {
         if (Test-Path -LiteralPath (Join-Path $d.FullName ($d.Name + '.md'))) { [void]$res.Add($d) }
     }
     return @($res)
-}
-
-function Get-CategoryDirs {
-    if (-not (Test-Path -LiteralPath $MdRoot)) { return @() }
-    return @(Get-ChildItem -LiteralPath $MdRoot -Directory -ErrorAction SilentlyContinue |
-             Where-Object { $_.Name -notlike '_*' -and -not (Test-Path -LiteralPath (Join-Path $_.FullName ($_.Name + '.md'))) })
-}
-
-$TopicKw = [ordered]@{
-    '机械' = @('机械','传动','齿轮','轴承','联轴器','密封','机构')
-    '流体' = @('泵','阀','流体','传热','热工','液压','风机','冷却')
-    '材料' = @('材料','钢','合金','热处理','腐蚀','强度')
-    '制造' = @('工艺','加工','焊接','铸造','装配','公差')
-    '电气' = @('电机','电气','变频','PLC','控制','仪表','传感')
-    '数理' = @('数学','力学','有限元','振动','优化','统计')
-    '标准' = @('GB','JB','ISO','DIN','ASTM','标准','规范')
-    '论文' = @('论文','paper','DOI','学位','期刊')
-    '项目' = @('项目','计算书','图纸','报价','方案')
-}
-
-function Resolve-Layer([string]$bookName, [string[]]$fileNames, [int]$N) {
-    if ($Layer) { return (($Layer -split '[\\/]+' | Where-Object { $_ }) -join '\') }
-    $cats = Get-CategoryDirs
-    $hay  = $bookName + ' ' + ($fileNames -join ' ')
-    foreach ($c in $cats) {
-        if ($hay.IndexOf($c.Name, [StringComparison]::OrdinalIgnoreCase) -ge 0) { return $c.Name }
-    }
-    $best = ''; $bestScore = 0
-    foreach ($k in $TopicKw.Keys) {
-        $s = 0
-        foreach ($w in $TopicKw[$k]) { if ($hay.IndexOf($w, [StringComparison]::OrdinalIgnoreCase) -ge 0) { $s++ } }
-        if ($s -gt $bestScore) { $bestScore = $s; $best = $k }
-    }
-    if ($bestScore -eq 0) { return '' }
-    foreach ($c in $cats) { if ($c.Name -eq $best) { return $best } }
-    if ($N -ge 20) { return $best }
-    return ''
 }
 
 # ---------- 小工具 ----------
@@ -476,13 +480,15 @@ foreach ($book in $books) {
     if ($year -eq 'NA')    { $missing += 'year' }
 
     $N = (Get-IngestFolders).Count
-    $layerRel = Resolve-Layer $bookName @($files | ForEach-Object { $_.Name }) $N
+    $layerRel = $script:TopicName
     if ($N -gt 40 -and -not $layerRel) {
-        Add-Issue "$bookName ：20-md 已有 $N 个入库夹（>40），按规则必须分组，请用 -Layer 指定分类夹"
+        Add-Issue "$bookName ：20-md 已有 $N 个入库夹（>40），按规则必须分组，请先建立主题目录并用 -Topic 指定主题"
     }
+    $mdBookDir = if ($layerRel) { Join-Path $MdRoot $layerRel } else { $MdRoot }
     $srcDir = if ($layerRel) { Join-Path (Join-Path $SrcRoot $layerRel) $bookName } else { Join-Path $SrcRoot $bookName }
-    $imgSub = "$bookName---图片"; $linkPre = if ($layerRel) { "$($layerRel -replace "\\","/")/$imgSub" } else { $imgSub }; $mdDir = if ($layerRel) { Join-Path (Join-Path $MdRoot $layerRel) $imgSub } else { Join-Path $MdRoot $imgSub }
-    $topicVal = if ($layerRel) { ($layerRel -split '\\')[-1] } else { 'NA' }
+    # md 与同名图夹同在最内层目录（20-md\<主题>\<入库夹>.md 与 <入库夹>---图片\），相对链接前缀不再带主题
+    $imgSub = "$bookName---图片"; $linkPre = $imgSub; $mdDir = Join-Path $mdBookDir $imgSub
+    $topicVal = if ($layerRel) { $layerRel } else { 'NA' }
     $id = $bookHash.Substring(0, [Math]::Min(12, $bookHash.Length))
 
     # ---- 逐文件取文本 ----
@@ -575,7 +581,7 @@ foreach ($book in $books) {
     if ($isQuar) {
         $mdPath = Get-FreePath $Quar ('Q-' + (Clean-FileName $bookName)) '.md'
     } else {
-        $mdPath = Get-FreePath $MdRoot (Clean-FileName $bookName) '.md'
+        $mdPath = Get-FreePath $mdBookDir (Clean-FileName $bookName) '.md'
     }
     $srcRel = ($srcDir.Substring($Root.Length + 1)) -replace '\\', '/'
 

@@ -20,7 +20,7 @@ function Test-Link([string]$rel) {
   $decoded = [Uri]::UnescapeDataString($rel)
   $full = Join-Path $mdDir ($decoded -replace '\\','/')
   if (-not (Test-Path -LiteralPath $full)) { return 'missing' }
-  if ($rel -match $badRe) { return 'bad' }
+  if ($decoded -match $badRe) { return 'bad' }
   return 'ok'
 }
 

@@ -153,4 +153,4 @@ Rocky 2024 R2 官方教程集，25 章 DEM 应用实例：从输送溜槽、休�
 
 ## 溯源约定
 
-本书引用统一写成 `《Rocky Tutorial Guide》§节号（#L行号）`，行号是 `20-md\Rocky Tutorial Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Rocky Tutorial Guide》§节号（#L行号）`，行号是 `20-md/流体仿真/Rocky Tutorial Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

@@ -157,4 +157,4 @@ Fluent 2024 R2 官方算例教程，共 35 章：排气歧管流动、多孔介�
 
 ## 溯源约定
 
-本书引用统一写成 `《Ansys Fluent Tutorial Guide》§节号（#L行号）`，行号是 `20-md\Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Ansys Fluent Tutorial Guide》§节号（#L行号）`，行号是 `20-md/流体仿真/Ansys Fluent Tutorial Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

@@ -110,4 +110,4 @@ Ansys Rocky 与 Fluent 耦合的技术手册：第 1 章引言（颗粒-流体�
 
 ## 溯源约定
 
-本书引用统一写成 `《Rocky CFD Coupling Technical Manual》§节号（#L行号）`，行号是 `20-md\Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Rocky CFD Coupling Technical Manual》§节号（#L行号）`，行号是 `20-md/流体仿真/Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

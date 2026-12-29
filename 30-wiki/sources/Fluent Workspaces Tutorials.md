@@ -104,4 +104,4 @@ Fluent Workspaces 2024 R2 官方教程集：4 章 27 个三级教程，覆盖 Fl
 
 ## 溯源约定
 
-本书引用统一写成 `《Fluent Workspaces Tutorials》§节号（#L行号）`，行号是 `20-md\Fluent Workspaces Tutorials_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Fluent Workspaces Tutorials》§节号（#L行号）`，行号是 `20-md/流体仿真/Fluent Workspaces Tutorials_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。

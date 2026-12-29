@@ -127,4 +127,4 @@ Fluent Workspaces 2024 R2 用户指南：第 1 章远程可视化与远程访问
 
 ## 溯源约定
 
-本书引用统一写成 `《Fluent Workspaces User's Guide》§节号（#L行号）`，行号是 `20-md\Fluent Workspaces User's Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
+本书引用统一写成 `《Fluent Workspaces User's Guide》§节号（#L行号）`，行号是 `20-md/流体仿真/Fluent Workspaces User's Guide_Ansys_2024 R2_2024.md` 的绝对行号（1 起）。
