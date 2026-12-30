@@ -1,6 +1,0 @@
-feat(ingest): 未引用图归档改为验收过即清，prune 不再依赖 MinerU 产物
-
-- ingest-build.ps1：验收全过后删该书 _acl\orphan-images 归档，父目录空了连带删除
-- md-build.py：新增 _resolve_md()，_prune() 改用它；原先 _prune() 走 _resolve()，缺产物直接 SystemExit，v3.23 删掉 parse 后 prune 必然失败，本次修掉
-- rules.md §11/§16 同步；VERSION 3.24；CHANGELOG v3.24
-- 验证：混合原理 -SkipCreate 冒烟全绿（锚点459/公式904/表525/图链397=图397），造假归档后重跑自动清除，20-md 零改动
