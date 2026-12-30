@@ -5,7 +5,7 @@
 - 对照对象：A、B、C 三套历史/对标方案
 - 求解器口径：Ansys Fluent 2024 R2；已完成的 D/C 两相瞬态滑移网格算例
 - 范围：**只看叶片几何能改变的流场证据**；不改变配方、加料顺序、转速制度、中心轴位置；不把 CFD 直接等同于 3 h 反应结果
-- 原有基础文件：[旧 CFD 对比方案](<D:/Shervon_KnowledgeBase/70-workdocs/江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案.md>)、[旧液位上升归因与可信度报告](<D:/Shervon_KnowledgeBase/70-workdocs/江西中氟PTFE分散釜仿真液位上升现象归因与结果可信度评估.md>)
+- 原有基础文件：[旧 CFD 对比方案](<D:/Shervon_KnowledgeBase/70-workdocs/qw-江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案.md>)、[旧液位上升归因与可信度报告](<D:/Shervon_KnowledgeBase/70-workdocs/qw-江西中氟PTFE分散釜仿真液位上升现象归因与结果可信度评估.md>)
 - 新补原始记录：[搅拌问题及总结 0828](<C:/local installation directory/xwechat_files/wxid_ev3vj4bghcfk22_ddff/msg/file/2026-12/江西中氟搅拌问题及总结0828.docx>)、[江西中氟三套比较-1202](<C:/local installation directory/xwechat_files/wxid_ev3vj4bghcfk22_ddff/msg/file/2026-12/江西中氟三套比较 -1202.docx>)
 
 ---
@@ -522,8 +522,8 @@ M 为流体对全部旋转部件壁面绕转轴的时均有符号力矩（N·m�
 
 - [江西中氟搅拌问题及总结0828](<C:/local installation directory/xwechat_files/wxid_ev3vj4bghcfk22_ddff/msg/file/2026-12/江西中氟搅拌问题及总结0828.docx>)：工艺、19年好釜、改造后70°/23 rpm、30–40 kg结合体、90°、3条螺带、26 rpm、照片与返修建议。
 - [江西中氟三套比较 -1202](<C:/local installation directory/xwechat_files/wxid_ev3vj4bghcfk22_ddff/msg/file/2026-12/江西中氟三套比较 -1202.docx>)：A改造前、B改造后、C海力达、D居中；六部分：罐体、搅拌器、安装、运行、运行结果、螺带最高点/液位比较；A与B、D同人孔警示。
-- [旧 CFD 对比方案](<D:/Shervon_KnowledgeBase/70-workdocs/江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案.md>)：保留作历史路线对照；与本报告冲突处以本报告为准。
-- [旧液位上升报告](<D:/Shervon_KnowledgeBase/70-workdocs/江西中氟PTFE分散釜仿真液位上升现象归因与结果可信度评估.md>)：旧结论仅作背景；液位比例错误、旧对象归因在本报告已更正。
+- [旧 CFD 对比方案](<D:/Shervon_KnowledgeBase/70-workdocs/qw-江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案.md>)：保留作历史路线对照；与本报告冲突处以本报告为准。
+- [旧液位上升报告](<D:/Shervon_KnowledgeBase/70-workdocs/qw-江西中氟PTFE分散釜仿真液位上升现象归因与结果可信度评估.md>)：旧结论仅作背景；液位比例错误、旧对象归因在本报告已更正。
 
 ### 11.2 Fluent 手册（库中依据）
 

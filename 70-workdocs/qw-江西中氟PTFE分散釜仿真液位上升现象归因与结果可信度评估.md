@@ -1,6 +1,6 @@
 # 江西中氟 PTFE 分散釜仿真：液位上升现象归因与结果可信度评估
 
-> 依据：`yuan_polyhedra32w_animations_vf.mp4` / `1229.mp4` 的动画帧（Working_File 内 jpeg）、`New Text Document.txt` 工况说明、知识库 Fluent Theory Guide / User's Guide（2024 R2）、《混合原理与应用》（永田进治）、《江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案》（下称《归因报告》，同目录）。
+> 依据：`yuan_polyhedra32w_animations_vf.mp4` / `1229.mp4` 的动画帧（Working_File 内 jpeg）、`New Text Document.txt` 工况说明、知识库 Fluent Theory Guide / User's Guide（2024 R2）、《混合原理与应用》（永田进治）、《qw-江西中氟PTFE分散反应釜D釜问题归因与CFD对比方案》（下称《归因报告》，同目录）。
 > 诚实分级：〔已核实〕= 有帧画面或库内原文支撑；〔推断〕= 我的推理，前提已注明；〔待定〕= 需查算例设置或补算才能定论。
 > 本文不预设"仿真错了"或"仿真没问题"，只给可证伪的判别流程。
 
