@@ -1,0 +1,75 @@
+{
+ "md": "D:\\Shervon_KnowledgeBase\\20-md\\Rocky CFD Coupling Technical Manual_Ansys_2024 R2_2024.md",
+ "apply": true,
+ "renamed": [],
+ "deduped": [],
+ "inserted": [],
+ "missing": [
+  {
+   "line": 597,
+   "caption": "Figure 3.1: Comparison of single particle drag laws for dilute flows to experime"
+  },
+  {
+   "line": 675,
+   "caption": "Figure 3.2: Schematic depiction of some parameters considered in the drag law."
+  },
+  {
+   "line": 809,
+   "caption": "Figure 3.3: Drag resistance in the normal direction, according to the drag law."
+  },
+  {
+   "line": 1023,
+   "caption": "Figure 3.5: Comparison of dense flow drag laws for $\\alpha _ { f } { = } 0 . 4$"
+  },
+  {
+   "line": 1073,
+   "caption": "Figure 3.7: Comparison of virtual mass models as the volume fraction of the soli"
+  },
+  {
+   "line": 1153,
+   "caption": "Figure 3.8: Comparison of Saffman and Mei lift laws."
+  },
+  {
+   "line": 1469,
+   "caption": "Figure 5.1: Terminal velocity conservation when using CGM scale-up."
+  },
+  {
+   "line": 1477,
+   "caption": "Figure 5.2: Fluid force on a CGM parcel is equal to the sum of the forces over t"
+  },
+  {
+   "line": 1523,
+   "caption": "Figure 5.3: The heat exchange conserves the temperature variations of the origin"
+  },
+  {
+   "line": 1649,
+   "caption": "Figure 6.3: Schematic depiction of a super-cell and its averaging radius."
+  },
+  {
+   "line": 1855,
+   "caption": "Figure 6.6: A particle near the sliding interface between two rotating meshes."
+  },
+  {
+   "line": 1899,
+   "caption": "Figure 6.9: Coupling algorithm."
+  },
+  {
+   "line": 1913,
+   "caption": "Figure 6.10: Sub-stepping algorithm."
+  },
+  {
+   "line": 1935,
+   "caption": "Figure 6.11: Sub-stepping linear interpolation."
+  },
+  {
+   "line": 1987,
+   "caption": "Figure 7.1: Operating Conditions panel in Ansys Fluent."
+  },
+  {
+   "line": 2021,
+   "caption": "Figure 8.1: Motion settings in Fluent (top) are automatically converted into a n"
+  }
+ ],
+ "unreferenced": [],
+ "ambiguous": []
+}

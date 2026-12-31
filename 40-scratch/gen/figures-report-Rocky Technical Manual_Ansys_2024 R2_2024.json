@@ -1,0 +1,143 @@
+{
+ "md": "D:\\Shervon_KnowledgeBase\\20-md\\Rocky Technical Manual_Ansys_2024 R2_2024.md",
+ "apply": true,
+ "renamed": [],
+ "deduped": [],
+ "inserted": [],
+ "missing": [
+  {
+   "line": 234,
+   "caption": "Figure 1.1: Schematics of a typical normal force–overlap response for the hyster"
+  },
+  {
+   "line": 298,
+   "caption": "Figure 2.1: Schematics of a typical normal force-overlap response for the hyster"
+  },
+  {
+   "line": 392,
+   "caption": "Figure 2.2: Graph of the relationship between the damping ratio and the restitut"
+  },
+  {
+   "line": 634,
+   "caption": "Figure 2.3: Examples of force-overlap plots for different adhesive stiffness fra"
+  },
+  {
+   "line": 968,
+   "caption": "Figure 2.4: Examples of fragment size distributions for different values of $t _"
+  },
+  {
+   "line": 1018,
+   "caption": "Figure 2.5: Schematic depiction of the wear of a surface."
+  },
+  {
+   "line": 1100,
+   "caption": "Figure 2.6: Heat transfer between two colliding particles."
+  },
+  {
+   "line": 1144,
+   "caption": "Figure 2.7: Heat transfer between two elements in a flexible fiber."
+  },
+  {
+   "line": 1378,
+   "caption": "Figure 3.2: Relative displacement vector and definition of the normal direction."
+  },
+  {
+   "line": 1384,
+   "caption": "Figure 3.3: Decomposition of the relative displacement vector."
+  },
+  {
+   "line": 1402,
+   "caption": "Figure 3.4: Example of a multibranched custom fiber. Six coincident joints are l"
+  },
+  {
+   "line": 1418,
+   "caption": "Figure 3.5: Portion of a flexible shell."
+  },
+  {
+   "line": 1428,
+   "caption": "Figure 3.6: Forces and moments exerted by a joint between two shell elements."
+  },
+  {
+   "line": 1434,
+   "caption": "Figure 3.7: Angular deformations in a shell joint. The orange arrows indicate th"
+  },
+  {
+   "line": 1444,
+   "caption": "Figure 3.8: Forces and moments exerted by a joint between two tetrahedral elemen"
+  },
+  {
+   "line": 1672,
+   "caption": "Figure 3.10: Typical loading-unloading-reloading cycle for the bilinear elastopl"
+  },
+  {
+   "line": 1690,
+   "caption": "Figure 3.11: Cycle of loading-unloading-reloading for the bilinear elastoplastic"
+  },
+  {
+   "line": 1716,
+   "caption": "Figure 3.12: Damping force proportional to the relative element velocity in rela"
+  },
+  {
+   "line": 1768,
+   "caption": "Figure 3.14: Example of partial breakage of a joint in a flexible shell"
+  },
+  {
+   "line": 1800,
+   "caption": "Figure 3.15: Tensile deformation due to bending around the first bending axis, f"
+  },
+  {
+   "line": 1972,
+   "caption": "Figure 4.1: Normal-force-overlap diagram of a simple collision."
+  },
+  {
+   "line": 2050,
+   "caption": "Figure 4.2: Four built-in collision statistics modules in Rocky."
+  },
+  {
+   "line": 2060,
+   "caption": "Figure 4.3: Data collection time interval."
+  },
+  {
+   "line": 2191,
+   "caption": "Figure 4.5: Construction of a data collection region on a polyhedral particle."
+  },
+  {
+   "line": 2397,
+   "caption": "Figure 4.7: Overlap-time diagram of a collision with multiple loading-unloading "
+  },
+  {
+   "line": 2417,
+   "caption": "Figure 4.8: Example of a cumulative power curve (in purple) generated from a pow"
+  },
+  {
+   "line": 2433,
+   "caption": "Figure 4.9: Schematics of a typical particles energy spectra plot."
+  },
+  {
+   "line": 2475,
+   "caption": "Figure 5.1: Contact detection stages in the general algorithm in Rocky."
+  },
+  {
+   "line": 2487,
+   "caption": "Figure 5.3: Exact distance calculation between neighbor particles."
+  },
+  {
+   "line": 2505,
+   "caption": "Figure 5.5: Two cases with different magnitude of the neighboring distance $\\del"
+  },
+  {
+   "line": 2575,
+   "caption": "Figure 5.6: Sieve size of a polyhedral particle."
+  },
+  {
+   "line": 2581,
+   "caption": "Figure 5.7: Example of a slice considered for determining sieve size candidates."
+  },
+  {
+   "line": 2589,
+   "caption": "Figure 5.8: Projection of the vertices onto an orthogonal plane to the major axi"
+  }
+ ],
+ "unreferenced": [],
+ "ambiguous": []
+}

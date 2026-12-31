@@ -1,0 +1,615 @@
+{
+ "md": "D:\\Shervon_KnowledgeBase\\20-md\\Ansys Fluent Theory Guide_Ansys_2024 R2_2024.md",
+ "apply": true,
+ "renamed": [],
+ "deduped": [],
+ "inserted": [],
+ "missing": [
+  {
+   "line": 2342,
+   "caption": "Figure 1.1: Example of Periodic Flow in a 2D Heat Exchanger Geometry"
+  },
+  {
+   "line": 2362,
+   "caption": "Figure 1.2: Example of a Periodic Geometry"
+  },
+  {
+   "line": 2424,
+   "caption": "Figure 1.3: Rotating Flow in a Cavity"
+  },
+  {
+   "line": 2460,
+   "caption": "Figure 1.5: Typical Radial Distribution of Circumferential Velocity in a Free Vo"
+  },
+  {
+   "line": 2474,
+   "caption": "Figure 1.6: Stream Function Contours for Rotating Flow in a Cavity"
+  },
+  {
+   "line": 2482,
+   "caption": "Figure 1.7: Transonic Flow in a Converging-Diverging Nozzle"
+  },
+  {
+   "line": 2650,
+   "caption": "Figure 2.1: Single Component (Blower Wheel Blade Passage)"
+  },
+  {
+   "line": 2672,
+   "caption": "Figure 2.3: Stationary and Moving Reference Frames"
+  },
+  {
+   "line": 2822,
+   "caption": "Figure 2.4: Geometry with One Rotating Impeller"
+  },
+  {
+   "line": 2828,
+   "caption": "Figure 2.5: Geometry with Two Rotating Impellers"
+  },
+  {
+   "line": 2890,
+   "caption": "Figure 2.7: Axial Rotor-Stator Interaction (Schematic Illustrating the Mixing Pl"
+  },
+  {
+   "line": 3070,
+   "caption": "Figure 3.1: A Mesh Associated With Moving Pistons"
+  },
+  {
+   "line": 3076,
+   "caption": "Figure 3.2: Blower"
+  },
+  {
+   "line": 5100,
+   "caption": "Figure 4.1: Effect of Increasing y+ for the Flat Plate T3A Test Case"
+  },
+  {
+   "line": 5110,
+   "caption": "Figure 4.3: Effect of Wall Normal Expansion Ratio for the Flat Plate T3A Test Ca"
+  },
+  {
+   "line": 5116,
+   "caption": "Figure 4.4: Effect of Streamwise Mesh Density for the Flat Plate T3A Test Case"
+  },
+  {
+   "line": 5156,
+   "caption": "Figure 4.5: Exemplary Decay of Turbulence Intensity (Tu) as a Function of Stream"
+  },
+  {
+   "line": 6128,
+   "caption": "Figure 4.6: Resolved Structures for Cylinder in Cross Flow (top: URANS; bottom: "
+  },
+  {
+   "line": 6456,
+   "caption": "Figure 4.7: Eddy Viscosity Profiles"
+  },
+  {
+   "line": 6522,
+   "caption": "Figure 4.8: The Computational Domain and Mesh for the Subsonic Jet Flow"
+  },
+  {
+   "line": 6530,
+   "caption": "Figure 4.9: Iso-Surfaces of the Q-Criterion Colored with the Velocity Magnitude"
+  },
+  {
+   "line": 6536,
+   "caption": "Figure 4.10: Distribution of the Mean (Left) and RMS (Right) Velocity along the "
+  },
+  {
+   "line": 7032,
+   "caption": "Figure 4.13: Backward Facing Step Flow Using ELES"
+  },
+  {
+   "line": 7072,
+   "caption": "Figure 4.14: Typical Grid for ELES for Backward Facing Step"
+  },
+  {
+   "line": 7098,
+   "caption": "Figure 4.15: Subdivisions of the Near-Wall Region"
+  },
+  {
+   "line": 7110,
+   "caption": "Figure 4.16: Near-Wall Treatments in Ansys Fluent"
+  },
+  {
+   "line": 7726,
+   "caption": "Figure 4.17: Computational meshes for low and high Reynolds number cases"
+  },
+  {
+   "line": 8020,
+   "caption": "Figure 4.19: Downward Shift of the Logarithmic Velocity Profile"
+  },
+  {
+   "line": 8040,
+   "caption": "Figure 4.20: Illustration of Equivalent Sand-Grain Roughness"
+  },
+  {
+   "line": 9277,
+   "caption": "Figure 5.1: Radiative Heat Transfer"
+  },
+  {
+   "line": 9591,
+   "caption": "Figure 5.2: Angles θ and φ Defining the Hemispherical Solid Angle About a Point "
+  },
+  {
+   "line": 9745,
+   "caption": "Figure 5.3: Angular Coordinate System"
+  },
+  {
+   "line": 9751,
+   "caption": "Figure 5.4: Face with No Control Angle Overhang"
+  },
+  {
+   "line": 9757,
+   "caption": "Figure 5.5: Face with Control Angle Overhang"
+  },
+  {
+   "line": 9763,
+   "caption": "Figure 5.6: Face with Control Angle Overhang (3D)"
+  },
+  {
+   "line": 9771,
+   "caption": "Figure 5.7: Pixelation of Control Angle"
+  },
+  {
+   "line": 9815,
+   "caption": "Figure 5.8: DO Radiation on Opaque Wall (p. 205) shows a schematic of radiation "
+  },
+  {
+   "line": 9817,
+   "caption": "Figure 5.8: DO Radiation on Opaque Wall"
+  },
+  {
+   "line": 9911,
+   "caption": "Figure 5.9: DO Radiation on Interior Semi-Transparent Wall"
+  },
+  {
+   "line": 9929,
+   "caption": "Figure 5.10: Reflection and Refraction of Radiation at the Interface Between Two"
+  },
+  {
+   "line": 9979,
+   "caption": "Figure 5.11: Critical Angle θc"
+  },
+  {
+   "line": 10031,
+   "caption": "Figure 5.12: DO Irradiation on External Semi-Transparent Wall"
+  },
+  {
+   "line": 10051,
+   "caption": "Figure 5.13: Beam Width and Direction for External Irradiation Beam"
+  },
+  {
+   "line": 10394,
+   "caption": "Figure 6.1: An Example of a Four-Pass Heat Exchanger"
+  },
+  {
+   "line": 10412,
+   "caption": "Figure 6.2: Core Discretized into 3x4x2 Macros"
+  },
+  {
+   "line": 10784,
+   "caption": "Figure 6.3: Core with Matching Quad Meshes for Primary and Auxiliary Zones in a "
+  },
+  {
+   "line": 11982,
+   "caption": "Figure 7.1: A Reacting Particle in the Multiple Surface Reactions Model"
+  },
+  {
+   "line": 12474,
+   "caption": "Figure 7.2: Cross-section of a Channel and Outer Shell Around It."
+  },
+  {
+   "line": 13346,
+   "caption": "Figure 8.1: Relationship of Mixture Fractions (Fuel, Secondary Stream, and Oxidi"
+  },
+  {
+   "line": 13556,
+   "caption": "Figure 8.4: Example of the Double Delta Function PDF Shape"
+  },
+  {
+   "line": 13620,
+   "caption": "Figure 8.7: Reacting Systems Requiring Non-Adiabatic Non-Premixed Model Approach"
+  },
+  {
+   "line": 13756,
+   "caption": "Figure 8.12: Chemical Systems That Can Be Modeled Using a Single Mixture Fractio"
+  },
+  {
+   "line": 13770,
+   "caption": "Figure 8.13: Chemical System Configurations That Can Be Modeled Using Two Mixtur"
+  },
+  {
+   "line": 13780,
+   "caption": "Figure 8.14: Premixed Systems That Cannot Be Modeled Using the Non-Premixed Mode"
+  },
+  {
+   "line": 13816,
+   "caption": "Figure 8.15: Using the Non-Premixed Model with Flue Gas Recycle"
+  },
+  {
+   "line": 13924,
+   "caption": "Figure 8.16: Laminar Opposed-Flow Diffusion Flamelet"
+  },
+  {
+   "line": 15032,
+   "caption": "Figure 8.17: The Scalar Dissipation Rate Along The Normalized Reaction Progress "
+  },
+  {
+   "line": 15304,
+   "caption": "Figure 8.18: Premix Opposed Flow Configuration for the Strained Flame Speed"
+  },
+  {
+   "line": 16458,
+   "caption": "Figure 9.1: De Soete’s Global NOx Mechanism with Additional Reduction Path"
+  },
+  {
+   "line": 16562,
+   "caption": "Figure 9.2: Simplified Reaction Mechanism for the SNCR Process"
+  },
+  {
+   "line": 18104,
+   "caption": "Figure 10.1: Flame Front Showing Accumulation of Source Terms for the Knock Mode"
+  },
+  {
+   "line": 18148,
+   "caption": "Figure 10.2: Propagating Fuel Cloud Showing Accumulation of Source Terms for the"
+  },
+  {
+   "line": 18198,
+   "caption": "Figure 10.3: Crevice Model Geometry (Piston)"
+  },
+  {
+   "line": 20346,
+   "caption": "Figure 12.1: Coal Bridge"
+  },
+  {
+   "line": 21090,
+   "caption": "Figure 12.2: Particle Reflection at Wall"
+  },
+  {
+   "line": 21104,
+   "caption": "Figure 12.3: Particle-Wall Collision Forces"
+  },
+  {
+   "line": 21192,
+   "caption": "Figure 12.4: Particle-Wall Interaction at a Rough Wall"
+  },
+  {
+   "line": 21200,
+   "caption": "Figure 12.5: Wall Roughness Parameters"
+  },
+  {
+   "line": 21310,
+   "caption": "Figure 12.7: Mechanisms of Splashing, Momentum, Heat and Mass Transfer for the L"
+  },
+  {
+   "line": 21416,
+   "caption": "Figure 12.8: Simplified Decision Chart for Wall Interaction Criterion"
+  },
+  {
+   "line": 21496,
+   "caption": "Figure 12.9: The Stanton-Rutland Model: Impinging and Splashing"
+  },
+  {
+   "line": 21694,
+   "caption": "Figure 12.10: The Kuhnke Impingement Model Regimes"
+  },
+  {
+   "line": 21942,
+   "caption": "Figure 12.11: The Kuhnke Model: Impinging Drop"
+  },
+  {
+   "line": 22034,
+   "caption": "Figure 12.12: The Regime Map of the Stochastic Kuhnke Model"
+  },
+  {
+   "line": 22550,
+   "caption": "Figure 12.13: Assumption of a Bilinear Temperature Profile in the Film"
+  },
+  {
+   "line": 22654,
+   "caption": "Figure 12.14: Convective Wall-Film Heat Transfer: Film Flow Over a Heated Surfac"
+  },
+  {
+   "line": 22868,
+   "caption": "Figure 12.15: Fully Turbulent Film Flow Regime: Velocity and Temperature Profile"
+  },
+  {
+   "line": 23274,
+   "caption": "Figure 12.16: Geometric Parameters of Deformed Impinging Droplet in Heat Transfe"
+  },
+  {
+   "line": 23380,
+   "caption": "Figure 12.17: Single-Phase Nozzle Flow (Liquid Completely Fills the Orifice)"
+  },
+  {
+   "line": 23588,
+   "caption": "Figure 12.21: Theoretical Progression from the Internal Atomizer Flow to the Ext"
+  },
+  {
+   "line": 23746,
+   "caption": "Figure 12.22: Flat Fan Viewed from Above and from the Side"
+  },
+  {
+   "line": 24156,
+   "caption": "Figure 12.23: Liquid Core Approximation"
+  },
+  {
+   "line": 24250,
+   "caption": "Figure 12.24: Madabhushi Breakup Model"
+  },
+  {
+   "line": 24368,
+   "caption": "Figure 12.26: Madabhushi Diameter Distribution"
+  },
+  {
+   "line": 24722,
+   "caption": "Figure 12.27: Particles Represented by Spheres"
+  },
+  {
+   "line": 24884,
+   "caption": "Figure 12.28: An Example of a Friction Coefficient Plot"
+  },
+  {
+   "line": 24910,
+   "caption": "Figure 12.29: Force Evaluation for Parcels"
+  },
+  {
+   "line": 24936,
+   "caption": "Figure 12.30: Heat, Mass, and Momentum Transfer Between the Discrete and Continu"
+  },
+  {
+   "line": 25158,
+   "caption": "Figure 13.1: Fixing Velocities in Fluid Cells Touched by the Particle"
+  },
+  {
+   "line": 25378,
+   "caption": "Figure 14.1: Multiphase Flow Regimes"
+  },
+  {
+   "line": 25738,
+   "caption": "Figure 14.2: Interface Calculations"
+  },
+  {
+   "line": 26033,
+   "caption": "Figure 14.3: Free Surface Positions With and Without Wall Adhesion"
+  },
+  {
+   "line": 26883,
+   "caption": "Figure 14.4: Typical Wave Spectrum"
+  },
+  {
+   "line": 27160,
+   "caption": "Figure 14.5: Schematic View of the Interface Cut Through the Front Cell"
+  },
+  {
+   "line": 27174,
+   "caption": "Figure 14.6: Distance to the Interface Segment"
+  },
+  {
+   "line": 27788,
+   "caption": "Figure 14.7: Hybrid Phase Morphology with no Regime Transition"
+  },
+  {
+   "line": 27794,
+   "caption": "Figure 14.8: Hybrid Phase Morphology with Regime Transition"
+  },
+  {
+   "line": 27915,
+   "caption": "Figure 14.9: Weighting Functions $f _ { i }$ and $f _ { j }$"
+  },
+  {
+   "line": 30899,
+   "caption": "Figure 14.11: Length-Turbulence Velocity Diagram for Water"
+  },
+  {
+   "line": 30931,
+   "caption": "Figure 14.12: Droplet Entrainment at the Interface"
+  },
+  {
+   "line": 32685,
+   "caption": "Figure 14.13: The Stability Phase Diagram"
+  },
+  {
+   "line": 32805,
+   "caption": "Figure 14.14: The Boiling Curve"
+  },
+  {
+   "line": 33045,
+   "caption": "Figure 14.15: Distribution of Molar Concentration in the Two-Resistance Model"
+  },
+  {
+   "line": 33611,
+   "caption": "Figure 14.16: Homogeneous Discrete Method"
+  },
+  {
+   "line": 33883,
+   "caption": "Figure 14.18: Bubble Breakup"
+  },
+  {
+   "line": 33927,
+   "caption": "Figure 14.19: Bubble Breakup Mechanisms in a Turbulent Flow"
+  },
+  {
+   "line": 34892,
+   "caption": "Figure 14.22: Reconstruction of a Particle Size Distribution"
+  },
+  {
+   "line": 35164,
+   "caption": "Figure 15.1: \"Pulling\" a Solid in Continuous Casting"
+  },
+  {
+   "line": 35196,
+   "caption": "Figure 15.2: Circuit for Contact Resistance"
+  },
+  {
+   "line": 35708,
+   "caption": "Figure 17.1: Subgrid Processes That Require a Wall Film Model"
+  },
+  {
+   "line": 35792,
+   "caption": "Figure 17.2: Separation Criteria"
+  },
+  {
+   "line": 36024,
+   "caption": "Figure 17.3: Shear-Driven Film Velocity"
+  },
+  {
+   "line": 36044,
+   "caption": "Figure 17.4: Gravity-Driven Film Velocity"
+  },
+  {
+   "line": 36298,
+   "caption": "Figure 17.6: Face Value Smoothing"
+  },
+  {
+   "line": 36382,
+   "caption": "Figure 18.1: Schematic structure of an electrode pair"
+  },
+  {
+   "line": 36544,
+   "caption": "Figure 18.2: Schematic of an Electrolysis Device"
+  },
+  {
+   "line": 37073,
+   "caption": "Figure 19.1: Electric Circuits Used in the ECM Model"
+  },
+  {
+   "line": 37323,
+   "caption": "Figure 19.3: Solution Domain for Two Potential Equations in a Battery Pack Syste"
+  },
+  {
+   "line": 37519,
+   "caption": "Figure 19.4: Battery with Safety Mechanism"
+  },
+  {
+   "line": 37683,
+   "caption": "Figure 19.5: Electrochemical Reactions on the Particle Surface"
+  },
+  {
+   "line": 37863,
+   "caption": "Figure 19.6: Physics-Based Battery Swelling Model: Reference and Deformed Config"
+  },
+  {
+   "line": 37975,
+   "caption": "Figure 19.7: Coupling of the Swelling and FSI Structural Models"
+  },
+  {
+   "line": 38095,
+   "caption": "Figure 20.1: Schematic of a PEM Fuel Cell"
+  },
+  {
+   "line": 38143,
+   "caption": "Figure 20.2: Boundary Conditions for the Electric Potentials (Solid and Membrane"
+  },
+  {
+   "line": 38808,
+   "caption": "Figure 20.3: Schematic of a PEM Fuel Cell"
+  },
+  {
+   "line": 38904,
+   "caption": "Figure 20.4: Boundary Conditions for the Electric Potential (Solid and Membrane)"
+  },
+  {
+   "line": 39234,
+   "caption": "Figure 20.5: Schematic of a Solid Oxide Fuel Cell"
+  },
+  {
+   "line": 39272,
+   "caption": "Figure 20.6: How the SOFC With Unresolved Electrolyte Model Works in Ansys Fluen"
+  },
+  {
+   "line": 39476,
+   "caption": "Figure 20.7: Energy Balance at the Electrolyte Interface"
+  },
+  {
+   "line": 40132,
+   "caption": "Figure 22.1: Fiber Grid Penetrating Grid of the Gas Flow"
+  },
+  {
+   "line": 40304,
+   "caption": "Figure 22.2: Dimensionless Groups of Drag Coefficient and Nusselt Number"
+  },
+  {
+   "line": 40566,
+   "caption": "Figure 23.1: Overview of the Pressure-Based Solution Methods"
+  },
+  {
+   "line": 40592,
+   "caption": "Figure 23.2: Overview of the Density-Based Solution Method"
+  },
+  {
+   "line": 40678,
+   "caption": "Figure 23.3: Control Volume Used to Illustrate Discretization of a Scalar Transp"
+  },
+  {
+   "line": 40806,
+   "caption": "Figure 23.4: One-Dimensional Control Volume"
+  },
+  {
+   "line": 40850,
+   "caption": "Figure 23.5: Cell Representation for Modified HRIC Scheme"
+  },
+  {
+   "line": 41144,
+   "caption": "Figure 23.6: Cell Centroid Evaluation"
+  },
+  {
+   "line": 41592,
+   "caption": "Figure 23.7: Overview of the Iterative Time Advancement Solution Method For the "
+  },
+  {
+   "line": 41618,
+   "caption": "Figure 23.8: Overview of the Non-Iterative Time Advancement Solution Method"
+  },
+  {
+   "line": 42252,
+   "caption": "Figure 23.9: V-Cycle Multigrid"
+  },
+  {
+   "line": 42396,
+   "caption": "Figure 23.11: Logic Controlling the Flex Multigrid Cycle"
+  },
+  {
+   "line": 42526,
+   "caption": "Figure 23.12: Node Agglomeration to Form Coarse Grid Cells"
+  },
+  {
+   "line": 42672,
+   "caption": "Figure 23.13: The FMG Initialization"
+  },
+  {
+   "line": 42742,
+   "caption": "Figure 24.1: Example of a Hanging Node"
+  },
+  {
+   "line": 42814,
+   "caption": "Figure 24.4: PUMA Refinement of a Polyhedral Cell"
+  },
+  {
+   "line": 42860,
+   "caption": "Figure 24.5: Mesh Before Adaption"
+  },
+  {
+   "line": 42884,
+   "caption": "Figure 24.7: Levels Projection Propagation and Magnitude"
+  },
+  {
+   "line": 42902,
+   "caption": "Figure 24.8: Coarse Mesh of a Sphere"
+  },
+  {
+   "line": 42912,
+   "caption": "Figure 24.9: Adapted Mesh Without Geometry Reconstruction"
+  },
+  {
+   "line": 43028,
+   "caption": "Figure 25.1: Moment About a Specified Moment Center"
+  },
+  {
+   "line": 43450,
+   "caption": "Figure 25.2: T-s Diagrams for Compression and Expansion Processes"
+  }
+ ],
+ "unreferenced": [],
+ "ambiguous": []
+}

@@ -1,0 +1,1883 @@
+{
+ "md": "D:\\Shervon_KnowledgeBase\\20-md\\Rocky User Manual_Ansys_2024 R2_2024.md",
+ "apply": true,
+ "renamed": [],
+ "deduped": [],
+ "inserted": [],
+ "missing": [
+  {
+   "line": 1887,
+   "caption": "Figure 1.1: Particle Shape Representations"
+  },
+  {
+   "line": 1957,
+   "caption": "Figure 1.2: About Rocky screen"
+  },
+  {
+   "line": 2218,
+   "caption": "Figure 1.3: Example of correct condition for Flexible Particle Assembly"
+  },
+  {
+   "line": 2832,
+   "caption": "Figure 2.2: The five main components of the Rocky user interface"
+  },
+  {
+   "line": 3048,
+   "caption": "Figure 2.4: Data Editors panel for the Particles entity"
+  },
+  {
+   "line": 3076,
+   "caption": "Figure 2.5: Info tab showing results for a Feed Conveyor"
+  },
+  {
+   "line": 3084,
+   "caption": "Figure 2.6: Info tab for the Liquid Bridge Model Module"
+  },
+  {
+   "line": 3096,
+   "caption": "Figure 2.7: Info tab showing results for an individual Particle set"
+  },
+  {
+   "line": 3130,
+   "caption": "Figure 2.8: Info tab showing results for an individual Particle Input"
+  },
+  {
+   "line": 3212,
+   "caption": "Figure 2.9: Coloring tab for Particles when a 3D View window is selected"
+  },
+  {
+   "line": 3218,
+   "caption": "Figure 2.10: Coloring tab when a plot or histogram window is selected"
+  },
+  {
+   "line": 3224,
+   "caption": "Figure 2.11: Coloring tab when a Motion Frame is selected in the Data panel AND "
+  },
+  {
+   "line": 3230,
+   "caption": "Figure 2.12: Coloring tab when a Particles Details window is selected"
+  },
+  {
+   "line": 3252,
+   "caption": "Figure 2.13: Windows panel showing one open 3D View window"
+  },
+  {
+   "line": 3272,
+   "caption": "Figure 2.14: The Window Editors panel showing editable options for a 3D View win"
+  },
+  {
+   "line": 3366,
+   "caption": "Figure 2.15: Simulation Log panel showing some warnings and information that was"
+  },
+  {
+   "line": 3417,
+   "caption": "Figure 2.16: Cache Panel showing currently unused items in red"
+  },
+  {
+   "line": 3442,
+   "caption": "Figure 2.18: Debug Info panel"
+  },
+  {
+   "line": 3474,
+   "caption": "Figure 2.19: Undo/Redo history panel showing some example actions"
+  },
+  {
+   "line": 3494,
+   "caption": "Figure 2.20: Undo/Redo history panel showing some example actions that have been"
+  },
+  {
+   "line": 3562,
+   "caption": "Figure 2.21: Example tabs at the bottom of the Workspace area"
+  },
+  {
+   "line": 3684,
+   "caption": "Figure 2.24: Example sort order in Rocky"
+  },
+  {
+   "line": 3790,
+   "caption": "Figure 2.25: Example of errors shown on the Status panel"
+  },
+  {
+   "line": 3914,
+   "caption": "Figure 2.26: Location of toggle button"
+  },
+  {
+   "line": 3946,
+   "caption": "Figure 2.28: Edit Curves dialog for a Time Plot"
+  },
+  {
+   "line": 3988,
+   "caption": "Figure 2.29: Liquid Bridge Model Module settings showing a shared parameter"
+  },
+  {
+   "line": 4010,
+   "caption": "Figure 2.30: Directional handles for a Cube (left) and a Cylinder (right) Region"
+  },
+  {
+   "line": 4188,
+   "caption": "Figure 2.32: Example simulation log file location"
+  },
+  {
+   "line": 4206,
+   "caption": "Figure 2.33: Example simulation log file showing project information"
+  },
+  {
+   "line": 4252,
+   "caption": "Figure 2.34: Setup information shown in an example simulation log file"
+  },
+  {
+   "line": 4288,
+   "caption": "Figure 2.35: Example simulation log file showing project data per output time"
+  },
+  {
+   "line": 4341,
+   "caption": "Figure 2.39: GPU memory status shown in the simulation log file"
+  },
+  {
+   "line": 4529,
+   "caption": "Figure 2.43: Example Contacts overlap message on the Simulation Log panel"
+  },
+  {
+   "line": 4653,
+   "caption": "Figure 2.44: Options in the Data Editors panel when the Boundary Collision Stati"
+  },
+  {
+   "line": 4677,
+   "caption": "Figure 2.45: Boundary Collision Properties available for geometries after proces"
+  },
+  {
+   "line": 4683,
+   "caption": "Figure 2.46: Boundary Collision Curves available for geometries after processing"
+  },
+  {
+   "line": 4691,
+   "caption": "Figure 2.47: Color map of surface intensity"
+  },
+  {
+   "line": 4812,
+   "caption": "Figure 2.48: Options in the Data Editors panel when the Inter-group Collision St"
+  },
+  {
+   "line": 4818,
+   "caption": "Figure 2.49: Additional module options for Particle groups when the Inter-group "
+  },
+  {
+   "line": 4887,
+   "caption": "Figure 2.52: Options in the Data Editors panel when the Intra-particle Collision"
+  },
+  {
+   "line": 4919,
+   "caption": "Figure 2.53: Rocky error shown if no particle sets in the simulation support Int"
+  },
+  {
+   "line": 4933,
+   "caption": "Figure 2.54: Particles Details window showing Stress Normal collision statistics"
+  },
+  {
+   "line": 5001,
+   "caption": "Figure 2.55: Options in the Data Editors panel when the Inter-particle Collision"
+  },
+  {
+   "line": 5023,
+   "caption": "Figure 2.56: Properties available for the main Particles entity when Inter-parti"
+  },
+  {
+   "line": 5113,
+   "caption": "Figure 2.57: Options in the Data Editors panel when the CFD Coupling Particle St"
+  },
+  {
+   "line": 5172,
+   "caption": "Figure 2.58: There are no options in the Data Editors panel when the Particle In"
+  },
+  {
+   "line": 5182,
+   "caption": "Figure 2.59: Properties for Particles (simulation-wide) when Particle Instantane"
+  },
+  {
+   "line": 5194,
+   "caption": "Figure 2.60: Curves for Particles (simulation-wide) when Particle Instantaneous "
+  },
+  {
+   "line": 5471,
+   "caption": "Figure 2.62: Options in the Data Editors panel when the Contacts Energy Spectra "
+  },
+  {
+   "line": 5483,
+   "caption": "Figure 2.63: Additional module options for Particle groups when the Contacts Ene"
+  },
+  {
+   "line": 5505,
+   "caption": "Figure 2.65: SAG Mill Simulated with both Grinding Media (Steel Balls) and Ore ("
+  },
+  {
+   "line": 5601,
+   "caption": "Figure 2.69: Options in the Data Editors panel when the Particles Energy Spectra"
+  },
+  {
+   "line": 5613,
+   "caption": "Figure 2.70: Additional module options for Particle groups when the Particles En"
+  },
+  {
+   "line": 5639,
+   "caption": "Figure 2.71: SAG Mill Simulated with both Grinding Media (Steel Balls) and Ore ("
+  },
+  {
+   "line": 5645,
+   "caption": "Figure 2.72: Particles Energy Spectra curves related to Impact Energy"
+  },
+  {
+   "line": 5653,
+   "caption": "Figure 2.73: Particles Energy Spectra comparison"
+  },
+  {
+   "line": 5671,
+   "caption": "Figure 2.74: Curves tab for Particles showing three sections for Specific Energy"
+  },
+  {
+   "line": 5677,
+   "caption": "Figure 2.75: Example cross plot showing Specific Shear Energy Curves"
+  },
+  {
+   "line": 5738,
+   "caption": "Figure 2.76: Example cross plot showing energy spectra values"
+  },
+  {
+   "line": 5806,
+   "caption": "Figure 2.77: Example cross plot showing energy spectra values"
+  },
+  {
+   "line": 5902,
+   "caption": "Figure 2.78: Geometry component being modified in SpaceClaim"
+  },
+  {
+   "line": 5920,
+   "caption": "Figure 2.79: Example of a parametrized Rocky project using DesignXplorer"
+  },
+  {
+   "line": 5932,
+   "caption": "Figure 2.80: Example of static structural FEA analysis"
+  },
+  {
+   "line": 5960,
+   "caption": "Figure 2.82: Example of a 1-Way Fluent Coupled Simulation with Rocky"
+  },
+  {
+   "line": 5994,
+   "caption": "Figure 2.84: Enable export the transient data."
+  },
+  {
+   "line": 6000,
+   "caption": "Figure 2.85: Fluent-Rocky 1-way coupling."
+  },
+  {
+   "line": 6006,
+   "caption": "Figure 2.86: Sharing the geometry between projects."
+  },
+  {
+   "line": 6012,
+   "caption": "Figure 2.87: 1-Way Fluent mode selected in Data Tree."
+  },
+  {
+   "line": 6114,
+   "caption": "Figure 2.91: Draging a Rocky Analysis to the Project Schematics."
+  },
+  {
+   "line": 6120,
+   "caption": "Figure 2.92: Fluent-Rocky 2-way coupling."
+  },
+  {
+   "line": 6126,
+   "caption": "Figure 2.93: Unresolved 2-way coupling mode."
+  },
+  {
+   "line": 6132,
+   "caption": "Figure 2.94: Enabling the Thermal in the Momentum tab of the Physics Data Editor"
+  },
+  {
+   "line": 6138,
+   "caption": "Figure 2.95: CFD Coupling entry in the data tree has 2-way Fluent coupling selec"
+  },
+  {
+   "line": 6144,
+   "caption": "Figure 2.96: The Unresolved 2-way coupling mode is enabled, and the coupling set"
+  },
+  {
+   "line": 6152,
+   "caption": "Figure 2.97: The Fluent tab allows the definition of the execution mode and the "
+  },
+  {
+   "line": 6162,
+   "caption": "Figure 2.98: Unresolved 2-way coupled simulation with geometry shared between Ro"
+  },
+  {
+   "line": 6168,
+   "caption": "Figure 2.99: Integrated fluid and particles post-processing inside Rocky."
+  },
+  {
+   "line": 6174,
+   "caption": "Figure 2.100: The Fluent Solution entry should be used to send the fluid data fo"
+  },
+  {
+   "line": 6180,
+   "caption": "Figure 2.101: Input and output parameters created in Rocky are available in Work"
+  },
+  {
+   "line": 6206,
+   "caption": "Figure 2.104: Remove Geometry component."
+  },
+  {
+   "line": 6212,
+   "caption": "Figure 2.105: Semi-Resolved mode selected."
+  },
+  {
+   "line": 6259,
+   "caption": "Figure 2.107: 2-Way Fluent Semi-Resolved settings."
+  },
+  {
+   "line": 6265,
+   "caption": "Figure 2.108: Sharing the geometry between projects."
+  },
+  {
+   "line": 6271,
+   "caption": "Figure 2.109: Post-processing fluid data in 2-way semi-resolved coupled runs."
+  },
+  {
+   "line": 6279,
+   "caption": "Figure 2.110: Rocky install screen showing Ansys Workbench Addin selected"
+  },
+  {
+   "line": 6285,
+   "caption": "Figure 2.111: Rocky install screen showing the only available Ansys version sele"
+  },
+  {
+   "line": 6303,
+   "caption": "Figure 2.112: Particle Dynamics (Rocky) as an Ansys Workbench component"
+  },
+  {
+   "line": 6313,
+   "caption": "Figure 2.113: Rocky Analysis System block in Workbench"
+  },
+  {
+   "line": 6323,
+   "caption": "Figure 2.114: Rocky connected to Mechanical via Workbench, showing a new Externa"
+  },
+  {
+   "line": 6373,
+   "caption": "Figure 2.115: Export options for 1-way coupling with mechanical"
+  },
+  {
+   "line": 6379,
+   "caption": "Figure 2.116: Time Range Filte"
+  },
+  {
+   "line": 6417,
+   "caption": "Figure 2.117: Convert Geometry to System Coupling Wall"
+  },
+  {
+   "line": 6427,
+   "caption": "Figure 2.119: Write System Coupling File Rocky"
+  },
+  {
+   "line": 6439,
+   "caption": "Figure 2.121: Transient Thermal Ansys Mechanical"
+  },
+  {
+   "line": 6445,
+   "caption": "Figure 2.122: Details of System Coupling Region"
+  },
+  {
+   "line": 6449,
+   "caption": "Figure 2.123: System Coupling Region in Mechanical"
+  },
+  {
+   "line": 6455,
+   "caption": "Figure 2.124: Write System Coupling File Mechanical"
+  },
+  {
+   "line": 6463,
+   "caption": "Figure 2.125: Transient Thermal in Workbench"
+  },
+  {
+   "line": 6477,
+   "caption": "Figure 2.126: Transient Thermal in Workbench"
+  },
+  {
+   "line": 6491,
+   "caption": "Figure 2.127: Add Participant in System Coupling"
+  },
+  {
+   "line": 6497,
+   "caption": "Figure 2.128: Add Participant: System Coupling File Rocky"
+  },
+  {
+   "line": 6503,
+   "caption": "Figure 2.129: Add Participant: System Coupling File Mechanical"
+  },
+  {
+   "line": 6509,
+   "caption": "Figure 2.130: System Coupling Participants"
+  },
+  {
+   "line": 6515,
+   "caption": "Figure 2.131: Coupling Interface"
+  },
+  {
+   "line": 6521,
+   "caption": "Figure 2.132: Coupling Interface Data Panel"
+  },
+  {
+   "line": 6578,
+   "caption": "Figure 2.137: Data Transfer Mechanical Setup (Heat Flow)"
+  },
+  {
+   "line": 6595,
+   "caption": "Figure 2.138: Data Transfer Rocky and Mechanical"
+  },
+  {
+   "line": 6605,
+   "caption": "Figure 2.139: Solution Control"
+  },
+  {
+   "line": 6613,
+   "caption": "Figure 2.140: Output Control"
+  },
+  {
+   "line": 6619,
+   "caption": "Figure 2.141: Start Solve"
+  },
+  {
+   "line": 6627,
+   "caption": "Figure 2.142: System Coupling After Solving"
+  },
+  {
+   "line": 6637,
+   "caption": "Figure 2.144: Post Processing EnSight"
+  },
+  {
+   "line": 6647,
+   "caption": "Figure 2.146: Dragging the desired parameter to the Geometry"
+  },
+  {
+   "line": 6677,
+   "caption": "Figure 2.149: Coupling Types for the System Coupling Wall"
+  },
+  {
+   "line": 6683,
+   "caption": "Figure 2.150: Write System Coupling File Rocky"
+  },
+  {
+   "line": 6707,
+   "caption": "Figure 2.152: Project data tree for the Transient Strctural"
+  },
+  {
+   "line": 6713,
+   "caption": "Figure 2.153: Time Step in Analysis Settings for the Transient Structural"
+  },
+  {
+   "line": 6719,
+   "caption": "Figure 2.154: Write System Coupling Files"
+  },
+  {
+   "line": 6731,
+   "caption": "Figure 2.155: Add FSI Data Transfers inside System Coupling"
+  },
+  {
+   "line": 6737,
+   "caption": "Figure 2.156: Force and Incremental Displacement Data Transfers"
+  },
+  {
+   "line": 6745,
+   "caption": "Figure 2.157: Ansys Ensight Post-Processing"
+  },
+  {
+   "line": 6777,
+   "caption": "Figure 2.159: Thermal coupled simulation schematics."
+  },
+  {
+   "line": 6815,
+   "caption": "Figure 2.160: 2-way Fluent Boundaries tab in the Data Editors ."
+  },
+  {
+   "line": 6821,
+   "caption": "Figure 2.161: Select the walls in the Load Fluent Boundaries."
+  },
+  {
+   "line": 6827,
+   "caption": "Figure 2.162: New entries under Geometries in the Data panel."
+  },
+  {
+   "line": 6835,
+   "caption": "Figure 2.163: Options available for a coupled wall."
+  },
+  {
+   "line": 6851,
+   "caption": "Figure 2.165: Additional transient properties for coupled walls."
+  },
+  {
+   "line": 6865,
+   "caption": "Figure 2.167: Select Wall Thermal Zones in the Rocky Export plugin."
+  },
+  {
+   "line": 6877,
+   "caption": "Figure 2.169: Walls selected in the Thermal Wall Selector window."
+  },
+  {
+   "line": 6883,
+   "caption": "Figure 2.170: Results exported to Rocky using the Rocky Export Plugin."
+  },
+  {
+   "line": 6889,
+   "caption": "Figure 2.171: Fluent (Fluid -> Particle) Selected."
+  },
+  {
+   "line": 6897,
+   "caption": "Figure 2.172: 1-way Fluent Boundaries tab in the Data Editors."
+  },
+  {
+   "line": 6903,
+   "caption": "Figure 2.173: Load Fluent Boundaries listing all the compatible boundaries."
+  },
+  {
+   "line": 6909,
+   "caption": "Figure 2.174: Walls to be selected for the thermal coupling."
+  },
+  {
+   "line": 6915,
+   "caption": "Figure 2.175: New entries under Geometries in the Data panel."
+  },
+  {
+   "line": 6923,
+   "caption": "Figure 2.176: Options available in Coupled Walls."
+  },
+  {
+   "line": 6935,
+   "caption": "Figure 2.177: Properties created for the coupled walls."
+  },
+  {
+   "line": 7278,
+   "caption": "Figure 2.179: Preferences, 3d View"
+  },
+  {
+   "line": 7325,
+   "caption": "Figure 2.182: Preferences, Cross Plot Axis (similar for all graphs)"
+  },
+  {
+   "line": 7346,
+   "caption": "Figure 2.183: Preferences, Multi Time Plot Layout"
+  },
+  {
+   "line": 7628,
+   "caption": "Figure 2.184: Example of entering a variable into a text field"
+  },
+  {
+   "line": 7813,
+   "caption": "Figure 2.187: Edit Properties dialog for Output variables"
+  },
+  {
+   "line": 7988,
+   "caption": "Figure 2.188: PrePost Script panel showing different scripts on both tabs"
+  },
+  {
+   "line": 8002,
+   "caption": "Figure 2.189: Solver, PrePost Scripts sub-entity in Data Editors panel"
+  },
+  {
+   "line": 8016,
+   "caption": "Figure 2.190: PrePost Script panel showing no scripts shared across projects"
+  },
+  {
+   "line": 8615,
+   "caption": "Figure 2.192: Comparison of the three different Size Types in Rocky"
+  },
+  {
+   "line": 8633,
+   "caption": "Figure 2.193: Example Size Distribution Settings for Sieve Size"
+  },
+  {
+   "line": 8663,
+   "caption": "Figure 2.194: Surface wear modification"
+  },
+  {
+   "line": 8669,
+   "caption": "Figure 2.195: Color map of surface intensity"
+  },
+  {
+   "line": 8695,
+   "caption": "Figure 2.196: Surface wear modification"
+  },
+  {
+   "line": 8753,
+   "caption": "Figure 2.197: Color map of surface intensity"
+  },
+  {
+   "line": 9245,
+   "caption": "Figure 2.198: Example of Instantaneous Breakage being simulated in an HPGR machi"
+  },
+  {
+   "line": 9423,
+   "caption": "Figure 2.199: 3D View window with a Sample Logo added as an Image Overlay"
+  },
+  {
+   "line": 9529,
+   "caption": "Figure 2.200: Error seen in Rocky when TDR causes the GPU to stop processing"
+  },
+  {
+   "line": 9623,
+   "caption": "Figure 2.201: Python Shell panel"
+  },
+  {
+   "line": 9992,
+   "caption": "Figure 3.1: Save Custom Properties In the Project or Locally"
+  },
+  {
+   "line": 10106,
+   "caption": "Figure 3.3: Study parameters in the Data Editors panel (default, unsaved project"
+  },
+  {
+   "line": 10110,
+   "caption": "Figure 3.4: Study parameters in the Data Editors panel (saved project with infor"
+  },
+  {
+   "line": 10186,
+   "caption": "Figure 3.5: Physics, Gravity parameters in the Data Editors panel"
+  },
+  {
+   "line": 10194,
+   "caption": "Figure 3.7: Physics, Thermal parameters in the Data Editors panel"
+  },
+  {
+   "line": 10242,
+   "caption": "Figure 3.9: Modules available by default in Rocky"
+  },
+  {
+   "line": 10362,
+   "caption": "Figure 3.10: Info tab for the Liquid Bridge Model Module"
+  },
+  {
+   "line": 10442,
+   "caption": "Figure 3.11: Move CFD Cells (Beta) module options."
+  },
+  {
+   "line": 10476,
+   "caption": "Figure 3.13: Options in the Data Editors panel when the Boundary Collision Stati"
+  },
+  {
+   "line": 10514,
+   "caption": "Figure 3.14: Options in the Data Editors panel when the Contacts Energy Spectra "
+  },
+  {
+   "line": 10522,
+   "caption": "Figure 3.15: Additional module options for Particle groups when the Contacts Ene"
+  },
+  {
+   "line": 10544,
+   "caption": "Figure 3.17: Example Contacts overlap message on the Simulation Log panel"
+  },
+  {
+   "line": 10574,
+   "caption": "Figure 3.19: Options in the Data Editors panel when the CFD Coupling Particle St"
+  },
+  {
+   "line": 10608,
+   "caption": "Figure 3.20: Options in the Data Editors panel when the Inter-group Collision St"
+  },
+  {
+   "line": 10632,
+   "caption": "Figure 3.21: Additional module options for Particle groups when the Inter-group "
+  },
+  {
+   "line": 10656,
+   "caption": "Figure 3.23: Options in the Data Editors panel when the Inter-particle Collision"
+  },
+  {
+   "line": 10690,
+   "caption": "Figure 3.24: Options in the Data Editors panel when the Intra-particle Collision"
+  },
+  {
+   "line": 10724,
+   "caption": "Figure 3.25: Options in the Data Editors panel when the Joint Statistics Module "
+  },
+  {
+   "line": 10740,
+   "caption": "Figure 3.26: Statistic data in joint properties"
+  },
+  {
+   "line": 10760,
+   "caption": "Figure 3.27: There are no options in the Data Editors panel when the Particle In"
+  },
+  {
+   "line": 10782,
+   "caption": "Figure 3.28: Options in the Data Editors panel when the Joint Statistics Module "
+  },
+  {
+   "line": 10802,
+   "caption": "Figure 3.29: Statistic data in joint properties"
+  },
+  {
+   "line": 10822,
+   "caption": "Figure 3.30: Options in the Data Editors panel when the Particles Energy Spectra"
+  },
+  {
+   "line": 10830,
+   "caption": "Figure 3.31: Additional module options for Particle groups when the Particles En"
+  },
+  {
+   "line": 10850,
+   "caption": "Figure 3.32: Options in the Data Editors panel when the SPH Mass Flow Rate Modul"
+  },
+  {
+   "line": 10856,
+   "caption": "Figure 3.33: Geometries options in the Data Editors panel when the SPH Mass Flow"
+  },
+  {
+   "line": 10876,
+   "caption": "Figure 3.34: Options in the Data Editors panel when the SPH Boundary Interaction"
+  },
+  {
+   "line": 10912,
+   "caption": "Figure 3.35: Results in Walls Properties when the SPH Boundary Interaction Stati"
+  },
+  {
+   "line": 10920,
+   "caption": "Figure 3.36: Results in Walls Curves when the SPH Boundary Interaction Statistic"
+  },
+  {
+   "line": 10938,
+   "caption": "Figure 3.37: Options in the Data Editors panel when the SPH Density Monitor Modu"
+  },
+  {
+   "line": 10948,
+   "caption": "Figure 3.38: Simulation Log example when the SPH Density Monitor Module is enabl"
+  },
+  {
+   "line": 10974,
+   "caption": "Figure 3.39: Example application of heat transfer estimation using the SPH HTC C"
+  },
+  {
+   "line": 11098,
+   "caption": "Figure 3.41: Particles new property shown in Data Editors panel when the SPH HTC"
+  },
+  {
+   "line": 11132,
+   "caption": "Figure 3.42: Options in the Data Editors panel when the SPH DEM Interaction Stat"
+  },
+  {
+   "line": 11218,
+   "caption": "Figure 3.43: SPH Model Parameters"
+  },
+  {
+   "line": 11246,
+   "caption": "Figure 3.44: SPH Model Advanced Parameters"
+  },
+  {
+   "line": 11306,
+   "caption": "Figure 3.45: Joints parameters in the Data Editors panel (Coloring - Joints)"
+  },
+  {
+   "line": 11343,
+   "caption": "Figure 3.47: Joints parameters in the Data Editors panel (default, unsaved proje"
+  },
+  {
+   "line": 11349,
+   "caption": "Figure 3.48: Joints properties in the Data Editors after simulation (default, un"
+  },
+  {
+   "line": 11381,
+   "caption": "Figure 3.49: Particle behavior when exiting the coordinate limits"
+  },
+  {
+   "line": 11429,
+   "caption": "Figure 3.51: Geometry triangles lying fully on the periodic plane (in green) sho"
+  },
+  {
+   "line": 11435,
+   "caption": "Figure 3.52: Comparison between internal surface and Full 3D geometry imports"
+  },
+  {
+   "line": 11465,
+   "caption": "Figure 3.53: Illustration of how the size and location of a Cylindrical Periodic"
+  },
+  {
+   "line": 11501,
+   "caption": "Figure 3.54: Domain Settings, Coordinate Limits parameters in the Data Editors p"
+  },
+  {
+   "line": 11545,
+   "caption": "Figure 3.57: Solver | Time (default) parameters in the Data Editors Panel"
+  },
+  {
+   "line": 11557,
+   "caption": "Figure 3.59: Solver | General parameters in the Data Editors panel"
+  },
+  {
+   "line": 11565,
+   "caption": "Figure 3.60: Solver | Advanced tab (Advanced Features) settings in the Data Edit"
+  },
+  {
+   "line": 11573,
+   "caption": "Figure 3.61: Solver | Output Properties"
+  },
+  {
+   "line": 11667,
+   "caption": "Figure 3.62: Geometry options available in Rocky."
+  },
+  {
+   "line": 11687,
+   "caption": "Figure 3.63: Convert Wall into Surface."
+  },
+  {
+   "line": 11755,
+   "caption": "Figure 3.66: Import File Info dialog"
+  },
+  {
+   "line": 11781,
+   "caption": "Figure 3.67: Options available for geometries imported as surfaces"
+  },
+  {
+   "line": 11809,
+   "caption": "Figure 3.68: Example of a mill liner being modified by wear"
+  },
+  {
+   "line": 11825,
+   "caption": "Figure 3.69: Replication example showing how one bucket in a bucket elevator can"
+  },
+  {
+   "line": 11847,
+   "caption": "Figure 3.70: Imported wall, Geometry parameters in the Data Editors panel"
+  },
+  {
+   "line": 11917,
+   "caption": "Figure 3.76: Default Feed Conveyor, Geometry parameters in the Data Editors pane"
+  },
+  {
+   "line": 12022,
+   "caption": "Figure 3.84: Default Receiving Conveyor, Geometry parameters in the Data Editors"
+  },
+  {
+   "line": 12026,
+   "caption": "Figure 3.85: Default Receiving Conveyor, Orientation parameters in the Data Edit"
+  },
+  {
+   "line": 12030,
+   "caption": "Figure 3.86: Default Receiving Conveyor, Skirtboard parameters in the Data Edito"
+  },
+  {
+   "line": 12034,
+   "caption": "Figure 3.87: Default Receiving Conveyor, Belt Profile parameters in the Data Edi"
+  },
+  {
+   "line": 12038,
+   "caption": "Figure 3.88: Default Receiving Conveyor, Belt Motion parameters in the Data Edit"
+  },
+  {
+   "line": 12042,
+   "caption": "Figure 3.89: Default Receiving Conveyor, Modules tab in the Data Editors panel"
+  },
+  {
+   "line": 12184,
+   "caption": "Figure 3.90: Select Output Unit dialog"
+  },
+  {
+   "line": 12298,
+   "caption": "Figure 3.91: Comparison of a User Process Shape with a Region of Interest Shape"
+  },
+  {
+   "line": 12341,
+   "caption": "Figure 3.92: Cube Region of Interest during project setup"
+  },
+  {
+   "line": 12381,
+   "caption": "Figure 3.93: Cylinder arc results with different Final angle values"
+  },
+  {
+   "line": 12389,
+   "caption": "Figure 3.94: Cylinder Region of Interest"
+  },
+  {
+   "line": 12423,
+   "caption": "Figure 3.96: How to create a Region of Interest"
+  },
+  {
+   "line": 12505,
+   "caption": "Figure 3.97: Sine wave for a vibration when the Initial Phase is zero (default v"
+  },
+  {
+   "line": 12511,
+   "caption": "Figure 3.98: Sine wave for a vibration when the Initial Phase is 90 degrees"
+  },
+  {
+   "line": 12607,
+   "caption": "Figure 3.99: Frame <01> with two child Frames before duplication"
+  },
+  {
+   "line": 12653,
+   "caption": "Figure 3.101: Motion Frames parameters in the Data Editors panel, and the Motion"
+  },
+  {
+   "line": 12718,
+   "caption": "Figure 3.103: Parameters for newly added Frame entry - Basis Vectors"
+  },
+  {
+   "line": 12766,
+   "caption": "Figure 3.104: Parameters for newly added Frame entry - Angles"
+  },
+  {
+   "line": 12818,
+   "caption": "Figure 3.105: Motion Frame with Enable Periodic Motion selected"
+  },
+  {
+   "line": 12882,
+   "caption": "Figure 3.119: New Motion showing Time Series Rotation parameters"
+  },
+  {
+   "line": 12942,
+   "caption": "Figure 3.120: Parameters for newly added Cone Crusher Frame"
+  },
+  {
+   "line": 13143,
+   "caption": "Figure 3.121: Components of a Motion Preview Window"
+  },
+  {
+   "line": 13255,
+   "caption": "Figure 3.122: Motion Preview View tab options on the Window Editors panel"
+  },
+  {
+   "line": 13353,
+   "caption": "Figure 3.123: Coloring tab when a Motion Frame is selected in the Data panel AND"
+  },
+  {
+   "line": 13361,
+   "caption": "Figure 3.124: Example Coloring tab in the Data Editors panel showing a geometry "
+  },
+  {
+   "line": 13765,
+   "caption": "Figure 3.125: Materials parameters in the Data Editors panel"
+  },
+  {
+   "line": 13806,
+   "caption": "Figure 3.127: Fluid materials parameters in the Data Editors panel"
+  },
+  {
+   "line": 13867,
+   "caption": "Figure 3.128: Materials Interactions parameters in the Data Editors panel for a "
+  },
+  {
+   "line": 13937,
+   "caption": "Figure 3.129: Main Particle tab on the Data Editors panel"
+  },
+  {
+   "line": 13993,
+   "caption": "Figure 3.130: Particle, Shape tab on the Data Editors panel showing a Particles "
+  },
+  {
+   "line": 14011,
+   "caption": "Figure 3.131: Particle, Shape tab on the Data Editors panel for a default partic"
+  },
+  {
+   "line": 14021,
+   "caption": "Figure 3.132: Particle, Shape tab on the Data Editors panel for an Assembly part"
+  },
+  {
+   "line": 14029,
+   "caption": "Figure 3.133: Particle, Shape tab after importing a Custom Polyhedron shape"
+  },
+  {
+   "line": 14035,
+   "caption": "Figure 3.134: Particle, Shape tab on the data Editors panel after a Custom Shell"
+  },
+  {
+   "line": 14049,
+   "caption": "Figure 3.135: Particle, Size tab on the Data Editors panel"
+  },
+  {
+   "line": 14061,
+   "caption": "Figure 3.136: Comparison of the three different Size Types in Rocky"
+  },
+  {
+   "line": 14087,
+   "caption": "Figure 3.137: Particle, Size tab on the Data Editors panel when Coarse Grain Mod"
+  },
+  {
+   "line": 14101,
+   "caption": "Figure 3.138: Particle, Orientation tab on the Data Editors panel"
+  },
+  {
+   "line": 14107,
+   "caption": "Figure 3.139: A default-orientated Particle set being released from an inlet"
+  },
+  {
+   "line": 14123,
+   "caption": "Figure 3.142: Particles Details window showing example particle rotated 90 degre"
+  },
+  {
+   "line": 14131,
+   "caption": "Figure 3.143: Particle, Movement tab on the Data Editors panel"
+  },
+  {
+   "line": 14163,
+   "caption": "Figure 3.144: Particle, Composition tab on the Data Editors panel"
+  },
+  {
+   "line": 14195,
+   "caption": "Figure 3.148: Original shape compared with its meshed version with different Fea"
+  },
+  {
+   "line": 14221,
+   "caption": "Figure 3.149: Particle, Breakage tab on the Data Editors panel"
+  },
+  {
+   "line": 14246,
+   "caption": "Figure 3.150: Particle, Breakage tab on the Data Editors panel showing Ab-T10 mo"
+  },
+  {
+   "line": 14270,
+   "caption": "Figure 3.156: Particle, Breakage tab on the Data Editors panel showing the von M"
+  },
+  {
+   "line": 14292,
+   "caption": "Figure 3.159: Particles, Info tab on the Data Editors panel"
+  },
+  {
+   "line": 14308,
+   "caption": "Figure 3.160: Particles, Modules tab on the Data Editors panel"
+  },
+  {
+   "line": 14458,
+   "caption": "Figure 3.162: Example of Instantaneous Breakage in Rocky"
+  },
+  {
+   "line": 14516,
+   "caption": "Figure 3.164: Illustration showing the effect of weakening due to accrual of dam"
+  },
+  {
+   "line": 14606,
+   "caption": "Figure 3.165: Convert to Convex message you might see after importing a Custom P"
+  },
+  {
+   "line": 14640,
+   "caption": "Figure 3.166: Example Custom Fiber defined in a text file"
+  },
+  {
+   "line": 14687,
+   "caption": "Figure 3.167: Example four-Segmented fiber and the .csv file used to define it"
+  },
+  {
+   "line": 14725,
+   "caption": "Figure 3.169: Import File Info dialog"
+  },
+  {
+   "line": 14862,
+   "caption": "Figure 3.170: Particles Details window overview when used to preview a particle "
+  },
+  {
+   "line": 14872,
+   "caption": "Figure 3.171: Particles Details window overview when used to view collision stat"
+  },
+  {
+   "line": 14978,
+   "caption": "Figure 3.172: Particles Details window and Window Editors panel settings"
+  },
+  {
+   "line": 14998,
+   "caption": "Figure 3.173: Particles Details View tab options on the Window Editors panel"
+  },
+  {
+   "line": 15004,
+   "caption": "Figure 3.175: Image overlay options on the Window Editors panel"
+  },
+  {
+   "line": 15240,
+   "caption": "Figure 3.177: Select Output Unit dialog"
+  },
+  {
+   "line": 15292,
+   "caption": "Figure 3.178: Translational X Velocity on conveyor components aligned in the -X "
+  },
+  {
+   "line": 15298,
+   "caption": "Figure 3.179: Translational X Velocity for the Frame of Reference"
+  },
+  {
+   "line": 15304,
+   "caption": "Figure 3.180: Particles, Frames of Reference options on the Data Editors panel"
+  },
+  {
+   "line": 15491,
+   "caption": "Figure 3.184: A Point Cloud being visualized in a 3D View window"
+  },
+  {
+   "line": 15501,
+   "caption": "Figure 3.185: Point Cloud parameters in the Data Editors panel"
+  },
+  {
+   "line": 15614,
+   "caption": "Figure 3.187: Example of Particle Inlet from a Circular Surface"
+  },
+  {
+   "line": 15658,
+   "caption": "Figure 3.191: Comparison of different Gap Scale Factors in a Volumetric Inlet"
+  },
+  {
+   "line": 15694,
+   "caption": "Figure 3.192: Comparison between spherical and non-spherical particles in a Volu"
+  },
+  {
+   "line": 15718,
+   "caption": "Figure 3.193: Different methods of limiting the Volumetric Inlet"
+  },
+  {
+   "line": 15773,
+   "caption": "Figure 3.194: Broom example simulated with Particle Custom Inlets and Frozen Fib"
+  },
+  {
+   "line": 15811,
+   "caption": "Figure 3.195: Particle Inlet, Particles sub-tab, Data Editors panel"
+  },
+  {
+   "line": 15841,
+   "caption": "Figure 3.198: Fluid Inlet, SPH sub-tab, Data Editors panel"
+  },
+  {
+   "line": 15942,
+   "caption": "Figure 3.202: Volumetric Inlet, Region sub-tab, Data Editors panel"
+  },
+  {
+   "line": 15950,
+   "caption": "Figure 3.203: Particle Custom Inlet, Data Editors panel"
+  },
+  {
+   "line": 15972,
+   "caption": "Figure 3.204: Outlet, Particles tab"
+  },
+  {
+   "line": 16257,
+   "caption": "Figure 3.206: Frictional contacts data being visualized with particles (top) and"
+  },
+  {
+   "line": 16295,
+   "caption": "Figure 3.207: Contacts Properties options on the Data Editors panel"
+  },
+  {
+   "line": 16345,
+   "caption": "Figure 3.209: Contacts parameters on the Data Editors panel (Coloring - Contacts"
+  },
+  {
+   "line": 16382,
+   "caption": "Figure 3.211: Contacts parameters on the Data Editors panel"
+  },
+  {
+   "line": 16489,
+   "caption": "Figure 3.212: 1-Way Constant method showing shapes of different densities fallin"
+  },
+  {
+   "line": 16499,
+   "caption": "Figure 3.213: 1-Way LBM method showing how dust-like vectors interact with the p"
+  },
+  {
+   "line": 16519,
+   "caption": "Figure 3.214: 1-Way Fluent with steady state fluid data showing how particles in"
+  },
+  {
+   "line": 16531,
+   "caption": "Figure 3.215: 2-Way Fluent method showing colored particles reacting to a fluidi"
+  },
+  {
+   "line": 16601,
+   "caption": "Figure 3.216: CFD Coupling, 1-Way Constant in the Data Editors panel"
+  },
+  {
+   "line": 16701,
+   "caption": "Figure 3.218: CFD Coupling, 1-Way LBM tab in the Data Editors panel"
+  },
+  {
+   "line": 16823,
+   "caption": "Figure 3.219: Rocky Export menu in Fluent"
+  },
+  {
+   "line": 17011,
+   "caption": "Figure 3.223: Properties panel for Fluent Solution"
+  },
+  {
+   "line": 17061,
+   "caption": "Figure 3.224: The Ansys Fluent Coupling Support option selected during Rocky ins"
+  },
+  {
+   "line": 17073,
+   "caption": "Figure 3.225: Rocky install screen showing Ansys Workbench Addin selected"
+  },
+  {
+   "line": 17315,
+   "caption": "Figure 3.227: Volumetric Diffusion Method"
+  },
+  {
+   "line": 17325,
+   "caption": "Figure 3.228: Mapping Across Interfaces"
+  },
+  {
+   "line": 17359,
+   "caption": "Figure 3.230: Lift and Torque Laws in the Data Editors panel"
+  },
+  {
+   "line": 17365,
+   "caption": "Figure 3.231: Lift and Torque Laws in the Data Editors panel after processing yo"
+  },
+  {
+   "line": 17389,
+   "caption": "Figure 3.232: CFD Coupling, 2-Way Fluent, Interactions tab in the Data Editors p"
+  },
+  {
+   "line": 17397,
+   "caption": "Figure 3.233: CFD Coupling, 2-Way Fluent, Coupling tab in the Data Editors panel"
+  },
+  {
+   "line": 17411,
+   "caption": "Figure 3.235: 2-Way Fluent, Zones and Interfaces tab"
+  },
+  {
+   "line": 17420,
+   "caption": "Figure 3.236: CFD Coupling, 2-Way Fluent, Fluent tab in the Data Editors panel"
+  },
+  {
+   "line": 17438,
+   "caption": "Figure 3.239: CFD Coupling, 2-Way Fluent, Variables tab in the Data Editors pane"
+  },
+  {
+   "line": 17494,
+   "caption": "Figure 3.241: Fluent tab in Rocky Data Editors when coupling within workbench wi"
+  },
+  {
+   "line": 17508,
+   "caption": "Figure 3.243: Fluent tab in Rocky Data Editors with existing fluid data is used "
+  },
+  {
+   "line": 17718,
+   "caption": "Figure 3.244: CFD Coupling, 2-Way Fluent Semi-Resolved in the Data Editors panel"
+  },
+  {
+   "line": 17824,
+   "caption": "Figure 3.245: Workbench best practices for Rocky-Mechanical coupling."
+  },
+  {
+   "line": 17836,
+   "caption": "Figure 3.246: External Coupling entity expanded to show the Geometry Loads compo"
+  },
+  {
+   "line": 17882,
+   "caption": "Figure 3.247: Physics thermal tab when HTC transfer between Rocky and Mechanical"
+  },
+  {
+   "line": 17888,
+   "caption": "Figure 3.248: SPH HTC Calculator module enabled."
+  },
+  {
+   "line": 17894,
+   "caption": "Figure 3.249: Physics thermal tab when HTC transfer between Rocky and Mechanical"
+  },
+  {
+   "line": 18000,
+   "caption": "Figure 3.251: Solver, Summary tab on the Data Editors panel before processing"
+  },
+  {
+   "line": 18333,
+   "caption": "Figure 4.1: Extend Simulation dialog"
+  },
+  {
+   "line": 18443,
+   "caption": "Figure 4.2: Rocky Scheduler with one case running and two in the queue (single-i"
+  },
+  {
+   "line": 18762,
+   "caption": "Figure 5.1: Example Properties tab showing all available data columns"
+  },
+  {
+   "line": 18776,
+   "caption": "Figure 5.2: Time Scope option on the Properties tab for all entities"
+  },
+  {
+   "line": 18794,
+   "caption": "Figure 5.3: Standard Properties options on the Data Editors panel for Geometry c"
+  },
+  {
+   "line": 18886,
+   "caption": "Figure 5.5: Particles, Standard Property options in the Data Editors panel"
+  },
+  {
+   "line": 18894,
+   "caption": "Figure 5.7: Particles, Property options in the Data Editors panel when Particle "
+  },
+  {
+   "line": 18898,
+   "caption": "Figure 5.8: Particles, Property options in the Data Editors panel when CFD Coupl"
+  },
+  {
+   "line": 18955,
+   "caption": "Figure 5.10: Contacts Properties options on the Data Editors panel"
+  },
+  {
+   "line": 18991,
+   "caption": "Figure 5.11: SPH Properties options on the Data Editors panel"
+  },
+  {
+   "line": 19016,
+   "caption": "Figure 5.12: 1-Way LBM, Properties options on the Data Editors panel"
+  },
+  {
+   "line": 19036,
+   "caption": "Figure 5.13: Fluent 1-Way Instantaneous, Properties options in the Data Editors "
+  },
+  {
+   "line": 19044,
+   "caption": "Figure 5.14: Fluent 1-Way variables are selected during the export process"
+  },
+  {
+   "line": 19056,
+   "caption": "Figure 5.15: 2-Way Fluent Properties in the Data Editors panel"
+  },
+  {
+   "line": 19099,
+   "caption": "Figure 5.16: Eulerian Statistics (applied to a Cube), Properties options in the "
+  },
+  {
+   "line": 19225,
+   "caption": "Figure 5.21: Particles, Curves options on the Data Editors panel"
+  },
+  {
+   "line": 19265,
+   "caption": "Figure 5.22: Particles, Curves options on the Data Editors panel when Inter-grou"
+  },
+  {
+   "line": 19407,
+   "caption": "Figure 5.26: Motion Frames, Curves options on the Data Editors panel"
+  },
+  {
+   "line": 19477,
+   "caption": "Figure 5.27: Add/Edit custom (property or curve) button locations"
+  },
+  {
+   "line": 19495,
+   "caption": "Figure 5.29: Custom Property dialog for Simple Expressions"
+  },
+  {
+   "line": 19499,
+   "caption": "Figure 5.30: Custom Curves dialog for Advanced Expressions"
+  },
+  {
+   "line": 19552,
+   "caption": "Figure 5.31: Add and edit properties from particles button location"
+  },
+  {
+   "line": 19597,
+   "caption": "Figure 5.34: Properties available in the SPH Eulerian Solution"
+  },
+  {
+   "line": 19647,
+   "caption": "Figure 5.35: A rotating mill at a single timestep"
+  },
+  {
+   "line": 19671,
+   "caption": "Figure 5.39: Add and edit time statistics properties button location"
+  },
+  {
+   "line": 19724,
+   "caption": "Figure 5.43: Example results when meshed particle upscaling is enabled (left) an"
+  },
+  {
+   "line": 19730,
+   "caption": "Figure 5.44: Meshed Particles Upscaling, Study parameter"
+  },
+  {
+   "line": 19982,
+   "caption": "Figure 5.45: 3D View window showing particle flow after processing"
+  },
+  {
+   "line": 20127,
+   "caption": "Figure 5.47: Camera Visualization toolbar"
+  },
+  {
+   "line": 20222,
+   "caption": "Figure 5.48: Colored Legend options that can be changed"
+  },
+  {
+   "line": 20232,
+   "caption": "Figure 5.49: Window Axes options that can be changed"
+  },
+  {
+   "line": 20248,
+   "caption": "Figure 5.50: Particle rendering scale options"
+  },
+  {
+   "line": 20260,
+   "caption": "Figure 5.51: Grid-functions options on the Window Editors panel when the main 3D"
+  },
+  {
+   "line": 20281,
+   "caption": "Figure 5.52: Color-scale dialog"
+  },
+  {
+   "line": 20292,
+   "caption": "Figure 5.53: Calculate limits for time range dialog"
+  },
+  {
+   "line": 20305,
+   "caption": "Figure 5.54: Axes options on the Window Editors panel when the main 3D View enti"
+  },
+  {
+   "line": 20327,
+   "caption": "Figure 5.55: Particles options on the Window Editors panel when the main 3D View"
+  },
+  {
+   "line": 20372,
+   "caption": "Figure 5.56: Examples of text and image overlays in a 3D View window"
+  },
+  {
+   "line": 20396,
+   "caption": "Figure 5.57: 3D View options on the Window Editors panel"
+  },
+  {
+   "line": 20601,
+   "caption": "Figure 5.61: Window Axes options that can be changed"
+  },
+  {
+   "line": 20609,
+   "caption": "Figure 5.62: Axes options on the Window Editors panel when the main 3D View enti"
+  },
+  {
+   "line": 20720,
+   "caption": "Figure 5.64: A custom conveyor showing Solid Color Faces with Edges showing Inte"
+  },
+  {
+   "line": 20742,
+   "caption": "Figure 5.68: Example Coloring tab in the Data Editors panel showing 1-Way LBM"
+  },
+  {
+   "line": 20795,
+   "caption": "Figure 5.70: Coloring Service toolbar"
+  },
+  {
+   "line": 20807,
+   "caption": "Figure 5.71: Show Annotations provides a default text overlay for geometries"
+  },
+  {
+   "line": 20842,
+   "caption": "Figure 5.72: Color Scale options that can be changed on the Coloring tab"
+  },
+  {
+   "line": 20854,
+   "caption": "Figure 5.73: Coloring tab options for Color Scale entry in the Data Editors pane"
+  },
+  {
+   "line": 20876,
+   "caption": "Figure 5.74: Color-scale dialog"
+  },
+  {
+   "line": 20884,
+   "caption": "Figure 5.75: Calculate limits for time range dialog"
+  },
+  {
+   "line": 21009,
+   "caption": "Figure 5.76: Custom Presets toolbar"
+  },
+  {
+   "line": 21061,
+   "caption": "Figure 5.77: Custom Presets toolbar"
+  },
+  {
+   "line": 21226,
+   "caption": "Figure 5.79: Property column header options in the Data Editors panel"
+  },
+  {
+   "line": 21349,
+   "caption": "Figure 5.80: Example Time Plot"
+  },
+  {
+   "line": 21387,
+   "caption": "Figure 5.82: Table tab results of the example Time Plot"
+  },
+  {
+   "line": 21410,
+   "caption": "Figure 5.83: Add Expression dialog"
+  },
+  {
+   "line": 21421,
+   "caption": "Figure 5.84: Edit Expression dialog"
+  },
+  {
+   "line": 21500,
+   "caption": "Figure 5.87: Example Histogram"
+  },
+  {
+   "line": 21508,
+   "caption": "Figure 5.88: Example Histogram showing a comparison of weighted statistics"
+  },
+  {
+   "line": 21514,
+   "caption": "Figure 5.89: Example Histogram showing a cumulative percentage of weighted stati"
+  },
+  {
+   "line": 21520,
+   "caption": "Figure 5.90: Location of the Configure histogram button"
+  },
+  {
+   "line": 21538,
+   "caption": "Figure 5.91: Configure Histogram dialog showing one statistic weighted by anothe"
+  },
+  {
+   "line": 21562,
+   "caption": "Figure 5.92: Example of a Particle Trajectory property being graphed in a Space "
+  },
+  {
+   "line": 21590,
+   "caption": "Figure 5.93: Example Cross Plot"
+  },
+  {
+   "line": 21602,
+   "caption": "Figure 5.95: Simulated particle pile to be measured"
+  },
+  {
+   "line": 21746,
+   "caption": "Figure 5.97: Window Editors panel tabs for a Multi Time Plot"
+  },
+  {
+   "line": 21772,
+   "caption": "Figure 5.98: Time Plot settings in the Window Editors panel"
+  },
+  {
+   "line": 21808,
+   "caption": "Figure 5.99: Time Plot, Curves display in the Window Editors panel"
+  },
+  {
+   "line": 21822,
+   "caption": "Figure 5.100: Time Plot, Axes settings in the Window Editors panel"
+  },
+  {
+   "line": 21853,
+   "caption": "Figure 5.101: Time Plot, Annotations | Label settings in the Window Editors pane"
+  },
+  {
+   "line": 21915,
+   "caption": "Figure 5.107: Multi Time Plot, Layout settings in the Window Editors panel"
+  },
+  {
+   "line": 21943,
+   "caption": "Figure 5.108: Example Annotation added to a Time Plot"
+  },
+  {
+   "line": 21951,
+   "caption": "Figure 5.109: Location of the Annotations menu on the graph window"
+  },
+  {
+   "line": 22109,
+   "caption": "Figure 5.111: Coloring tab when a plot or histogram window is selected for the P"
+  },
+  {
+   "line": 22203,
+   "caption": "Figure 5.112: A Time Plot window in Rocky (left); the saved snapshot image of th"
+  },
+  {
+   "line": 22217,
+   "caption": "Figure 5.113: Export Image settings in the Window Editors panel (Plots and Histo"
+  },
+  {
+   "line": 22250,
+   "caption": "Figure 5.115: Time Plot, Export Curves settings in the Window Editors panel"
+  },
+  {
+   "line": 22298,
+   "caption": "Figure 5.117: Example of force exported CSV file"
+  },
+  {
+   "line": 22327,
+   "caption": "Figure 5.118: Example of pressure exported CSV file"
+  },
+  {
+   "line": 22339,
+   "caption": "Figure 5.119: Export Loads dialog"
+  },
+  {
+   "line": 22516,
+   "caption": "Figure 5.120: Animation panel"
+  },
+  {
+   "line": 22852,
+   "caption": "Figure 5.121: Cube User Process applied to the Particles entity"
+  },
+  {
+   "line": 22903,
+   "caption": "Figure 5.122: Cylinder arc results with different Final angle values"
+  },
+  {
+   "line": 22949,
+   "caption": "Figure 5.125: Import File Info dialog"
+  },
+  {
+   "line": 22966,
+   "caption": "Figure 5.126: Polyhedron (Envelope) User Process showing an imported almond shap"
+  },
+  {
+   "line": 22995,
+   "caption": "Figure 5.127: Surface User Process Properties"
+  },
+  {
+   "line": 23003,
+   "caption": "Figure 5.128: Surface User Process with 3D tool for manipulation"
+  },
+  {
+   "line": 23046,
+   "caption": "Figure 5.129: Streamline User Process applied"
+  },
+  {
+   "line": 23158,
+   "caption": "Figure 5.131: Plane User Process applied to the Particles entity"
+  },
+  {
+   "line": 23256,
+   "caption": "Figure 5.133: Property User Process with Select Mode applied to a Eulerian Stati"
+  },
+  {
+   "line": 23278,
+   "caption": "Figure 5.135: Property User Process applied to a custom conveyor"
+  },
+  {
+   "line": 23529,
+   "caption": "Figure 5.144: Select Output Unit dialog"
+  },
+  {
+   "line": 23587,
+   "caption": "Figure 5.145: Example screening device designed to sort particles based upon the"
+  },
+  {
+   "line": 23609,
+   "caption": "Figure 5.147: Particles Time Selection User Process applied to the Particles ent"
+  },
+  {
+   "line": 23686,
+   "caption": "Figure 5.149: A rotating mill slice with particles"
+  },
+  {
+   "line": 23724,
+   "caption": "Figure 5.153: Cube User Process from the Particles entity"
+  },
+  {
+   "line": 23848,
+   "caption": "Figure 5.162: Particles Calculations for Residence Time shown on the Properties "
+  },
+  {
+   "line": 23884,
+   "caption": "Figure 5.164: Mixing equipment at the beginning of the simulation with tagged pa"
+  },
+  {
+   "line": 23890,
+   "caption": "Figure 5.165: Mixing equipment later in the simulation with tagged particles mix"
+  },
+  {
+   "line": 23896,
+   "caption": "Figure 5.166: Histogram showing Absolute Translational Velocity of the tagged pa"
+  },
+  {
+   "line": 23912,
+   "caption": "Figure 5.167: Mixing equipment with Divisions Tagging applied to create 5 separa"
+  },
+  {
+   "line": 23918,
+   "caption": "Figure 5.168: Mixing equipment later in the simulation with tagged groups of par"
+  },
+  {
+   "line": 23934,
+   "caption": "Figure 5.171: Particles with Divisions Tagging showing a Tag Stride of 2"
+  },
+  {
+   "line": 23940,
+   "caption": "Figure 5.172: Particles with Divisions Tagging after being mixed for 20 seconds"
+  },
+  {
+   "line": 23966,
+   "caption": "Figure 5.173: Particle Tagging option on the Data panel inside Calculations"
+  },
+  {
+   "line": 24050,
+   "caption": "Figure 5.176: Particle Calculations, Divisions Tagging options (for a Cube) on t"
+  },
+  {
+   "line": 24083,
+   "caption": "Figure 5.177: SPH Tagging option on the Data panel inside Calculations"
+  },
+  {
+   "line": 24346,
+   "caption": "Figure 5.182: Surface User Process Properties"
+  },
+  {
+   "line": 24376,
+   "caption": "Figure 5.183: Time toolbar showing the output time at 0.06s (3rd Output file)"
+  },
+  {
+   "line": 24392,
+   "caption": "Figure 5.184: Time Toolbar with slider highlighted in yellow to indicate its use"
+  },
+  {
+   "line": 24402,
+   "caption": "Figure 5.185: Time Filter dialog"
+  },
+  {
+   "line": 24490,
+   "caption": "Figure 5.186: Progress panel showing the status of a Time plot request"
+  },
+  {
+   "line": 24661,
+   "caption": "Figure 6.1: License Management dialog showing a License Type of Ansys"
+  },
+  {
+   "line": 24679,
+   "caption": "Figure 6.2: Offline User Manual showing the Contents tab"
+  },
+  {
+   "line": 24693,
+   "caption": "Figure 6.3: Offline User Manual showing the Search tab"
+  },
+  {
+   "line": 24728,
+   "caption": "Figure 6.4: Searching for a word or phrase within a topic"
+  },
+  {
+   "line": 24756,
+   "caption": "Figure 6.6: Preferences | Fonts panel affects the text size in the panels and me"
+  },
+  {
+   "line": 25348,
+   "caption": "Figure 8.2: List of application-level API:PrePost functionality available for us"
+  },
+  {
+   "line": 25434,
+   "caption": "Figure 8.4: Warning provided in Status panel when Troughing Angle value is above"
+  },
+  {
+   "line": 25441,
+   "caption": "Figure 8.5: Warning provided in Status panel when Troughing Angle is below the r"
+  },
+  {
+   "line": 25447,
+   "caption": "Figure 8.6: Error shown on Data Editors panel when zero is entered for Troughing"
+  },
+  {
+   "line": 25469,
+   "caption": "Figure 8.7: Example of a long number (1) truncated (2), copied (3), and then pas"
+  },
+  {
+   "line": 25483,
+   "caption": "Figure 8.8: Simulation setup failed message"
+  },
+  {
+   "line": 25563,
+   "caption": "Figure 8.10: Rocky install screen showing Ansys Workbench Addin selected"
+  },
+  {
+   "line": 25579,
+   "caption": "Figure 8.11: Two different Motion Frame references errors appearing in the Data "
+  },
+  {
+   "line": 25613,
+   "caption": "Figure 8.12: Example of a particle set with an Unsupported Particle error"
+  },
+  {
+   "line": 25707,
+   "caption": "Figure 8.13: Example showing how nested Frames can recreate a \"parent\" reference"
+  },
+  {
+   "line": 25721,
+   "caption": "Figure 8.14: A Motion Frame displacement error appearing in the Data panel"
+  },
+  {
+   "line": 26066,
+   "caption": "Figure 8.15: Example error when Rocky attempts to access a regular project file "
+  },
+  {
+   "line": 26078,
+   "caption": "Figure 8.16: Example error when Rocky attempts to access a restored archive proj"
+  },
+  {
+   "line": 26110,
+   "caption": "Figure 8.17: Simulation setup failed message for long file paths"
+  },
+  {
+   "line": 26120,
+   "caption": "Figure 8.18: Simulation setup failed message for too many particles"
+  },
+  {
+   "line": 26140,
+   "caption": "Figure 8.19: Example \"surface velocity changed\" warning on the Simulation Log pa"
+  },
+  {
+   "line": 26169,
+   "caption": "Figure 8.20: Example \"contacts overlap\" message on the Simulation Log panel"
+  },
+  {
+   "line": 26206,
+   "caption": "Figure 8.21: Simulator critical message reporting \"Error copying memory\""
+  },
+  {
+   "line": 26226,
+   "caption": "Figure 8.22: Simulation setup failed error"
+  },
+  {
+   "line": 26556,
+   "caption": "Figure 8.26: Example overlap warning found on the Simulation Log panel"
+  },
+  {
+   "line": 26606,
+   "caption": "Figure 8.27: Simulation setup failed error"
+  },
+  {
+   "line": 26780,
+   "caption": "Figure 8.28: Simulation Timestep keyword added to a 3D View as a text overlay"
+  },
+  {
+   "line": 26792,
+   "caption": "Figure 8.29: Sample logo added to a 3D View as an image overlay"
+  },
+  {
+   "line": 26804,
+   "caption": "Figure 8.30: Button locations for a maximized window in Rocky"
+  },
+  {
+   "line": 27124,
+   "caption": "Figure 8.31: Feed Conveyor with parts that disappear from the 3D View when rotat"
+  },
+  {
+   "line": 27200,
+   "caption": "Figure 8.32: Incorrect trajectory lines when using Cylindrical Periodic Domains"
+  },
+  {
+   "line": 27206,
+   "caption": "Figure 8.33: Cube User Processes added over the Particles Trajectory serves to f"
+  },
+  {
+   "line": 27226,
+   "caption": "Figure 8.34: Mesh A is treated by Rocky as a convex shape; Mesh B is treated as "
+  },
+  {
+   "line": 27320,
+   "caption": "Figure 8.35: Simulator message"
+  },
+  {
+   "line": 27356,
+   "caption": "Figure 8.36: Example Links removed message"
+  },
+  {
+   "line": 27404,
+   "caption": "Figure 8.37: Example message you might see if you try opening a project that has"
+  },
+  {
+   "line": 27410,
+   "caption": "Figure 8.38: Example message you might see if you try saving a project that has "
+  },
+  {
+   "line": 27468,
+   "caption": "Figure 8.39: License error announcing lost connection"
+  },
+  {
+   "line": 27484,
+   "caption": "Figure 8.40: Example - License Management dialog showing a Status of No license "
+  }
+ ],
+ "unreferenced": [],
+ "ambiguous": []
+}
