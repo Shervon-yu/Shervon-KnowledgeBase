@@ -1,4 +1,4 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
   [string]$WikiDir = 'D:\Shervon_KnowledgeBase\30-wiki',
   [int]$MaxLines = 300,
@@ -71,8 +71,8 @@ if(Test-Path -LiteralPath $schemaPath){
 }
 
 $files = @(Get-ChildItem -LiteralPath $WikiDir -Recurse -Filter *.md -File |
-  # index.md / index-<领域>.md 为生成的知识点索引，v3.12 起不设行数上限，故不参与第 4 项超长检查
-  Where-Object { $skip -notcontains $_.Name -and $_.Name -notmatch '^index(-.+)?\.md$' -and $_.Name -notmatch '^figures-.+\.md$' })
+  # index.md / index-<领域>.md 为生成的知识点索引，v3.12 起不设行数上限；30-wiki\sources 的逐节台账页为溯源记录而非知识页，按 2026-12-31 用户授权仅豁免其超长检查（coverage.py --judged 仍校验台账）
+  Where-Object { $skip -notcontains $_.Name -and $_.Name -notmatch '^index(-.+)?\.md$' -and $_.Name -notmatch '^figures-.+\.md$' -and $_.DirectoryName -ne (Join-Path $WikiDir 'sources') })
 $pages = [ordered]@{}
 foreach($f in $files){
   $text = [System.IO.File]::ReadAllText($f.FullName)
