@@ -1,16 +1,17 @@
-# 入库规则 v3.31（2026-12-29）
+# 入库规则 v3.32（2026-12-31）
 
 解析层（`10-source` / `20-md` → `30-wiki`）规则的唯一来源。建页判据见 `rules-page.md`；wiki 页面写作契约见 `AGENTS.wiki.md`；frontmatter 机器口径见 `schema.md`。冲突时执行更严的一条。
 改规则：同步本文件版本、`VERSION`、`CHANGELOG.md`；变更历史只记 CHANGELOG。
 
 ## 1. 总则
 
-**一个会话 = 一本书 = `00-inbox` 下一个非 `_` 文件夹 = 一个入库夹。** 不并行、不批量、不跳步。`ingest.ps1` 会顺序处理它看到的全部文件夹，所以运行前必须只留本书这一个文件夹；多于一个就停下问用户。
+**一次入库的书目数量不设上限。** 每本书/每份资料 = `00-inbox` 下一个非 `_` 文件夹 = 一个入库夹；可一次放任意多本、逐本顺序处理（不并行跑多个入库进程、不跳步）。`ingest.ps1` 会顺序处理它看到的全部非 `_` 文件夹；同主题可一起跑，跨主题按主题分组并用 `-Book "<入库夹名>"` 指定该组/该书。
+**入库不设费用锁、预算、token 或耗时上限**，不因成本、页数或书目数量缩减流程或跳过内容；必须完整做完。
 下文「入库夹」= `书名_作者_版次_年份`。
 
 ## 2. 输入
 
-- `00-inbox` 顶层：恰好一个文件夹 → 用它；只有散文件 → 执行者先建入库夹并把散文件全部移入（脚本不自动建夹、不搬散文件）；2 个以上文件夹 → 停，问处理哪一个；空 → 停。
+- `00-inbox` 顶层：所有非 `_` 开头文件夹都纳入入库，数量不设上限；`_` 开头文件夹是手工回退遗留，跳过并报告。只有散文件 → 执行者先按书/资料建入库夹并把顶层散文件全部移入（脚本不自动建夹、不搬散文件）；空 → 停。
 - 入库夹初值 `书名_作者_NA_NA`：去掉文件名里的 `(作者编著)`、`（作者主编）` 等括号及「编著/主编/著/编」，全角 `－` 归一为 `-`。解析后用版权页/CIP 校准书名、版次、年份；不符则改入库夹目录、md 文件名、`10-source\<主题>\` 下目录名及 frontmatter 的 `title/edition/year/src`，`missing` 改为剩余缺项，重跑 `catalog.ps1`。
 - 文件夹名 `书名_作者_版次_年份`，缺项写 `NA`。一夹多文件（分册、扫描页、补充图）按文件名排序解析，合并成一份正文。
 - 支持：`.pdf .png .jpg .jpeg .webp .bmp .tif .tiff`（MinerU）、`.md .txt`、`.docx .pptx .xlsx`（直接读 OOXML，不需 Office）、`.html`（粗提取）；不支持 `.doc .ppt .xls`，要求另存为新格式。
@@ -130,7 +131,7 @@ python -X utf8 "D:\Shervon_KnowledgeBase\90-tool\scripts\figures.py" `
 - **人写区**（只有 LLM 写）：四个子目录 `pages\`（资料区）、`notes\`（经验区）、`sources\`（书页）、`openq\`（缺口），外加 `glossary.md`、`log.md`。写者边界见 `AGENTS.wiki.md` §0。
 - `comparisons\` 目录与 `comparison` 类型已撤销（库内从未形成该目录）；跨书口径差异按 §12.2 处理。
 - 两区：`pages\` 永久有效、无年龄告警；`notes\` 的 `updated` 硬必填、超 90 天 lint 第 11 项告警。机器口径见 `schema.md`。
-- 一次提交只含一本书的 ingest；新增 `30-wiki` 子目录前先改 `AGENTS.wiki.md` §0。页面写作契约全文见 `AGENTS.wiki.md`。
+- 一次入库的提交可含一本或多本（书目数量不设上限）；只暂存本次入库的改动，不混入无关文件。新增 `30-wiki` 子目录前先改 `AGENTS.wiki.md` §0。页面写作契约全文见 `AGENTS.wiki.md`。
 
 ### 12.1 建页判据（正文见 `rules-page.md`）
 
@@ -173,7 +174,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90
 ```
 
 `wiki-index.ps1` 重建 `index.md` 与 `index\index-<领域>-<section>.md`；`wiki-lint.ps1` 写 `30-wiki\_lint.md`，十二项判据见 `schema.md` §5（第 0–10 项计错；第 11 项 `notes\` 年龄只告警）。
-提交信息：`wiki(ingest): <书名> touch=N`；`crystallize`、`lint` 分别用 `wiki(crystallize):`、`wiki(lint):` 前缀。
+提交信息：单本 `wiki(ingest): <书名> touch=N`；一次多本可逐本分别提交，或一批合并提交 `wiki(ingest): <书名1> 等 N 本 touch=M`（M = 本批新增 + 改动页数）。`crystallize`、`lint` 分别用 `wiki(crystallize):`、`wiki(lint):` 前缀。
 
 ## 16. 解析产物 → 20-md：生成与验收
 

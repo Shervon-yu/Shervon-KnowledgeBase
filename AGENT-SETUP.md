@@ -25,7 +25,7 @@
 | 4 | `90-tool\schema.md`、`rules-page.md`、`taxonomy.md` | 字段、建页判据、分类 |
 | 5 | `30-wiki\glossary.md`、`90-tool\prompt-dsh.md` | 唯一译名、入库执行步骤 |
 
-规则版本以文件头和 `90-tool\VERSION` 为准；当前为 `VERSION` 3.31、`rules.md` v3.31、`AGENTS.wiki.md` v1.9、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.7、`prompt.md` v2.0。条款冲突时执行更严的一条。这些是 Markdown，DSH 用户能读，其他 agent／人也能直接读。
+规则版本以文件头和 `90-tool\VERSION` 为准；当前为 `VERSION` 3.32、`rules.md` v3.32、`AGENTS.wiki.md` v2.0、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.8、`prompt.md` v2.1。条款冲突时执行更严的一条。这些是 Markdown，DSH 用户能读，其他 agent／人也能直接读。
 
 ## 2. 前置条件
 
@@ -51,7 +51,7 @@ New-Item -ItemType Directory -Force -Path "D:\Shervon_KnowledgeBase\00-inbox","D
 
 GitHub ZIP 不包含空目录与忽略文件：`00-inbox\`、`10-source\` 需补建；`10-source` 的原 PDF、`.obsidian\`、`90-tool\search-index.json` 不在包内；`50-handoff\installer\*.exe` 因 GitHub 单文件上限 100 MB 被排除（本机 339 MB）。`50-handoff\index\dsh_library.kb.json` 在包内，是旧快照（见 §5.2）。
 
-**基线核对（动态）**：打开 `30-wiki\manifest.csv` 数数据行应为 21 本；`20-md` 下应有 21 份书稿 md 与 11,251 张图；`30-wiki\pages` 940 个 md、`sources` 21、`openq` 4、`notes` 0；`90-tool\scripts` 18 个脚本。若下载的是更新版本，以 manifest 行数、`kb-search -Build` 输出、`wiki-lint` 报告和图链检查的实际值为准并记录；不得删文件去凑旧数字。
+**基线核对（动态）**：打开 `30-wiki\manifest.csv` 数数据行应为 21 本；`20-md` 下应有 21 份书稿 md 与 11,251 张图；`30-wiki\pages` 940 个 md、`sources` 21、`openq` 4、`notes` 0；`90-tool\scripts` 17 个脚本。若下载的是更新版本，以 manifest 行数、`kb-search -Build` 输出、`wiki-lint` 报告和图链检查的实际值为准并记录；不得删文件去凑旧数字。
 
 `10-source` 为空不影响查询、检索和引用 20-md；但要重解析、补图或加书，必须有合法取得的原 PDF（见 §9）。
 
@@ -131,8 +131,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$S\check-links.ps1" -Md "D:
 Get-ChildItem "D:\Shervon_KnowledgeBase\90-tool\scripts\*","D:\Shervon_KnowledgeBase\90-tool\prompt*.md" -File | Select-String -Pattern 'C:\Users\shervon','D:\Shervon_KnowledgeBase' | ForEach-Object { "$($_.Filename):$($_.LineNumber)  $($_.Line.Trim())" }
 ```
 
-3. 入库只按 `90-tool\prompt-dsh.md`（DSH）或 `prompt.md`（外部 agent）执行。核心命令：`ingest.ps1 -Topic "<主题>"`；现有 4 主题下 `-Topic` 必填（旧别名 `-Layer` 可用），缺失或无效会 exit 2 并列出可用主题；脚本不自动建主题目录，新主题按 `rules.md` §4 建齐双侧同名目录。须看到 `验收通过`、`标题体检：OK`、`SELFCHECK ... unresolved=0`。
-4. 后续门：`coverage.py -Book "<入库夹名>" --strict` 与 `--judged --strict` 均 exit 0；`figure-index.py -Book "<入库夹名>"`；`wiki-index.ps1`、`wiki-lint.ps1` 全绿。费用锁（DSH 入库会话 20 元，`budget-watch.ps1`）与完整禁止项见 `prompt-dsh.md`。
+3. 入库只按 `90-tool\prompt-dsh.md`（DSH）或 `prompt.md`（外部 agent）执行；一次可放任意多本（书目数量不设上限）。核心命令：`ingest.ps1 -Topic "<主题>" -Book "<入库夹名>"`（同主题多本可逗号分隔多个；跨主题按主题分组）；现有 4 主题下 `-Topic` 必填（旧别名 `-Layer` 可用），缺失或无效会 exit 2 并列出可用主题；脚本不自动建主题目录，新主题按 `rules.md` §4 建齐双侧同名目录。须看到 `验收通过`、`标题体检：OK`、`SELFCHECK ... unresolved=0`。
+4. 后续门：`coverage.py -Book "<入库夹名>" --strict` 与 `--judged --strict` 均 exit 0；`figure-index.py -Book "<入库夹名>"`；`wiki-index.ps1`、`wiki-lint.ps1` 全绿。入库不设费用锁，不设预算、token 或耗时上限；完整禁止项见 `prompt-dsh.md`。
 5. 没有合法原件就不要入库；不要删除或覆盖已有书来腾位置。入库会移动 inbox 材料到 `10-source\<主题>\<入库夹>\`，先备份你的原件。
 
 ## 10. 不要做
@@ -152,7 +152,7 @@ Get-ChildItem "D:\Shervon_KnowledgeBase\90-tool\scripts\*","D:\Shervon_Knowledge
 | 20-md 书稿 / 图片 | 实际数（基线 21 份 / 11,251 张） |
 | wiki 页面 | `wiki-lint` 页面数（基线 966）；`kb-search -Build` 页数（基线 940） |
 | 索引与图链 | `wiki-index` 条数/领域/分册；`wiki-lint` 错误/告警；全库或抽查图链 `unresolved` |
-| 规则版本 | 文件头与 `VERSION` 实际值（基线 3.31） |
+| 规则版本 | 文件头与 `VERSION` 实际值（基线 3.32） |
 | 内容抽查 | 页面名、书名、节号、`#L`、是否一致 |
 | 未验证 / 未完成 | 实际列明，不写“应该可以” |
 

@@ -6,14 +6,14 @@
 
 | 路径 | 内容 |
 |:---|:---|
-| `00-inbox\` | 待入库：一次一本、一个入库夹（人投放） |
+| `00-inbox\` | 待入库：书目数量不设上限，每本书/资料一个入库夹（人投放） |
 | `10-source\` | 21 本书 PDF，4 主题分组，约 1.03 GB；不入库 |
 | `20-md\` | 21 份正文 md + 11,251 张图，4 主题分组，约 1.00 GB；空 `_quarantine\`；仅入库脚本写 |
 | `30-wiki\` | 知识页、书页、openq、notes（空）、索引、图索引、清单；机器区脚本生成，人写区仅 LLM 写 |
 | `40-scratch\` | 草稿、解析缓存、备份、一次性脚本、临时；不作正式仓库 |
 | `50-handoff\` | 交接包：全局规则副本、DSH kb 旧快照、Obsidian 安装包（exe 不入库） |
 | `70-workdocs\` | 真实工程项目中间文档（`<YYYY-MM-DD>_<主题>.md`）；用户或按当次请求写，不自动写 |
-| `90-tool\` | 规则、提示词、`schema.md`、`taxonomy.md`、18 个脚本、`VERSION`、`search-index.json`（忽略） |
+| `90-tool\` | 规则、提示词、`schema.md`、`taxonomy.md`、17 个脚本、`VERSION`、`search-index.json`（忽略） |
 
 无 `60-illustration\`（已删除）；根层不放书稿/图片。根文档：`README.md`、`kb-blueprint.md`（架构）、`AGENT-SETUP.md`（接收者部署）、`AGENTS.md`（仅作者本机同步、不入库）。
 
@@ -50,19 +50,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$S\kb-search.ps1" -Q "搅�
 
 ## 入库
 
-一个会话一本；`00-inbox\<入库夹>\` 放材料（执行者先归拢散文件，`ingest.ps1` 只扫子文件夹）。完整流程只认 `prompt-dsh.md`（DSH）或 `prompt.md`（外部 agent）：
+入库书目数量不设上限；`00-inbox\<入库夹>\` 放材料（每本书/资料一个入库夹，可一次放多本；执行者先归拢散文件，`ingest.ps1` 只扫子文件夹）。完整流程只认 `prompt-dsh.md`（DSH）或 `prompt.md`（外部 agent）：
 
-- 已有主题时 `-Topic "<主题>"` 必填（旧别名 `-Layer` 可用）；缺失/无效 exit 2 并列出可用主题，不静默平铺。脚本不自动建夹或建主题，新主题按 `rules.md` §4。
+- 已有主题时 `-Topic "<主题>"` 必填（旧别名 `-Layer` 可用）；缺失/无效 exit 2 并列出可用主题，不静默平铺。跨主题批次按主题分组，用 `-Book "<入库夹名>"`（可逗号分隔多个）指定本次处理的入库夹；不传则处理全部非 `_` 文件夹（仅适合同主题批次）。脚本不自动建夹或建主题，新主题按 `rules.md` §4。
 - 必见 `验收通过`、`标题体检：OK`、`SELFCHECK ... unresolved=0`；再跑 `coverage.py -Book "<入库夹名>" --strict` 与 `--judged --strict`、`figure-index.py -Book "<入库夹名>"`、`wiki-index.ps1`、`wiki-lint.ps1`。
-- 费用锁（DSH 入库会话 20 元）与禁止项以 `prompt-dsh.md`、`AGENTS.wiki.md` 为准。
+- 入库不设费用锁，不设预算、token 或耗时上限；禁止项以 `prompt-dsh.md`、`AGENTS.wiki.md` 为准。
 
 ## 规则与同步
 
-当前 `VERSION` **3.31**：`rules.md` v3.31、`AGENTS.wiki.md` v1.9、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.7、`prompt.md` v2.0；以 `VERSION`、文件头与 `CHANGELOG.md` 为准。本机同步、禁止 `git add -A`、推送验收与例外全在根 `AGENTS.md`；`10-source\`、`.obsidian\`、`90-tool\search-index.json`、`50-handoff\installer\*.exe` 不入库。
+当前 `VERSION` **3.32**：`rules.md` v3.32、`AGENTS.wiki.md` v2.0、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.8、`prompt.md` v2.1；以 `VERSION`、文件头与 `CHANGELOG.md` 为准。本机同步、禁止 `git add -A`、推送验收与例外全在根 `AGENTS.md`；`10-source\`、`.obsidian\`、`90-tool\search-index.json`、`50-handoff\installer\*.exe` 不入库。
 
 ## 常见问题
 
 - 禁止运行脚本：用 `-ExecutionPolicy Bypass`；`.ps1` 必须 UTF-8 带 BOM。
-- `kb-search` 无结果先 `-Build`；新页没进索引跑 `wiki-index.ps1`；入库报锁确认无会话后删 `40-scratch\.ingest.lock`。
+- `kb-search` 无结果先 `-Build`；新页没进索引跑 `wiki-index.ps1`；入库报锁确认无入库进程后删 `40-scratch\.ingest.lock`。
 - 图链：`check-links.ps1 -Md "20-md\<主题>\<入库夹>.md"`。重解析会换行号：先保备 `40-scratch\_acl\rebuild-*` 再 `refs-remap.py dry|apply`；无旧备份时 dry exit 1（当前无备份）。
 - 已知残留：`manifest.csv` 的 `sha256` 列是历史值，与部分现有 PDF/MD 字节不符，不作唯一完整性依据。

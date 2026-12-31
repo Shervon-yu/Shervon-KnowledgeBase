@@ -2,6 +2,14 @@
 
 > 自 2026-12-29（VERSION 3.31）起，本文件只保留关键近期变更。旧版全文（至 v3.30，约 49 KB）在 git 历史中：用 `git log -- 90-tool/CHANGELOG.md` 找到精简前最后一次提交，再 `git show <旧提交>:90-tool/CHANGELOG.md` 查全文。现行规则以 `rules.md`、`AGENTS.wiki.md`、`schema.md`、`taxonomy.md`、`rules-page.md` 为准；历史条目不再回溯维护。
 
+## 2026-12-31 取消入库费用锁与书目数量上限（VERSION 3.32）
+
+### 规则与提示词
+- **VERSION 3.32**；rules.md **v3.32**；AGENTS.wiki.md **v2.0**；prompt-dsh.md **v3.8**；prompt.md **v2.1**；schema.md v1.4、rules-page.md v0.4、taxonomy.md v3.0 不变。
+- 取消费用锁：`prompt-dsh.md` 删除 20 元会话上限、`budget-watch.ps1` 看门狗启动与首屏确认、费用轮询、花费登记；`AGENTS.wiki.md` 的 `log.md` 不再要求记 token/成本/费用；同步修正 `README.md`、`kb-blueprint.md`、`AGENT-SETUP.md`；删除 `90-tool\scripts\budget-watch.ps1`（脚本数 18→17）。`.ingest.lock` 仅作防并发锁。入库不设费用锁，不设预算、token 或耗时上限，不得因成本、页数或书目数量缩减流程。
+- 书目数量不设上限：`00-inbox` 顶层所有非 `_` 开头文件夹全部纳入本次入库，逐本确定主题、按主题分组执行；跨主题批次用 `-Book "<入库夹名>"` 指定该组，同主题可一次多本。修正 `rules.md` §1/§2/§12/§15、`AGENTS.wiki.md` §5/§7、`prompt-dsh.md`、`prompt.md`、`kb-blueprint.md`、`README.md`、`AGENT-SETUP.md`；一次入库提交可含单本或一批多本（`wiki(ingest): <书名1> 等 N 本 touch=M`），仍禁止混入无关改动。
+- `ingest.ps1`：新增 `[string[]]$Book` 参数（支持逗号分隔或多次传参），按入库夹名过滤后顺序处理；不传则处理全部待入库夹；指定名不存在时清锁并 exit 2；脚本头补充多书批量用法。
+
 ## 2026-12-29 结构整理与工具链适配（VERSION 3.31）
 
 ### 书库与 wiki

@@ -1,20 +1,23 @@
 ﻿#requires -Version 5.1
 <#
-  ingest.ps1  —  知识库入库主脚本 v2.0（规则见 ..\rules.md）
+  ingest.ps1  —  知识库入库主脚本 v2.1（规则见 ..\rules.md）
 
   输入约定：00-inbox 下每个【子文件夹】= 一本书 / 一份资料的入库单元。
-            会话开始新建一个文件夹（名字建议 书名_作者_版次_年份），
+            一次可放任意多本（书目数量不设上限）；每个文件夹名建议 书名_作者_版次_年份，
             把这本书的 PDF / 图片 / docx 全丢进去，然后执行本脚本。
 
   用法：
-    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Preview
-    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1
-    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器
+    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器 -Book "某书_作者_第1版_2024"
+    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器 -Book "某书_作者_第1版_2024","另一书_作者_第1版_2023"
+    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器 -Preview -Book "某书_作者_第1版_2024"
+    powershell -NoProfile -ExecutionPolicy Bypass -File ingest.ps1 -Topic 压力容器   # 仅当 inbox 内全部待入库书同主题
 
   v3.0（主题分组）：-Topic <主题> 必填（只要 20-md 下已有主题目录）。新书落到
         10-source\<主题>\<入库夹>\、20-md\<主题>\<入库夹>.md、20-md\<主题>\<入库夹>---图片\；
         缺失/无效主题直接报错并列出可用主题，绝不静默平铺。旧参数名 -Layer 保留为 -Topic 的别名。
         仅当库中尚无任何主题目录（双侧同名）时才兼容旧的扁平放置。
+  v3.2（多书批量）：-Book 可指定一个或多个入库夹（逗号分隔或多值），按主题分组顺序处理；
+        不传 -Book 则顺序处理 00-inbox 全部非 _ 开头文件夹（数量不设上限）。
 #>
 [CmdletBinding()]
 param(
@@ -22,7 +25,8 @@ param(
     [ValidateSet('flash','standard','basic','advanced')]
     [string]$Tier = 'standard',
     [Alias('Layer')]
-    [string]$Topic = ''
+    [string]$Topic = '',
+    [string[]]$Book = @()
 )
 
 $ErrorActionPreference = 'Stop'
@@ -443,8 +447,45 @@ foreach ($lf in $loose) {
     Add-Issue ("散文件「{0}」未处理：一本教材请新建一个文件夹，把该书所有文件放进去" -f $lf.Name)
 }
 
+function Clear-IngestLock {
+    if (-not $Preview -and (Test-Path -LiteralPath $LockFile)) {
+        Remove-Item -LiteralPath $LockFile -Force -ErrorAction SilentlyContinue
+    }
+}
+
+# -Book 过滤：支持逗号分隔的多个入库夹名；不指定则处理全部非 _ 文件夹（书目数量不设上限）
+$bookNames = New-Object System.Collections.ArrayList
+foreach ($bItem in @($Book)) {
+    if ($null -eq $bItem) { continue }
+    foreach ($part in ([string]$bItem -split ',')) {
+        $bookPart = $part.Trim()
+        if ($bookPart -ne '') { [void]$bookNames.Add($bookPart) }
+    }
+}
+$bookNames = @($bookNames | Select-Object -Unique)
+
+if ($bookNames.Count -gt 0) {
+    $missingBooks = @($bookNames | Where-Object {
+        $want = $_
+        -not ($books | Where-Object { $_.Name -ieq $want })
+    })
+    if ($missingBooks.Count -gt 0) {
+        Write-Host ("错误：-Book 指定的入库夹不存在于 00-inbox：" + ($missingBooks -join '、')) -ForegroundColor Red
+        $presentBooks = @($books | ForEach-Object { $_.Name })
+        $presentText = if ($presentBooks.Count -gt 0) { $presentBooks -join '、' } else { '（无）' }
+        Write-Host ("当前待处理入库夹：" + $presentText) -ForegroundColor Yellow
+        Clear-IngestLock
+        exit 2
+    }
+    $books = @($books | Where-Object {
+        $have = $_.Name
+        @($bookNames | Where-Object { $_ -ieq $have }).Count -gt 0
+    })
+    Write-Host ("-Book 限定：" + ($bookNames -join '、')) -ForegroundColor Cyan
+}
+
 Write-Host "`n00-inbox 中待处理：$($books.Count) 个文件夹`n" -ForegroundColor Cyan
-if ($books.Count -eq 0) { Write-Host "没有待处理文件夹。" -ForegroundColor Green; return }
+if ($books.Count -eq 0) { Write-Host "没有待处理文件夹。" -ForegroundColor Green; Clear-IngestLock; return }
 
 $stat = @{ ok = 0; quarantine = 0; duplicate = 0; pending = 0; failed = 0 }
 $pendList = New-Object System.Collections.ArrayList

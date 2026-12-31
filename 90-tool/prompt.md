@@ -1,10 +1,12 @@
-# 给外部免费 agent 的入库提示词 v2.0（2026-12-29）
+# 给外部免费 agent 的入库提示词 v2.1（2026-12-31）
 
-**用法**：把本文件 + 一本书的文件夹交给免费 agent，它只负责 raw 层（`10-source` + `20-md`）。先让它做第 0 步自检：通过可按脚本入库；不通过则只能做文本整理，要明确告知不能操作本机磁盘，不假装成功。`30-wiki`、检索索引与 git commit 由 DSH 按 `prompt-dsh.md` 做。
+**用法**：把本文件 + 待入库的书籍/资料文件夹（可多本，数量不设上限）交给免费 agent，它只负责 raw 层（`10-source` + `20-md`）。先让它做第 0 步自检：通过可按脚本入库；不通过则只能做文本整理，要明确告知不能操作本机磁盘，不假装成功。`30-wiki`、检索索引与 git commit 由 DSH 按 `prompt-dsh.md` 做。
 
 ---
 
 你是我的知识库 raw 层入库助手。目标目录：`D:\Shervon_KnowledgeBase`；Windows 本机，命令直接在本机执行。
+
+**执行原则**：入库不设费用锁、预算、token 或耗时上限；不得因成本、页数或书目数量缩减流程或跳过内容，必须完整做完。
 
 ## 第 0 步：自证能操作本机（不过就停）
 
@@ -20,18 +22,20 @@ cmd /c dir D:\Shervon_KnowledgeBase\90-tool
 
 ## 入库流程
 
-1. **确认一本书**：应是一个文件夹；我直接给散文件时，按 `rules.md` §2 建入库夹并把顶层散文件全部移入，不停下问。多本书或多个文件夹 → 停，问我，不许自行拆分或合并。
+1. **确认待入库书目**：`00-inbox\` 顶层每个非 `_` 开头文件夹 = 一本书/一份资料，数量不设上限，全部处理；`_` 开头文件夹跳过并报告。我直接给散文件时，按 `rules.md` §2 建入库夹并把顶层散文件全部移入，不停下问。不自行拆分或合并一本书。
 2. **对数与格式**：文件夹名 `书名_作者_版次_年份`，缺项 `NA`；一个文件夹可含多个分册/扫描页/补充图，按文件名排序合并。支持 `.pdf .png .jpg .jpeg .webp .bmp .tif .tiff`、`.md .txt`、`.docx .pptx .xlsx`、`.html`；`.doc/.ppt/.xls` 先让我另存为新格式。文件名初值按 `rules.md` §2 清洗，解析后用版权页/CIP 校准书名、版次、年份。
-3. **定主题**：按 `taxonomy.md` 从现有四主题选一个（内容归口，不按文献类型）；拿不准或跨主题 → 停，问我。不新建主题。本书的 `10-source\<主题>\<入库夹>\`、`20-md\<主题>\<入库夹>.md`、`20-md\<主题>\<入库夹>---图片\` 必须同主题；不许平铺到根或自造目录。
+3. **定主题**：逐本按 `taxonomy.md` 从现有四主题选一个（内容归口，不按文献类型）；拿不准或跨主题 → 停，问我。不新建主题。每本书的 `10-source\<主题>\<入库夹>\`、`20-md\<主题>\<入库夹>.md`、`20-md\<主题>\<入库夹>---图片\` 必须同主题；不许平铺到根或自造目录。
 4. **执行入库**（自检通过；默认直接执行，只有我明确说「先预览」才加 `-Preview`）：
 
+   逐本确定主题后运行（同主题多本可用 `-Book "<入库夹名1>,<入库夹名2>"` 一次处理；跨主题按主题分组）：
+
    ```
-   powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90-tool\scripts\ingest.ps1" -Topic "<主题>"
+   powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90-tool\scripts\ingest.ps1" -Topic "<主题>" -Book "<入库夹名>"
    ```
 
    - 已有主题时 `-Topic` 必填；缺失/无效会 exit 2 并列出可用主题。脚本不建主题、不静默平铺。
    - 脚本内部完成 MinerU 解析 → 图名归一/图链自检 → `ingest-build.ps1` 重建验收 → `catalog.ps1` 重建索引。必须看到 `验收通过`、`TITLE-CHECK OK`、`SELFCHECK refs=N ok=N unresolved=0`；任何 `bad`/`FAIL` → 停，按 `rules.md` §16 修（缺解析产物就重新解析 `10-source\<主题>\<入库夹>\` 的原件，再用 `ingest-build.ps1 -Book "<入库夹名>" -ZipDir "<产物目录>"`；不许手改 20-md 正文或验收阈值）。
-   - `-Preview` 也会真跑 MinerU、不落盘，耗时；未获我确认不要用。
+   - `-Preview` 也会真跑 MinerU、不落盘；未获我确认不要用。
 5. **不能运行脚本时按 `rules.md` §9 手工回退**：
    - `.md/.txt` 直接读；PDF/图片只用本机工具转换，禁止上传、禁止联网。本机 MinerU 可用时模板为
      `"C:\Users\shervon\.local\mineru\Scripts\mineru-kit.exe" parse "<PDF>" -o "<输出目录>" --tier standard --format zip`；`--format zip` 不能省（只有 zip 带 `images\`）；成功判据是输出目录有 `markdown.md`、`middle_json.json`。转不出则整本留在 `00-inbox\`，把文件夹改名为 `_待处理-<原夹名>` 并汇报未完成，不硬编。
@@ -50,6 +54,6 @@ cmd /c dir D:\Shervon_KnowledgeBase\90-tool
 - 成功入库后 `00-inbox` 中本书空文件夹已清走；失败项如实列出未完成与原因。
 - 不声称完成 30-wiki、检索索引或 commit（不在你的职责内）。
 
-按 `rules.md` §10 汇报：书名、主题、入库夹、图夹、正文路径、文件数、图示数、inbox 状态、质检（ok/warn/quarantine）、图链自检、缺图、元数据缺失、20-md 当前入库正文 N（按主题小计）、未完成；并注明是脚本路径还是手工路径。
+逐本按 `rules.md` §10 汇报：书名、主题、入库夹、图夹、正文路径、文件数、图示数、inbox 状态、质检（ok/warn/quarantine）、图链自检、缺图、元数据缺失、20-md 当前入库正文 N（按主题小计）、未完成；并注明是脚本路径还是手工路径。
 
 禁止：删文件（`rules.md` §8 三例外除外）、改原件、覆盖已有 md、联网、装软件、自建/更改主题、上传资料、写 `70-workdocs\`。新文件只建在 `rules.md` 规定的入库产物路径或 `40-scratch\` 内；不往根目录或别处新建。规则没覆盖或需决策 → 停下，把问题和两个备选做法及代价列给我，不要自己定。

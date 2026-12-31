@@ -14,7 +14,7 @@
 
 ```text
 D:\Shervon_KnowledgeBase\
-├─ 00-inbox\                 待入库材料（一次一本，一个人工入库夹）
+├─ 00-inbox\                 待入库材料（数量不设上限，一本书/资料一个人工入库夹）
 ├─ 10-source\<主题>\<入库夹>\  原件 PDF（只增；git 忽略）
 ├─ 20-md\<主题>\
 │   ├─ <入库夹>.md            正文（脚本写）
@@ -24,7 +24,7 @@ D:\Shervon_KnowledgeBase\
 ├─ 40-scratch\               草稿、解析缓存、备份、一次性脚本、临时
 ├─ 50-handoff\               接收者交接包（规则副本、旧 kb 快照、安装包说明）
 ├─ 70-workdocs\              真实工程项目中间文档（不自动写）
-├─ 90-tool\                  规则、提示词、schema、18 个脚本、VERSION
+├─ 90-tool\                  规则、提示词、schema、17 个脚本、VERSION
 ├─ README.md  AGENT-SETUP.md  kb-blueprint.md
 └─ AGENTS.md                 仅作者本机 git 同步规则（不入库）
 ```
@@ -33,13 +33,13 @@ D:\Shervon_KnowledgeBase\
 
 | 目录 | 边界与写者 |
 |:---|:---|
-| `00-inbox\` | 人投放；入库执行者负责一次只留一个入库夹。`ingest.ps1` 只扫子文件夹，散文件只记 `issues`，不自动建夹或搬入 |
+| `00-inbox\` | 人投放；可一次放任意多个入库夹（书目数量不设上限），执行者全部纳入入库并按主题分组。`ingest.ps1` 只扫子文件夹，散文件只记 `issues`，不自动建夹或搬入 |
 | `10-source\` | 人放一次，不含脚本/LLM 改删；21 本、1,026,860,777 B；按 `.gitignore` 保持未跟踪 |
 | `20-md\` | 仅 `ingest.ps1`、`figures.py`、`check-links.ps1` 等入库链脚本写；LLM 不改；11,272 个文件、1,001,471,083 B |
 | `40-scratch\` | 新建物、临时与一次性脚本；不作长期仓库。`parse\` 仅为历史遗留（旧 Anderson 残留），非现行解析产物或输入；当前子目录 backup/desc/gen/legacy/parse/_tmp 会随工作变化，不把它们当契约 |
 | `50-handoff\` | 只读交接资产；exe 被 `50-handoff\.gitignore` 排除（GitHub 100 MB 限制）；入口是 `AGENT-SETUP.md` |
 | `70-workdocs\` | 真实项目用库产生的中间文档，命名 `<YYYY-MM-DD>_<主题>.md`；用户或按当次请求的 LLM 写；不自动写、不回写三库、不作 40-scratch |
-| `90-tool\` | 规则由人改；脚本 18 个；`search-index.json` 约 45 MB 且被忽略；`VERSION` 3.31 |
+| `90-tool\` | 规则由人改；脚本 17 个；`search-index.json` 约 45 MB 且被忽略；`VERSION` 3.32 |
 
 ## 3. 书库：4 主题、21 本
 
@@ -56,7 +56,7 @@ D:\Shervon_KnowledgeBase\
 - 正文：`20-md\<主题>\<入库夹>.md`
 - 图片夹：`20-md\<主题>\<入库夹>---图片\`（与 md 同级，带 `---图片` 后缀）
 
-理由：21 本若平铺会让 `20-md` 根层出现 21 份 md 与 21 个图夹，10-source/20-md 也难镜像；改成分组后一个主题一个目录，manifest 显式记录 `topic/md/src`，图夹与正文仍同级。新书在已有主题下 `ingest.ps1 -Topic <主题>` 必填（旧别名 `-Layer` 可用），缺失/无效 exit 2 并列出可用主题；脚本不自动建组，新主题须先建同名双侧目录并按 `rules.md` §4 处理。
+理由：21 本若平铺会让 `20-md` 根层出现 21 份 md 与 21 个图夹，10-source/20-md 也难镜像；改成分组后一个主题一个目录，manifest 显式记录 `topic/md/src`，图夹与正文仍同级。新书在已有主题下 `ingest.ps1 -Topic <主题>` 必填（旧别名 `-Layer` 可用），缺失/无效 exit 2 并列出可用主题；跨主题批次按主题分组并用 `-Book "<入库夹名>"` 指定该组；脚本不自动建组，新主题须先建同名双侧目录并按 `rules.md` §4 处理。
 
 **现状核验**：`30-wiki\manifest.csv` 21 行数据、8,437 B、SHA-256 前缀 `3a25314e…`；21 本的 `src`/`md`/图夹均同主题且路径存在；11,251 条图片引用全为相对路径，零缺失、零跨主题、无未引用图。`20-md\_quarantine\` 为空。`manifest.csv` 的 `sha256` 列是历史值，与部分现有 PDF/MD 字节不一致（本次未改），不要把它当唯一完整性依据；图链、文件计数与 manifest 路径才是当前核验口径。
 
@@ -91,7 +91,7 @@ D:\Shervon_KnowledgeBase\
 - 文件名=正名=`title`，一页一文件；`question` 全库唯一且为疑问句；`description` ≤200 字、不复述标题；`aliases` 供检索但不遮蔽他页正名。
 - 单页 ≤300 行（`index.md`、`index\` 分册除外）；入链 ≥2；图引用必须有 ≥1 句文字转述；`sources` 必须是 `[书名, 节号, lines]`，无来源只能进 `openq`；`notes` 的 `updated` 必填，超 90 天 lint 告警（只计不计错）。
 - 两区规则：`pages\` 为资料区，长期有效，旧页被新资料取代时 `superseded` + `supersedes`；`notes\` 为经验区，`note`/`howto` 由用户明确发起，会话推导 `confidence` 不超过 `medium`；资料页可取代经验页，经验页不能取代资料页（翻书结论走 `openq`）。
-- 禁止把 wiki 内容写回 `20-md`/`10-source`；禁止编造来源、页码、参数；禁止跳过查重直接建页；禁止手改机器区成品；禁止无契约新增子目录、字段或类型；禁止一次提交混入两本书的入库。
+- 禁止把 wiki 内容写回 `20-md`/`10-source`；禁止编造来源、页码、参数；禁止跳过查重直接建页；禁止手改机器区成品；禁止无契约新增子目录、字段或类型；禁止一次提交混入与本次入库无关的改动（本次入库可含多本）。
 - 页面模板、建页判据、枚举最终版以 `AGENTS.wiki.md`、`rules-page.md`、`schema.md` 为准；规则版本与改动史见 `90-tool\CHANGELOG.md`。
 
 ### 4.3 机器区与治理
@@ -100,11 +100,11 @@ D:\Shervon_KnowledgeBase\
 - 已删除的 `60-illustration\` 是旧图片区，6 张 PNG 共 1,241,804 B 已清理；现图片只存在 `20-md\<主题>\<入库夹>---图片\`，由正文相对链接引用。
 - 已知限制：`kb-search` 不索引 `sources`、台账与 `20-md`，没有向量语义；DSH `kb` 快照为 2026-11-26 的 560 文档旧版，需重建才覆盖当前 940 页；`refs-remap.py dry` 依赖 `40-scratch\_acl\rebuild-*` 旧文备份，当前不存在，重解析前要保备。`wiki-lint` 全绿只证明机械项，不代表所有书已建页或知识已完整。
 
-## 5. 工具链（90-tool\scripts，18 个）
+## 5. 工具链（90-tool\scripts，17 个）
 
 | 分组 | 脚本 | 职责 |
 |:---|:---|:---|
-| 入库/解析 | `ingest.ps1` | 选 00-inbox 唯一入库夹，调 MinerU、图名归一、图链、重建、catalog；已有主题时必须 `-Topic`；`-Preview` 也耗解析 |
+| 入库/解析 | `ingest.ps1` | 顺序处理 00-inbox 待入库夹（不限数量；`-Book` 可指定一个/多个），调 MinerU、图名归一、图链、重建、catalog；已有主题时必须 `-Topic`；`-Preview` 也跑解析但不写盘 |
 | | `ingest-build.ps1` | 六步：重建 → 图名 → prune → 图链 → 标题体检 → 打印验收表；必须 `验收通过`+`标题体检：OK`+`SELFCHECK unresolved=0` |
 | | `md-build.py` | 带页码锚点的正文重建/校验；图名与正文构建核心 |
 | | `figures.py`、`fig-names.py`、`md-anchor.ps1` | 图名归一/去重、页码锚点 `<!-- page: N -->` |
@@ -116,17 +116,16 @@ D:\Shervon_KnowledgeBase\
 | | `wiki-index.ps1` | 生成 `index.md` 与 `index\` 分册 |
 | | `kb-search.ps1` | BM25 全库（pages/notes）；`-Build`、`-Q`、`-Top`、`-Domain`；`k1=1.2`、`b=0.75`，字段权重 title 3 / aliases 2 / description 2 / body 1 |
 | 治理/辅助 | `wiki-lint.ps1` | 12 项体检，写 `_lint.md` |
-| | `budget-watch.ps1` | DSH 入库会话费用看门狗（20 元等由调用参数定） |
 | | `precommit-guard.ps1` | 暂存区有删除项时中止，除非 `-AllowDelete` |
 | | `graph.ps1` | 从 related/supersedes 导 Mermaid/DOT，只读、只给人看 |
 | | `export.ps1` | 导 `llms.txt` 摘要清单到 `40-scratch\gen\`，不参与检索 |
 
-运行环境：Windows PowerShell 5.1；`.ps1` 必须 UTF-8 带 BOM，否则中文解析崩；`.py` 需 Python 3.10+（标准库为主）。版本基线：`VERSION` 3.31、`rules.md` v3.31、`AGENTS.wiki.md` v1.9、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.7、`prompt.md` v2.0。
+运行环境：Windows PowerShell 5.1；`.ps1` 必须 UTF-8 带 BOM，否则中文解析崩；`.py` 需 Python 3.10+（标准库为主）。版本基线：`VERSION` 3.32、`rules.md` v3.32、`AGENTS.wiki.md` v2.0、`schema.md` v1.4、`rules-page.md` v0.4、`taxonomy.md` v3.0、`prompt-dsh.md` v3.8、`prompt.md` v2.1。
 
 ## 6. 数据流（从 PDF 到可引用）
 
-1. **投放**：`00-inbox\<入库夹>\` 一次一本（入库夹名 `书名_作者_版次_年份`）；散文件先由执行者归拢，脚本只认子文件夹。
-2. **解析入库**：`ingest.ps1 -Topic "<主题>"` → MinerU 4.1.7（standard 模型）→ 原件移到 `10-source\<主题>\<入库夹>\`，正文落 `20-md\<主题>\<入库夹>.md`，裁剪图落 `<入库夹>---图片\`；MinerU 产物是临时的，写在 `$env:TEMP`，成功后由 `ingest.ps1` 清理，不留存到 `40-scratch\parse\`。已有主题缺 `-Topic` 或无效：exit 2、列主题、不动文件。
+1. **投放**：`00-inbox\<入库夹>\` 每本书/资料一个入库夹，数量不设上限（入库夹名 `书名_作者_版次_年份`）；散文件先由执行者归拢，脚本只认子文件夹。
+2. **解析入库**：逐本定主题后按主题分组运行 `ingest.ps1 -Topic "<主题>" -Book "<入库夹名>"`（同主题多本可一次处理）→ MinerU 4.1.7（standard 模型）→ 原件移到 `10-source\<主题>\<入库夹>\`，正文落 `20-md\<主题>\<入库夹>.md`，裁剪图落 `<入库夹>---图片\`；MinerU 产物是临时的，写在 `$env:TEMP`，成功后由 `ingest.ps1` 清理，不留存到 `40-scratch\parse\`。已有主题缺 `-Topic` 或无效：exit 2、列主题、不动文件。
 3. **正文验收**：`ingest-build.ps1 -Book "<入库夹名>"` 或主脚本内部链；验收三行不过就停并读 `rules.md` §16，不手改 20-md。
 4. **清单**：`catalog.ps1` 更新 manifest/catalog/todo；核对版权页后书名、版次、年份不符要同步改入库夹、md、10-source 目录与清单。
 5. **编译 wiki**：按 `prompt-dsh.md` 与 `AGENTS.wiki.md` §5：先查重 → 写 `sources\<书名>.md`（章节地图 + 台账）→ 细读逐节建 pages（判据 `rules-page.md`）→ 冲突开 openq、被取代标 superseded → 记 `log.md`。
