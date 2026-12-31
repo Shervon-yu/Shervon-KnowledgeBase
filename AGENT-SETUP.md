@@ -2,15 +2,15 @@
 
 > 读者：拿到本仓库、要在自己 Windows 电脑上部署、验收和使用知识库的人，以及替他操作的 AI agent。
 > 本文件是接收者入口。根 `AGENTS.md` 是作者本机同步规则，**不随仓库提供，接收者不要执行**。作者架构说明见 `kb-blueprint.md`，快速上手见 `README.md`。
-> 部署路径固定为 `D:\Shervon_KnowledgeBase`。基线日期 2026-12-29；版本更新后以实际清单与脚本输出为准（动态验收口径见 §3、§7）。
+> 部署路径固定为 `D:\Shervon_KnowledgeBase`。基线日期 2026-12-31；版本更新后以实际清单与脚本输出为准（动态验收口径见 §3、§7）。
 
 ## 0. 完成判据（六条）
 
 1. `D:\Shervon_KnowledgeBase` 就位；`00-inbox\`、`10-source\` 两个目录存在（空也可）；根 README、AGENT-SETUP、kb-blueprint 可读。
 2. `30-wiki\` 有 `pages\`、`sources\`、`openq\`、`notes\`、`index.md`、`index\`、`figures\`、`manifest.csv`、`glossary.md`、`log.md`；无 `60-illustration\`（已删除）。
-3. 20-md 为 4 主题分组的 23 份正文 + 12,621 张图；每本书的 md 与图片夹同主题；`check-links` 的 `unresolved=0`。
-4. `kb-search.ps1 -Build` 成功，索引 678 页（pages + notes）；`-Q "搅拌功率" -Top 1` 首条为 `[[搅拌功率计算]]` 并带 `#L` 命中行。
-5. `wiki-lint.ps1` 报告错误 0、告警 0（基线页面数 706）；`wiki-index.ps1` 正常生成索引（基线 9 领域、16 分册）。
+3. 20-md 为 4 主题分组的 21 份正文 + 11,251 张图；每本书的 md 与图片夹同主题；`check-links` 的 `unresolved=0`。
+4. `kb-search.ps1 -Build` 成功，索引 940 页（pages + notes）；`-Q "搅拌功率" -Top 1` 首条为 `[[搅拌功率计算]]` 并带 `#L` 命中行。
+5. `wiki-lint.ps1` 报告错误 0、告警 0（基线页面数 966）；`wiki-index.ps1` 正常生成索引（基线 8 领域、16 分册）。
 6. 任取一条 wiki 引用《书名》§节号 + `#L`，能在对应的 `20-md\<主题>\<入库夹>.md` 打开到该行；回答分「库中依据」与「我的判断」。
 
 六条全过才算部署完成；任一条未验证就报未验证，不写“完成”。
@@ -30,7 +30,7 @@
 ## 2. 前置条件
 
 - Windows x64；Windows PowerShell 5.1（系统自带）即可查询与重建索引；Python 3.10+ 用于 `coverage.py`、`figure-index.py` 等脚本及加书；不需要 git 即可使用。
-- 空闲磁盘建议 ≥3 GB：20-md 约 1.09 GB，加解压临时空间；`10-source` 原件另计。
+- 空闲磁盘建议 ≥3 GB：20-md 约 1.00 GB，加解压临时空间；`10-source` 原件另计。
 - 路径固定 `D:\Shervon_KnowledgeBase`，多份脚本的默认路径写死在此；换盘符前要同步改脚本默认值或显式传参，否则先按固定路径部署。
 - 目标目录已存在：**停下询问，不覆盖、不合并、不擅自删除**。不要求管理员权限。
 - 不需要作者的 MCP（`rea`、`windows-mcp`）、密钥、DSH profile、插件或技能；原 PDF 不随仓库分发。
@@ -51,7 +51,7 @@ New-Item -ItemType Directory -Force -Path "D:\Shervon_KnowledgeBase\00-inbox","D
 
 GitHub ZIP 不包含空目录与忽略文件：`00-inbox\`、`10-source\` 需补建；`10-source` 的原 PDF、`.obsidian\`、`90-tool\search-index.json` 不在包内；`50-handoff\installer\*.exe` 因 GitHub 单文件上限 100 MB 被排除（本机 339 MB）。`50-handoff\index\dsh_library.kb.json` 在包内，是旧快照（见 §5.2）。
 
-**基线核对（动态）**：打开 `30-wiki\manifest.csv` 数数据行应为 23 本；`20-md` 下应有 23 份书稿 md 与 12,621 张图；`30-wiki\pages` 678 个 md、`sources` 23、`openq` 4、`notes` 0；`90-tool\scripts` 18 个脚本。若下载的是更新版本，以 manifest 行数、`kb-search -Build` 输出、`wiki-lint` 报告和图链检查的实际值为准并记录；不得删文件去凑旧数字。
+**基线核对（动态）**：打开 `30-wiki\manifest.csv` 数数据行应为 21 本；`20-md` 下应有 21 份书稿 md 与 11,251 张图；`30-wiki\pages` 940 个 md、`sources` 21、`openq` 4、`notes` 0；`90-tool\scripts` 18 个脚本。若下载的是更新版本，以 manifest 行数、`kb-search -Build` 输出、`wiki-lint` 报告和图链检查的实际值为准并记录；不得删文件去凑旧数字。
 
 `10-source` 为空不影响查询、检索和引用 20-md；但要重解析、补图或加书，必须有合法取得的原 PDF（见 §9）。
 
@@ -75,7 +75,7 @@ GitHub ZIP 不包含空目录与忽略文件：`00-inbox\`、`10-source\` 需补
 
 ### 5.2 DSH 语义库快照（可选，旧）
 
-`50-handoff\index\dsh_library.kb.json` 是 2026-11-26 导出的 `kb` 向量库存储（560 文档 / 1896 块 / 256 维 / 10.6 MB，只含 `pages` 当时快照）。它**早于当前 678 页 wiki 与本次结构迁移**，只作旧语义兜底；不保证覆盖新页，也不保证跨 DSH 大版本可读。恢复会**整体替换** `%USERPROFILE%\.dsh\storages\dsh_library.json`：先退出 DSH，备份现有文件，拷贝快照，重启后调 `library_search(library="kb", query="搅拌功率")`；报错或空结果就还原备份。不要手改 JSON。要干净且覆盖当前页，让 DSH agent 对 `30-wiki\pages\*.md`（现 678 页）逐个 `library_add` 重建；耗时与嵌入费用未实测。详见 `50-handoff\README.md`、`50-handoff\index\README.md`。
+`50-handoff\index\dsh_library.kb.json` 是 2026-11-26 导出的 `kb` 向量库存储（560 文档 / 1896 块 / 256 维 / 10.6 MB，只含 `pages` 当时快照）。它**早于当前 940 页 wiki 与本次结构迁移**，只作旧语义兜底；不保证覆盖新页，也不保证跨 DSH 大版本可读。恢复会**整体替换** `%USERPROFILE%\.dsh\storages\dsh_library.json`：先退出 DSH，备份现有文件，拷贝快照，重启后调 `library_search(library="kb", query="搅拌功率")`；报错或空结果就还原备份。不要手改 JSON。要干净且覆盖当前页，让 DSH agent 对 `30-wiki\pages\*.md`（现 940 页）逐个 `library_add` 重建；耗时与嵌入费用未实测。详见 `50-handoff\README.md`、`50-handoff\index\README.md`。
 
 ### 5.3 BM25 索引（所有人，首选）
 
@@ -83,7 +83,7 @@ GitHub ZIP 不包含空目录与忽略文件：`00-inbox\`、`10-source\` 需补
 powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Shervon_KnowledgeBase\90-tool\scripts\kb-search.ps1" -Build
 ```
 
-生成 `90-tool\search-index.json`（约 29 MB，`.gitignore` 已排除）；查询用 `-Q "..." -Top 5 [-Domain "领域"]`。只索引 `30-wiki\pages` 与 `notes`，不索引 `sources`、治理台账、`20-md`；输出 `[[页名]]` 与 `#L` 命中行（wiki 行号）。wiki 更新后重新 `-Build`。
+生成 `90-tool\search-index.json`（约 45 MB，`.gitignore` 已排除）；查询用 `-Q "..." -Top 5 [-Domain "领域"]`。只索引 `30-wiki\pages` 与 `notes`，不索引 `sources`、治理台账、`20-md`；输出 `[[页名]]` 与 `#L` 命中行（wiki 行号）。wiki 更新后重新 `-Build`。
 
 ## 6. Obsidian（可选）
 
@@ -102,16 +102,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$S\wiki-lint.ps1"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$S\check-links.ps1" -Md "D:\Shervon_KnowledgeBase\20-md\化工工艺与设备\化工原理_王志魁_第5版_NA.md"
 ```
 
-| 命令 | 合格输出（2026-12-29 基线） | 异常处理 |
+| 命令 | 合格输出（2026-12-31 基线） | 异常处理 |
 |:---|:---|:---|
-| `kb-search.ps1 -Build` | exit 0；索引 678 页 | 报错先查 PowerShell 版本与脚本 BOM，不手改索引 |
-| `kb-search.ps1 -Q "搅拌功率" -Top 1` | 首条 `[[搅拌功率计算]]`，带 `#L` 行（当前分数约 101） | 无结果先重跑 `-Build`；仍无则按 report 不通过 |
-| `wiki-index.ps1` | 覆盖 706 条、9 领域；`index.md` 与 `index\` 16 个分册刷新 | 页数或漂移异常看输出；不手改分册 |
-| `wiki-lint.ps1` | 错误 0、告警 0；报告页面数 706 | 有错按 `_lint.md` 修；不要把告警当 0 通过 |
-| `check-links.ps1 -Md <主题书稿>` | `unresolved=0`、exit 0；其余 22 本同理 | 报错先核对路径存在；不手改 20-md 正文 |
-| 全库图链（可选） | 23 本合计 `refs=12621 ok=12621 unresolved=0` | 逐本定位，不在 wiki 里补假图 |
+| `kb-search.ps1 -Build` | exit 0；索引 940 页 | 报错先查 PowerShell 版本与脚本 BOM，不手改索引 |
+| `kb-search.ps1 -Q "搅拌功率" -Top 1` | 首条 `[[搅拌功率计算]]`，带 `#L` 行（当前分数 112.92） | 无结果先重跑 `-Build`；仍无则按 report 不通过 |
+| `wiki-index.ps1` | 覆盖 966 条、8 领域；`index.md` 与 `index\` 16 个分册刷新 | 页数或漂移异常看输出；不手改分册 |
+| `wiki-lint.ps1` | 错误 0、告警 0；报告页面数 966 | 有错按 `_lint.md` 修；不要把告警当 0 通过 |
+| `check-links.ps1 -Md <主题书稿>` | `unresolved=0`、exit 0；其余 20 本同理 | 报错先核对路径存在；不手改 20-md 正文 |
+| 全库图链（可选） | 21 本合计 `refs=11251 ok=11251 unresolved=0` | 逐本定位，不在 wiki 里补假图 |
 
-以上命令会重写 `30-wiki` 的生成物和 `90-tool\search-index.json`（均属预期）。`wiki-lint` 基线与 `kb-search` 页数口径不同（706 含 sources/openq/台账；678 只含可检索的 pages+notes），不是丢页。内容抽查：打开 `30-wiki\pages\搅拌功率计算.md`，按 `sources` 的 `book/section/lines` 到 `20-md\化工工艺与设备\搅拌与混合设备设计选用手册_陈志平_第1版_2004.md` 对应行核对；再抽查一条其他页面，确认有书名、节号、`#L`，且回答区分库中依据与判断。任何失败都停在报告里，别声称通过。
+以上命令会重写 `30-wiki` 的生成物和 `90-tool\search-index.json`（均属预期）。`wiki-lint` 基线与 `kb-search` 页数口径不同（966 含 sources/openq/台账；940 只含可检索的 pages+notes），不是丢页。内容抽查：打开 `30-wiki\pages\搅拌功率计算.md`，按 `sources` 的 `book/section/lines` 到 `20-md\化工工艺与设备\搅拌与混合设备设计选用手册_陈志平_第1版_2004.md` 对应行核对；再抽查一条其他页面，确认有书名、节号、`#L`，且回答区分库中依据与判断。任何失败都停在报告里，别声称通过。
 
 ## 8. 使用边界（接收者）
 
@@ -148,9 +148,9 @@ Get-ChildItem "D:\Shervon_KnowledgeBase\90-tool\scripts\*","D:\Shervon_Knowledge
 | 项 | 填写 |
 |:---|:---|
 | 部署路径 / 日期 / 执行者 | 实际值 |
-| `manifest.csv` 数据行 | 实际数（基线 23）；主题与本数（基线 4 主题 10/6/3/4） |
-| 20-md 书稿 / 图片 | 实际数（基线 23 份 / 12,621 张） |
-| wiki 页面 | `wiki-lint` 页面数（基线 706）；`kb-search -Build` 页数（基线 678） |
+| `manifest.csv` 数据行 | 实际数（基线 21）；主题与本数（基线 4 主题 10/6/3/2） |
+| 20-md 书稿 / 图片 | 实际数（基线 21 份 / 11,251 张） |
+| wiki 页面 | `wiki-lint` 页面数（基线 966）；`kb-search -Build` 页数（基线 940） |
 | 索引与图链 | `wiki-index` 条数/领域/分册；`wiki-lint` 错误/告警；全库或抽查图链 `unresolved` |
 | 规则版本 | 文件头与 `VERSION` 实际值（基线 3.31） |
 | 内容抽查 | 页面名、书名、节号、`#L`、是否一致 |

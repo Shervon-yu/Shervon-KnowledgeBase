@@ -1,11 +1,11 @@
 # 50-handoff 交接包
 
-> 读者：拿到本仓库或本机交接包的人。部署入口是仓库根 `AGENT-SETUP.md`；本文件只说明 `50-handoff` 的用途、目录、安装与使用、限制和副本维护。基线 2026-12-29。
+> 读者：拿到本仓库或本机交接包的人。部署入口是仓库根 `AGENT-SETUP.md`；本文件只说明 `50-handoff` 的用途、目录、安装与使用、限制和副本维护。基线 2026-12-31。
 
 ## 用途
 
 - 收纳作者本机 DSH 层与体积大、不宜放主目录的交接资产：两份全局规则副本、DSH `kb` 旧语义快照、Obsidian 安装器（exe 仅作者本机）。
-- 本目录不是知识库正文，也不是当前索引；日常检索不依赖它。当前库为 4 主题 23 本书（流体仿真 10、化工工艺与设备 6、压力容器 3、永磁材料 4）；`30-wiki\pages` 678 个知识页（`kb-search` 678 页，`wiki-lint` 706 页）；`60-illustration` 已删除。首选 `kb-search.ps1`（BM25），见根 `README.md` 与 `AGENT-SETUP.md` §5.3。
+- 本目录不是知识库正文，也不是当前索引；日常检索不依赖它。当前库为 4 主题 21 本书（流体仿真 10、化工工艺与设备 6、压力容器 3、永磁材料 2）；`30-wiki\pages` 940 个知识页（`kb-search` 940 页，`wiki-lint` 966 页）；`60-illustration` 已删除。首选 `kb-search.ps1`（BM25），见根 `README.md` 与 `AGENT-SETUP.md` §5.3。
 
 ## 目录
 
@@ -23,15 +23,15 @@
 
 ## 安装与使用
 
-- **整体部署**：按 `AGENT-SETUP.md` §3。GitHub ZIP 不含空目录与忽略文件，`00-inbox\`、`10-source\` 需补建；`10-source` 原件 PDF 不随库分发；`20-md` 4 主题 23 份正文与 12,621 张图随库提供（约 1.09 GB）；`90-tool\search-index.json` 不入库，需本地生成。
+- **整体部署**：按 `AGENT-SETUP.md` §3。GitHub ZIP 不含空目录与忽略文件，`00-inbox\`、`10-source\` 需补建；`10-source` 原件 PDF 不随库分发；`20-md` 4 主题 21 份正文与 11,251 张图随库提供（约 1.00 GB）；`90-tool\search-index.json` 不入库，需本地生成。
 - **全局规则（可选）**：见 `rules/README.md`。先备份；目标已存在时不要覆盖，把副本内容追加到末尾、一级标题改为 `# 附：……`，条款冲突按更严的执行。规则影响该用户所有项目；非 DSH 用户可作系统提示词或项目规则。
 - **DSH 旧语义快照（可选，旧）**：见 `index/README.md`。不要当作当前索引；恢复前备份并接受它只覆盖旧 560 页。
 - **Obsidian（可选）**：GitHub 不含 exe；作者本机可用 `installer\Obsidian-1.15.1.exe`，其他接收者从官网下载 Obsidian ≥1.5 的 Windows 版（见 `installer/README.md`）。它只用于图形化阅读，BM25 与 Markdown 不依赖它。仓库不带 `.obsidian` 配置。
-- **日常查询**：`kb-search.ps1 -Build` 生成当前 `90-tool\search-index.json`（被忽略；2026-12-29 实测 30,106,406 B，约 29 MB），再 `-Q "搅拌功率" -Top 5 [-Domain "领域"]`。它只索引 `30-wiki\pages` + `notes`，不索引 `sources`、治理台账或 `20-md`；输出 `[[页名]]` 与 `#L`（wiki 行号）。引用给读者的原文行号须到 `20-md\<主题>\<入库夹>.md` 核对，勿把 wiki 行号当书稿行号。
+- **日常查询**：`kb-search.ps1 -Build` 生成当前 `90-tool\search-index.json`（被忽略；2026-12-31 实测 45,227,392 B，约 43 MiB），再 `-Q "搅拌功率" -Top 5 [-Domain "领域"]`。它只索引 `30-wiki\pages` + `notes`，不索引 `sources`、治理台账或 `20-md`；输出 `[[页名]]` 与 `#L`（wiki 行号）。引用给读者的原文行号须到 `20-md\<主题>\<入库夹>.md` 核对，勿把 wiki 行号当书稿行号。
 
 ## 限制
 
-1. **索引快照已过时**：`index\dsh_library.kb.json` 是 2026-11-26 的导出（内含文档 createdAt 2026-11-25），只含当时 `30-wiki\pages` 的 560 个 `kb` 文档 / 1896 块 / 256 维，10,647,827 字节。当前 `kb-search` 覆盖 678 个知识页，快照少 118 页且不含此后改动；它只能作旧语义兜底，不保证兼容当前或未来 DSH。不要手改 JSON；本次审计未重建、未替换该快照。
+1. **索引快照已过时**：`index\dsh_library.kb.json` 是 2026-11-26 的导出（内含文档 createdAt 2026-11-25），只含当时 `30-wiki\pages` 的 560 个 `kb` 文档 / 1896 块 / 256 维，10,647,827 字节。当前 `kb-search` 覆盖 940 个知识页，快照少 380 页且不含此后改动；它只能作旧语义兜底，不保证兼容当前或未来 DSH。不要手改 JSON；本次审计未重建、未替换该快照。
 2. **安装器不在仓库**：`installer\Obsidian-1.15.1.exe` 339,406,872 字节（约 324 MiB），被 `.gitignore` 排除且未跟踪，仅在作者本机存在；GitHub 只提供 `installer\README.md`。
 3. **规则是全局规则**：影响该用户所有项目。`rules\dsh-AGENTS.md` §9 的默认输出目录 `D:\Agent Document\Documents`、旧路径 `D:\Documents` 与 `agents-AGENTS.md` §1.6 的 REA 样板属作者环境；接收者按自身环境调整后再启用。仓库根 `AGENTS.md` 是作者本机 git 同步规则，不随包、不发送给接收者。
 4. **DSH 不是必需**：不装 DSH 时，Markdown、`kb-search.ps1`（BM25）与 `20-md` 仍可使用；本包不含作者 MCP、密钥、DSH profile、插件或技能。

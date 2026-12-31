@@ -1,14 +1,14 @@
 # Shervon 知识库
 
-工程文献知识库：原件 → 可检索正文 → 可复核 wiki；结论落到 `《书名》§节号（#L行号）`。现状 2026-12-29，书目以 `30-wiki\manifest.csv` 为准。
+工程文献知识库：原件 → 可检索正文 → 可复核 wiki；结论落到 `《书名》§节号（#L行号）`。现状 2026-12-31，书目以 `30-wiki\manifest.csv` 为准。
 
 ## 目录
 
 | 路径 | 内容 |
 |:---|:---|
 | `00-inbox\` | 待入库：一次一本、一个入库夹（人投放） |
-| `10-source\` | 23 本书 PDF，4 主题分组，约 1.22 GB；不入库 |
-| `20-md\` | 23 份正文 md + 12,621 张图，4 主题分组，约 1.09 GB；空 `_quarantine\`；仅入库脚本写 |
+| `10-source\` | 21 本书 PDF，4 主题分组，约 1.03 GB；不入库 |
+| `20-md\` | 21 份正文 md + 11,251 张图，4 主题分组，约 1.00 GB；空 `_quarantine\`；仅入库脚本写 |
 | `30-wiki\` | 知识页、书页、openq、notes（空）、索引、图索引、清单；机器区脚本生成，人写区仅 LLM 写 |
 | `40-scratch\` | 草稿、解析缓存、备份、一次性脚本、临时；不作正式仓库 |
 | `50-handoff\` | 交接包：全局规则副本、DSH kb 旧快照、Obsidian 安装包（exe 不入库） |
@@ -19,25 +19,25 @@
 
 ## 书库与正文
 
-4 主题 23 本：**流体仿真 10**、**化工工艺与设备 6**、**压力容器 3**、**永磁材料 4**（完整书目见 manifest）。每本三处同主题：
+4 主题 21 本：**流体仿真 10**、**化工工艺与设备 6**、**压力容器 3**、**永磁材料 2**（完整书目见 manifest）。每本三处同主题：
 
 - `10-source\<主题>\<入库夹>\`：原件 PDF；
 - `20-md\<主题>\<入库夹>.md`：带页码锚点的正文，不得手改；
 - `20-md\<主题>\<入库夹>---图片\`：裁剪图，正文全用相对链接。
 
-`manifest.csv` 记 23 本的 `topic`、`md`、`src` 与元数据；12,621 条图链零缺失、无跨主题。正文 md 不再平铺在 `20-md` 根层。
+`manifest.csv` 记 21 本的 `topic`、`md`、`src` 与元数据；11,251 条图链零缺失、无跨主题。正文 md 不再平铺在 `20-md` 根层。
 
 ## 30-wiki
 
-- **人写区（仅 LLM 写）**：`pages\` 678 个知识页（type 均为 concept）、`sources\` 23 个书页（章节地图+解析台账）、`openq\` 4 个冲突/缺口、`notes\` 经验区（空；`note`/`howto` 落此）。无 `comparisons\`、`howto\` 独立目录；跨书对比写 `openq\` 或 `pages\`。
-- **机器区（不改成品）**：`catalog.ps1` 维护 `manifest.csv`/`catalog.md`/`todo.md`；`wiki-index.ps1` 生成 `index.md`+`index\`（9 领域、16 分册）；`figure-index.py` 生成 `figures\` 23 个图索引；`wiki-lint.ps1` 生成 `_lint.md`。
-- **治理文件**：`未完成建页书目台账.md`（14 本未完成 = 13 本零页 + Ansys Fluent User's Guide 部分）被 index 计入 pages 分区，但不被 `kb-search` 索引，不是可检索知识页；`glossary.md` 唯一译名；`log.md` 只追加。
+- **人写区（仅 LLM 写）**：`pages\` 940 个知识页（936 个 concept、4 个 entity）、`sources\` 21 个书页（章节地图+解析台账）、`openq\` 4 个冲突/缺口、`notes\` 经验区（空；`note`/`howto` 落此）。无 `comparisons\`、`howto\` 独立目录；跨书对比写 `openq\` 或 `pages\`。
+- **机器区（不改成品）**：`catalog.ps1` 维护 `manifest.csv`/`catalog.md`/`todo.md`；`wiki-index.ps1` 生成 `index.md`+`index\`（8 领域、16 分册）；`figure-index.py` 生成 `figures\` 21 个图索引；`wiki-lint.ps1` 生成 `_lint.md`。
+- **治理文件**：`未完成建页书目台账.md`（9 本未完成 = 8 本零页 + Ansys Fluent User's Guide 部分）被 index 计入 pages 分区，但不被 `kb-search` 索引，不是可检索知识页；`glossary.md` 唯一译名；`log.md` 只追加。
 
-口径：`wiki-lint` 706 页 = pages 678 + sources 23 + openq 4 + 台账 1；`kb-search -Build` 只索引 pages+notes = 678 页。当前 lint 错误 0、告警 0。
+口径：`wiki-lint` 966 页 = pages 940 + sources 21 + openq 4 + 台账 1；`kb-search -Build` 只索引 pages+notes = 940 页。当前 lint 错误 0、告警 0。
 
 ## 检索
 
-`kb-search.ps1`（BM25，中文二元组+英文词）只索引 `pages`+`notes`，输出 `[[页名]]`、分数、`#L` 命中行（wiki 行号），再 `read` 页面。`sources`、治理台账、`20-md` 不在索引内，直接读或 `grep`；引用原文行号须到对应 `20-md\<主题>\<入库夹>.md` 核对。DSH `library_search` 是可选语义兜底；`50-handoff\index\dsh_library.kb.json` 是 2026-11-26 的 560 文档旧快照，早于当前 678 页，且为 DSH 私有格式。
+`kb-search.ps1`（BM25，中文二元组+英文词）只索引 `pages`+`notes`，输出 `[[页名]]`、分数、`#L` 命中行（wiki 行号），再 `read` 页面。`sources`、治理台账、`20-md` 不在索引内，直接读或 `grep`；引用原文行号须到对应 `20-md\<主题>\<入库夹>.md` 核对。DSH `library_search` 是可选语义兜底；`50-handoff\index\dsh_library.kb.json` 是 2026-11-26 的 560 文档旧快照，早于当前 940 页，且为 DSH 私有格式。
 
 ```powershell
 $S = "D:\Shervon_KnowledgeBase\90-tool\scripts"

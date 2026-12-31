@@ -1,6 +1,6 @@
 # 知识库蓝本（kb-blueprint）
 
-> 定位：目标架构与当前现状（2026-12-29 实测）。只写现行结构、真实边界与取舍理由；早期外部方案调研、5 本书时代的施工计划、未实施的升级草案已从工作文档移除，需要时查 git 历史。操作入口见 `README.md`，接收者部署见 `AGENT-SETUP.md`，规则以 `90-tool\` 为准。
+> 定位：目标架构与当前现状（2026-12-31 实测）。只写现行结构、真实边界与取舍理由；早期外部方案调研、5 本书时代的施工计划、未实施的升级草案已从工作文档移除，需要时查 git 历史。操作入口见 `README.md`，接收者部署见 `AGENT-SETUP.md`，规则以 `90-tool\` 为准。
 
 ## 1. 设计原则
 
@@ -34,21 +34,21 @@ D:\Shervon_KnowledgeBase\
 | 目录 | 边界与写者 |
 |:---|:---|
 | `00-inbox\` | 人投放；入库执行者负责一次只留一个入库夹。`ingest.ps1` 只扫子文件夹，散文件只记 `issues`，不自动建夹或搬入 |
-| `10-source\` | 人放一次，不含脚本/LLM 改删；23 本、1,215,576,148 B；按 `.gitignore` 保持未跟踪 |
-| `20-md\` | 仅 `ingest.ps1`、`figures.py`、`check-links.ps1` 等入库链脚本写；LLM 不改；12,644 个文件、1,091,831,124 B |
+| `10-source\` | 人放一次，不含脚本/LLM 改删；21 本、1,026,860,777 B；按 `.gitignore` 保持未跟踪 |
+| `20-md\` | 仅 `ingest.ps1`、`figures.py`、`check-links.ps1` 等入库链脚本写；LLM 不改；11,272 个文件、1,001,471,083 B |
 | `40-scratch\` | 新建物、临时与一次性脚本；不作长期仓库。`parse\` 仅为历史遗留（旧 Anderson 残留），非现行解析产物或输入；当前子目录 backup/desc/gen/legacy/parse/_tmp 会随工作变化，不把它们当契约 |
 | `50-handoff\` | 只读交接资产；exe 被 `50-handoff\.gitignore` 排除（GitHub 100 MB 限制）；入口是 `AGENT-SETUP.md` |
 | `70-workdocs\` | 真实项目用库产生的中间文档，命名 `<YYYY-MM-DD>_<主题>.md`；用户或按当次请求的 LLM 写；不自动写、不回写三库、不作 40-scratch |
-| `90-tool\` | 规则由人改；脚本 18 个；`search-index.json` 约 29 MB 且被忽略；`VERSION` 3.31 |
+| `90-tool\` | 规则由人改；脚本 18 个；`search-index.json` 约 45 MB 且被忽略；`VERSION` 3.31 |
 
-## 3. 书库：4 主题、23 本
+## 3. 书库：4 主题、21 本
 
 | 主题 | 本数 | 书目（入库夹主名） |
 |:---|:---:|:---|
 | 流体仿真 | 10 | Ansys Fluent User's Guide / Theory Guide / Tutorial Guide；Fluent Workspaces Tutorials / User's Guide；Rocky CFD Coupling Technical Manual / Rocky Technical Manual / Tutorial Guide / User Manual；计算流体力学基础及其应用 |
 | 化工工艺与设备 | 6 | 化工原理（王志魁 第5版）；搅拌与混合设备设计选用手册（陈志平）；混合原理与应用（永田进治）；气液搅拌釜γ-CT测量、成像与模拟；氟树脂及其应用；HGT 3796.12-2005 锚框式搅拌器 |
 | 压力容器 | 3 | GBT 150.1～150.4-2024 压力容器；HGT 20592～20635-2009 钢制管法兰、垫片和紧固件；NBT 47065.1～47065.5-2018 容器支座 |
-| 永磁材料 | 4 | 稀土永磁材料（上）、（下）；GBT 13560-2017 烧结钕铁硼永磁材料；GBT 3217-2013 永磁（硬磁）材料 磁性试验方法 |
+| 永磁材料 | 2 | GBT 13560-2017 烧结钕铁硼永磁材料；GBT 3217-2013 永磁（硬磁）材料 磁性试验方法 |
 
 **路径契约**：每本书三处同主题，主题为上述四个中文名之一：
 
@@ -56,9 +56,9 @@ D:\Shervon_KnowledgeBase\
 - 正文：`20-md\<主题>\<入库夹>.md`
 - 图片夹：`20-md\<主题>\<入库夹>---图片\`（与 md 同级，带 `---图片` 后缀）
 
-理由：23 本若平铺会让 `20-md` 根层出现 23 份 md 与 23 个图夹，10-source/20-md 也难镜像；改成分组后一个主题一个目录，manifest 显式记录 `topic/md/src`，图夹与正文仍同级。新书在已有主题下 `ingest.ps1 -Topic <主题>` 必填（旧别名 `-Layer` 可用），缺失/无效 exit 2 并列出可用主题；脚本不自动建组，新主题须先建同名双侧目录并按 `rules.md` §4 处理。
+理由：21 本若平铺会让 `20-md` 根层出现 21 份 md 与 21 个图夹，10-source/20-md 也难镜像；改成分组后一个主题一个目录，manifest 显式记录 `topic/md/src`，图夹与正文仍同级。新书在已有主题下 `ingest.ps1 -Topic <主题>` 必填（旧别名 `-Layer` 可用），缺失/无效 exit 2 并列出可用主题；脚本不自动建组，新主题须先建同名双侧目录并按 `rules.md` §4 处理。
 
-**现状核验**：`30-wiki\manifest.csv` 23 行数据、9,277 B、SHA-256 前缀 `c100d74a…365f`；23 本的 `src`/`md`/图夹均同主题且路径存在；12,621 条图片引用全为相对路径，零缺失、零跨主题、无未引用图。`20-md\_quarantine\` 为空。`manifest.csv` 的 `sha256` 列是历史值，与部分现有 PDF/MD 字节不一致（本次未改），不要把它当唯一完整性依据；图链、文件计数与 manifest 路径才是当前核验口径。
+**现状核验**：`30-wiki\manifest.csv` 21 行数据、8,437 B、SHA-256 前缀 `3a25314e…`；21 本的 `src`/`md`/图夹均同主题且路径存在；11,251 条图片引用全为相对路径，零缺失、零跨主题、无未引用图。`20-md\_quarantine\` 为空。`manifest.csv` 的 `sha256` 列是历史值，与部分现有 PDF/MD 字节不一致（本次未改），不要把它当唯一完整性依据；图链、文件计数与 manifest 路径才是当前核验口径。
 
 ## 4. 30-wiki：结构、页面契约与治理
 
@@ -66,24 +66,24 @@ D:\Shervon_KnowledgeBase\
 
 | 对象 | 现状 | 写者 / 来源 |
 |:---|:---|:---|
-| `pages\` | 678 个知识页（type 均为 concept） | LLM 人写区 |
-| `sources\` | 23 个书页：元信息、章节地图、解析台账 | LLM 人写区 |
+| `pages\` | 940 个知识页（936 个 concept、4 个 entity） | LLM 人写区 |
+| `sources\` | 21 个书页：元信息、章节地图、解析台账 | LLM 人写区 |
 | `openq\` | 4 个冲突/缺口 | LLM 人写区 |
 | `notes\` | 0 页（仅 `.gitkeep`）；经验区，`note`/`howto` 页的落点 | 仅用户说“记下来”后由 LLM 写 |
-| `未完成建页书目台账.md` | 30-wiki 根治理汇总：14 本未完成 = 13 本零页 + Ansys Fluent User's Guide 部分完成（8 页/10 节） | 治理台账；被 `wiki-index` 归入 pages 分区，但不被 `kb-search` 索引 |
-| `index.md` + `index\` | 16 个分册，9 领域（生成物） | `wiki-index.ps1` |
-| `figures\` | 23 个图索引文件（一书一个） | `figure-index.py` |
+| `未完成建页书目台账.md` | 30-wiki 根治理汇总：9 本未完成 = 8 本零页 + Ansys Fluent User's Guide 部分完成（8 页/10 节） | 治理台账；被 `wiki-index` 归入 pages 分区，但不被 `kb-search` 索引 |
+| `index.md` + `index\` | 16 个分册，8 领域（生成物） | `wiki-index.ps1` |
+| `figures\` | 21 个图索引文件（一书一个） | `figure-index.py` |
 | `catalog.md`、`todo.md`、`manifest.csv` | 书目、待办、清单 | `catalog.ps1` 维护 |
 | `_lint.md` | lint 报告 | `wiki-lint.ps1` |
 | `glossary.md`、`log.md` | 唯一译名表；只追加的时间线 | 人/LLM 维护 |
 
-**两个口径**：`wiki-lint` 统计 706 页 = pages 678 + sources 23 + openq 4 + 台账 1；`kb-search -Build` 只索引 pages+notes = 678 页。不是缺页。当前 `_lint.md` 为错误 0、告警 0（页面数 706，schema 字段 13）。
+**两个口径**：`wiki-lint` 统计 966 页 = pages 940 + sources 21 + openq 4 + 台账 1；`kb-search -Build` 只索引 pages+notes = 940 页。不是缺页。当前 `_lint.md` 为错误 0、告警 0（页面数 966，schema 字段 13）。
 
-领域分布（`index.md` 计数，含全部类型）：搅拌与混合设备 297、化工原理 153、压力容器标准 128、气液搅拌釜γ-CT 68、计算流体力学 50、离散元 4、永磁材料 3、稀土永磁材料 2、高分子材料 1。
+领域分布（`index.md` 计数，含全部类型）：搅拌与混合设备 297、高分子材料 235、化工原理 153、压力容器标准 128、气液搅拌釜γ-CT 68、计算流体力学 50、永磁材料 31、离散元 4。
 
 **实际人写区只有 `pages`、`sources`、`openq`、`notes` 四个目录**；没有 `comparisons\`、独立 `howto\` 目录，也没有对应页面；跨书对比写 `openq\` 或综合页，`howto` 仅作 `notes` 内的复盘子型。`howto` 历史 0 页，无迁移遗留。
 
-**覆盖并不均衡**：23 本中仅 9 本已完成建页；13 本为零页，Ansys Fluent User's Guide 部分完成。`未完成建页书目台账.md` 的“14 本未完成”即此口径，与 `todo.md` 不冲突：前者是全库汇总，后者只列缺 year、Ansys UG 等具体待办；`sources` 页不被语义/BM25 检索命中，问覆盖范围要直接读 `sources\` 或该台账。
+**覆盖并不均衡**：21 本中 12 本已完成建页；8 本为零页，Ansys Fluent User's Guide 部分完成。`未完成建页书目台账.md` 的“9 本未完成”即此口径，与 `todo.md` 不冲突：前者是全库汇总，后者只列缺 year、Ansys UG 等具体待办；`sources` 页不被语义/BM25 检索命中，问覆盖范围要直接读 `sources\` 或该台账。
 
 ### 4.2 页面契约
 
@@ -98,7 +98,7 @@ D:\Shervon_KnowledgeBase\
 
 - `catalog.ps1` 重建书目清单；`wiki-index.ps1` 生成领域路由与分册（单册超 300 行再切分）；`figure-index.py` 每本生成一图一行索引；`wiki-lint.ps1` 检查 12 项（schema、死链、孤儿、无来源、超长、同义重复、过期引用、index 漂移、图无转述、别名遮蔽、question 合规、notes 年龄）；`kb-search.ps1` 建/查倒排索引。机器区不改成品，只重跑脚本或修脚本。
 - 已删除的 `60-illustration\` 是旧图片区，6 张 PNG 共 1,241,804 B 已清理；现图片只存在 `20-md\<主题>\<入库夹>---图片\`，由正文相对链接引用。
-- 已知限制：`kb-search` 不索引 `sources`、台账与 `20-md`，没有向量语义；DSH `kb` 快照为 2026-11-26 的 560 文档旧版，需重建才覆盖当前 678 页；`refs-remap.py dry` 依赖 `40-scratch\_acl\rebuild-*` 旧文备份，当前不存在，重解析前要保备。`wiki-lint` 全绿只证明机械项，不代表所有书已建页或知识已完整。
+- 已知限制：`kb-search` 不索引 `sources`、台账与 `20-md`，没有向量语义；DSH `kb` 快照为 2026-11-26 的 560 文档旧版，需重建才覆盖当前 940 页；`refs-remap.py dry` 依赖 `40-scratch\_acl\rebuild-*` 旧文备份，当前不存在，重解析前要保备。`wiki-lint` 全绿只证明机械项，不代表所有书已建页或知识已完整。
 
 ## 5. 工具链（90-tool\scripts，18 个）
 
@@ -108,7 +108,7 @@ D:\Shervon_KnowledgeBase\
 | | `ingest-build.ps1` | 六步：重建 → 图名 → prune → 图链 → 标题体检 → 打印验收表；必须 `验收通过`+`标题体检：OK`+`SELFCHECK unresolved=0` |
 | | `md-build.py` | 带页码锚点的正文重建/校验；图名与正文构建核心 |
 | | `figures.py`、`fig-names.py`、`md-anchor.ps1` | 图名归一/去重、页码锚点 `<!-- page: N -->` |
-| | `check-links.ps1` | 相对图链/锚点体检与修复；当前 23 本 12,621 链全通过 |
+| | `check-links.ps1` | 相对图链/锚点体检与修复；当前 21 本 11,251 链全通过 |
 | | `coverage.py` | `-Book` 引用覆盖（`--strict`）与台账覆盖（`--judged --strict`）；`--suspect` 防照目录切页 |
 | | `refs-remap.py` | 重建后按旧备份重映射 wiki 的 `#L`、`dry|apply`；无旧备份会 exit 1 |
 | 检索/清单 | `catalog.ps1` | 维护 `manifest.csv`、`catalog.md`、`todo.md` |
