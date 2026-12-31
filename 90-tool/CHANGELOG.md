@@ -2,6 +2,13 @@
 
 > 自 2026-12-29（VERSION 3.31）起，本文件只保留关键近期变更。旧版全文（至 v3.30，约 49 KB）在 git 历史中：用 `git log -- 90-tool/CHANGELOG.md` 找到精简前最后一次提交，再 `git show <旧提交>:90-tool/CHANGELOG.md` 查全文。现行规则以 `rules.md`、`AGENTS.wiki.md`、`schema.md`、`taxonomy.md`、`rules-page.md` 为准；历史条目不再回溯维护。
 
+## 2026-12-31 配图要素与答题报图（rules-page v0.5 / AGENTS.wiki v2.1）
+
+### 规则
+- 用户批准《规则修订草案：配图要素＋答题报图》后落地：rules-page.md **v0.5** §3.1 断言页新增「配图（条件必填）」必填要素（sources 行范围内有服务结论的原书图必须引；图名按 `30-wiki\figures\` 索引行号反查；纯文字结论可不引，界面截图/整页扫描图/装饰图不引），§6 登记表 P-01 同步；AGENTS.wiki.md **v2.1** §3 概念页骨架「判据 / 计算」节加图槽位，§5 第 3/4 步对齐配图要素并补「既有页缺图同步补链」，§6 Query 第 3 步加「报图」条款（候选页已嵌图链随答案给图；未嵌的用 sources.lines 反查 figures 索引，命中且服务结论才报，不拿无关图凑数）。
+- schema.md、wiki-lint.ps1、rules.md、VERSION 均不改：图链走正文，现有 lint 第 1 项（死链）与第 8 项（图无转述）天然覆盖。
+- 试点：[[Rushton功率曲线]] 补图2-5（搅拌手册 §2.2 #L1484）图链＋转述，wiki-lint 第 1/8 项验证。存量页不强制回填，下次触及即补。
+
 ## 2026-12-31 取消入库费用锁与书目数量上限（VERSION 3.32）
 
 ### 规则与提示词
