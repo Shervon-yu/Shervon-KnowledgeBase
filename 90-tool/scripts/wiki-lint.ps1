@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
   [string]$WikiDir = 'D:\Shervon_KnowledgeBase\30-wiki',
   [int]$MaxLines = 300,
@@ -71,8 +71,9 @@ if(Test-Path -LiteralPath $schemaPath){
 }
 
 $files = @(Get-ChildItem -LiteralPath $WikiDir -Recurse -Filter *.md -File |
-  # index.md / index-<领域>.md 为生成的知识点索引，v3.12 起不设行数上限；30-wiki\sources 的逐节台账页为溯源记录而非知识页，按 2026-12-31 用户授权仅豁免其超长检查（coverage.py --judged 仍校验台账）
-  Where-Object { $skip -notcontains $_.Name -and $_.Name -notmatch '^index(-.+)?\.md$' -and $_.Name -notmatch '^figures-.+\.md$' -and $_.DirectoryName -ne (Join-Path $WikiDir 'sources') })
+  # index.md / index-<领域>.md 为生成的知识点索引，v3.12 起不设行数上限，故不参与第 4 项超长检查
+  Where-Object { $skip -notcontains $_.Name -and $_.Name -notmatch '^index(-.+)?\.md$' -and $_.Name -notmatch '^figures-.+\.md$' })
+$sourcesDir = (Join-Path $WikiDir 'sources') + [IO.Path]::DirectorySeparatorChar
 $pages = [ordered]@{}
 foreach($f in $files){
   $text = [System.IO.File]::ReadAllText($f.FullName)
@@ -114,7 +115,8 @@ $qBad      = New-Object System.Collections.ArrayList
 foreach($k in $pages.Keys){
   $p = $pages[$k]
   $lines = $p.text -split "`r?`n"
-  if($lines.Count -gt $MaxLines){ [void]$longPage.Add("$k（$($lines.Count) 行）") }
+  # 30-wiki\sources 的逐节台账页为溯源记录而非知识页，按 2026-12-31 用户授权仅豁免第 4 项超长检查（coverage.py --judged 仍校验台账）
+  if($lines.Count -gt $MaxLines -and -not $p.path.StartsWith($sourcesDir, [StringComparison]::OrdinalIgnoreCase)){ [void]$longPage.Add("$k（$($lines.Count) 行）") }
   if($p.fm.books.Count -eq 0 -and $p.fm.type -ne 'openq'){ [void]$noSrc.Add($k) }
   if($p.fm.title -ne ''){
     if($seenTitle.ContainsKey($p.fm.title)){ [void]$dup.Add("$k / $($seenTitle[$p.fm.title]) → $($p.fm.title)") }
