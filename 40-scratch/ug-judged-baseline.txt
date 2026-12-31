@@ -1,0 +1,2 @@
+book=Ansys Fluent User's Guide_Ansys_2024 R2_2024 sections=492 covered=492 uncovered=0
+judged: rows=73 judged_sections=492 unjudged=0 bad=0

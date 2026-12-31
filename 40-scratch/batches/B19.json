@@ -1,0 +1,102 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.1. Introduction",
+  "start": 77644,
+  "end": 77839,
+  "lines": 196,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.2. Steps for Using the Discrete Phase Models",
+  "start": 77840,
+  "end": 78957,
+  "lines": 1118,
+  "tables": 0,
+  "images": 16
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.3. Setting Initial Conditions for the Discrete Phase",
+  "start": 78958,
+  "end": 80879,
+  "lines": 1922,
+  "tables": 18,
+  "images": 32
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.4. Setting Boundary Conditions for the Discrete Phase",
+  "start": 80880,
+  "end": 81287,
+  "lines": 408,
+  "tables": 0,
+  "images": 10
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.5. Particle Erosion Coupled with Dynamic Meshes",
+  "start": 81288,
+  "end": 81495,
+  "lines": 208,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.6. Modeling Lagrangian Wall Films",
+  "start": 81496,
+  "end": 81839,
+  "lines": 344,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.7. Setting Material Properties for the Discrete Phase",
+  "start": 81840,
+  "end": 82344,
+  "lines": 505,
+  "tables": 16,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.8. Solution Strategies for the Discrete Phase",
+  "start": 82345,
+  "end": 82528,
+  "lines": 184,
+  "tables": 5,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.9. Postprocessing for the Discrete Phase",
+  "start": 82529,
+  "end": 84179,
+  "lines": 1651,
+  "tables": 97,
+  "images": 16
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 24: Modeling Discrete Phase",
+  "title": "24.10. Parallel Processing for the Discrete Phase Model",
+  "start": 84180,
+  "end": 84271,
+  "lines": 92,
+  "tables": 0,
+  "images": 1
+ }
+]

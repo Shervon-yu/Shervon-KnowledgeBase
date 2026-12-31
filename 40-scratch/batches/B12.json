@@ -1,0 +1,102 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.1. Using the Turbomachinery Guided Workflow",
+  "start": 57775,
+  "end": 58431,
+  "lines": 657,
+  "tables": 18,
+  "images": 22
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.2. Frozen Gust / Inlet Disturbance Flow Modeling",
+  "start": 58432,
+  "end": 58467,
+  "lines": 36,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.3. Blade Row Interaction Modeling",
+  "start": 58468,
+  "end": 58959,
+  "lines": 492,
+  "tables": 5,
+  "images": 8
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.4. Aerodynamic Damping (Blade Flutter Analysis)",
+  "start": 58960,
+  "end": 59708,
+  "lines": 749,
+  "tables": 14,
+  "images": 23
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.5. Phase-lag Method",
+  "start": 59709,
+  "end": 59961,
+  "lines": 253,
+  "tables": 3,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.6. Non-equilibrium Wet Steam Model for Steam Turbines",
+  "start": 59962,
+  "end": 59987,
+  "lines": 26,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.7. Blade Film Cooling for Gas Turbines",
+  "start": 59988,
+  "end": 60319,
+  "lines": 332,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.8.Turbomachinery Description",
+  "start": 60320,
+  "end": 60347,
+  "lines": 28,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.9.Turbomachinery-Specific Numerics",
+  "start": 60348,
+  "end": 60375,
+  "lines": 28,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 14: Modeling Turbomachinery Flows",
+  "title": "14.10.Turbomachinery Postprocessing",
+  "start": 60376,
+  "end": 61336,
+  "lines": 961,
+  "tables": 4,
+  "images": 23
+ }
+]

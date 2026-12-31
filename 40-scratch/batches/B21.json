@@ -1,0 +1,142 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 27: Modeling Solidification and Melting",
+  "title": "27.1. Setup Procedure",
+  "start": 93438,
+  "end": 93515,
+  "lines": 78,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 27: Modeling Solidification and Melting",
+  "title": "27.2. Procedures for Modeling Continuous Casting",
+  "start": 93516,
+  "end": 93541,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 27: Modeling Solidification and Melting",
+  "title": "27.3. Modeling Thermal and Solutal Buoyancy",
+  "start": 93542,
+  "end": 93569,
+  "lines": 28,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 27: Modeling Solidification and Melting",
+  "title": "27.4. Solution Procedure",
+  "start": 93570,
+  "end": 93587,
+  "lines": 18,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 27: Modeling Solidification and Melting",
+  "title": "27.5. Postprocessing",
+  "start": 93588,
+  "end": 93613,
+  "lines": 26,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 28: Modeling Fluid-Structure Interaction (FSI) Within Fluent",
+  "title": "28.1. Overview and Limitations",
+  "start": 93622,
+  "end": 93681,
+  "lines": 60,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 28: Modeling Fluid-Structure Interaction (FSI) Within Fluent",
+  "title": "28.2. Setting Up an Intrinsic Fluid-Structure Interaction (FSI) Simulation",
+  "start": 93682,
+  "end": 93991,
+  "lines": 310,
+  "tables": 0,
+  "images": 10
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.1. Limitations",
+  "start": 94012,
+  "end": 94043,
+  "lines": 32,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.2. Overview of Using the Eulerian Wall Film Model",
+  "start": 94044,
+  "end": 94081,
+  "lines": 38,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.3. Setting Eulerian Wall Film Model Options",
+  "start": 94082,
+  "end": 94281,
+  "lines": 200,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.4. Setting Eulerian Wall Film Solution Controls",
+  "start": 94282,
+  "end": 94367,
+  "lines": 86,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.5. Setting Eulerian Wall Film Boundary, Initial, and Source Term Conditions",
+  "start": 94368,
+  "end": 94591,
+  "lines": 224,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.6. Coupling of Eulerian Wall Film with the VOF Multiphase Model",
+  "start": 94592,
+  "end": 94609,
+  "lines": 18,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 29: Modeling Eulerian Wall Films",
+  "title": "29.7. Postprocessing the Eulerian Wall Film",
+  "start": 94610,
+  "end": 94719,
+  "lines": 110,
+  "tables": 0,
+  "images": 0
+ }
+]

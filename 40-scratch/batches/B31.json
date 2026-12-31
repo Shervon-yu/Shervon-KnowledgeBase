@@ -1,0 +1,172 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 48: Design Analysis and Optimization",
+  "title": "48.1.The Adjoint Solver",
+  "start": 128351,
+  "end": 128926,
+  "lines": 576,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 48: Design Analysis and Optimization",
+  "title": "48.2. Using the Adjoint Solver",
+  "start": 128927,
+  "end": 132253,
+  "lines": 3327,
+  "tables": 8,
+  "images": 35
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 48: Design Analysis and Optimization",
+  "title": "48.3. Geometry Parameterization and Exploration",
+  "start": 132254,
+  "end": 132335,
+  "lines": 82,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 48: Design Analysis and Optimization",
+  "title": "48.4.The Mesh Morpher/Optimizer",
+  "start": 132336,
+  "end": 132445,
+  "lines": 110,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 48: Design Analysis and Optimization",
+  "title": "48.5. Using the Mesh Morpher/Optimizer",
+  "start": 132446,
+  "end": 132951,
+  "lines": 506,
+  "tables": 0,
+  "images": 13
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.1. Supported Capabilities and Limitations",
+  "start": 132992,
+  "end": 133097,
+  "lines": 106,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.2. Performing System Coupling in the GUI or CLI",
+  "start": 133098,
+  "end": 133182,
+  "lines": 85,
+  "tables": 10,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.3. Performing System Coupling in Ansys Workbench",
+  "start": 133183,
+  "end": 133224,
+  "lines": 42,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.4.Variables Available for System Coupling",
+  "start": 133225,
+  "end": 133355,
+  "lines": 131,
+  "tables": 12,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.5. System Coupling Related Settings in Fluent",
+  "start": 133356,
+  "end": 133425,
+  "lines": 70,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.6. FSI Setup Recommendations for Fluent-Mechanical Couplings",
+  "start": 133426,
+  "end": 133765,
+  "lines": 340,
+  "tables": 0,
+  "images": 15
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.7. How Fluent's Execution is Affected by System Couplings",
+  "start": 133766,
+  "end": 133769,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.8. Restarting Fluent Analyses as Part of System Couplings",
+  "start": 133770,
+  "end": 133867,
+  "lines": 98,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.9. System Coupling case with Fluent using Patched Data",
+  "start": 133868,
+  "end": 133893,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.10. Running Fluent as a Participant from System Coupling's GUI or CLI",
+  "start": 133894,
+  "end": 133919,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.11.Troubleshooting Two-Way Coupled Analysis Problems",
+  "start": 133920,
+  "end": 133931,
+  "lines": 12,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 49: Performing System Coupling Simulations Using Fluent",
+  "title": "49.12. Product Licensing Considerations when using System Coupling",
+  "start": 133932,
+  "end": 133937,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ }
+]

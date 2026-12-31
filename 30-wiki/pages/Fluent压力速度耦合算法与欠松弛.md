@@ -10,10 +10,10 @@ confidence: high
 sources:
   - book: Ansys Fluent User's Guide
     section: §36.3
-    lines: "#L103762-#L103971"
-related: ["[[Fluent空间离散格式的选择]]", "[[Fluent残差定义与收敛判据]]", "[[Ansys Fluent User's Guide]]"]
+    lines: "#L103762-#L104257"
+related: ["[[Fluent空间离散格式的选择]]", "[[Fluent残差定义与收敛判据]]", "[[Fluent非迭代时间推进NITA的设置与兼容性]]", "[[Fluent压力基设置-方程求解顺序与动量修正形式]]", "[[Ansys Fluent User's Guide]]", "[[Fluent海绵层-推荐参数取值]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-31
 ---
 
 # Fluent压力速度耦合算法与欠松弛
@@ -51,3 +51,10 @@ updated: 2026-12-15
 - 其他标量起始欠松弛可降到 0.8；species 可用统一设置；Coupled 的收敛受其他标量方程顺序求解限制，必要时把标量欠松弛提高到默认值以上。
 
 （§36.3.3，`#L103762-#L104257`。）
+
+## §36.3 子节导航
+
+- 本节主去向页即本页：§36.3 条目的 `sources.lines` 覆盖整节 `#L103762-#L104257`。
+- §36.3.1–§36.3.3：压力-速度耦合算法、默认参数与欠松弛经验（本页正文）。
+- §36.3.4：[[Fluent非迭代时间推进NITA的设置与兼容性]]（NITA 设置项、子迭代/松弛、模型兼容分档）。
+- §36.3.5–§36.3.6：[[Fluent压力基设置-方程求解顺序与动量修正形式]]（方程求解顺序与动量修正形式）。

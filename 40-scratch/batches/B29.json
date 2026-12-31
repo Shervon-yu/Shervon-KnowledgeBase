@@ -1,0 +1,222 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.1. Introduction to Parallel Processing",
+  "start": 122408,
+  "end": 122457,
+  "lines": 50,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.2. Starting Parallel Ansys Fluent Using Fluent Launcher",
+  "start": 122458,
+  "end": 122757,
+  "lines": 300,
+  "tables": 4,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.3. Starting Parallel Ansys Fluent on a Windows System",
+  "start": 122758,
+  "end": 122942,
+  "lines": 185,
+  "tables": 11,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.4. Starting Parallel Ansys Fluent on a Linux System",
+  "start": 122943,
+  "end": 123073,
+  "lines": 131,
+  "tables": 13,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.5. Mesh Partitioning and Load Balancing",
+  "start": 123074,
+  "end": 123783,
+  "lines": 710,
+  "tables": 6,
+  "images": 18
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.6. Using General Purpose Graphics Processing Units (GPGPUs) With the Algebraic Multigrid (AMG) Solver",
+  "start": 123784,
+  "end": 123853,
+  "lines": 70,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.7. Controlling the Threads",
+  "start": 123854,
+  "end": 123879,
+  "lines": 26,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.8. Checking Network Connectivity",
+  "start": 123880,
+  "end": 123907,
+  "lines": 28,
+  "tables": 7,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 43: Parallel Processing",
+  "title": "43.9. Checking and Improving Parallel Performance",
+  "start": 123908,
+  "end": 124183,
+  "lines": 276,
+  "tables": 14,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 44: Running Ansys Fluent on Arm Compute Nodes",
+  "title": "44.1. Setting up Fluent for Arm",
+  "start": 124212,
+  "end": 124237,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 44: Running Ansys Fluent on Arm Compute Nodes",
+  "title": "44.2. Message Passing Interface (MPI) Supported with Fluent for Arm",
+  "start": 124238,
+  "end": 124241,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 44: Running Ansys Fluent on Arm Compute Nodes",
+  "title": "44.3. Starting Fluent for Arm",
+  "start": 124242,
+  "end": 124249,
+  "lines": 8,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 44: Running Ansys Fluent on Arm Compute Nodes",
+  "title": "44.4. Running Fluent for Arm with a Job Scheduler",
+  "start": 124250,
+  "end": 124255,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 44: Running Ansys Fluent on Arm Compute Nodes",
+  "title": "44.5. Fluent for Arm Known Limitations",
+  "start": 124256,
+  "end": 124339,
+  "lines": 84,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.1. Overview of Simulation Reports",
+  "start": 124360,
+  "end": 124421,
+  "lines": 62,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.2. Preparing Simulation Reports",
+  "start": 124422,
+  "end": 124509,
+  "lines": 88,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.3. Generating Simulation Reports",
+  "start": 124510,
+  "end": 124525,
+  "lines": 16,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.4.Viewing Simulation Reports",
+  "start": 124526,
+  "end": 124935,
+  "lines": 410,
+  "tables": 38,
+  "images": 12
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.5. Saving Simulation Reports",
+  "start": 124936,
+  "end": 124943,
+  "lines": 8,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.6. Additional Simulation Report Options",
+  "start": 124944,
+  "end": 124957,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.7. Customizing Simulation Reports",
+  "start": 124958,
+  "end": 125033,
+  "lines": 76,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 45: Using Simulation Reports",
+  "title": "45.8. Generating Reports Using the Text User Interface (TUI)",
+  "start": 125034,
+  "end": 125039,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ }
+]

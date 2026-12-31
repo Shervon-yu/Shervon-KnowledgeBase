@@ -1,0 +1,62 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 30: Modeling Electric Potential Field and Electrochemistry Models",
+  "title": "30.1. Simulating the Electric Potential Field",
+  "start": 94732,
+  "end": 94801,
+  "lines": 70,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 30: Modeling Electric Potential Field and Electrochemistry Models",
+  "title": "30.2. Simulating the Lithium-ion Battery",
+  "start": 94802,
+  "end": 94995,
+  "lines": 194,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 30: Modeling Electric Potential Field and Electrochemistry Models",
+  "title": "30.3. Setting the Electrolysis and H2 Pump Model",
+  "start": 94996,
+  "end": 95578,
+  "lines": 583,
+  "tables": 21,
+  "images": 12
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 30: Modeling Electric Potential Field and Electrochemistry Models",
+  "title": "30.4. Postprocessing Electric Potential Field and Li-ion Battery Quantities",
+  "start": 95579,
+  "end": 95648,
+  "lines": 70,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 31: Modeling Batteries",
+  "title": "31.1. Introduction",
+  "start": 95657,
+  "end": 95712,
+  "lines": 56,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 31: Modeling Batteries",
+  "title": "31.2. Using the MSMD-Based Battery Models",
+  "start": 95713,
+  "end": 98637,
+  "lines": 2925,
+  "tables": 19,
+  "images": 46
+ }
+]

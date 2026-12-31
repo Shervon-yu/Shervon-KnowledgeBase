@@ -1,0 +1,112 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.1. Overview",
+  "start": 41027,
+  "end": 41500,
+  "lines": 474,
+  "tables": 6,
+  "images": 11
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.2. Cell Zone Conditions",
+  "start": 41501,
+  "end": 43408,
+  "lines": 1908,
+  "tables": 8,
+  "images": 22
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.3. Operating Conditions",
+  "start": 43409,
+  "end": 43574,
+  "lines": 166,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.4. Boundary Conditions",
+  "start": 43575,
+  "end": 47427,
+  "lines": 3853,
+  "tables": 28,
+  "images": 51
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.5. Editing Multiple Boundary Conditions at Once",
+  "start": 47428,
+  "end": 47515,
+  "lines": 88,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.6.Transient Cell Zone and Boundary Conditions",
+  "start": 47516,
+  "end": 47591,
+  "lines": 76,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.7. Boundary Acoustic Wave Models",
+  "start": 47592,
+  "end": 48381,
+  "lines": 790,
+  "tables": 0,
+  "images": 10
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.8. User-Defined Fan Model",
+  "start": 48382,
+  "end": 48527,
+  "lines": 146,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.9. Profiles",
+  "start": 48528,
+  "end": 49089,
+  "lines": 562,
+  "tables": 4,
+  "images": 11
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.10. Coupling Boundary Conditions with GT-POWER",
+  "start": 49090,
+  "end": 49229,
+  "lines": 140,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 7: Cell Zone and Boundary Conditions",
+  "title": "7.11. Coupling Boundary Conditions with WAVE",
+  "start": 49230,
+  "end": 49335,
+  "lines": 106,
+  "tables": 0,
+  "images": 2
+ }
+]

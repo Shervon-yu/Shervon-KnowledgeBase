@@ -1,0 +1,192 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.1. Introduction to Hypersonic Flows",
+  "start": 68001,
+  "end": 68008,
+  "lines": 8,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.2. High Speed Numerics",
+  "start": 68009,
+  "end": 68070,
+  "lines": 62,
+  "tables": 1,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.3. Modeling Non-Equilibrium Gas Dissociation Using Finite Rate Chemistry",
+  "start": 68071,
+  "end": 68108,
+  "lines": 38,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.4. Modeling Transport Properties Using Gupta Curve Fits",
+  "start": 68109,
+  "end": 68138,
+  "lines": 30,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.5. Modeling Hypersonic Flows Using the Two-Temperature Model",
+  "start": 68139,
+  "end": 68378,
+  "lines": 240,
+  "tables": 1,
+  "images": 16
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.6. Partial Slip for Rarefied Gases",
+  "start": 68379,
+  "end": 68416,
+  "lines": 38,
+  "tables": 3,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.7.Temperature Jump for Rarefied Gases",
+  "start": 68417,
+  "end": 68442,
+  "lines": 26,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.8. Partial Catalytic Boundary Condition for Walls",
+  "start": 68443,
+  "end": 68510,
+  "lines": 68,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.9.The Ablation Condition at Wall Boundaries",
+  "start": 68511,
+  "end": 68612,
+  "lines": 102,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 17: Modeling Hypersonic Flow",
+  "title": "17.10. Best Practices",
+  "start": 68613,
+  "end": 68720,
+  "lines": 108,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.1. Introduction",
+  "start": 68725,
+  "end": 68744,
+  "lines": 20,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.2.The Virtual Blade Model (VBM)",
+  "start": 68745,
+  "end": 68984,
+  "lines": 240,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.3. Meshing Guidelines and Creating the VBM Disk",
+  "start": 68985,
+  "end": 69036,
+  "lines": 52,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.4. Airfoil File Format",
+  "start": 69037,
+  "end": 69073,
+  "lines": 37,
+  "tables": 4,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.5. Enabling the VBM",
+  "start": 69074,
+  "end": 69091,
+  "lines": 18,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.6.VBM Configuration",
+  "start": 69092,
+  "end": 69203,
+  "lines": 112,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.7.VBM Field Variables",
+  "start": 69204,
+  "end": 69234,
+  "lines": 31,
+  "tables": 4,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.8.VBM Monitoring and Report Definition",
+  "start": 69235,
+  "end": 69271,
+  "lines": 37,
+  "tables": 5,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 18: Fluent’s Virtual Blade Model",
+  "title": "18.9. References",
+  "start": 69272,
+  "end": 69311,
+  "lines": 40,
+  "tables": 0,
+  "images": 0
+ }
+]

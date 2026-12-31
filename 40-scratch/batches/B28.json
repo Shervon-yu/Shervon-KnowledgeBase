@@ -1,0 +1,202 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.1. Reporting Conventions",
+  "start": 116736,
+  "end": 116749,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.2. Monitoring and Reporting Solution Data",
+  "start": 116750,
+  "end": 117483,
+  "lines": 734,
+  "tables": 0,
+  "images": 33
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.3. Creating Output Parameters",
+  "start": 117484,
+  "end": 117571,
+  "lines": 88,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.4. Fluxes Through Boundaries",
+  "start": 117572,
+  "end": 117831,
+  "lines": 260,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.5. Forces on Boundaries",
+  "start": 117832,
+  "end": 117923,
+  "lines": 92,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.6. Projected Surface Area Calculations",
+  "start": 117924,
+  "end": 117949,
+  "lines": 26,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.7. Surface Integration",
+  "start": 117950,
+  "end": 118009,
+  "lines": 60,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.8.Volume Integration",
+  "start": 118010,
+  "end": 118055,
+  "lines": 46,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.9. Efficiency Calculations",
+  "start": 118056,
+  "end": 118137,
+  "lines": 82,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.10. Histogram Reports",
+  "start": 118138,
+  "end": 118149,
+  "lines": 12,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.11. Discrete Phase",
+  "start": 118150,
+  "end": 118153,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.12. S2S Information",
+  "start": 118154,
+  "end": 118157,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.13. Reference Values",
+  "start": 118158,
+  "end": 118217,
+  "lines": 60,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.14. Summary Reports of Case Settings",
+  "start": 118218,
+  "end": 118277,
+  "lines": 60,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 41: Reporting Alphanumeric Data",
+  "title": "41.15. System Resource Usage",
+  "start": 118278,
+  "end": 118402,
+  "lines": 125,
+  "tables": 23,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 42: Field Function Definitions",
+  "title": "42.1. Node, Cell, and Facet Values",
+  "start": 118419,
+  "end": 118472,
+  "lines": 54,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 42: Field Function Definitions",
+  "title": "42.2.Velocity Reporting Options",
+  "start": 118473,
+  "end": 118514,
+  "lines": 42,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 42: Field Function Definitions",
+  "title": "42.3. Field Variables Listed by Category",
+  "start": 118515,
+  "end": 119033,
+  "lines": 519,
+  "tables": 114,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 42: Field Function Definitions",
+  "title": "42.4. Alphabetical Listing of Field Variables and Their Definitions",
+  "start": 119034,
+  "end": 122219,
+  "lines": 3186,
+  "tables": 2,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 42: Field Function Definitions",
+  "title": "42.5. Custom Field Functions",
+  "start": 122220,
+  "end": 122385,
+  "lines": 166,
+  "tables": 0,
+  "images": 4
+ }
+]

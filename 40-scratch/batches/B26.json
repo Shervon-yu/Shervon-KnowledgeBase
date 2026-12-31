@@ -1,0 +1,202 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.1. Introduction to the Fluent GPU Solver",
+  "start": 108297,
+  "end": 108300,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.2. Supported GPUs and Drivers",
+  "start": 108301,
+  "end": 108310,
+  "lines": 10,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.3. Basic Steps for CFD Analysis Using the Fluent GPU Solver",
+  "start": 108311,
+  "end": 108336,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.4. Starting the Fluent GPU Solver",
+  "start": 108337,
+  "end": 108412,
+  "lines": 76,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.5. Exiting the Fluent GPU Solver",
+  "start": 108413,
+  "end": 108416,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.6. Graphical User Interface (GUI)",
+  "start": 108417,
+  "end": 108422,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.7. Using CPU Processes for Setup and Postprocessing",
+  "start": 108423,
+  "end": 108428,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.8. Reading Fluent Case Files Into the Fluent GPU Solver",
+  "start": 108429,
+  "end": 108438,
+  "lines": 10,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.9. Features Supported by the Fluent GPU Solver",
+  "start": 108439,
+  "end": 108786,
+  "lines": 348,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.10. Fluent GPU Solver Limitations",
+  "start": 108787,
+  "end": 108840,
+  "lines": 54,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.11.Transitioning from a Steady-State Solution to a Transient Calculation",
+  "start": 108841,
+  "end": 108854,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.12.Troubleshooting Cases",
+  "start": 108855,
+  "end": 108888,
+  "lines": 34,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.13. Resolving GPU Solver Performance Issues",
+  "start": 108889,
+  "end": 108928,
+  "lines": 40,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 37: Using the Fluent Native GPU Solver",
+  "title": "37.14. GPU Memory Usage",
+  "start": 108929,
+  "end": 108948,
+  "lines": 20,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 38: Adapting the Mesh",
+  "title": "38.1. Using Adaption",
+  "start": 108961,
+  "end": 109046,
+  "lines": 86,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 38: Adapting the Mesh",
+  "title": "38.2. Refining and Coarsening",
+  "start": 109047,
+  "end": 109580,
+  "lines": 534,
+  "tables": 0,
+  "images": 28
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 38: Adapting the Mesh",
+  "title": "38.3. Adaption Examples",
+  "start": 109581,
+  "end": 109706,
+  "lines": 126,
+  "tables": 0,
+  "images": 13
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 38: Adapting the Mesh",
+  "title": "38.4. Geometry-Based Adaption with the Hanging Node Method",
+  "start": 109707,
+  "end": 109762,
+  "lines": 56,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 39: Creating Surfaces and Cell Registers for Displaying and Reporting Data",
+  "title": "39.1. Using Surfaces",
+  "start": 109797,
+  "end": 110726,
+  "lines": 930,
+  "tables": 0,
+  "images": 43
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 39: Creating Surfaces and Cell Registers for Displaying and Reporting Data",
+  "title": "39.2. Using Cell Registers",
+  "start": 110727,
+  "end": 111262,
+  "lines": 536,
+  "tables": 0,
+  "images": 16
+ }
+]

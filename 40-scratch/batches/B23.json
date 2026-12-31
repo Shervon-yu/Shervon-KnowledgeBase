@@ -1,0 +1,32 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 32: Modeling Fuel Cells",
+  "title": "32.1. Using the PEMFC Model",
+  "start": 98656,
+  "end": 100102,
+  "lines": 1447,
+  "tables": 12,
+  "images": 17
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 32: Modeling Fuel Cells",
+  "title": "32.2. Using the Fuel Cell and Electrolysis Model",
+  "start": 100103,
+  "end": 100992,
+  "lines": 890,
+  "tables": 6,
+  "images": 20
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 32: Modeling Fuel Cells",
+  "title": "32.3. Using the Solid Oxide Fuel Cell With Unresolved Electrolyte Model",
+  "start": 100993,
+  "end": 101445,
+  "lines": 453,
+  "tables": 6,
+  "images": 6
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 25: Modeling Macroscopic Particles",
+  "title": "25.1. Overview and Limitations",
+  "start": 84288,
+  "end": 84311,
+  "lines": 24,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 25: Modeling Macroscopic Particles",
+  "title": "25.2. Loading the MPM add-on Module",
+  "start": 84312,
+  "end": 84339,
+  "lines": 28,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 25: Modeling Macroscopic Particles",
+  "title": "25.3. Setting up Macroscopic Particle Model Simulations",
+  "start": 84340,
+  "end": 84367,
+  "lines": 28,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 25: Modeling Macroscopic Particles",
+  "title": "25.4. Modeling Macroscopic Particles",
+  "start": 84368,
+  "end": 84891,
+  "lines": 524,
+  "tables": 0,
+  "images": 14
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.1. Introduction",
+  "start": 84918,
+  "end": 84923,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.2. Steps for Using a Multiphase Model",
+  "start": 84924,
+  "end": 86595,
+  "lines": 1672,
+  "tables": 55,
+  "images": 34
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.3. Setting Up the VOF Model",
+  "start": 86596,
+  "end": 88271,
+  "lines": 1676,
+  "tables": 10,
+  "images": 21
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.4. Setting Up the Mixture Model",
+  "start": 88272,
+  "end": 89143,
+  "lines": 872,
+  "tables": 14,
+  "images": 10
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.5. Setting Up the Eulerian Model",
+  "start": 89144,
+  "end": 90950,
+  "lines": 1807,
+  "tables": 7,
+  "images": 44
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.6. Population Balance Model",
+  "start": 90951,
+  "end": 92082,
+  "lines": 1132,
+  "tables": 15,
+  "images": 22
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.7. Setting Up the Wet Steam Model",
+  "start": 92083,
+  "end": 92308,
+  "lines": 226,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.8. Solution Strategies for Multiphase Modeling",
+  "start": 92309,
+  "end": 93079,
+  "lines": 771,
+  "tables": 4,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.9. Multiphase Case Check",
+  "start": 93080,
+  "end": 93131,
+  "lines": 52,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 26: Modeling Multiphase Flows",
+  "title": "26.10. Postprocessing for Multiphase Modeling",
+  "start": 93132,
+  "end": 93423,
+  "lines": 292,
+  "tables": 0,
+  "images": 0
+ }
+]

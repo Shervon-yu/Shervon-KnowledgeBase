@@ -1,0 +1,62 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.1. Introduction",
+  "start": 63979,
+  "end": 63982,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.2. Modeling Conductive and Convective Heat Transfer",
+  "start": 63983,
+  "end": 64733,
+  "lines": 751,
+  "tables": 18,
+  "images": 15
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.3. Modeling Radiation",
+  "start": 64734,
+  "end": 66581,
+  "lines": 1848,
+  "tables": 0,
+  "images": 43
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.4. Modeling Periodic Heat Transfer",
+  "start": 66582,
+  "end": 66775,
+  "lines": 194,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.5. Modeling Heat Exchangers",
+  "start": 66776,
+  "end": 67724,
+  "lines": 949,
+  "tables": 3,
+  "images": 31
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 16: Modeling Thermal Energy",
+  "title": "16.6.Thermal Analysis of Printed Circuit Boards",
+  "start": 67725,
+  "end": 67976,
+  "lines": 252,
+  "tables": 0,
+  "images": 10
+ }
+]

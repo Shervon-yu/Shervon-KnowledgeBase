@@ -1,0 +1,42 @@
+[
+ {
+  "part": "P2",
+  "chapter": "Chapter 5: Using the 2D Meshing Guided Workflow",
+  "title": "5.1. 2D Meshing Workflow",
+  "start": 17739,
+  "end": 18146,
+  "lines": 408,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 6: Improving and Examining the Mesh and its Quality",
+  "title": "6.1. Improving the Mesh",
+  "start": 18157,
+  "end": 18924,
+  "lines": 768,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 6: Improving and Examining the Mesh and its Quality",
+  "title": "6.2. Examining the Mesh",
+  "start": 18925,
+  "end": 19563,
+  "lines": 639,
+  "tables": 10,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 6: Improving and Examining the Mesh and its Quality",
+  "title": "6.3. Determining Mesh Statistics and Quality",
+  "start": 19564,
+  "end": 20253,
+  "lines": 690,
+  "tables": 15,
+  "images": 7
+ }
+]

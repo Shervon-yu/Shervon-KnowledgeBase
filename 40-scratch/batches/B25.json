@@ -1,0 +1,222 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.1. Overview of Using the Solver",
+  "start": 103410,
+  "end": 103531,
+  "lines": 122,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.2. Choosing the Spatial Discretization Scheme",
+  "start": 103532,
+  "end": 103761,
+  "lines": 230,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.3. Pressure-Based Solver Settings",
+  "start": 103762,
+  "end": 104257,
+  "lines": 496,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.4. Density-Based Solver Settings",
+  "start": 104258,
+  "end": 104509,
+  "lines": 252,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.5. Setting Algebraic Multigrid Parameters",
+  "start": 104510,
+  "end": 104753,
+  "lines": 244,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.6. Setting Solution Limits",
+  "start": 104754,
+  "end": 104823,
+  "lines": 70,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.7. Setting Multi-Stage Time-Stepping Parameters",
+  "start": 104824,
+  "end": 104867,
+  "lines": 44,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.8. Selecting Gradient Limiters",
+  "start": 104868,
+  "end": 104907,
+  "lines": 40,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.9. Initializing the Solution",
+  "start": 104908,
+  "end": 105043,
+  "lines": 136,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.10. Full Multigrid (FMG) Initialization",
+  "start": 105044,
+  "end": 105127,
+  "lines": 84,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.11. Hybrid Initialization",
+  "start": 105128,
+  "end": 105209,
+  "lines": 82,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.12. Performing Steady-State Calculations",
+  "start": 105210,
+  "end": 105339,
+  "lines": 130,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.13. Performing Time-Dependent Calculations",
+  "start": 105340,
+  "end": 106147,
+  "lines": 808,
+  "tables": 1,
+  "images": 14
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.14. Performing Calculations with a Pseudo Time Method",
+  "start": 106148,
+  "end": 106362,
+  "lines": 215,
+  "tables": 1,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.15. Monitoring Solution Convergence",
+  "start": 106363,
+  "end": 106689,
+  "lines": 327,
+  "tables": 2,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.16. Convergence Conditions",
+  "start": 106690,
+  "end": 106793,
+  "lines": 104,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.17. Executing Commands During the Calculation",
+  "start": 106794,
+  "end": 106943,
+  "lines": 150,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.18. Automatic Initialization of the Solution and Case Modification",
+  "start": 106944,
+  "end": 107099,
+  "lines": 156,
+  "tables": 0,
+  "images": 9
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.19. Animating the Solution",
+  "start": 107100,
+  "end": 107411,
+  "lines": 312,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.20. Checking Your Case Setup",
+  "start": 107412,
+  "end": 107813,
+  "lines": 402,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.21. Convergence and Stability",
+  "start": 107814,
+  "end": 108053,
+  "lines": 240,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 36: Using the Solver",
+  "title": "36.22. Solution Steering",
+  "start": 108054,
+  "end": 108264,
+  "lines": 211,
+  "tables": 2,
+  "images": 3
+ }
+]

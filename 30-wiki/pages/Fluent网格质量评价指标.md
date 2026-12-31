@@ -2,7 +2,7 @@
 type: concept
 title: Fluent网格质量评价指标
 question: Fluent 用哪些指标评价网格质量（正交质量、长宽比、偏斜度、平滑性），合格判据是什么，如何检查？
-description: 依据 Fluent 2024 R2 用户指南第二部分 §6.2.2，给出正交性与正交质量定义、长宽比、偏斜度阈值、平滑性与流场相关性要求及 Report Quality 用法。
+description: 依据 Fluent 2024 R2 用户指南第二部分 §6.2，先给轴对称与周期边界的几何/网格要求，再给正交性与正交质量定义、长宽比、偏斜度阈值、平滑性与流场相关性要求及 Report Quality 用法。
 aliases: [Fluent网格质量, 网格正交质量, skewness, aspect ratio, orthogonal quality]
 domain: 计算流体力学
 status: stable
@@ -10,10 +10,10 @@ confidence: high
 sources:
   - book: Ansys Fluent User's Guide
     section: §6.2
-    lines: "#L37083-#L37188"
+    lines: "#L37057-#L37188"
 related: ["[[Fluent湍流模型选择要点]]", "[[Fluent空间离散格式的选择]]", "[[Fluent多相流模型设置流程与体积分数格式]]", "[[Ansys Fluent User's Guide]]"]
 supersedes: []
-updated: 2026-12-15
+updated: 2026-12-31
 ---
 
 # Fluent网格质量评价指标
@@ -21,6 +21,17 @@ updated: 2026-12-15
 ## 定义
 
 网格质量直接影响数值计算的精度与稳定性，不论何种网格都必须检查质量。用户指南 §6.2.2 以正交性、正交质量、长宽比、偏斜度、平滑性与流场相关性作为主要评价维度（来源：§6.2.2，`#L37083-#L37188`）。
+
+## 几何与网格要求（§6.2.1）
+
+- **轴对称几何**：几何必须这样定义——旋转轴是用于定义几何的笛卡尔坐标系的坐标轴之一；原文示例取 x 轴为旋转轴（`#L37069`，Figure 6.21）。
+
+  ![](../../20-md/流体仿真/Ansys%20Fluent%20User's%20Guide_Ansys_2024%20R2_2024---图片/图6.21%20Setup%20of%20Axisymmetric%20Geometries%20with%20the%20x%20Axis%20as%20th.jpg)
+
+  图 6.21 示意以 x 轴为旋转中心线时轴对称几何的坐标摆放。
+- **周期边界**：可以是**共形（conformal）**或**非共形（non-conformal）**周期区域（`#L37077`）。
+  - 共形周期边界要求边界网格**完全相同（identical）**（`#L37077`）；可在 Fluent 的 meshing 模式或 GAMBIT 中创建（`#L37079`）。
+  - 求解模式下，可从两个共形边界 zone 建立周期对（periodic pair），也可从非共形边界 zone 建立周期界面（periodic interface）；后者适用于 CAD 网格生成工具无法在导入前生成真正周期边界的场合（`#L37079-#L37081`，见 *Creating Periodic Zones and Interfaces*，p.1269）。
 
 ## 正交性与正交质量
 

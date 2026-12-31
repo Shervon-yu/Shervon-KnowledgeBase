@@ -1,0 +1,132 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.1. Basic Graphics Generation",
+  "start": 111293,
+  "end": 112916,
+  "lines": 1624,
+  "tables": 0,
+  "images": 71
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.2. Customizing the Graphics Display",
+  "start": 112917,
+  "end": 114237,
+  "lines": 1321,
+  "tables": 34,
+  "images": 117
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.3. Enhanced Graphics Visual Effects",
+  "start": 114238,
+  "end": 114333,
+  "lines": 96,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.4. Realistic Rendering Using Raytracing",
+  "start": 114334,
+  "end": 114675,
+  "lines": 342,
+  "tables": 1,
+  "images": 31
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.5. Controlling the Mouse Button Functions",
+  "start": 114676,
+  "end": 114765,
+  "lines": 90,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.6.Viewing the Application Window",
+  "start": 114766,
+  "end": 114777,
+  "lines": 12,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.7. Measuring Distance and Angle",
+  "start": 114778,
+  "end": 114819,
+  "lines": 42,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.8. Controlling the Display State and Modifying the View",
+  "start": 114820,
+  "end": 115250,
+  "lines": 431,
+  "tables": 2,
+  "images": 19
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.9. Advanced Scene Composition",
+  "start": 115251,
+  "end": 115458,
+  "lines": 208,
+  "tables": 0,
+  "images": 8
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.10. Animating Graphics",
+  "start": 115459,
+  "end": 115630,
+  "lines": 172,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.11. Histogram and XY Plots",
+  "start": 115631,
+  "end": 116214,
+  "lines": 584,
+  "tables": 0,
+  "images": 17
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.12. Fast Fourier Transform (FFT) Postprocessing",
+  "start": 116215,
+  "end": 116651,
+  "lines": 437,
+  "tables": 22,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 40: Displaying Graphics",
+  "title": "40.13. Cumulative Force, Moment, and Coefficients Plots",
+  "start": 116652,
+  "end": 116699,
+  "lines": 48,
+  "tables": 0,
+  "images": 1
+ }
+]

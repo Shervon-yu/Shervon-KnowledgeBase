@@ -1,0 +1,302 @@
+[
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.1. Fault-tolerant Meshing Workflow Limitations",
+  "start": 14856,
+  "end": 14923,
+  "lines": 68,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.2. Importing CAD Geometries and Managing CAD Parts",
+  "start": 14924,
+  "end": 15808,
+  "lines": 885,
+  "tables": 14,
+  "images": 50
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.3. Describing the Geometry and the Flow",
+  "start": 15809,
+  "end": 15856,
+  "lines": 48,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.4. Enclosing Fluid Regions",
+  "start": 15857,
+  "end": 15950,
+  "lines": 94,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.5. Creating External Flow Boundaries",
+  "start": 15951,
+  "end": 15998,
+  "lines": 48,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.6. Creating Local Refinement Regions",
+  "start": 15999,
+  "end": 16114,
+  "lines": 116,
+  "tables": 3,
+  "images": 5
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.7. Identifying Construction Surfaces",
+  "start": 16115,
+  "end": 16172,
+  "lines": 58,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.8. Extracting Edge Features",
+  "start": 16173,
+  "end": 16240,
+  "lines": 68,
+  "tables": 0,
+  "images": 10
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.9. Adding Thickness to Your Geometry",
+  "start": 16241,
+  "end": 16274,
+  "lines": 34,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.10. Creating Porous Regions",
+  "start": 16275,
+  "end": 16366,
+  "lines": 92,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.11. Identifying Regions",
+  "start": 16367,
+  "end": 16416,
+  "lines": 50,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.12. Defining Leakage Thresholds",
+  "start": 16417,
+  "end": 16466,
+  "lines": 50,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.13. Updating Your Region Settings",
+  "start": 16467,
+  "end": 16532,
+  "lines": 66,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.14. Choosing Mesh Control Options",
+  "start": 16533,
+  "end": 16622,
+  "lines": 90,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.15. Adding Local Size Controls",
+  "start": 16623,
+  "end": 16690,
+  "lines": 68,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.16. Creating Contact Patches",
+  "start": 16691,
+  "end": 16736,
+  "lines": 46,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.17. Creating Gap Covers",
+  "start": 16737,
+  "end": 16806,
+  "lines": 70,
+  "tables": 0,
+  "images": 8
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.18. Generating the Surface Mesh",
+  "start": 16807,
+  "end": 16938,
+  "lines": 132,
+  "tables": 2,
+  "images": 16
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.19. Updating Boundaries",
+  "start": 16939,
+  "end": 16990,
+  "lines": 52,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.20. Describing Overset Features",
+  "start": 16991,
+  "end": 17114,
+  "lines": 124,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.21. Adding Boundary Layers",
+  "start": 17115,
+  "end": 17232,
+  "lines": 118,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.22. Identifying Deviated Faces",
+  "start": 17233,
+  "end": 17264,
+  "lines": 32,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.23. Generating the Volume Mesh",
+  "start": 17265,
+  "end": 17360,
+  "lines": 96,
+  "tables": 0,
+  "images": 11
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.24. Creating Overset Mesh Interfaces",
+  "start": 17361,
+  "end": 17374,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.25. Identifying Orphans",
+  "start": 17375,
+  "end": 17412,
+  "lines": 38,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.26.Transforming the Volume Mesh",
+  "start": 17413,
+  "end": 17442,
+  "lines": 30,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.27. Extruding the Volume Mesh",
+  "start": 17443,
+  "end": 17544,
+  "lines": 102,
+  "tables": 0,
+  "images": 9
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.28. Managing Zones",
+  "start": 17545,
+  "end": 17602,
+  "lines": 58,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.29. Separating Contacts",
+  "start": 17603,
+  "end": 17614,
+  "lines": 12,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 4: Using the Fault-tolerant Meshing Workflow",
+  "title": "4.30. Choosing Part Replacement Options",
+  "start": 17615,
+  "end": 17732,
+  "lines": 118,
+  "tables": 0,
+  "images": 0
+ }
+]

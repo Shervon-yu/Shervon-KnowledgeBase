@@ -1,0 +1,322 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.1. GUI Components",
+  "start": 30279,
+  "end": 31288,
+  "lines": 1010,
+  "tables": 10,
+  "images": 60
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.2. Customizing the Graphical User Interface",
+  "start": 31289,
+  "end": 31324,
+  "lines": 36,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.3. Setting User Preferences/Options",
+  "start": 31325,
+  "end": 31364,
+  "lines": 40,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.4. Fluent Graphical User Interface Other Languages",
+  "start": 31365,
+  "end": 31424,
+  "lines": 60,
+  "tables": 2,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.5. Having the Session Close After Sitting Idle",
+  "start": 31425,
+  "end": 31468,
+  "lines": 44,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 1: Graphical User Interface (GUI)",
+  "title": "1.6. Using the Help System",
+  "start": 31469,
+  "end": 31514,
+  "lines": 46,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.1. Shortcuts for Reading and Writing Files",
+  "start": 31545,
+  "end": 31700,
+  "lines": 156,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.2. Reading Mesh Files",
+  "start": 31701,
+  "end": 31740,
+  "lines": 40,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.3. Reading and Writing Case and Data Files",
+  "start": 31741,
+  "end": 31962,
+  "lines": 222,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.4. Reading Settings Only for Mesh or Case Files with Large Cell Counts",
+  "start": 31963,
+  "end": 32002,
+  "lines": 40,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.5. Reading Fluent/UNS and RAMPANT Case and Data Files",
+  "start": 32003,
+  "end": 32012,
+  "lines": 10,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.6. Reading and Writing Profile Files",
+  "start": 32013,
+  "end": 32126,
+  "lines": 114,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.7. Reading Files in Tabular Format",
+  "start": 32127,
+  "end": 32182,
+  "lines": 56,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.8. Reading and Writing Boundary Conditions",
+  "start": 32183,
+  "end": 32212,
+  "lines": 30,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.9.Writing a Boundary Mesh",
+  "start": 32213,
+  "end": 32220,
+  "lines": 8,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.10. Reading Scheme Source Files",
+  "start": 32221,
+  "end": 32234,
+  "lines": 14,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.11. Creating and Reading Journal Files",
+  "start": 32235,
+  "end": 32350,
+  "lines": 116,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.12. Creating Transcript Files",
+  "start": 32351,
+  "end": 32382,
+  "lines": 32,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.13. Importing Files",
+  "start": 32383,
+  "end": 32638,
+  "lines": 256,
+  "tables": 4,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.14. Exporting Solution Data",
+  "start": 32639,
+  "end": 32726,
+  "lines": 88,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.15. Exporting Solution Data after a Calculation",
+  "start": 32727,
+  "end": 33230,
+  "lines": 504,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.16. Exporting Steady-State Particle History Data",
+  "start": 33231,
+  "end": 33284,
+  "lines": 54,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.17. Exporting Data During a Transient Calculation",
+  "start": 33285,
+  "end": 33422,
+  "lines": 138,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.18. Exporting to Ansys CFD-Post",
+  "start": 33423,
+  "end": 33452,
+  "lines": 30,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.19. Parallel Exporting to Ansys EnSight",
+  "start": 33453,
+  "end": 33488,
+  "lines": 36,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.20. Managing Solution Files",
+  "start": 33489,
+  "end": 33514,
+  "lines": 26,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.21. Mesh-to-Mesh Solution Interpolation",
+  "start": 33515,
+  "end": 33632,
+  "lines": 118,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.22. Mapping Data for Fluid-Structure Interaction (FSI) Applications",
+  "start": 33633,
+  "end": 33798,
+  "lines": 166,
+  "tables": 7,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.23. Saving Picture Files",
+  "start": 33799,
+  "end": 34058,
+  "lines": 260,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.24. Setting Data File Quantities",
+  "start": 34059,
+  "end": 34100,
+  "lines": 42,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.25.The .fluent File",
+  "start": 34101,
+  "end": 34114,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 3: Reading and Writing Files",
+  "title": "3.26. Coupled Simulations in Ansys Fluent with Functional Mock-up Unit (FMU) Files",
+  "start": 34115,
+  "end": 34232,
+  "lines": 118,
+  "tables": 0,
+  "images": 2
+ }
+]

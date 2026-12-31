@@ -1,0 +1,162 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.1. Defining Materials",
+  "start": 49372,
+  "end": 49827,
+  "lines": 456,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.2. Defining Properties Using Temperature-Dependent Functions",
+  "start": 49828,
+  "end": 50011,
+  "lines": 184,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.3. Density",
+  "start": 50012,
+  "end": 50361,
+  "lines": 350,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.4.Viscosity",
+  "start": 50362,
+  "end": 50759,
+  "lines": 398,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.5.Thermal Conductivity",
+  "start": 50760,
+  "end": 51051,
+  "lines": 292,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.6. User-Defined Scalar (UDS) Diffusivity",
+  "start": 51052,
+  "end": 51207,
+  "lines": 156,
+  "tables": 0,
+  "images": 5
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.7. Specific Heat Capacity",
+  "start": 51208,
+  "end": 51293,
+  "lines": 86,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.8. Radiation Properties",
+  "start": 51294,
+  "end": 51405,
+  "lines": 112,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.9. Mass Diffusion Coefficients",
+  "start": 51406,
+  "end": 51613,
+  "lines": 208,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.10. Standard State Enthalpies",
+  "start": 51614,
+  "end": 51625,
+  "lines": 12,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.11. Standard State Entropies",
+  "start": 51626,
+  "end": 51635,
+  "lines": 10,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.12. Unburnt Thermal Diffusivity",
+  "start": 51636,
+  "end": 51639,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.13. Kinetic Theory Parameters",
+  "start": 51640,
+  "end": 51685,
+  "lines": 46,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.14. Operating Pressure",
+  "start": 51686,
+  "end": 51745,
+  "lines": 60,
+  "tables": 3,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.15. Using a Reference Pressure to Adjust the Gauge Pressure Field",
+  "start": 51746,
+  "end": 51777,
+  "lines": 32,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 8: Physical Properties",
+  "title": "8.16. Real Gas Models",
+  "start": 51778,
+  "end": 53390,
+  "lines": 1613,
+  "tables": 20,
+  "images": 14
+ }
+]

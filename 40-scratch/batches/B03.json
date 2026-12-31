@@ -1,0 +1,272 @@
+[
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.1.Watertight Geometry Workflow Limitations",
+  "start": 12000,
+  "end": 12159,
+  "lines": 160,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.2. Importing Geometries",
+  "start": 12160,
+  "end": 12273,
+  "lines": 114,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.3. Importing Body of Influence Geometries",
+  "start": 12274,
+  "end": 12311,
+  "lines": 38,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.4. Adding Local Sizing",
+  "start": 12312,
+  "end": 12439,
+  "lines": 128,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.5. Generating the Surface Mesh",
+  "start": 12440,
+  "end": 12693,
+  "lines": 254,
+  "tables": 4,
+  "images": 4
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.6. Setting Up Periodic Boundaries",
+  "start": 12694,
+  "end": 12813,
+  "lines": 120,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.7. Describing the Geometry",
+  "start": 12814,
+  "end": 12889,
+  "lines": 76,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.8. Applying Share Topology",
+  "start": 12890,
+  "end": 13017,
+  "lines": 128,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.9. Enclosing Fluid Regions",
+  "start": 13018,
+  "end": 13111,
+  "lines": 94,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.10. Creating Regions",
+  "start": 13112,
+  "end": 13151,
+  "lines": 40,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.11. Updating Regions",
+  "start": 13152,
+  "end": 13193,
+  "lines": 42,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.12. Adding Thin Volume Meshing Controls",
+  "start": 13194,
+  "end": 13343,
+  "lines": 150,
+  "tables": 0,
+  "images": 9
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.13. Adding Boundary Layers",
+  "start": 13344,
+  "end": 13487,
+  "lines": 144,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.14. Adding Multizone Controls",
+  "start": 13488,
+  "end": 13689,
+  "lines": 202,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.15. Generating the Multizone Mesh",
+  "start": 13690,
+  "end": 13719,
+  "lines": 30,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.16. Generating the Volume Mesh",
+  "start": 13720,
+  "end": 13889,
+  "lines": 170,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.17. Updating Boundaries",
+  "start": 13890,
+  "end": 13973,
+  "lines": 84,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.18. Improving the Surface Mesh",
+  "start": 13974,
+  "end": 14035,
+  "lines": 62,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.19. Adding Boundary Types",
+  "start": 14036,
+  "end": 14077,
+  "lines": 42,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.20. Improving the Volume Mesh",
+  "start": 14078,
+  "end": 14103,
+  "lines": 26,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.21.Transforming the Volume Mesh",
+  "start": 14104,
+  "end": 14169,
+  "lines": 66,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.22. Extruding the Volume Mesh",
+  "start": 14170,
+  "end": 14265,
+  "lines": 96,
+  "tables": 0,
+  "images": 9
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.23. Adding Linear Mesh Patterns",
+  "start": 14266,
+  "end": 14507,
+  "lines": 242,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.24. Managing Zones",
+  "start": 14508,
+  "end": 14631,
+  "lines": 124,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.25. Modifying Mesh Refinement",
+  "start": 14632,
+  "end": 14667,
+  "lines": 36,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.26. Creating Local Refinement Regions",
+  "start": 14668,
+  "end": 14773,
+  "lines": 106,
+  "tables": 3,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 3: Using the Watertight Geometry Meshing Guided Workflows",
+  "title": "3.27. Running Custom Journal Commands",
+  "start": 14774,
+  "end": 14789,
+  "lines": 16,
+  "tables": 0,
+  "images": 0
+ }
+]

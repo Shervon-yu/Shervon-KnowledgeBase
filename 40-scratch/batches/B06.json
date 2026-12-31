@@ -1,0 +1,152 @@
+[
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.1. CAD Assemblies",
+  "start": 20288,
+  "end": 20579,
+  "lines": 292,
+  "tables": 0,
+  "images": 9
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.2. Size Functions and Scoped Sizing",
+  "start": 20580,
+  "end": 21079,
+  "lines": 500,
+  "tables": 0,
+  "images": 17
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.3. Objects and Material Points",
+  "start": 21080,
+  "end": 21625,
+  "lines": 546,
+  "tables": 0,
+  "images": 12
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.4. Object-Based Surface Meshing",
+  "start": 21626,
+  "end": 22447,
+  "lines": 822,
+  "tables": 0,
+  "images": 25
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.5. Object-Based Volume Meshing",
+  "start": 22448,
+  "end": 22837,
+  "lines": 390,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.6. Manipulating the Boundary Mesh",
+  "start": 22838,
+  "end": 24599,
+  "lines": 1762,
+  "tables": 0,
+  "images": 46
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.7.Wrapping Objects",
+  "start": 24600,
+  "end": 25135,
+  "lines": 536,
+  "tables": 4,
+  "images": 16
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.8. Creating a Mesh",
+  "start": 25136,
+  "end": 26064,
+  "lines": 929,
+  "tables": 21,
+  "images": 16
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.9. Generating Prisms",
+  "start": 26065,
+  "end": 26898,
+  "lines": 834,
+  "tables": 0,
+  "images": 25
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.10. Generating Tetrahedral Meshes",
+  "start": 26899,
+  "end": 27384,
+  "lines": 486,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.11. Generating the Hexcore Mesh",
+  "start": 27385,
+  "end": 27670,
+  "lines": 286,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.12. Generating Polyhedral Meshes",
+  "start": 27671,
+  "end": 27852,
+  "lines": 182,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.13. Generating Poly-Hexcore Meshes",
+  "start": 27853,
+  "end": 27926,
+  "lines": 74,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.14. Generating the CutCell Mesh",
+  "start": 27927,
+  "end": 28428,
+  "lines": 502,
+  "tables": 0,
+  "images": 16
+ },
+ {
+  "part": "P2",
+  "chapter": "Chapter 7: Advanced Meshing Topics",
+  "title": "7.15. Generating Rapid Octree Meshes",
+  "start": 28429,
+  "end": 28934,
+  "lines": 506,
+  "tables": 4,
+  "images": 18
+ }
+]

@@ -1,0 +1,4922 @@
+[
+ {
+  "level": 3,
+  "title": "1.1.The Ansys Product Improvement Program",
+  "start": 7292,
+  "end": 7473,
+  "tables": 0,
+  "images": 0,
+  "hits": 7,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.2. Program Capabilities",
+  "start": 7474,
+  "end": 7615,
+  "tables": 8,
+  "images": 0,
+  "hits": 5,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.3. Known Limitations in Ansys Fluent 2024 R2",
+  "start": 7616,
+  "end": 8253,
+  "tables": 0,
+  "images": 0,
+  "hits": 24,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.4. Supported Third-Party Software",
+  "start": 8254,
+  "end": 8293,
+  "tables": 2,
+  "images": 0,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.1. Steps in Solving Your CFD Problem",
+  "start": 8304,
+  "end": 8323,
+  "tables": 0,
+  "images": 0,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.2. Planning Your CFD Analysis",
+  "start": 8324,
+  "end": 8509,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.1. Starting Ansys Fluent",
+  "start": 8584,
+  "end": 9247,
+  "tables": 14,
+  "images": 8,
+  "hits": 14,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.2. Running Ansys Fluent in Batch Mode",
+  "start": 9248,
+  "end": 9367,
+  "tables": 0,
+  "images": 1,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.3. Switching Between Meshing and Solution Modes",
+  "start": 9368,
+  "end": 9385,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.4. Checkpointing an Ansys Fluent Simulation",
+  "start": 9386,
+  "end": 9429,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.5. Cleaning Up Processes From an Ansys Fluent Simulation",
+  "start": 9430,
+  "end": 9455,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.6. Exiting Ansys Fluent",
+  "start": 9456,
+  "end": 9461,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.1. Meshing Approach",
+  "start": 9644,
+  "end": 9655,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.2. Meshing Mode Capabilities",
+  "start": 9656,
+  "end": 9705,
+  "tables": 0,
+  "images": 0,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.3. Starting Fluent in Meshing Mode",
+  "start": 9706,
+  "end": 9801,
+  "tables": 0,
+  "images": 0,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.4. Graphical User Interface",
+  "start": 9802,
+  "end": 10677,
+  "tables": 0,
+  "images": 86,
+  "hits": 14,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.5.Text User Interface",
+  "start": 10678,
+  "end": 10687,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.6. Reading and Writing Files",
+  "start": 10688,
+  "end": 11545,
+  "tables": 0,
+  "images": 7,
+  "hits": 12,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.1. Prerequisites for the Fluent Guided Workflows",
+  "start": 11588,
+  "end": 11657,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.2. Limitations of the Fluent Guided Workflows",
+  "start": 11658,
+  "end": 11677,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.3. Customizing Workflows",
+  "start": 11678,
+  "end": 11735,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.4. Understanding Task States",
+  "start": 11736,
+  "end": 11749,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.5. Operating on Tasks",
+  "start": 11750,
+  "end": 11769,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.6. Grouping Tasks",
+  "start": 11770,
+  "end": 11777,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.7. Editing Tasks",
+  "start": 11778,
+  "end": 11803,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.8. Monitoring Task Updates",
+  "start": 11804,
+  "end": 11811,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.9. Accessing Advanced Options",
+  "start": 11812,
+  "end": 11819,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.10. Filtering Lists and Using Wildcards",
+  "start": 11820,
+  "end": 11837,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.11. Saving and Loading Workflows",
+  "start": 11838,
+  "end": 11859,
+  "tables": 0,
+  "images": 0,
+  "hits": 5,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.12. Setting Preferences for Workflows",
+  "start": 11860,
+  "end": 11933,
+  "tables": 0,
+  "images": 0,
+  "hits": 9,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.13. Getting Help for Workflow Tasks",
+  "start": 11934,
+  "end": 11939,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.1.Watertight Geometry Workflow Limitations",
+  "start": 12000,
+  "end": 12159,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.2. Importing Geometries",
+  "start": 12160,
+  "end": 12273,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.3. Importing Body of Influence Geometries",
+  "start": 12274,
+  "end": 12311,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.4. Adding Local Sizing",
+  "start": 12312,
+  "end": 12439,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.5. Generating the Surface Mesh",
+  "start": 12440,
+  "end": 12693,
+  "tables": 4,
+  "images": 4,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.6. Setting Up Periodic Boundaries",
+  "start": 12694,
+  "end": 12813,
+  "tables": 0,
+  "images": 3,
+  "hits": 7,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.7. Describing the Geometry",
+  "start": 12814,
+  "end": 12889,
+  "tables": 0,
+  "images": 1,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.8. Applying Share Topology",
+  "start": 12890,
+  "end": 13017,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.9. Enclosing Fluid Regions",
+  "start": 13018,
+  "end": 13111,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.10. Creating Regions",
+  "start": 13112,
+  "end": 13151,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.11. Updating Regions",
+  "start": 13152,
+  "end": 13193,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.12. Adding Thin Volume Meshing Controls",
+  "start": 13194,
+  "end": 13343,
+  "tables": 0,
+  "images": 9,
+  "hits": 5,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.13. Adding Boundary Layers",
+  "start": 13344,
+  "end": 13487,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.14. Adding Multizone Controls",
+  "start": 13488,
+  "end": 13689,
+  "tables": 0,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.15. Generating the Multizone Mesh",
+  "start": 13690,
+  "end": 13719,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.16. Generating the Volume Mesh",
+  "start": 13720,
+  "end": 13889,
+  "tables": 0,
+  "images": 1,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.17. Updating Boundaries",
+  "start": 13890,
+  "end": 13973,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.18. Improving the Surface Mesh",
+  "start": 13974,
+  "end": 14035,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.19. Adding Boundary Types",
+  "start": 14036,
+  "end": 14077,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.20. Improving the Volume Mesh",
+  "start": 14078,
+  "end": 14103,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.21.Transforming the Volume Mesh",
+  "start": 14104,
+  "end": 14169,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.22. Extruding the Volume Mesh",
+  "start": 14170,
+  "end": 14265,
+  "tables": 0,
+  "images": 9,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.23. Adding Linear Mesh Patterns",
+  "start": 14266,
+  "end": 14507,
+  "tables": 0,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.24. Managing Zones",
+  "start": 14508,
+  "end": 14631,
+  "tables": 0,
+  "images": 0,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.25. Modifying Mesh Refinement",
+  "start": 14632,
+  "end": 14667,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.26. Creating Local Refinement Regions",
+  "start": 14668,
+  "end": 14773,
+  "tables": 3,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.27. Running Custom Journal Commands",
+  "start": 14774,
+  "end": 14789,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.1. Fault-tolerant Meshing Workflow Limitations",
+  "start": 14856,
+  "end": 14923,
+  "tables": 0,
+  "images": 2,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.2. Importing CAD Geometries and Managing CAD Parts",
+  "start": 14924,
+  "end": 15808,
+  "tables": 14,
+  "images": 50,
+  "hits": 21,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.3. Describing the Geometry and the Flow",
+  "start": 15809,
+  "end": 15856,
+  "tables": 0,
+  "images": 0,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.4. Enclosing Fluid Regions",
+  "start": 15857,
+  "end": 15950,
+  "tables": 0,
+  "images": 7,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.5. Creating External Flow Boundaries",
+  "start": 15951,
+  "end": 15998,
+  "tables": 0,
+  "images": 3,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.6. Creating Local Refinement Regions",
+  "start": 15999,
+  "end": 16114,
+  "tables": 3,
+  "images": 5,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.7. Identifying Construction Surfaces",
+  "start": 16115,
+  "end": 16172,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.8. Extracting Edge Features",
+  "start": 16173,
+  "end": 16240,
+  "tables": 0,
+  "images": 10,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.9. Adding Thickness to Your Geometry",
+  "start": 16241,
+  "end": 16274,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.10. Creating Porous Regions",
+  "start": 16275,
+  "end": 16366,
+  "tables": 0,
+  "images": 4,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.11. Identifying Regions",
+  "start": 16367,
+  "end": 16416,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.12. Defining Leakage Thresholds",
+  "start": 16417,
+  "end": 16466,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.13. Updating Your Region Settings",
+  "start": 16467,
+  "end": 16532,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.14. Choosing Mesh Control Options",
+  "start": 16533,
+  "end": 16622,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.15. Adding Local Size Controls",
+  "start": 16623,
+  "end": 16690,
+  "tables": 0,
+  "images": 0,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.16. Creating Contact Patches",
+  "start": 16691,
+  "end": 16736,
+  "tables": 0,
+  "images": 4,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.17. Creating Gap Covers",
+  "start": 16737,
+  "end": 16806,
+  "tables": 0,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.18. Generating the Surface Mesh",
+  "start": 16807,
+  "end": 16938,
+  "tables": 2,
+  "images": 16,
+  "hits": 12,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.19. Updating Boundaries",
+  "start": 16939,
+  "end": 16990,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.20. Describing Overset Features",
+  "start": 16991,
+  "end": 17114,
+  "tables": 0,
+  "images": 4,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.21. Adding Boundary Layers",
+  "start": 17115,
+  "end": 17232,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.22. Identifying Deviated Faces",
+  "start": 17233,
+  "end": 17264,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.23. Generating the Volume Mesh",
+  "start": 17265,
+  "end": 17360,
+  "tables": 0,
+  "images": 11,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.24. Creating Overset Mesh Interfaces",
+  "start": 17361,
+  "end": 17374,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.25. Identifying Orphans",
+  "start": 17375,
+  "end": 17412,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.26.Transforming the Volume Mesh",
+  "start": 17413,
+  "end": 17442,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.27. Extruding the Volume Mesh",
+  "start": 17443,
+  "end": 17544,
+  "tables": 0,
+  "images": 9,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.28. Managing Zones",
+  "start": 17545,
+  "end": 17602,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.29. Separating Contacts",
+  "start": 17603,
+  "end": 17614,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.30. Choosing Part Replacement Options",
+  "start": 17615,
+  "end": 17732,
+  "tables": 0,
+  "images": 0,
+  "hits": 10,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.1. 2D Meshing Workflow",
+  "start": 17739,
+  "end": 18146,
+  "tables": 0,
+  "images": 0,
+  "hits": 6,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.1. Improving the Mesh",
+  "start": 18157,
+  "end": 18924,
+  "tables": 0,
+  "images": 12,
+  "hits": 20,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.2. Examining the Mesh",
+  "start": 18925,
+  "end": 19563,
+  "tables": 10,
+  "images": 7,
+  "hits": 9,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.3. Determining Mesh Statistics and Quality",
+  "start": 19564,
+  "end": 20253,
+  "tables": 15,
+  "images": 7,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.1. CAD Assemblies",
+  "start": 20288,
+  "end": 20579,
+  "tables": 0,
+  "images": 9,
+  "hits": 5,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.2. Size Functions and Scoped Sizing",
+  "start": 20580,
+  "end": 21079,
+  "tables": 0,
+  "images": 17,
+  "hits": 7,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.3. Objects and Material Points",
+  "start": 21080,
+  "end": 21625,
+  "tables": 0,
+  "images": 12,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.4. Object-Based Surface Meshing",
+  "start": 21626,
+  "end": 22447,
+  "tables": 0,
+  "images": 25,
+  "hits": 34,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.5. Object-Based Volume Meshing",
+  "start": 22448,
+  "end": 22837,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.6. Manipulating the Boundary Mesh",
+  "start": 22838,
+  "end": 24599,
+  "tables": 0,
+  "images": 46,
+  "hits": 28,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.7.Wrapping Objects",
+  "start": 24600,
+  "end": 25135,
+  "tables": 4,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.8. Creating a Mesh",
+  "start": 25136,
+  "end": 26064,
+  "tables": 21,
+  "images": 16,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.9. Generating Prisms",
+  "start": 26065,
+  "end": 26898,
+  "tables": 0,
+  "images": 25,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.10. Generating Tetrahedral Meshes",
+  "start": 26899,
+  "end": 27384,
+  "tables": 0,
+  "images": 1,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.11. Generating the Hexcore Mesh",
+  "start": 27385,
+  "end": 27670,
+  "tables": 0,
+  "images": 7,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.12. Generating Polyhedral Meshes",
+  "start": 27671,
+  "end": 27852,
+  "tables": 0,
+  "images": 0,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.13. Generating Poly-Hexcore Meshes",
+  "start": 27853,
+  "end": 27926,
+  "tables": 0,
+  "images": 0,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.14. Generating the CutCell Mesh",
+  "start": 27927,
+  "end": 28428,
+  "tables": 0,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.15. Generating Rapid Octree Meshes",
+  "start": 28429,
+  "end": 28934,
+  "tables": 4,
+  "images": 18,
+  "hits": 7,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.1. GUI Components",
+  "start": 30279,
+  "end": 31288,
+  "tables": 10,
+  "images": 60,
+  "hits": 51,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.2. Customizing the Graphical User Interface",
+  "start": 31289,
+  "end": 31324,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.3. Setting User Preferences/Options",
+  "start": 31325,
+  "end": 31364,
+  "tables": 0,
+  "images": 1,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.4. Fluent Graphical User Interface Other Languages",
+  "start": 31365,
+  "end": 31424,
+  "tables": 2,
+  "images": 3,
+  "hits": 7,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.5. Having the Session Close After Sitting Idle",
+  "start": 31425,
+  "end": 31468,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "1.6. Using the Help System",
+  "start": 31469,
+  "end": 31514,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.1. Shortcuts for Reading and Writing Files",
+  "start": 31545,
+  "end": 31700,
+  "tables": 0,
+  "images": 1,
+  "hits": 6,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.2. Reading Mesh Files",
+  "start": 31701,
+  "end": 31740,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.3. Reading and Writing Case and Data Files",
+  "start": 31741,
+  "end": 31962,
+  "tables": 0,
+  "images": 2,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.4. Reading Settings Only for Mesh or Case Files with Large Cell Counts",
+  "start": 31963,
+  "end": 32002,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.5. Reading Fluent/UNS and RAMPANT Case and Data Files",
+  "start": 32003,
+  "end": 32012,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.6. Reading and Writing Profile Files",
+  "start": 32013,
+  "end": 32126,
+  "tables": 0,
+  "images": 4,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.7. Reading Files in Tabular Format",
+  "start": 32127,
+  "end": 32182,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.8. Reading and Writing Boundary Conditions",
+  "start": 32183,
+  "end": 32212,
+  "tables": 0,
+  "images": 0,
+  "hits": 2,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.9.Writing a Boundary Mesh",
+  "start": 32213,
+  "end": 32220,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.10. Reading Scheme Source Files",
+  "start": 32221,
+  "end": 32234,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.11. Creating and Reading Journal Files",
+  "start": 32235,
+  "end": 32350,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.12. Creating Transcript Files",
+  "start": 32351,
+  "end": 32382,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.13. Importing Files",
+  "start": 32383,
+  "end": 32638,
+  "tables": 4,
+  "images": 4,
+  "hits": 12,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.14. Exporting Solution Data",
+  "start": 32639,
+  "end": 32726,
+  "tables": 0,
+  "images": 1,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.15. Exporting Solution Data after a Calculation",
+  "start": 32727,
+  "end": 33230,
+  "tables": 0,
+  "images": 1,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.16. Exporting Steady-State Particle History Data",
+  "start": 33231,
+  "end": 33284,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.17. Exporting Data During a Transient Calculation",
+  "start": 33285,
+  "end": 33422,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.18. Exporting to Ansys CFD-Post",
+  "start": 33423,
+  "end": 33452,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.19. Parallel Exporting to Ansys EnSight",
+  "start": 33453,
+  "end": 33488,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.20. Managing Solution Files",
+  "start": 33489,
+  "end": 33514,
+  "tables": 0,
+  "images": 2,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.21. Mesh-to-Mesh Solution Interpolation",
+  "start": 33515,
+  "end": 33632,
+  "tables": 0,
+  "images": 2,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.22. Mapping Data for Fluid-Structure Interaction (FSI) Applications",
+  "start": 33633,
+  "end": 33798,
+  "tables": 7,
+  "images": 2,
+  "hits": 4,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.23. Saving Picture Files",
+  "start": 33799,
+  "end": 34058,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.24. Setting Data File Quantities",
+  "start": 34059,
+  "end": 34100,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.25.The .fluent File",
+  "start": 34101,
+  "end": 34114,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "3.26. Coupled Simulations in Ansys Fluent with Functional Mock-up Unit (FMU) Files",
+  "start": 34115,
+  "end": 34232,
+  "tables": 0,
+  "images": 2,
+  "hits": 2,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.1. Restrictions on Units",
+  "start": 34249,
+  "end": 34268,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.2. Units in Mesh Files",
+  "start": 34269,
+  "end": 34272,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.3. Built-In Unit Systems in Ansys Fluent",
+  "start": 34273,
+  "end": 34288,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "4.4. Customizing Units",
+  "start": 34289,
+  "end": 34346,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.1. Introduction to Expressions",
+  "start": 34347,
+  "end": 34560,
+  "tables": 8,
+  "images": 0,
+  "hits": 6,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.2. Expression Sources",
+  "start": 34561,
+  "end": 34672,
+  "tables": 9,
+  "images": 1,
+  "hits": 8,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.3. Creating and Using Expressions",
+  "start": 34673,
+  "end": 35002,
+  "tables": 0,
+  "images": 12,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.4. Expression Examples",
+  "start": 35003,
+  "end": 35310,
+  "tables": 0,
+  "images": 15,
+  "hits": 10,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "5.5. Appendix: Supported Field Variables",
+  "start": 35311,
+  "end": 36745,
+  "tables": 200,
+  "images": 0,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.1. Mesh Topologies",
+  "start": 36776,
+  "end": 37056,
+  "tables": 12,
+  "images": 20,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.2. Mesh Requirements and Considerations",
+  "start": 37057,
+  "end": 37188,
+  "tables": 0,
+  "images": 3,
+  "hits": 22,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.3. Mesh Sources",
+  "start": 37189,
+  "end": 37532,
+  "tables": 0,
+  "images": 1,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.4. Reference Frames",
+  "start": 37533,
+  "end": 37600,
+  "tables": 0,
+  "images": 4,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.5. Curvilinear Coordinate Systems",
+  "start": 37601,
+  "end": 37725,
+  "tables": 2,
+  "images": 8,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.6. Non-Conformal Meshes",
+  "start": 37726,
+  "end": 38461,
+  "tables": 10,
+  "images": 26,
+  "hits": 6,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.7. Overset Meshes",
+  "start": 38462,
+  "end": 39219,
+  "tables": 2,
+  "images": 29,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.8. Controlling Flow in Narrow Gaps for Valves and Pumps",
+  "start": 39220,
+  "end": 39523,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.9. Checking the Mesh",
+  "start": 39524,
+  "end": 39667,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.10. Reporting Mesh Statistics",
+  "start": 39668,
+  "end": 39757,
+  "tables": 0,
+  "images": 1,
+  "hits": 2,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.11. Converting the Mesh to a Polyhedral Mesh",
+  "start": 39758,
+  "end": 39933,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "6.12. Modifying the Mesh",
+  "start": 39934,
+  "end": 40998,
+  "tables": 2,
+  "images": 30,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.1. Overview",
+  "start": 41027,
+  "end": 41500,
+  "tables": 6,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.2. Cell Zone Conditions",
+  "start": 41501,
+  "end": 43408,
+  "tables": 8,
+  "images": 22,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.3. Operating Conditions",
+  "start": 43409,
+  "end": 43574,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.4. Boundary Conditions",
+  "start": 43575,
+  "end": 47427,
+  "tables": 28,
+  "images": 51,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.5. Editing Multiple Boundary Conditions at Once",
+  "start": 47428,
+  "end": 47515,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.6.Transient Cell Zone and Boundary Conditions",
+  "start": 47516,
+  "end": 47591,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.7. Boundary Acoustic Wave Models",
+  "start": 47592,
+  "end": 48381,
+  "tables": 0,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.8. User-Defined Fan Model",
+  "start": 48382,
+  "end": 48527,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.9. Profiles",
+  "start": 48528,
+  "end": 49089,
+  "tables": 4,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.10. Coupling Boundary Conditions with GT-POWER",
+  "start": 49090,
+  "end": 49229,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "7.11. Coupling Boundary Conditions with WAVE",
+  "start": 49230,
+  "end": 49335,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.1. Defining Materials",
+  "start": 49372,
+  "end": 49827,
+  "tables": 0,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.2. Defining Properties Using Temperature-Dependent Functions",
+  "start": 49828,
+  "end": 50011,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.3. Density",
+  "start": 50012,
+  "end": 50361,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.4.Viscosity",
+  "start": 50362,
+  "end": 50759,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.5.Thermal Conductivity",
+  "start": 50760,
+  "end": 51051,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.6. User-Defined Scalar (UDS) Diffusivity",
+  "start": 51052,
+  "end": 51207,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.7. Specific Heat Capacity",
+  "start": 51208,
+  "end": 51293,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.8. Radiation Properties",
+  "start": 51294,
+  "end": 51405,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.9. Mass Diffusion Coefficients",
+  "start": 51406,
+  "end": 51613,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.10. Standard State Enthalpies",
+  "start": 51614,
+  "end": 51625,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.11. Standard State Entropies",
+  "start": 51626,
+  "end": 51635,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.12. Unburnt Thermal Diffusivity",
+  "start": 51636,
+  "end": 51639,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.13. Kinetic Theory Parameters",
+  "start": 51640,
+  "end": 51685,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.14. Operating Pressure",
+  "start": 51686,
+  "end": 51745,
+  "tables": 3,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.15. Using a Reference Pressure to Adjust the Gauge Pressure Field",
+  "start": 51746,
+  "end": 51777,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "8.16. Real Gas Models",
+  "start": 51778,
+  "end": 53390,
+  "tables": 20,
+  "images": 14,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "9.1. User-Defined Scalar (UDS) Transport Equations",
+  "start": 53407,
+  "end": 53658,
+  "tables": 0,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "9.2. Periodic Flows",
+  "start": 53659,
+  "end": 53816,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "9.3. Swirling and Rotating Flows",
+  "start": 53817,
+  "end": 54012,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "9.4. Compressible Flows",
+  "start": 54013,
+  "end": 54234,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "9.5. Inviscid Flows",
+  "start": 54235,
+  "end": 54294,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "10.1. Introduction",
+  "start": 54307,
+  "end": 54334,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "10.2. Flow in Single Moving Reference Frames (SRF)",
+  "start": 54335,
+  "end": 54502,
+  "tables": 0,
+  "images": 7,
+  "hits": 28,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "10.3. Flow in Multiple Moving Reference Frames",
+  "start": 54503,
+  "end": 54688,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.1. Introduction",
+  "start": 54877,
+  "end": 54902,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.2. Sliding Mesh Examples",
+  "start": 54903,
+  "end": 54924,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.3.The Sliding Mesh Technique",
+  "start": 54925,
+  "end": 54942,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.4. Sliding Mesh Interface Shapes",
+  "start": 54943,
+  "end": 54970,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.5. Using Sliding Meshes",
+  "start": 54971,
+  "end": 55160,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "13.6. Using Dynamic Meshes",
+  "start": 55161,
+  "end": 57748,
+  "tables": 10,
+  "images": 84,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.1. Using the Turbomachinery Guided Workflow",
+  "start": 57775,
+  "end": 58431,
+  "tables": 18,
+  "images": 22,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.2. Frozen Gust / Inlet Disturbance Flow Modeling",
+  "start": 58432,
+  "end": 58467,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.3. Blade Row Interaction Modeling",
+  "start": 58468,
+  "end": 58959,
+  "tables": 5,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.4. Aerodynamic Damping (Blade Flutter Analysis)",
+  "start": 58960,
+  "end": 59708,
+  "tables": 14,
+  "images": 23,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.5. Phase-lag Method",
+  "start": 59709,
+  "end": 59961,
+  "tables": 3,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.6. Non-equilibrium Wet Steam Model for Steam Turbines",
+  "start": 59962,
+  "end": 59987,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.7. Blade Film Cooling for Gas Turbines",
+  "start": 59988,
+  "end": 60319,
+  "tables": 0,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.8.Turbomachinery Description",
+  "start": 60320,
+  "end": 60347,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.9.Turbomachinery-Specific Numerics",
+  "start": 60348,
+  "end": 60375,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "14.10.Turbomachinery Postprocessing",
+  "start": 60376,
+  "end": 61336,
+  "tables": 4,
+  "images": 23,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.1. Introduction",
+  "start": 61383,
+  "end": 61492,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.2. Choosing a Turbulence Model",
+  "start": 61493,
+  "end": 61870,
+  "tables": 0,
+  "images": 8,
+  "hits": 13,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.3. Steps in Using a Turbulence Model",
+  "start": 61871,
+  "end": 61944,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.4. Setting Up the Spalart-Allmaras Model",
+  "start": 61945,
+  "end": 61962,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.5. Setting Up the k-ε Model",
+  "start": 61963,
+  "end": 62062,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.6. Setting Up the k-ω Model",
+  "start": 62063,
+  "end": 62284,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.7. Setting Up the Transition k-kl-ω Model",
+  "start": 62285,
+  "end": 62298,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.8. Setting Up the Transition SST Model",
+  "start": 62299,
+  "end": 62332,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.9. Setting Up the Algebraic or Intermittency Transition Model",
+  "start": 62333,
+  "end": 62372,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.10. Setting Up the Reynolds Stress Model",
+  "start": 62373,
+  "end": 62450,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.11. Setting Up Scale-Adaptive Simulation (SAS) Modeling",
+  "start": 62451,
+  "end": 62474,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.12. Setting Up the Detached Eddy Simulation Model",
+  "start": 62475,
+  "end": 62650,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.13. Setting Up the Large Eddy Simulation Model",
+  "start": 62651,
+  "end": 62700,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.14. Model Constants",
+  "start": 62701,
+  "end": 62704,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.15. Setting Up the Embedded Large Eddy Simulation (ELES) Model",
+  "start": 62705,
+  "end": 62794,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.16. Setup Options for All Turbulence Modeling",
+  "start": 62795,
+  "end": 63220,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.17. Defining Turbulence Boundary Conditions",
+  "start": 63221,
+  "end": 63306,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.18. Providing an Initial Guess for k and ε (or k and ω)",
+  "start": 63307,
+  "end": 63332,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.19. Solution Strategies for Turbulent Flow Simulations",
+  "start": 63333,
+  "end": 63454,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "15.20. Postprocessing for Turbulent Flows",
+  "start": 63455,
+  "end": 63962,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.1. Introduction",
+  "start": 63979,
+  "end": 63982,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.2. Modeling Conductive and Convective Heat Transfer",
+  "start": 63983,
+  "end": 64733,
+  "tables": 18,
+  "images": 15,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.3. Modeling Radiation",
+  "start": 64734,
+  "end": 66581,
+  "tables": 0,
+  "images": 43,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.4. Modeling Periodic Heat Transfer",
+  "start": 66582,
+  "end": 66775,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.5. Modeling Heat Exchangers",
+  "start": 66776,
+  "end": 67724,
+  "tables": 3,
+  "images": 31,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "16.6.Thermal Analysis of Printed Circuit Boards",
+  "start": 67725,
+  "end": 67976,
+  "tables": 0,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.1. Introduction to Hypersonic Flows",
+  "start": 68001,
+  "end": 68008,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.2. High Speed Numerics",
+  "start": 68009,
+  "end": 68070,
+  "tables": 1,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.3. Modeling Non-Equilibrium Gas Dissociation Using Finite Rate Chemistry",
+  "start": 68071,
+  "end": 68108,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.4. Modeling Transport Properties Using Gupta Curve Fits",
+  "start": 68109,
+  "end": 68138,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.5. Modeling Hypersonic Flows Using the Two-Temperature Model",
+  "start": 68139,
+  "end": 68378,
+  "tables": 1,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.6. Partial Slip for Rarefied Gases",
+  "start": 68379,
+  "end": 68416,
+  "tables": 3,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.7.Temperature Jump for Rarefied Gases",
+  "start": 68417,
+  "end": 68442,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.8. Partial Catalytic Boundary Condition for Walls",
+  "start": 68443,
+  "end": 68510,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.9.The Ablation Condition at Wall Boundaries",
+  "start": 68511,
+  "end": 68612,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "17.10. Best Practices",
+  "start": 68613,
+  "end": 68720,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.1. Introduction",
+  "start": 68725,
+  "end": 68744,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.2.The Virtual Blade Model (VBM)",
+  "start": 68745,
+  "end": 68984,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.3. Meshing Guidelines and Creating the VBM Disk",
+  "start": 68985,
+  "end": 69036,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.4. Airfoil File Format",
+  "start": 69037,
+  "end": 69073,
+  "tables": 4,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.5. Enabling the VBM",
+  "start": 69074,
+  "end": 69091,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.6.VBM Configuration",
+  "start": 69092,
+  "end": 69203,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.7.VBM Field Variables",
+  "start": 69204,
+  "end": 69234,
+  "tables": 4,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.8.VBM Monitoring and Report Definition",
+  "start": 69235,
+  "end": 69271,
+  "tables": 5,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "18.9. References",
+  "start": 69272,
+  "end": 69311,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "19.1. Modeling Species Transport and Finite-Rate Chemistry",
+  "start": 69322,
+  "end": 71788,
+  "tables": 7,
+  "images": 34,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "19.2. Modeling a Composition PDF Transport Problem",
+  "start": 71789,
+  "end": 72132,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "19.3. Using Chemistry Acceleration",
+  "start": 72133,
+  "end": 72536,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "20.1. Modeling Non-Premixed Combustion",
+  "start": 72547,
+  "end": 74247,
+  "tables": 39,
+  "images": 34,
+  "hits": 12,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "20.2. Modeling Premixed Combustion",
+  "start": 74248,
+  "end": 74467,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "20.3. Modeling Partially Premixed Combustion",
+  "start": 74468,
+  "end": 75183,
+  "tables": 8,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "21.1. Using the Spark Model",
+  "start": 75194,
+  "end": 75261,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "21.2. Using the Autoignition Models",
+  "start": 75262,
+  "end": 75367,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "21.3. Using the Crevice Model",
+  "start": 75368,
+  "end": 75459,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "22.1. NOx Formation",
+  "start": 75472,
+  "end": 76035,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "22.2. Soot Formation",
+  "start": 76036,
+  "end": 76553,
+  "tables": 0,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "22.3. Using the Decoupled Detailed Chemistry Model",
+  "start": 76554,
+  "end": 76599,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "23.1. Overview",
+  "start": 76616,
+  "end": 76689,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "23.2. Using the Ffowcs Williams and Hawkings Acoustics Model",
+  "start": 76690,
+  "end": 77247,
+  "tables": 6,
+  "images": 15,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "23.3. Using the Acoustics Wave Equation Model",
+  "start": 77248,
+  "end": 77445,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "23.4. Using the Broadband Noise Source Models",
+  "start": 77446,
+  "end": 77541,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "23.5. Sponge Layers",
+  "start": 77542,
+  "end": 77619,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.1. Introduction",
+  "start": 77644,
+  "end": 77839,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.2. Steps for Using the Discrete Phase Models",
+  "start": 77840,
+  "end": 78957,
+  "tables": 0,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.3. Setting Initial Conditions for the Discrete Phase",
+  "start": 78958,
+  "end": 80879,
+  "tables": 18,
+  "images": 32,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.4. Setting Boundary Conditions for the Discrete Phase",
+  "start": 80880,
+  "end": 81287,
+  "tables": 0,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.5. Particle Erosion Coupled with Dynamic Meshes",
+  "start": 81288,
+  "end": 81495,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.6. Modeling Lagrangian Wall Films",
+  "start": 81496,
+  "end": 81839,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.7. Setting Material Properties for the Discrete Phase",
+  "start": 81840,
+  "end": 82344,
+  "tables": 16,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.8. Solution Strategies for the Discrete Phase",
+  "start": 82345,
+  "end": 82528,
+  "tables": 5,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.9. Postprocessing for the Discrete Phase",
+  "start": 82529,
+  "end": 84179,
+  "tables": 97,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "24.10. Parallel Processing for the Discrete Phase Model",
+  "start": 84180,
+  "end": 84271,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "25.1. Overview and Limitations",
+  "start": 84288,
+  "end": 84311,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "25.2. Loading the MPM add-on Module",
+  "start": 84312,
+  "end": 84339,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "25.3. Setting up Macroscopic Particle Model Simulations",
+  "start": 84340,
+  "end": 84367,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "25.4. Modeling Macroscopic Particles",
+  "start": 84368,
+  "end": 84891,
+  "tables": 0,
+  "images": 14,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.1. Introduction",
+  "start": 84918,
+  "end": 84923,
+  "tables": 0,
+  "images": 0,
+  "hits": 2,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.2. Steps for Using a Multiphase Model",
+  "start": 84924,
+  "end": 86595,
+  "tables": 55,
+  "images": 34,
+  "hits": 30,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.3. Setting Up the VOF Model",
+  "start": 86596,
+  "end": 88271,
+  "tables": 10,
+  "images": 21,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.4. Setting Up the Mixture Model",
+  "start": 88272,
+  "end": 89143,
+  "tables": 14,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.5. Setting Up the Eulerian Model",
+  "start": 89144,
+  "end": 90950,
+  "tables": 7,
+  "images": 44,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.6. Population Balance Model",
+  "start": 90951,
+  "end": 92082,
+  "tables": 15,
+  "images": 22,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.7. Setting Up the Wet Steam Model",
+  "start": 92083,
+  "end": 92308,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.8. Solution Strategies for Multiphase Modeling",
+  "start": 92309,
+  "end": 93079,
+  "tables": 4,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.9. Multiphase Case Check",
+  "start": 93080,
+  "end": 93131,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "26.10. Postprocessing for Multiphase Modeling",
+  "start": 93132,
+  "end": 93423,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "27.1. Setup Procedure",
+  "start": 93438,
+  "end": 93515,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "27.2. Procedures for Modeling Continuous Casting",
+  "start": 93516,
+  "end": 93541,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "27.3. Modeling Thermal and Solutal Buoyancy",
+  "start": 93542,
+  "end": 93569,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "27.4. Solution Procedure",
+  "start": 93570,
+  "end": 93587,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "27.5. Postprocessing",
+  "start": 93588,
+  "end": 93613,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "28.1. Overview and Limitations",
+  "start": 93622,
+  "end": 93681,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "28.2. Setting Up an Intrinsic Fluid-Structure Interaction (FSI) Simulation",
+  "start": 93682,
+  "end": 93991,
+  "tables": 0,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.1. Limitations",
+  "start": 94012,
+  "end": 94043,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.2. Overview of Using the Eulerian Wall Film Model",
+  "start": 94044,
+  "end": 94081,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.3. Setting Eulerian Wall Film Model Options",
+  "start": 94082,
+  "end": 94281,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.4. Setting Eulerian Wall Film Solution Controls",
+  "start": 94282,
+  "end": 94367,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.5. Setting Eulerian Wall Film Boundary, Initial, and Source Term Conditions",
+  "start": 94368,
+  "end": 94591,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.6. Coupling of Eulerian Wall Film with the VOF Multiphase Model",
+  "start": 94592,
+  "end": 94609,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "29.7. Postprocessing the Eulerian Wall Film",
+  "start": 94610,
+  "end": 94719,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "30.1. Simulating the Electric Potential Field",
+  "start": 94732,
+  "end": 94801,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "30.2. Simulating the Lithium-ion Battery",
+  "start": 94802,
+  "end": 94995,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "30.3. Setting the Electrolysis and H2 Pump Model",
+  "start": 94996,
+  "end": 95578,
+  "tables": 21,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "30.4. Postprocessing Electric Potential Field and Li-ion Battery Quantities",
+  "start": 95579,
+  "end": 95648,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "31.1. Introduction",
+  "start": 95657,
+  "end": 95712,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "31.2. Using the MSMD-Based Battery Models",
+  "start": 95713,
+  "end": 98637,
+  "tables": 19,
+  "images": 46,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "32.1. Using the PEMFC Model",
+  "start": 98656,
+  "end": 100102,
+  "tables": 12,
+  "images": 17,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "32.2. Using the Fuel Cell and Electrolysis Model",
+  "start": 100103,
+  "end": 100992,
+  "tables": 6,
+  "images": 20,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "32.3. Using the Solid Oxide Fuel Cell With Unresolved Electrolyte Model",
+  "start": 100993,
+  "end": 101445,
+  "tables": 6,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.1. Introduction",
+  "start": 101462,
+  "end": 101467,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.2. Implementation",
+  "start": 101468,
+  "end": 101519,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.3. Using the Ansys Fluent MHD Module",
+  "start": 101520,
+  "end": 101849,
+  "tables": 13,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.4. Guidelines For Using the Ansys Fluent MHD Model",
+  "start": 101850,
+  "end": 101971,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.5. Definitions of the Magnetic Field",
+  "start": 101972,
+  "end": 101985,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "33.6. External Magnetic Field Data Format",
+  "start": 101986,
+  "end": 102025,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.1. Installing the Continuous Fiber Module",
+  "start": 102068,
+  "end": 102071,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.2. Loading the Continuous Fiber Module",
+  "start": 102072,
+  "end": 102123,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.3. Getting Started With the Continuous Fiber Module",
+  "start": 102124,
+  "end": 102181,
+  "tables": 2,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.4. Fiber Models and Options",
+  "start": 102182,
+  "end": 102247,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.5. Fiber Material Properties",
+  "start": 102248,
+  "end": 102337,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.6. Defining Fibers",
+  "start": 102338,
+  "end": 102683,
+  "tables": 0,
+  "images": 10,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.7. User-Defined Functions (UDFs) for the Continuous Fiber Model",
+  "start": 102684,
+  "end": 102843,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.8. Fiber Model Solution Controls",
+  "start": 102844,
+  "end": 102907,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "34.9. Postprocessing for the Continuous Fibers",
+  "start": 102908,
+  "end": 103123,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "35.1. Defining a ROM",
+  "start": 103138,
+  "end": 103213,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "35.2. Reduced Order Model (ROM) Evaluation in Fluent",
+  "start": 103214,
+  "end": 103299,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "35.3. Exporting Reduced Order Model (ROM) Results from Fluent",
+  "start": 103300,
+  "end": 103323,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "35.4. ROM Limitations",
+  "start": 103324,
+  "end": 103361,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.1. Overview of Using the Solver",
+  "start": 103410,
+  "end": 103531,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.2. Choosing the Spatial Discretization Scheme",
+  "start": 103532,
+  "end": 103761,
+  "tables": 0,
+  "images": 5,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.3. Pressure-Based Solver Settings",
+  "start": 103762,
+  "end": 104257,
+  "tables": 0,
+  "images": 3,
+  "hits": 3,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.4. Density-Based Solver Settings",
+  "start": 104258,
+  "end": 104509,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.5. Setting Algebraic Multigrid Parameters",
+  "start": 104510,
+  "end": 104753,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.6. Setting Solution Limits",
+  "start": 104754,
+  "end": 104823,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.7. Setting Multi-Stage Time-Stepping Parameters",
+  "start": 104824,
+  "end": 104867,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.8. Selecting Gradient Limiters",
+  "start": 104868,
+  "end": 104907,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.9. Initializing the Solution",
+  "start": 104908,
+  "end": 105043,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.10. Full Multigrid (FMG) Initialization",
+  "start": 105044,
+  "end": 105127,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.11. Hybrid Initialization",
+  "start": 105128,
+  "end": 105209,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.12. Performing Steady-State Calculations",
+  "start": 105210,
+  "end": 105339,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.13. Performing Time-Dependent Calculations",
+  "start": 105340,
+  "end": 106147,
+  "tables": 1,
+  "images": 14,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.14. Performing Calculations with a Pseudo Time Method",
+  "start": 106148,
+  "end": 106362,
+  "tables": 1,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.15. Monitoring Solution Convergence",
+  "start": 106363,
+  "end": 106689,
+  "tables": 2,
+  "images": 7,
+  "hits": 11,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.16. Convergence Conditions",
+  "start": 106690,
+  "end": 106793,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.17. Executing Commands During the Calculation",
+  "start": 106794,
+  "end": 106943,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.18. Automatic Initialization of the Solution and Case Modification",
+  "start": 106944,
+  "end": 107099,
+  "tables": 0,
+  "images": 9,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.19. Animating the Solution",
+  "start": 107100,
+  "end": 107411,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.20. Checking Your Case Setup",
+  "start": 107412,
+  "end": 107813,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.21. Convergence and Stability",
+  "start": 107814,
+  "end": 108053,
+  "tables": 0,
+  "images": 0,
+  "hits": 9,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "36.22. Solution Steering",
+  "start": 108054,
+  "end": 108264,
+  "tables": 2,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.1. Introduction to the Fluent GPU Solver",
+  "start": 108297,
+  "end": 108300,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.2. Supported GPUs and Drivers",
+  "start": 108301,
+  "end": 108310,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.3. Basic Steps for CFD Analysis Using the Fluent GPU Solver",
+  "start": 108311,
+  "end": 108336,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.4. Starting the Fluent GPU Solver",
+  "start": 108337,
+  "end": 108412,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.5. Exiting the Fluent GPU Solver",
+  "start": 108413,
+  "end": 108416,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.6. Graphical User Interface (GUI)",
+  "start": 108417,
+  "end": 108422,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.7. Using CPU Processes for Setup and Postprocessing",
+  "start": 108423,
+  "end": 108428,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.8. Reading Fluent Case Files Into the Fluent GPU Solver",
+  "start": 108429,
+  "end": 108438,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.9. Features Supported by the Fluent GPU Solver",
+  "start": 108439,
+  "end": 108786,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.10. Fluent GPU Solver Limitations",
+  "start": 108787,
+  "end": 108840,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.11.Transitioning from a Steady-State Solution to a Transient Calculation",
+  "start": 108841,
+  "end": 108854,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.12.Troubleshooting Cases",
+  "start": 108855,
+  "end": 108888,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.13. Resolving GPU Solver Performance Issues",
+  "start": 108889,
+  "end": 108928,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "37.14. GPU Memory Usage",
+  "start": 108929,
+  "end": 108948,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "38.1. Using Adaption",
+  "start": 108961,
+  "end": 109046,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "38.2. Refining and Coarsening",
+  "start": 109047,
+  "end": 109580,
+  "tables": 0,
+  "images": 28,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "38.3. Adaption Examples",
+  "start": 109581,
+  "end": 109706,
+  "tables": 0,
+  "images": 13,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "38.4. Geometry-Based Adaption with the Hanging Node Method",
+  "start": 109707,
+  "end": 109762,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "39.1. Using Surfaces",
+  "start": 109797,
+  "end": 110726,
+  "tables": 0,
+  "images": 43,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "39.2. Using Cell Registers",
+  "start": 110727,
+  "end": 111262,
+  "tables": 0,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.1. Basic Graphics Generation",
+  "start": 111293,
+  "end": 112916,
+  "tables": 0,
+  "images": 71,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.2. Customizing the Graphics Display",
+  "start": 112917,
+  "end": 114237,
+  "tables": 34,
+  "images": 117,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.3. Enhanced Graphics Visual Effects",
+  "start": 114238,
+  "end": 114333,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.4. Realistic Rendering Using Raytracing",
+  "start": 114334,
+  "end": 114675,
+  "tables": 1,
+  "images": 31,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.5. Controlling the Mouse Button Functions",
+  "start": 114676,
+  "end": 114765,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.6.Viewing the Application Window",
+  "start": 114766,
+  "end": 114777,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.7. Measuring Distance and Angle",
+  "start": 114778,
+  "end": 114819,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.8. Controlling the Display State and Modifying the View",
+  "start": 114820,
+  "end": 115250,
+  "tables": 2,
+  "images": 19,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.9. Advanced Scene Composition",
+  "start": 115251,
+  "end": 115458,
+  "tables": 0,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.10. Animating Graphics",
+  "start": 115459,
+  "end": 115630,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.11. Histogram and XY Plots",
+  "start": 115631,
+  "end": 116214,
+  "tables": 0,
+  "images": 17,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.12. Fast Fourier Transform (FFT) Postprocessing",
+  "start": 116215,
+  "end": 116651,
+  "tables": 22,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "40.13. Cumulative Force, Moment, and Coefficients Plots",
+  "start": 116652,
+  "end": 116699,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.1. Reporting Conventions",
+  "start": 116736,
+  "end": 116749,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.2. Monitoring and Reporting Solution Data",
+  "start": 116750,
+  "end": 117483,
+  "tables": 0,
+  "images": 33,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.3. Creating Output Parameters",
+  "start": 117484,
+  "end": 117571,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.4. Fluxes Through Boundaries",
+  "start": 117572,
+  "end": 117831,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.5. Forces on Boundaries",
+  "start": 117832,
+  "end": 117923,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.6. Projected Surface Area Calculations",
+  "start": 117924,
+  "end": 117949,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.7. Surface Integration",
+  "start": 117950,
+  "end": 118009,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.8.Volume Integration",
+  "start": 118010,
+  "end": 118055,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.9. Efficiency Calculations",
+  "start": 118056,
+  "end": 118137,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.10. Histogram Reports",
+  "start": 118138,
+  "end": 118149,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.11. Discrete Phase",
+  "start": 118150,
+  "end": 118153,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.12. S2S Information",
+  "start": 118154,
+  "end": 118157,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.13. Reference Values",
+  "start": 118158,
+  "end": 118217,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.14. Summary Reports of Case Settings",
+  "start": 118218,
+  "end": 118277,
+  "tables": 0,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "41.15. System Resource Usage",
+  "start": 118278,
+  "end": 118402,
+  "tables": 23,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "42.1. Node, Cell, and Facet Values",
+  "start": 118419,
+  "end": 118472,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "42.2.Velocity Reporting Options",
+  "start": 118473,
+  "end": 118514,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "42.3. Field Variables Listed by Category",
+  "start": 118515,
+  "end": 119033,
+  "tables": 114,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "42.4. Alphabetical Listing of Field Variables and Their Definitions",
+  "start": 119034,
+  "end": 122219,
+  "tables": 2,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "42.5. Custom Field Functions",
+  "start": 122220,
+  "end": 122385,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.1. Introduction to Parallel Processing",
+  "start": 122408,
+  "end": 122457,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.2. Starting Parallel Ansys Fluent Using Fluent Launcher",
+  "start": 122458,
+  "end": 122757,
+  "tables": 4,
+  "images": 7,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.3. Starting Parallel Ansys Fluent on a Windows System",
+  "start": 122758,
+  "end": 122942,
+  "tables": 11,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.4. Starting Parallel Ansys Fluent on a Linux System",
+  "start": 122943,
+  "end": 123073,
+  "tables": 13,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.5. Mesh Partitioning and Load Balancing",
+  "start": 123074,
+  "end": 123783,
+  "tables": 6,
+  "images": 18,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.6. Using General Purpose Graphics Processing Units (GPGPUs) With the Algebraic Multigrid (AMG) Solver",
+  "start": 123784,
+  "end": 123853,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.7. Controlling the Threads",
+  "start": 123854,
+  "end": 123879,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.8. Checking Network Connectivity",
+  "start": 123880,
+  "end": 123907,
+  "tables": 7,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "43.9. Checking and Improving Parallel Performance",
+  "start": 123908,
+  "end": 124183,
+  "tables": 14,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "44.1. Setting up Fluent for Arm",
+  "start": 124212,
+  "end": 124237,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "44.2. Message Passing Interface (MPI) Supported with Fluent for Arm",
+  "start": 124238,
+  "end": 124241,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "44.3. Starting Fluent for Arm",
+  "start": 124242,
+  "end": 124249,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "44.4. Running Fluent for Arm with a Job Scheduler",
+  "start": 124250,
+  "end": 124255,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "44.5. Fluent for Arm Known Limitations",
+  "start": 124256,
+  "end": 124339,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.1. Overview of Simulation Reports",
+  "start": 124360,
+  "end": 124421,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.2. Preparing Simulation Reports",
+  "start": 124422,
+  "end": 124509,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.3. Generating Simulation Reports",
+  "start": 124510,
+  "end": 124525,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.4.Viewing Simulation Reports",
+  "start": 124526,
+  "end": 124935,
+  "tables": 38,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.5. Saving Simulation Reports",
+  "start": 124936,
+  "end": 124943,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.6. Additional Simulation Report Options",
+  "start": 124944,
+  "end": 124957,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.7. Customizing Simulation Reports",
+  "start": 124958,
+  "end": 125033,
+  "tables": 0,
+  "images": 4,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "45.8. Generating Reports Using the Text User Interface (TUI)",
+  "start": 125034,
+  "end": 125039,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.1. Prerequisites",
+  "start": 125096,
+  "end": 125107,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.2. Limitations",
+  "start": 125108,
+  "end": 125131,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.3. Getting Started With Your Parametric Study",
+  "start": 125132,
+  "end": 125149,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.4. Using the Parametric Ribbon",
+  "start": 125150,
+  "end": 125179,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.5. Using the Outline View for Parametric Studies",
+  "start": 125180,
+  "end": 125235,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.6.Working With the Design Point Table",
+  "start": 125236,
+  "end": 126087,
+  "tables": 52,
+  "images": 17,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.7. Monitoring and Viewing Design Point Update Status",
+  "start": 126088,
+  "end": 126318,
+  "tables": 8,
+  "images": 8,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.8. Creating Simulation Reports for Design Points and Parametric Studies",
+  "start": 126319,
+  "end": 126620,
+  "tables": 0,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.9. Setting Preferences for Parametric Studies",
+  "start": 126621,
+  "end": 126652,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.10.Viewing the Current Case Parameters",
+  "start": 126653,
+  "end": 126671,
+  "tables": 4,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "46.11. Managing Files for Your Parametric Studies",
+  "start": 126672,
+  "end": 126765,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "47.1. Overview",
+  "start": 126778,
+  "end": 126869,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "47.2. Getting Started With Ansys Fluent's Web Interface",
+  "start": 126870,
+  "end": 126967,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "47.3. Using Ansys Fluent's Web Interface",
+  "start": 126968,
+  "end": 128248,
+  "tables": 4,
+  "images": 52,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "47.4. Setting Up Your Environment (System Administrators)",
+  "start": 128249,
+  "end": 128328,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "48.1.The Adjoint Solver",
+  "start": 128351,
+  "end": 128926,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "48.2. Using the Adjoint Solver",
+  "start": 128927,
+  "end": 132253,
+  "tables": 8,
+  "images": 35,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "48.3. Geometry Parameterization and Exploration",
+  "start": 132254,
+  "end": 132335,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "48.4.The Mesh Morpher/Optimizer",
+  "start": 132336,
+  "end": 132445,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "48.5. Using the Mesh Morpher/Optimizer",
+  "start": 132446,
+  "end": 132951,
+  "tables": 0,
+  "images": 13,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.1. Supported Capabilities and Limitations",
+  "start": 132992,
+  "end": 133097,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.2. Performing System Coupling in the GUI or CLI",
+  "start": 133098,
+  "end": 133182,
+  "tables": 10,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.3. Performing System Coupling in Ansys Workbench",
+  "start": 133183,
+  "end": 133224,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.4.Variables Available for System Coupling",
+  "start": 133225,
+  "end": 133355,
+  "tables": 12,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.5. System Coupling Related Settings in Fluent",
+  "start": 133356,
+  "end": 133425,
+  "tables": 0,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.6. FSI Setup Recommendations for Fluent-Mechanical Couplings",
+  "start": 133426,
+  "end": 133765,
+  "tables": 0,
+  "images": 15,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.7. How Fluent's Execution is Affected by System Couplings",
+  "start": 133766,
+  "end": 133769,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.8. Restarting Fluent Analyses as Part of System Couplings",
+  "start": 133770,
+  "end": 133867,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.9. System Coupling case with Fluent using Patched Data",
+  "start": 133868,
+  "end": 133893,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.10. Running Fluent as a Participant from System Coupling's GUI or CLI",
+  "start": 133894,
+  "end": 133919,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.11.Troubleshooting Two-Way Coupled Analysis Problems",
+  "start": 133920,
+  "end": 133931,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "49.12. Product Licensing Considerations when using System Coupling",
+  "start": 133932,
+  "end": 133937,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.1. Meshing Task Page",
+  "start": 133950,
+  "end": 133953,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.2. Setup Task Page",
+  "start": 133954,
+  "end": 133959,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.3. General Task Page",
+  "start": 133960,
+  "end": 134467,
+  "tables": 0,
+  "images": 12,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.4. Models Task Page",
+  "start": 134468,
+  "end": 141595,
+  "tables": 1,
+  "images": 58,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.5. Materials Task Page",
+  "start": 141596,
+  "end": 143923,
+  "tables": 0,
+  "images": 53,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.6. Cell Zone Conditions Task Page",
+  "start": 143924,
+  "end": 145115,
+  "tables": 0,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.7. Boundary Conditions Task Page",
+  "start": 145116,
+  "end": 149685,
+  "tables": 0,
+  "images": 26,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.8. Overset Interfaces Task Page",
+  "start": 149686,
+  "end": 149751,
+  "tables": 0,
+  "images": 3,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.9. Dynamic Mesh Task Page",
+  "start": 149752,
+  "end": 149985,
+  "tables": 0,
+  "images": 2,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "2.5D",
+  "start": 149986,
+  "end": 151381,
+  "tables": 0,
+  "images": 17,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.10. Reference Values Task Page",
+  "start": 151382,
+  "end": 151479,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.11. Solution Task Page",
+  "start": 151480,
+  "end": 151491,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.12. Solution Methods Task Page",
+  "start": 151492,
+  "end": 151704,
+  "tables": 1,
+  "images": 1,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.13. Solution Controls Task Page",
+  "start": 151705,
+  "end": 152206,
+  "tables": 0,
+  "images": 6,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.14. Solution Initialization Task Page",
+  "start": 152207,
+  "end": 152476,
+  "tables": 0,
+  "images": 5,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.15. Calculation Activities Task Page",
+  "start": 152477,
+  "end": 153160,
+  "tables": 0,
+  "images": 11,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.16. Run Calculation Task Page",
+  "start": 153161,
+  "end": 154242,
+  "tables": 0,
+  "images": 9,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.17. Results Task Page",
+  "start": 154243,
+  "end": 154252,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.18. Graphics and Animations Task Page",
+  "start": 154253,
+  "end": 156132,
+  "tables": 0,
+  "images": 38,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.19. Plots Task Page",
+  "start": 156133,
+  "end": 157294,
+  "tables": 0,
+  "images": 13,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.20. Reports Task Page",
+  "start": 157295,
+  "end": 158356,
+  "tables": 0,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "51.21. Parameters and Customization Task Page",
+  "start": 158357,
+  "end": 158366,
+  "tables": 0,
+  "images": 0,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "52.1. File Ribbon Tab",
+  "start": 158375,
+  "end": 159680,
+  "tables": 0,
+  "images": 16,
+  "hits": 1,
+  "covered": true
+ },
+ {
+  "level": 3,
+  "title": "52.2. Dialog Boxes Available from the Ribbon",
+  "start": 159681,
+  "end": 169643,
+  "tables": 4,
+  "images": 184,
+  "hits": 1,
+  "covered": true
+ }
+]

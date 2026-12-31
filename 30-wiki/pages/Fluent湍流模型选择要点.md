@@ -11,7 +11,7 @@ sources:
   - book: Ansys Fluent User's Guide
     section: §15.2
     lines: "#L61493-#L61604"
-related: ["[[Fluent空间离散格式的选择]]", "[[Fluent网格质量评价指标]]", "[[Ansys Fluent User's Guide]]", "[[Ansys Fluent Theory Guide]]"]
+related: ["[[Fluent空间离散格式的选择]]", "[[Fluent网格质量评价指标]]", "[[Ansys Fluent User's Guide]]", "[[Ansys Fluent Theory Guide]]", "[[Fluent加厚火焰模型-适用流动与反应设置]]"]
 supersedes: []
 updated: 2026-12-16
 ---

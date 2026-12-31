@@ -1,0 +1,32 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 19: Modelling with Finite-Rate Chemistry",
+  "title": "19.1. Modeling Species Transport and Finite-Rate Chemistry",
+  "start": 69322,
+  "end": 71788,
+  "lines": 2467,
+  "tables": 7,
+  "images": 34
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 19: Modelling with Finite-Rate Chemistry",
+  "title": "19.2. Modeling a Composition PDF Transport Problem",
+  "start": 71789,
+  "end": 72132,
+  "lines": 344,
+  "tables": 0,
+  "images": 7
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 19: Modelling with Finite-Rate Chemistry",
+  "title": "19.3. Using Chemistry Acceleration",
+  "start": 72133,
+  "end": 72536,
+  "lines": 404,
+  "tables": 0,
+  "images": 4
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.1. Prerequisites",
+  "start": 125096,
+  "end": 125107,
+  "lines": 12,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.2. Limitations",
+  "start": 125108,
+  "end": 125131,
+  "lines": 24,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.3. Getting Started With Your Parametric Study",
+  "start": 125132,
+  "end": 125149,
+  "lines": 18,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.4. Using the Parametric Ribbon",
+  "start": 125150,
+  "end": 125179,
+  "lines": 30,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.5. Using the Outline View for Parametric Studies",
+  "start": 125180,
+  "end": 125235,
+  "lines": 56,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.6.Working With the Design Point Table",
+  "start": 125236,
+  "end": 126087,
+  "lines": 852,
+  "tables": 52,
+  "images": 17
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.7. Monitoring and Viewing Design Point Update Status",
+  "start": 126088,
+  "end": 126318,
+  "lines": 231,
+  "tables": 8,
+  "images": 8
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.8. Creating Simulation Reports for Design Points and Parametric Studies",
+  "start": 126319,
+  "end": 126620,
+  "lines": 302,
+  "tables": 0,
+  "images": 11
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.9. Setting Preferences for Parametric Studies",
+  "start": 126621,
+  "end": 126652,
+  "lines": 32,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.10.Viewing the Current Case Parameters",
+  "start": 126653,
+  "end": 126671,
+  "lines": 19,
+  "tables": 4,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 46: Performing Parametric Studies",
+  "title": "46.11. Managing Files for Your Parametric Studies",
+  "start": 126672,
+  "end": 126765,
+  "lines": 94,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 47: Remotely Accessing Your Simulations Using Ansys Fluent's Web Interface",
+  "title": "47.1. Overview",
+  "start": 126778,
+  "end": 126869,
+  "lines": 92,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 47: Remotely Accessing Your Simulations Using Ansys Fluent's Web Interface",
+  "title": "47.2. Getting Started With Ansys Fluent's Web Interface",
+  "start": 126870,
+  "end": 126967,
+  "lines": 98,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 47: Remotely Accessing Your Simulations Using Ansys Fluent's Web Interface",
+  "title": "47.3. Using Ansys Fluent's Web Interface",
+  "start": 126968,
+  "end": 128248,
+  "lines": 1281,
+  "tables": 4,
+  "images": 52
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 47: Remotely Accessing Your Simulations Using Ansys Fluent's Web Interface",
+  "title": "47.4. Setting Up Your Environment (System Administrators)",
+  "start": 128249,
+  "end": 128328,
+  "lines": 80,
+  "tables": 0,
+  "images": 0
+ }
+]

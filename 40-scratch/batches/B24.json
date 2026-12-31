@@ -1,0 +1,192 @@
+[
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.1. Introduction",
+  "start": 101462,
+  "end": 101467,
+  "lines": 6,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.2. Implementation",
+  "start": 101468,
+  "end": 101519,
+  "lines": 52,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.3. Using the Ansys Fluent MHD Module",
+  "start": 101520,
+  "end": 101849,
+  "lines": 330,
+  "tables": 13,
+  "images": 11
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.4. Guidelines For Using the Ansys Fluent MHD Model",
+  "start": 101850,
+  "end": 101971,
+  "lines": 122,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.5. Definitions of the Magnetic Field",
+  "start": 101972,
+  "end": 101985,
+  "lines": 14,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 33: Modeling Magnetohydrodynamics",
+  "title": "33.6. External Magnetic Field Data Format",
+  "start": 101986,
+  "end": 102025,
+  "lines": 40,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.1. Installing the Continuous Fiber Module",
+  "start": 102068,
+  "end": 102071,
+  "lines": 4,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.2. Loading the Continuous Fiber Module",
+  "start": 102072,
+  "end": 102123,
+  "lines": 52,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.3. Getting Started With the Continuous Fiber Module",
+  "start": 102124,
+  "end": 102181,
+  "lines": 58,
+  "tables": 2,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.4. Fiber Models and Options",
+  "start": 102182,
+  "end": 102247,
+  "lines": 66,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.5. Fiber Material Properties",
+  "start": 102248,
+  "end": 102337,
+  "lines": 90,
+  "tables": 0,
+  "images": 0
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.6. Defining Fibers",
+  "start": 102338,
+  "end": 102683,
+  "lines": 346,
+  "tables": 0,
+  "images": 10
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.7. User-Defined Functions (UDFs) for the Continuous Fiber Model",
+  "start": 102684,
+  "end": 102843,
+  "lines": 160,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.8. Fiber Model Solution Controls",
+  "start": 102844,
+  "end": 102907,
+  "lines": 64,
+  "tables": 0,
+  "images": 3
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 34: Modeling Continuous Fibers",
+  "title": "34.9. Postprocessing for the Continuous Fibers",
+  "start": 102908,
+  "end": 103123,
+  "lines": 216,
+  "tables": 0,
+  "images": 6
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 35: Creating Reduced Order Models (ROMs)",
+  "title": "35.1. Defining a ROM",
+  "start": 103138,
+  "end": 103213,
+  "lines": 76,
+  "tables": 0,
+  "images": 2
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 35: Creating Reduced Order Models (ROMs)",
+  "title": "35.2. Reduced Order Model (ROM) Evaluation in Fluent",
+  "start": 103214,
+  "end": 103299,
+  "lines": 86,
+  "tables": 0,
+  "images": 4
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 35: Creating Reduced Order Models (ROMs)",
+  "title": "35.3. Exporting Reduced Order Model (ROM) Results from Fluent",
+  "start": 103300,
+  "end": 103323,
+  "lines": 24,
+  "tables": 0,
+  "images": 1
+ },
+ {
+  "part": "P3",
+  "chapter": "Chapter 35: Creating Reduced Order Models (ROMs)",
+  "title": "35.4. ROM Limitations",
+  "start": 103324,
+  "end": 103361,
+  "lines": 38,
+  "tables": 0,
+  "images": 0
+ }
+]
